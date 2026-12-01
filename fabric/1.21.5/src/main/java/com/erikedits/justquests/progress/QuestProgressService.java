@@ -119,6 +119,42 @@ public final class QuestProgressService {
         }
     }
 
+    /** Players whose newly accepted quests count_earlier may have finished: looked at on their next tick. */
+    private static final java.util.Set<java.util.UUID> RECHECK = new java.util.HashSet<>();
+
+    /**
+     * count_earlier (#28): a quest that asks for it counts what the player did before it was accepted, as far as
+     * Minecraft's statistics know it - the eat and drink goals (consume_item, "Times Used"). A goal with a potion,
+     * enchantment or name filter can't be told from the statistics and starts at zero, as do team quests.
+     */
+    public static void countEarlier(ServerPlayer player, ResourceLocation id) {
+        Quest quest = QuestManager.INSTANCE.get(id);
+        WorldQuestStore store = WorldQuestStore.get();
+        if (quest == null || !quest.countEarlier() || quest.team() || store == null) return;
+        PlayerQuestData data = store.peek(player.getUUID());
+        QuestProgress progress = data == null ? null : data.active.get(id);
+        if (progress == null) return;
+        for (int i = 0; i < quest.objectives().size(); i++) {
+            if (!(quest.objectives().get(i) instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c)) continue;
+            if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) continue;
+            int earlier = 0;
+            for (net.minecraft.world.item.Item item : c.item().items()) {
+                int used = player.getStats().getValue(net.minecraft.stats.Stats.ITEM_USED.get(item));
+                if (used <= 0) continue;
+                if (!c.distinct()) earlier += used;
+                else if (progress.see(i, kind(new net.minecraft.world.item.ItemStack(item)))) earlier++;
+            }
+            int real = Math.min(earlier, c.requiredCount() - progress.get(i));
+            if (real > 0) progress.increment(i, real);
+        }
+        RECHECK.add(player.getUUID());
+    }
+
+    /** Finishes what count_earlier completed (from the player's tick, once the accepting is done). */
+    public static void recheck(ServerPlayer player) {
+        if (!RECHECK.isEmpty() && RECHECK.remove(player.getUUID())) advance(player, obj -> 0);
+    }
+
     /** Quests each player finished for the first time, until {@link #unlocks} looks at what they unlock. */
     private static final Map<java.util.UUID, List<ResourceLocation>> FRESH = new java.util.HashMap<>();
 
@@ -143,6 +179,7 @@ public final class QuestProgressService {
             String title = quest.title().get(lang);
             if (auto && !quest.team() && quest.autoAccept()) {
                 data.accept(id);
+                countEarlier(player, id);
                 accepted = true;
                 player.sendSystemMessage(Msg.tr("justquests.unlocked.accepted", title).append(Msg.lit(" "))
                     .append(Msg.button(Msg.tr("justquests.unlocked.auto_off"), "/quest autoaccept off", Msg.tr("justquests.unlocked.auto_off_hover"))));
@@ -187,6 +224,7 @@ public final class QuestProgressService {
             if (quest.team() || !quest.autoAccept() || (gen != null && gen.isGenerated(e.getKey().toString()))) continue;
             if (!available(player, data, e.getKey(), quest)) continue;
             data.accept(e.getKey());
+            countEarlier(player, e.getKey());
             count++;
         }
         if (count > 0) {

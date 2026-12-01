@@ -105,6 +105,8 @@ public class QuestScreen extends Screen {
     private int[] autoHit;
     /** The popups box on the overview page this frame: x, y, w, h (null while not shown). */
     private int[] popupHit;
+    /** The pause box on the overview page this frame (#27; null while not shown). */
+    private int[] pauseHit;
     /** The player is picking the popups' place on the screen (0.5.1, #24): the book steps aside. */
     private boolean placing;
 
@@ -576,6 +578,7 @@ public class QuestScreen extends Screen {
         scrollBar = null;
         autoHit = null;
         popupHit = null;
+        pauseHit = null;
         int dx = detailX(), dy = detailY(), dw = detailW();
         if (selected == null) {
             text(g, Component.translatable("justquests.book.select_1"), dx, dy, MUTED);
@@ -591,9 +594,15 @@ public class QuestScreen extends Screen {
             dy = lines(g, I18n.get("justquests.book.popups"), dx + 11, popY, dw - 11, TEXT);
             popupHit = new int[] {dx, popY - 1, dw, dy - popY};
             radio(g, dx + 1, popY, ClientSettings.popups, in(mouseX, mouseY, dx, popY - 1, dw, dy - popY));
+            // pausing a singleplayer game while the book is open (#27): also kept in this game
+            int pauseY = dy + 3;
+            dy = lines(g, I18n.get("justquests.book.pause"), dx + 11, pauseY, dw - 11, TEXT);
+            pauseHit = new int[] {dx, pauseY - 1, dw, dy - pauseY};
+            radio(g, dx + 1, pauseY, ClientSettings.pauseGame, in(mouseX, mouseY, dx, pauseY - 1, dw, dy - pauseY));
             int n = acceptable();
             if (n > 0) {
-                lines(g, I18n.get("justquests.book.acceptable", n), dx, dy + 6, dw, MUTED);
+                // the count only while it fits above the button (long translations, small pages)
+                if (dy + 14 <= actionY()) lines(g, I18n.get("justquests.book.acceptable", n), dx, dy + 6, dw, MUTED);
                 blit(g, in(mouseX, mouseY, actionX(), actionY(), 72, 20) ? "button_claim_hover" : "button_claim_normal",
                     actionX(), actionY(), 72, 20);
                 centered(g, I18n.get("justquests.book.accept_all"), actionX() + 36, actionY() + 6, TEXT);
@@ -1128,6 +1137,11 @@ public class QuestScreen extends Screen {
                     ClientSettings.save();
                     return click();
                 }
+                if (pauseHit != null && in(mx, my, pauseHit[0], pauseHit[1], pauseHit[2], pauseHit[3])) {
+                    ClientSettings.pauseGame = !ClientSettings.pauseGame;
+                    ClientSettings.save();
+                    return click();
+                }
                 if (autoHit != null && in(mx, my, autoHit[0], autoHit[1], autoHit[2], autoHit[3])) {
                     send("quest autoaccept " + (ClientQuestData.autoAccept() ? "off" : "on"));
                     return click();
@@ -1268,6 +1282,6 @@ public class QuestScreen extends Screen {
 
     @Override
     public boolean isPauseScreen() {
-        return false;
+        return ClientSettings.pauseGame;
     }
 }

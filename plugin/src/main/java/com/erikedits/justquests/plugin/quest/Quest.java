@@ -27,12 +27,14 @@ import java.util.Locale;
  * @param groups     per objective the group it belongs to ("" = none); the objectives of one group
  *                   are alternatives, one of them is enough
  * @param labels     per objective its own goal text, shown instead of the generated one
+ * @param countEarlier what the player did before accepting counts at once (#28; eat and drink goals,
+ *                   from the statistics)
  */
 public record Quest(String id, LocalizedText title, LocalizedText description, String category, boolean any,
                     List<String> requires, boolean repeatable, int cooldownHours, int sort,
                     List<Objective> objectives, List<Reward> rewards, Material icon, String permission,
                     boolean team, int requiresMin, boolean resetOnDeath, boolean autoAccept, List<String> groups,
-                    List<LocalizedText> labels) {
+                    List<LocalizedText> labels, boolean countEarlier) {
 
     /**
      * The first folder of a quest's path, used as its category when it names none: "ns:mining/iron"
@@ -93,7 +95,8 @@ public record Quest(String id, LocalizedText title, LocalizedText description, S
             o.has("requires_min") ? o.get("requires_min").getAsInt() : -1,
             o.has("reset_on_death") && o.get("reset_on_death").getAsBoolean(),
             !o.has("auto_accept") || o.get("auto_accept").getAsBoolean(),
-            List.copyOf(groups), List.copyOf(labels));
+            List.copyOf(groups), List.copyOf(labels),
+            o.has("count_earlier") && o.get("count_earlier").getAsBoolean());
     }
 
     static String string(JsonObject o, String field) {

@@ -188,6 +188,8 @@ public final class JustQuestsPlugin extends JavaPlugin implements Listener {
         PluginManager pm = getServer().getPluginManager();
         for (String sub : QuestCommand.PLAYER) add(pm, "justquests.command." + sub, PermissionDefault.TRUE);
         for (String sub : QuestCommand.ADMIN) add(pm, "justquests.admin." + sub, PermissionDefault.OP);
+        // /quest discord setup (0.6.2)
+        add(pm, "justquests.admin.discord", PermissionDefault.OP);
         for (String node : quests.permissions()) add(pm, node, PermissionDefault.OP);
     }
 

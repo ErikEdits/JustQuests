@@ -49,6 +49,7 @@ public final class StatObjectives {
 
     /** Every server tick, per player. */
     public static void tick(ServerPlayer player) {
+        QuestProgressService.recheck(player);   // count_earlier (#28): quests it finished
         Workstations.tick(player);
         Brewing.tick(player);          // brew_potion: what the open brewing stand really brewed
         FarmersDelight.tick(player);   // #22: what its blocks did, cooking, rich soil

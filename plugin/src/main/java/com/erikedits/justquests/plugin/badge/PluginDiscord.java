@@ -42,7 +42,7 @@ public final class PluginDiscord {
     public static final String DEFAULT_API = "https://pocketbot-gateway.erikbestemc-da62f9.workers.dev/api/v1";
     public static final String INVITE = "https://discord.gg/tExvseWRE4";
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
-    private static final HttpClient HTTP = client();
+    static final HttpClient HTTP = client();
 
     /**
      * The HTTP client. On Windows it trusts Java's own certificates and those of Windows, as browsers do:
@@ -111,6 +111,8 @@ public final class PluginDiscord {
     private long pauseUntil, minuteStart;
     private int sentThisMinute;
     private String invite = INVITE, privacy = DEFAULT_API + "/privacy";
+    /** The server's own Discord (0.6.2), with a token from the JustQuests bot's panel. */
+    private final PluginDiscordPack pack;
 
     public PluginDiscord(JustQuestsPlugin plugin) {
         this.plugin = plugin;
@@ -122,6 +124,12 @@ public final class PluginDiscord {
         info.addProperty("mod_version", plugin.getDescription().getVersion());
         info.addProperty("loader", "plugin");
         info.addProperty("mc_version", Bukkit.getBukkitVersion());
+        pack = new PluginDiscordPack(plugin, info);
+    }
+
+    /** /quest discord setup &lt;token|off&gt; (operators, console). */
+    public void setup(org.bukkit.command.CommandSender sender, String token, Consumer<BaseComponent> reply) {
+        pack.setup(sender, token, reply);
     }
 
     private boolean enabled() {
@@ -137,6 +145,7 @@ public final class PluginDiscord {
     public void start() {
         // nothing goes to the bot at the start; only pack badges that asked for it (see requestBadges)
         if (enabled()) requestBadges();
+        pack.start();
     }
 
     private boolean healthAsked;
@@ -154,6 +163,7 @@ public final class PluginDiscord {
 
     /** Once a second (main thread). */
     public void tick() {
+        pack.tick();
         if (!enabled() || due.isEmpty()) return;
         long now = System.currentTimeMillis();
         if (now < pauseUntil) return;
@@ -171,6 +181,7 @@ public final class PluginDiscord {
     }
 
     public void joined(Player player) {
+        pack.joined(player);
         JsonObject l = link(player.getUniqueId());
         if (l == null || !enabled()) return;
         long synced = l.has("synced") ? l.get("synced").getAsLong() : 0;
@@ -178,6 +189,7 @@ public final class PluginDiscord {
     }
 
     public void badgesChanged(Player player) {
+        pack.badgesChanged(player);
         if (link(player.getUniqueId()) != null && enabled()) schedule(player.getUniqueId(), 5_000);
     }
 
@@ -188,6 +200,11 @@ public final class PluginDiscord {
     // ---- commands
 
     public void link(Player player, String code) {
+        if (PluginDiscordPack.handles(code)) {
+            // a code of the server's own Discord (P-XXXXXX, 0.6.2)
+            pack.link(player, code);
+            return;
+        }
         health();
         String lang = Lang.of(player);
         if (!enabled()) {
@@ -227,9 +244,11 @@ public final class PluginDiscord {
 
     public void unlink(Player player) {
         String lang = Lang.of(player);
+        // the link to the server's own Discord goes as well (0.6.2)
+        boolean packLink = pack.unlink(player);
         JsonObject l = link(player.getUniqueId());
         if (l == null) {
-            say(player, Text.tr(lang, "justquests.discord.not_linked", url(invite), "/justquests link"));
+            if (!packLink) say(player, Text.tr(lang, "justquests.discord.not_linked", url(invite), "/justquests link"));
             return;
         }
         links.remove(player.getUniqueId().toString());
@@ -247,7 +266,19 @@ public final class PluginDiscord {
         });
     }
 
+    /** /quest discord status: the JustQuests Discord and, with a pack token, the server's own Discord (0.6.2). */
     public BaseComponent status(Player player) {
+        BaseComponent own = pack.status(player);
+        if (own == null) return communityStatus(player);
+        if (!enabled()) return own;
+        net.md_5.bungee.api.chat.TextComponent both = new net.md_5.bungee.api.chat.TextComponent("");
+        both.addExtra(communityStatus(player));
+        both.addExtra("\n");
+        both.addExtra(own);
+        return both;
+    }
+
+    private BaseComponent communityStatus(Player player) {
         health();
         String lang = Lang.of(player);
         if (!enabled()) return Text.tr(lang, "justquests.discord.off");
@@ -321,6 +352,7 @@ public final class PluginDiscord {
 
     /** Sends the badges of quest packs that want to be roles to the bot once (its owner approves them). */
     public void requestBadges() {
+        pack.reloaded();
         if (!enabled()) return;
         for (Map.Entry<String, JsonObject> e : plugin.badges().packs().entrySet()) {
             JsonObject pack = e.getValue().deepCopy();
@@ -387,6 +419,7 @@ public final class PluginDiscord {
             JsonObject r = e.getValue().getAsJsonObject();
             out.put(e.getKey(), str(r, "statuses") + (r.has("verify_code") ? " verify code: " + str(r, "verify_code") : ""));
         }
+        out.putAll(pack.requestStatus());
         return out;
     }
 

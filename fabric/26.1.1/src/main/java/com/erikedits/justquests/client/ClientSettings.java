@@ -34,6 +34,8 @@ public final class ClientSettings {
     public static boolean hideCompleted = false;
     /** Popups for completed and newly unlocked quests (0.5.0). */
     public static boolean popups = true;
+    /** The quest book pauses a singleplayer game, like the advancements screen (#27). */
+    public static boolean pauseGame = true;
     /**
      * Where the player put the popups (0.5.1, #24): the screen edges they keep to, as "top_right",
      * "bottom_center" ..., and the distance from those edges in GUI pixels (from the middle for
@@ -71,6 +73,7 @@ public final class ClientSettings {
             if (o.has("byStatus")) byStatus = o.get("byStatus").getAsBoolean();
             if (o.has("hideCompleted")) hideCompleted = o.get("hideCompleted").getAsBoolean();
             if (o.has("popups")) popups = o.get("popups").getAsBoolean();
+            if (o.has("pauseGame")) pauseGame = o.get("pauseGame").getAsBoolean();
             if (o.has("popupAnchor")) popupAnchor = o.get("popupAnchor").getAsString();
             if (o.has("popupX")) popupX = o.get("popupX").getAsInt();
             if (o.has("popupY")) popupY = o.get("popupY").getAsInt();
@@ -110,6 +113,7 @@ public final class ClientSettings {
             + "hudCorner: top_left, top_right, bottom_left or bottom_right. hudMax: quests shown (1-5). "
             + "byStatus / hideCompleted: quest book list options (also set by its buttons). "
             + "popups: notices for completed and new quests (also a box in the book). "
+            + "pauseGame: the quest book pauses a singleplayer game (also a box in the book). "
             + "popupAnchor, popupX, popupY: where the popups are (set with the popup button in the book; empty: automatic). "
             + "pinned: quests pinned to the HUD (set with the pin button in the book). "
             + "folded: quest book groups folded shut (click a group's header in the book).");
@@ -119,6 +123,7 @@ public final class ClientSettings {
         o.addProperty("byStatus", byStatus);
         o.addProperty("hideCompleted", hideCompleted);
         o.addProperty("popups", popups);
+        o.addProperty("pauseGame", pauseGame);
         o.addProperty("popupAnchor", popupAnchor);
         o.addProperty("popupX", popupX);
         o.addProperty("popupY", popupY);

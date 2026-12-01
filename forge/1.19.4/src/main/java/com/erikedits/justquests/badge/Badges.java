@@ -54,6 +54,8 @@ public final class Badges {
 
     private static Map<ResourceLocation, Badge> datapack = new HashMap<>();
     private static Map<ResourceLocation, Badge> custom = new HashMap<>();
+    /** Badges made in the bot's panel of the pack's own Discord (0.6.2, DiscordPack); datapack and custom ones win. */
+    private static Map<ResourceLocation, Badge> panel = new HashMap<>();
     /** pack.json of each datapack namespace that has one (for the Discord request of its badges). */
     private static Map<String, JsonObject> packs = new HashMap<>();
     /** The "pack" section of custom-quests.json, if any. */
@@ -108,14 +110,36 @@ public final class Badges {
 
     /** Every badge, custom ones over datapack ones of the same id. */
     public static Map<ResourceLocation, Badge> all() {
-        Map<ResourceLocation, Badge> merged = new HashMap<>(datapack);
+        Map<ResourceLocation, Badge> merged = new HashMap<>(panel);
+        merged.putAll(datapack);
         merged.putAll(custom);
         return Collections.unmodifiableMap(merged);
     }
 
     public static Badge get(ResourceLocation id) {
         Badge b = custom.get(id);
-        return b != null ? b : datapack.get(id);
+        if (b != null) return b;
+        b = datapack.get(id);
+        return b != null ? b : panel.get(id);
+    }
+
+    /** The badges made in the pack Discord's panel (0.6.2). */
+    public static void setPanel(Map<ResourceLocation, Badge> badges) {
+        panel = new HashMap<>(badges);
+    }
+
+    public static Map<ResourceLocation, Badge> panel() {
+        return Collections.unmodifiableMap(panel);
+    }
+
+    /** Ids of the datapack badges, the mod's own included (0.6.2: the pack's namespaces). */
+    public static java.util.Set<ResourceLocation> datapackIds() {
+        return Collections.unmodifiableSet(datapack.keySet());
+    }
+
+    /** Ids of the badges of custom-quests.json. */
+    public static java.util.Set<ResourceLocation> customIds() {
+        return Collections.unmodifiableSet(custom.keySet());
     }
 
     /**

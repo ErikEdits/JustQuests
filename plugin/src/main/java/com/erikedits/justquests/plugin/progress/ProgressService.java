@@ -481,10 +481,49 @@ public final class ProgressService {
         BaseComponent denied = plugin.generated().claim(id, player.getUniqueId(), lang);
         if (denied != null) return new Result(false, denied);
         data.accept(id);
+        countEarlier(player, data, quest);
         if (data.pinned == null) data.pinned = id;
         plugin.store().markDirty(player.getUniqueId());
         plugin.tracker().update(player);
         return new Result(true, Text.tr(lang, "justquests.accept.ok", quest.title().get(lang)));
+    }
+
+    /**
+     * count_earlier (#28): a quest that asks for it counts what the player did before it was accepted, as far as
+     * the statistics know it - the eat and drink goals (consume_item, "Times Used"). A goal with a potion,
+     * enchantment or name filter can't be told from the statistics and starts at zero.
+     */
+    private void countEarlier(Player player, PlayerData data, Quest quest) {
+        if (!quest.countEarlier()) return;
+        String id = quest.id();
+        Map<Integer, Integer> progress = data.active.get(id);
+        if (progress == null) return;
+        boolean counted = false;
+        for (int i = 0; i < quest.objectives().size(); i++) {
+            if (!(quest.objectives().get(i) instanceof Objective.Consume c)
+                || c.item() instanceof com.erikedits.justquests.plugin.quest.Matchers.Filtered) continue;
+            int earlier = 0;
+            for (org.bukkit.Material m : org.bukkit.Material.values()) {
+                if (m.isLegacy() || !m.isItem() || !c.item().matchesType(m)) continue;
+                int used;
+                try {
+                    used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+                } catch (IllegalArgumentException e) {
+                    continue;
+                }
+                if (used <= 0) continue;
+                if (!c.distinct()) earlier += used;
+                else if (data.see(id, i, m.getKey().toString())) earlier++;
+            }
+            int have = progress.getOrDefault(i, 0);
+            int real = Math.min(earlier, c.requiredCount() - have);
+            if (real > 0) {
+                progress.put(i, have + real);
+                counted = true;
+            }
+        }
+        // a quest done by it is finished next tick, once the accepting is over
+        if (counted) com.erikedits.justquests.plugin.Tasks.at(plugin, player, () -> advance(player, o -> 0));
     }
 
     /** A team quest is taken for the whole team; the others hear about it. */
