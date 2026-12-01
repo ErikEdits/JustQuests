@@ -19,6 +19,19 @@ repositories {
     mavenCentral()
 }
 
+// Minecraft 26.2 asks for Mojang's own build of LWJGL's FreeType (3.4.1-mojang-2.15.0.3), which Loom then
+// looks for on Maven Central only, where it doesn't exist. The plain 3.4.1 from there has the same classes,
+// which is all compiling needs (the game brings its own at runtime).
+configurations.configureEach {
+    resolutionStrategy.eachDependency { details ->
+        String v = details.requested.version
+        if (details.requested.group == 'org.lwjgl' && v != null && v.contains('-mojang-')) {
+            details.useVersion(v.substring(0, v.indexOf('-mojang-')))
+            details.because('Mojang\'s LWJGL build is not on Maven Central')
+        }
+    }
+}
+
 dependencies {
     minecraft "com.mojang:minecraft:${mcVersion}"
     implementation "net.fabricmc:fabric-loader:${fabricLoader}"
