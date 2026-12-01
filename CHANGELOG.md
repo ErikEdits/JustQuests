@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [Unreleased]
+## [0.6.2] - 2026-12-01 (beta)
 
 ### Added
 - **The quest book pauses the game in singleplayer** (#27), like the advancements screen. Turn it off with the
