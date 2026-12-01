@@ -92,6 +92,16 @@ public final class QuestRegistry {
         return generated.get(id);
     }
 
+    /** Ids of the datapack quests (0.6.2: the server's namespaces for its Discord). */
+    public java.util.Set<String> datapackIds() {
+        return Collections.unmodifiableSet(datapack.keySet());
+    }
+
+    /** Ids of the quests of custom-quests.json and the quests folder. */
+    public java.util.Set<String> customIds() {
+        return Collections.unmodifiableSet(custom.keySet());
+    }
+
     /** Every quest permission node, for registering them with the server. */
     public java.util.Set<String> permissions() {
         java.util.Set<String> out = new java.util.TreeSet<>();

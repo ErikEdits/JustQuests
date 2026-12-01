@@ -3,6 +3,44 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.6.2] - 2026-12-01 (beta)
+
+### Added
+- **The quest book pauses the game in singleplayer** (#27), like the advancements screen. Turn it off with the
+  new **Pause the game in singleplayer** box on the book's start page, or with `pauseGame` in
+  `config/justquests-client.json` (a modpack can ship that file). A world opened to LAN and a server never pause.
+  On a small page with a long translation, the "Ready to accept" line steps aside so it never runs into the
+  Accept all button.
+- **`count_earlier` for quests** (#28): with `"count_earlier": true` a quest counts what the player did before
+  accepting it, so foods eaten before a quest unlocked count at once. Works for the eat and drink goals
+  (`consume_item`), from Minecraft's "Times Used" statistic: a `distinct` goal ("eat 10 different foods") counts
+  every food already eaten, a normal one how many were eaten. Left out it is `false`, as before. A goal with a
+  potion, enchantment or name filter starts at zero (the statistic can't tell those apart), and so do team
+  quests. For food that can also be planted (carrots, potatoes, berries) the statistic counts planting as well.
+  Mod and plugin.
+- **Badges as roles on your own Discord** (mod and plugin): a modpack or a server connects to the new
+  **JustQuests bot** on its own Discord. Add the bot and get a token in the bot's panel, then put it into
+  `config/justquests/discord-pack.json` (`{"token": "jqp_...", "enabled": true}`; a modpack ships that file, the
+  plugin reads `plugins/JustQuests/discord-pack.json`) or type `/quest discord setup <token>` (operators and the
+  console; `/quest discord setup off` turns it off).
+  - Players link with the code of `/justquests link` on that Discord: `/quest discord link P-XXXXXX`. A player can
+    be linked to the JustQuests Discord as well; `/quest discord status` shows both and `/quest discord unlink`
+    removes both.
+  - The pack's own badges go to the Discord's admins for approval and then become roles there. Badges made in the
+    bot's panel come to the game by themselves and can be given by quests like any badge.
+  - The token is bound to the pack's namespaces (those of its datapack quests and badges; without a datapack those
+    of `custom-quests.json` and the quests folder). It may be in a published modpack: it only works for that pack.
+  - Nothing is sent without a token. With one: at the start the pack's namespaces and its quest and badge ids; for
+    linked players their name, UUID, their badges of the pack, how many quests they finished and whether they play
+    with cheats (creative or spectator mode, commands in singleplayer) - the Discord's owner decides whether those
+    count.
+  - `/quest badges` shows operators whether the bot accepted the pack and what the Discord said about its badges.
+  - New permission node `justquests.admin.discord` (operators) for `/quest discord setup`.
+
+### Docs
+- The **JustQuests Christmas pack** (a resource pack with a Christmas look for the quest book, the tracker and the
+  popups) is linked from the README and the wiki.
+
 ## [0.6.1] - 2026-11-20
 
 ### Changed

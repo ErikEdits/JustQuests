@@ -129,6 +129,7 @@ public final class QuestCommand implements TabExecutor {
             case "team" -> withPlayer(sender, p -> team(p, label, rest));
             case "discord" -> {
                 if (rest.length == 0) say(sender, Community.discord(Lang.of(sender)));
+                else if (rest[0].equalsIgnoreCase("setup")) discordSetup(sender, label, rest);
                 else withPlayer(sender, p -> discord(p, label, rest));
             }
             case "badges" -> withPlayer(sender, p -> badges(p, label, rest));
@@ -659,6 +660,19 @@ public final class QuestCommand implements TabExecutor {
         }
     }
 
+    /** /quest discord setup &lt;token|off&gt;: the server's own Discord (0.6.2), for operators and the console. */
+    private void discordSetup(CommandSender sender, String label, String[] rest) {
+        if (!plugin.allowed(sender, "justquests.admin.discord", true)) {
+            say(sender, "justquests.plugin.no_permission");
+            return;
+        }
+        if (rest.length < 2) {
+            say(sender, "justquests.plugin.usage", "/" + label + " discord setup <token|off>");
+            return;
+        }
+        plugin.discord().setup(sender, rest[1], c -> say(sender, c));
+    }
+
     /** /quest admin badge give|take <player> <badge> */
     private void adminBadge(CommandSender src, String label, String[] rest) {
         if (rest.length < 4 || !List.of("give", "take").contains(rest[1].toLowerCase(Locale.ROOT))) {
@@ -792,7 +806,10 @@ public final class QuestCommand implements TabExecutor {
                     case "team" -> out.addAll(List.of("info", "create", "invite", "accept", "leave", "kick"));
                     case "admin" -> { if (plugin.allowed(sender, "justquests.admin.admin", true)) out.addAll(List.of("view", "reset", "complete", "badge")); }
                     case "badges" -> out.add("show");
-                    case "discord" -> out.addAll(List.of("link", "unlink", "status"));
+                    case "discord" -> {
+                        out.addAll(List.of("link", "unlink", "status"));
+                        if (plugin.allowed(sender, "justquests.admin.discord", true)) out.add("setup");
+                    }
                     default -> { }
                 }
             } else if (sub.equals("generator") && args.length == 3 && List.of("explain", "release").contains(args[1].toLowerCase(Locale.ROOT))) {

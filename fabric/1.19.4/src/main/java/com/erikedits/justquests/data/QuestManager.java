@@ -83,6 +83,16 @@ public class QuestManager extends SimpleJsonResourceReloadListener implements Id
         return "justquests".equals(id.getNamespace()) && BUILT_IN.contains(id.getPath());
     }
 
+    /** Ids of the datapack quests, the mod's own included (0.6.2: the pack's namespaces for its Discord). */
+    public java.util.Set<ResourceLocation> datapackIds() {
+        return Collections.unmodifiableSet(datapackQuests.keySet());
+    }
+
+    /** Ids of the quests of custom-quests.json and the quests folder. */
+    public java.util.Set<ResourceLocation> customIds() {
+        return Collections.unmodifiableSet(customQuests.keySet());
+    }
+
     /** Replaces the custom (world-file) quests. Precedence: custom > datapack. */
     public void setCustomQuests(Map<ResourceLocation, Quest> custom) {
         this.customQuests = custom;

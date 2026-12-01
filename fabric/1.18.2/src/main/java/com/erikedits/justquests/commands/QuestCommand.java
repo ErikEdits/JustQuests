@@ -154,7 +154,11 @@ public class QuestCommand {
                     .then(Commands.argument("code", StringArgumentType.greedyString())
                         .executes(ctx -> discordLink(ctx, StringArgumentType.getString(ctx, "code")))))
                 .then(Commands.literal("unlink").executes(QuestCommand::discordUnlink))
-                .then(Commands.literal("status").executes(QuestCommand::discordStatus)))
+                .then(Commands.literal("status").executes(QuestCommand::discordStatus))
+                // the pack's own Discord (0.6.2): the token from the JustQuests bot's panel, or "off"
+                .then(Commands.literal("setup").requires(Perms.admin("discord"))
+                    .then(Commands.argument("token", StringArgumentType.greedyString())
+                        .executes(ctx -> discordSetup(ctx, StringArgumentType.getString(ctx, "token"))))))
             .then(Commands.literal("reload")
                 .requires(Perms.admin("reload"))
                 .executes(QuestCommand::reload))
@@ -524,6 +528,7 @@ public class QuestCommand {
             return 0;
         }
         data.accept(id);
+        com.erikedits.justquests.progress.QuestProgressService.countEarlier(player, id);
         store.markDirty();
         ctx.getSource().sendSuccess(
             Msg.tr("justquests.accept.ok", quest.title().get(lang)), false);
@@ -548,6 +553,7 @@ public class QuestCommand {
             if (e.getValue().team() || (gen != null && gen.isGenerated(e.getKey().toString()))) continue;
             if (!com.erikedits.justquests.progress.QuestProgressService.available(player, data, e.getKey(), e.getValue())) continue;
             data.accept(e.getKey());
+            com.erikedits.justquests.progress.QuestProgressService.countEarlier(player, e.getKey());
             count++;
         }
         if (count == 0) {
@@ -907,6 +913,12 @@ public class QuestCommand {
         Component status = com.erikedits.justquests.discord.DiscordLink.status(src.getPlayerOrException());
         src.sendSuccess(status, false);
         return 1;
+    }
+
+    private static int discordSetup(CommandContext<CommandSourceStack> ctx, String token) {
+        CommandSourceStack src = ctx.getSource();
+        // the token is not repeated (chat, log)
+        return com.erikedits.justquests.discord.DiscordPack.setup(token, c -> src.sendSuccess(c, false));
     }
 
     private static int discord(CommandContext<CommandSourceStack> ctx) {

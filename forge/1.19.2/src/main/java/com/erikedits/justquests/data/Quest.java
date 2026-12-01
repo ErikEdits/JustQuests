@@ -14,7 +14,7 @@ public record Quest(LocalizedText title, LocalizedText description, String categ
                     int sort, List<QuestObjective> objectives, List<QuestReward> rewards,
                     Optional<String> icon, Optional<String> permission, boolean team,
                     Optional<Integer> requiresMin, boolean resetOnDeath, boolean autoAccept, List<String> groups,
-                    List<LocalizedText> labels) {
+                    List<LocalizedText> labels, boolean countEarlier) {
     public static final Codec<Quest> CODEC = RecordCodecBuilder.create(instance -> instance.group(
         LocalizedText.CODEC.fieldOf("title").forGetter(Quest::title),
         LocalizedText.CODEC.optionalFieldOf("description", LocalizedText.EMPTY).forGetter(Quest::description),
@@ -41,13 +41,14 @@ public record Quest(LocalizedText title, LocalizedText description, String categ
         Codec.INT.optionalFieldOf("requires_min").forGetter(Quest::requiresMin),
         // the progress goes back to zero when the player (for a team quest: any member) dies
         Codec.BOOL.optionalFieldOf("reset_on_death", false).forGetter(Quest::resetOnDeath),
-        // false: never accepted by itself (auto-accept), only by the player
-        Codec.BOOL.optionalFieldOf("auto_accept", true).forGetter(Quest::autoAccept)
+        // auto_accept and count_earlier (#28) as one field: a codec group takes at most 16
+        Flags.CODEC.forGetter(q -> new Flags(q.autoAccept(), q.countEarlier()))
     ).apply(instance, (title, description, category, mode, requires, repeatable, cooldownHours, sort, goals, rewards,
-                       icon, permission, team, requiresMin, resetOnDeath, autoAccept) ->
+                       icon, permission, team, requiresMin, resetOnDeath, flags) ->
         new Quest(title, description, category, mode, requires, repeatable, cooldownHours, sort,
             goals.stream().map(Goal::objective).toList(), rewards, icon, permission, team, requiresMin, resetOnDeath,
-            autoAccept, goals.stream().map(Goal::group).toList(), goals.stream().map(Goal::label).toList())));
+            flags.autoAccept(), goals.stream().map(Goal::group).toList(), goals.stream().map(Goal::label).toList(),
+            flags.countEarlier())));
 
     /** One entry of "objectives": the objective, the group it belongs to ("" = none) and its own goal text. */
     private record Goal(QuestObjective objective, String group, LocalizedText label) {
@@ -57,6 +58,38 @@ public record Quest(LocalizedText title, LocalizedText description, String categ
             // the goal line to show instead of the generated one ("Press Iron Sheets")
             LocalizedText.CODEC.optionalFieldOf("label", LocalizedText.EMPTY).forGetter(Goal::label)
         ).apply(instance, Goal::new));
+    }
+
+    /** auto_accept and count_earlier, read and written as fields of the quest. */
+    private record Flags(boolean autoAccept, boolean countEarlier) {
+        static final com.mojang.serialization.MapCodec<Flags> CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
+            // false: never accepted by itself (auto-accept), only by the player
+            Codec.BOOL.optionalFieldOf("auto_accept", true).forGetter(Flags::autoAccept),
+            // true: what the player did before accepting counts at once (#28; eat and drink goals, from the statistics)
+            Codec.BOOL.optionalFieldOf("count_earlier", false).forGetter(Flags::countEarlier)
+        ).apply(instance, Flags::new));
+    }
+
+    /** A quest without count_earlier (the generator and the code from before 0.6.2). */
+    public Quest(LocalizedText title,
+                 LocalizedText description,
+                 String category,
+                 QuestMode mode,
+                 List<ResourceLocation> requires,
+                 boolean repeatable,
+                 Optional<Integer> cooldownHours,
+                 int sort,
+                 List<QuestObjective> objectives,
+                 List<QuestReward> rewards,
+                 Optional<String> icon,
+                 Optional<String> permission,
+                 boolean team,
+                 Optional<Integer> requiresMin,
+                 boolean resetOnDeath,
+                 boolean autoAccept,
+                 List<String> groups,
+                 List<LocalizedText> labels) {
+        this(title, description, category, mode, requires, repeatable, cooldownHours, sort, objectives, rewards, icon, permission, team, requiresMin, resetOnDeath, autoAccept, groups, labels, false);
     }
 
     public Quest {
@@ -145,7 +178,7 @@ public record Quest(LocalizedText title, LocalizedText description, String categ
         boolean named = !"datapack".equals(category) && !(team && "team".equals(category));
         if (slash <= 0 || named) return this;
         return new Quest(title, description, path.substring(0, slash), mode, requires, repeatable, cooldownHours,
-            sort, objectives, rewards, icon, permission, team, requiresMin, resetOnDeath, autoAccept, groups, labels);
+            sort, objectives, rewards, icon, permission, team, requiresMin, resetOnDeath, autoAccept, groups, labels, countEarlier);
     }
 
     /** How many of the required quests must be done first: all of them, or requires_min. */

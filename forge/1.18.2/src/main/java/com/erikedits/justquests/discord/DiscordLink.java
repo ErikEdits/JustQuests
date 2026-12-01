@@ -55,7 +55,7 @@ public final class DiscordLink {
     public static final String DEFAULT_API = "https://pocketbot-gateway.erikbestemc-da62f9.workers.dev/api/v1";
     public static final String INVITE = "https://discord.gg/tExvseWRE4";
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
-    private static final HttpClient HTTP = client();
+    static final HttpClient HTTP = client();
 
     /**
      * The HTTP client. On Windows it trusts Java's own certificates and those of Windows, as browsers do:
@@ -153,11 +153,14 @@ public final class DiscordLink {
         healthAsked = false;
         // nothing goes to the bot at the start; only pack badges that asked for it (see requestBadges)
         if (enabled()) requestBadges();
+        // the pack's own Discord (0.6.2): with a token from the JustQuests bot's panel
+        DiscordPack.init(s, info);
     }
 
     public static void stop() {
         server = null;
         due.clear();
+        DiscordPack.stop();
     }
 
     private static boolean enabled() {
@@ -171,6 +174,7 @@ public final class DiscordLink {
 
     /** Once a second: sends the badges that are due, within the rate limit. */
     public static void tick() {
+        DiscordPack.tick();
         if (!enabled() || due.isEmpty()) return;
         long now = System.currentTimeMillis();
         if (now < pauseUntil) return;
@@ -189,6 +193,7 @@ public final class DiscordLink {
 
     /** A player joined: a linked one's badges go again if they weren't sent for a day. */
     public static void joined(ServerPlayer player) {
+        DiscordPack.joined(player);
         JsonObject link = link(player.getUUID());
         if (link == null || !enabled()) return;
         long synced = link.has("synced") ? link.get("synced").getAsLong() : 0;
@@ -197,6 +202,7 @@ public final class DiscordLink {
 
     /** The player's badges changed: a linked player's are sent soon (several changes at once go as one). */
     public static void badgesChanged(ServerPlayer player) {
+        DiscordPack.badgesChanged(player);
         if (link(player.getUUID()) != null && enabled()) schedule(player.getUUID(), 5_000);
     }
 
@@ -208,6 +214,11 @@ public final class DiscordLink {
 
     /** /quest discord link &lt;code&gt; */
     public static void link(ServerPlayer player, String code, Consumer<Component> reply) {
+        if (DiscordPack.handles(code)) {
+            // a code of the pack's own Discord (P-XXXXXX, 0.6.2)
+            DiscordPack.link(player, code, reply);
+            return;
+        }
         health();
         if (!enabled()) {
             reply.accept(Msg.tr("justquests.discord.off"));
@@ -248,9 +259,11 @@ public final class DiscordLink {
 
     /** /quest discord unlink */
     public static void unlink(ServerPlayer player, Consumer<Component> reply) {
+        // the link to the pack's own Discord goes as well (0.6.2)
+        boolean pack = DiscordPack.unlink(player, reply);
         JsonObject l = link(player.getUUID());
         if (l == null) {
-            reply.accept(Msg.tr("justquests.discord.not_linked", invite(), "/justquests link"));
+            if (!pack) reply.accept(Msg.tr("justquests.discord.not_linked", invite(), "/justquests link"));
             return;
         }
         links.remove(player.getUUID().toString());
@@ -270,8 +283,16 @@ public final class DiscordLink {
         });
     }
 
-    /** /quest discord status */
+    /** /quest discord status: the JustQuests Discord and, with a pack token, the pack's own Discord (0.6.2). */
     public static Component status(ServerPlayer player) {
+        Component pack = DiscordPack.status(player);
+        if (pack == null) return communityStatus(player);
+        if (!WorldSettings.discordLink()) return pack;
+        return Msg.empty().append(communityStatus(player)).append(Msg.lit("\n")).append(pack);
+    }
+
+    /** The link to the JustQuests Discord. */
+    private static Component communityStatus(ServerPlayer player) {
         health();
         if (!WorldSettings.discordLink()) return Msg.tr("justquests.discord.off");
         JsonObject l = link(player.getUUID());
@@ -362,6 +383,7 @@ public final class DiscordLink {
 
     /** What the bot says about the badges of datapacks and custom-quests.json that want to be roles. */
     public static void requestBadges() {
+        DiscordPack.reloaded();
         if (!enabled()) return;
         for (Map.Entry<String, JsonObject> e : Badges.packs().entrySet()) {
             String key = e.getKey();
@@ -450,6 +472,7 @@ public final class DiscordLink {
             JsonObject r = e.getValue().getAsJsonObject();
             out.put(e.getKey(), str(r, "statuses") + (r.has("verify_code") ? " verify code: " + str(r, "verify_code") : ""));
         }
+        out.putAll(DiscordPack.requestStatus());
         return out;
     }
 

@@ -39,7 +39,7 @@ public final class Perms {
         "accept", "abandon", "claim", "submit", "team", "discord", "autoaccept");
     /** Subcommands for operators (level 2) unless a permission mod says otherwise. */
     public static final List<String> ADMIN = List.of("reload", "reroll", "mainquests", "difficulty", "generator",
-        "test", "admin");
+        "test", "admin", "discord");
 
     private Perms() {}
 
@@ -68,7 +68,7 @@ public final class Perms {
         return src.hasPermission(2);
     }
 
-    private static boolean op(ServerPlayer player) {
+    public static boolean op(ServerPlayer player) {
         return player.hasPermissions(2);
     }
 

@@ -88,6 +88,8 @@ public final class PluginBadges implements Listener {
 
     private final JustQuestsPlugin plugin;
     private Map<String, Badge> bundled = Map.of(), datapack = Map.of(), custom = Map.of();
+    /** Badges made in the bot's panel of the server's own Discord (0.6.2, PluginDiscordPack); the others win. */
+    private Map<String, Badge> panel = Map.of();
     private Map<String, JsonObject> packs = Map.of();
     private JsonObject customPack;
 
@@ -241,8 +243,33 @@ public final class PluginBadges implements Listener {
         return pack;
     }
 
+    /** The badges made in the panel of the server's own Discord (0.6.2). */
+    public void setPanel(Map<String, Badge> badges) {
+        panel = Map.copyOf(badges);
+    }
+
+    public Map<String, Badge> panel() {
+        return panel;
+    }
+
+    /** Ids of the datapack badges (0.6.2: the server's namespaces for its Discord). */
+    public java.util.Set<String> datapackIds() {
+        return Collections.unmodifiableSet(datapack.keySet());
+    }
+
+    /** Ids of the badges of custom-quests.json and the quests folder. */
+    public java.util.Set<String> customIds() {
+        return Collections.unmodifiableSet(custom.keySet());
+    }
+
+    /** Ids of the plugin's own badges. */
+    public java.util.Set<String> bundledIds() {
+        return Collections.unmodifiableSet(bundled.keySet());
+    }
+
     public Map<String, Badge> all() {
-        Map<String, Badge> m = new LinkedHashMap<>(bundled);
+        Map<String, Badge> m = new LinkedHashMap<>(panel);
+        m.putAll(bundled);
         m.putAll(datapack);
         m.putAll(custom);
         return Collections.unmodifiableMap(m);

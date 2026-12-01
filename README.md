@@ -8,7 +8,7 @@ quests and a handful of commands. A focused, server-friendly alternative to FTB 
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cMTGE9QCja)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
-Current version: **0.6.1** — see the [changelog](CHANGELOG.md).
+Current version: **0.6.2 (beta)** — see the [changelog](CHANGELOG.md).
 
 **Documentation:** the [wiki](https://github.com/ErikEdits/JustQuests/wiki) explains every command, quest
 field and setting, with examples.
@@ -27,8 +27,12 @@ field and setting, with examples.
   below the map when they share its corner.
 - **Resource packs can restyle everything** — the quest book, its buttons, rows and progress bars,
   category and quest icons, the tracker, the popups, colours, places, the font and a sound for
-  every moment. Old packs keep working. See [Resource Packs](https://github.com/ErikEdits/JustQuests/wiki/Resource-Packs)
-  and the [example pack](docs/example-resourcepack).
+  every moment. Old packs keep working. See [Resource Packs](https://github.com/ErikEdits/JustQuests/wiki/Resource-Packs),
+  the [example pack](docs/example-resourcepack) and the
+  [JustQuests Christmas pack](JustQuests-Christmas-pack) (a Christmas look for the book, the tracker and the popups).
+- **Badges as Discord roles** — badges show on a page of the quest book and before the player's name. A
+  modpack or server can connect to the JustQuests bot on its own Discord, and its badges become roles
+  there (see [Badges on your own Discord](#badges-on-your-own-discord)).
 - **Ready to play** — 25 built-in quests in English, German, French, Spanish and Japanese.
   Server owners can hide them with `/quest mainquests off`.
 - **Generated quests** — a fresh board every 12 hours (00:00 and 12:00 by default), sized to a
@@ -201,6 +205,7 @@ main world, so a world played in singleplayer with the mod keeps its quests on t
 | `/quest stats` / `/quest leaderboard` | Your stats / the server's top 10 |
 | `/quest team [create <name>\|invite <player>\|accept\|leave\|kick <name>]` | Make a team for team quests; without more, shows your team |
 | `/quest discord` | The community Discord invite |
+| `/quest discord link <code>` / `unlink` / `status` | Link your badges to a Discord (the JustQuests Discord, or with a `P-` code the pack's own Discord) |
 
 Operator commands (permission level 2, or the node from [Permissions](#permissions)):
 
@@ -213,6 +218,7 @@ Operator commands (permission level 2, or the node from [Permissions](#permissio
 | `/quest generator status\|stats\|preview [n]\|explain <id>\|release <id>` | Inspect the generator, preview the next board, free a taken quest |
 | `/quest admin view\|reset\|complete <player> [id]` | Manage a player's progress |
 | `/quest test` | Self-test, writes `justquests-diagnostics.log` |
+| `/quest discord setup <token\|off>` | Connect this pack or server to the JustQuests bot on its own Discord (also from the console) |
 
 ## Writing quests
 
@@ -266,6 +272,10 @@ lists as variants is shown as its first variant),
 `team` (`true`: a team quest, see below), `reset_on_death` (`true`: the progress goes back to zero
 when the player dies - for a team quest when any member dies; the quest book says so),
 `auto_accept` (`false`: never accepted by itself, see below),
+`count_earlier` (`true`: what the player did before accepting counts at once, default `false`. It works for
+the eat and drink goals, `consume_item`, from Minecraft's "Times Used" statistic: a `distinct` goal counts every
+food eaten before, a normal one how many were eaten. A goal with a potion, enchantment or name filter and team
+quests start at zero; for food that can be planted, like carrots, planting counts too),
 `objectives`, `rewards`. `title` and `description` can
 be a string or a per-language map (`{"en_us": "...", "de_de": "..."}`); players see their own
 language with English as fallback.
@@ -433,6 +443,43 @@ Filters are checked on the item the event is about, so they are most useful for 
 A complete [example datapack](docs/example-datapack) has one quest for every objective and reward
 type, plus tags, filters, chains, repeatable and multi-language quests.
 
+## Badges on your own Discord
+
+A modpack or a server can give its players their badges as roles on its own Discord (from 0.6.2):
+
+1. Add the **JustQuests bot** to your Discord from its panel: https://justquests.erikbestemc-da62f9.workers.dev/panel
+   (sign in with Discord; you need to be an administrator of the server).
+2. In the panel, connect your pack: a name, modpack or server, and if it is a public modpack its Modrinth link.
+   You get a token (`jqp_...`), shown once.
+3. Put it into `config/justquests/discord-pack.json` - a modpack ships this file:
+
+   ```json
+   { "token": "jqp_...", "enabled": true }
+   ```
+
+   The plugin reads `plugins/JustQuests/discord-pack.json`. Or type `/quest discord setup <token>` (operators or
+   the console); `/quest discord setup off` turns it off again.
+4. Players type `/justquests link` on your Discord and the code in the game: `/quest discord link P-XXXXXX`.
+
+**Badges.** The pack's own badges (datapack or `custom-quests.json`) go to the Discord's admins in the panel;
+approved ones become roles (no rights, below the member role) for every linked player who has them. Badges made in
+the panel come into the game by themselves and can be given by quests like any badge
+(`{ "type": "justquests:badge", "badge": "<namespace>:<name>" }`).
+
+**The token** is bound to the pack's namespaces: those of its datapack quests and badges, or without a datapack those
+of `custom-quests.json` and the quests folder. It may be in a published modpack - it only works for that pack. With a
+Modrinth link the bot also checks the published versions for the token, which shows the pack is really yours. If you
+change the namespaces of your pack, reset the binding in the panel.
+
+**What is sent:** nothing without a token. With one: at the start the pack's namespaces and its quest and badge ids;
+for players who linked themselves their Minecraft name, UUID, their badges of the pack, how many quests they finished
+and whether they play with cheats (creative or spectator mode, commands in singleplayer). The Discord's owner decides
+in the panel whether badges from worlds with cheats count. `/quest badges` shows operators whether the bot accepted
+the pack and what the Discord said about its badges.
+
+A player can also link to the JustQuests community Discord (a code without `P-`); `/quest discord status` shows both
+links and `/quest discord unlink` removes both.
+
 ## Settings
 
 Each world has `<world>/justquests/settings.json` (with a `_help` text inside). Change it and run
@@ -451,8 +498,9 @@ change a key that is set there (`/quest mainquests`, `/quest difficulty` say so)
 
 Each player's own book and tracker options live in `config/justquests-client.json`: `hud`
 (tracker on/off), `hudCorner` (`top_left`, `top_right`, `bottom_left`, `bottom_right`), `hudMax`
-(quests shown, 1–5), `byStatus`, `hideCompleted`, `pinned` and `folded` (the folded groups; also
-set by the book's buttons; the corner button in the title bar moves the tracker).
+(quests shown, 1–5), `byStatus`, `hideCompleted`, `popups`, `pauseGame` (the book pauses a singleplayer
+game, default on), `pinned` and `folded` (the folded groups; also set by the book's buttons; the corner
+button in the title bar moves the tracker).
 
 | Key | Default | Meaning |
 |---|---|---|
@@ -481,7 +529,7 @@ With LuckPerms (or another permission mod) every command has a node:
 | Node | Default without a permission mod |
 |---|---|
 | `justquests.command.<name>` — `list`, `categories`, `stats`, `leaderboard`, `progress`, `accept`, `abandon`, `claim`, `submit`, `team`, `discord` | everyone |
-| `justquests.admin.<name>` — `reload`, `reroll`, `mainquests`, `difficulty`, `generator`, `test`, `admin` | operators (level 2) |
+| `justquests.admin.<name>` — `reload`, `reroll`, `mainquests`, `difficulty`, `generator`, `test`, `admin`, `discord` (`/quest discord setup`) | operators (level 2) |
 | the `permission` of a quest, e.g. `myserver.vip` | operators (level 2) |
 
 The plugin adds `open`, `track`, `bossbar`, `book` and `goal` to the player nodes; its operator
