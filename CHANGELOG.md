@@ -3,7 +3,10 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.6.3] - unreleased
+## [0.6.3] - 2026-12-02
+
+The tested version of 0.6.2: the pause in singleplayer (#27) and `count_earlier` (#28) were tried in the game on
+Fabric 1.21.11 and 26.3 and NeoForge 1.20.6, 1.21.1 and 26.2, the plugin on Paper 1.21.11.
 
 ### Changed
 - **`count_earlier` shows in the quest book before the quest is taken** (#28): a quest that is still locked or not
