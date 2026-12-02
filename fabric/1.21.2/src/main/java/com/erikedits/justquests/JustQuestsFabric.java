@@ -50,6 +50,7 @@ public class JustQuestsFabric implements ModInitializer {
         ServerLifecycleEvents.SERVER_STARTING.register(server -> {
             WorldQuestStore.load(server);
             WorldSettings.load(server);      // load settings before readers
+            com.erikedits.justquests.storage.QuestFieldsHost.start(server, net.fabricmc.loader.api.FabricLoader.getInstance().getModContainer(JustQuests.MOD_ID).map(c -> c.getMetadata().getVersion().getFriendlyString()).orElse("?"));   // 0.6.4: missing quest fields, once after an update
             CustomQuestLoader.init(server);
             CommunityHints.init(server);
             JustQuests.LOG.info("JustQuests loaded (Fabric)");

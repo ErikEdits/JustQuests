@@ -86,6 +86,8 @@ public final class JustQuestsPlugin extends JavaPlugin implements Listener {
         Path modWorld = Bukkit.getWorlds().isEmpty() ? null : Bukkit.getWorlds().get(0).getWorldFolder().toPath().resolve("justquests");
 
         writeCustomQuests(data, modWorld);
+        // 0.6.4: the fields a quest file doesn't have yet, written in as null once after an update
+        com.erikedits.justquests.plugin.quest.PluginQuestFields.start(getLogger(), data, getConfig(), getDescription().getVersion());
         quests = new QuestRegistry(getLogger(), getFile(), data, () -> settings.mainQuests);
         quests.loadAll();
         store = new PlayerStore(data.resolve("players"), getLogger());
@@ -198,6 +200,14 @@ public final class JustQuestsPlugin extends JavaPlugin implements Listener {
     }
 
     /** /quest reload: config.yml and the custom quests again. */
+    /** /quest fields (0.6.4): the missing quest fields into the quest files now, then the custom quests again. */
+    public com.erikedits.justquests.plugin.quest.QuestFields.Result questFields() {
+        com.erikedits.justquests.plugin.quest.QuestFields.Result r = com.erikedits.justquests.plugin.quest.PluginQuestFields.runNow(
+            getLogger(), getDataFolder().toPath(), getConfig(), getDescription().getVersion());
+        quests.reloadCustom();
+        return r;
+    }
+
     public int reload() {
         reloadConfig();
         settings.read(getConfig());

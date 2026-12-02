@@ -58,6 +58,7 @@ public class QuestManager extends SimpleJsonResourceReloadListener implements Id
     protected void apply(Map<ResourceLocation, JsonElement> map, ResourceManager resourceManager, ProfilerFiller profiler) {
         Map<ResourceLocation, Quest> loaded = new HashMap<>();
         map.forEach((id, json) -> {
+            if (com.erikedits.justquests.storage.QuestFields.inBackup(id.getPath())) return;   // 0.6.4: our backup copies are not quests
             try {
                 Quest.CODEC.parse(JsonOps.INSTANCE, json)
                     .resultOrPartial(error -> JustQuests.LOG.error("Failed to parse quest {}: {}", id, error))

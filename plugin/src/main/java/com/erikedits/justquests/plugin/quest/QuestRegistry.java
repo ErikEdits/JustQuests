@@ -162,7 +162,7 @@ public final class QuestRegistry {
             for (Path p : (Iterable<Path>) files::iterator) {
                 String rel = data.relativize(p).toString().replace('\\', '/');
                 String id = datapackId(rel);
-                if (id == null || !Files.isRegularFile(p)) continue;
+                if (id == null || !Files.isRegularFile(p) || QuestFields.inBackup(id.substring(id.indexOf(':') + 1))) continue;
                 try (InputStream in = Files.newInputStream(p)) {
                     add(out, id, in, pack.getFileName() + "/data/" + rel);
                 }
@@ -177,7 +177,7 @@ public final class QuestRegistry {
                 ZipEntry e = entries.nextElement();
                 if (e.isDirectory() || !e.getName().startsWith("data/")) continue;
                 String id = datapackId(e.getName().substring("data/".length()));
-                if (id == null) continue;
+                if (id == null || QuestFields.inBackup(id.substring(id.indexOf(':') + 1))) continue;
                 try (InputStream in = zip.getInputStream(e)) {
                     add(out, id, in, pack.getName() + "/" + e.getName());
                 }
@@ -258,6 +258,7 @@ public final class QuestRegistry {
                 for (Path p : (Iterable<Path>) files::iterator) {
                     if (!Files.isRegularFile(p) || !p.toString().endsWith(".json")) continue;
                     String rel = dir.relativize(p).toString().replace('\\', '/');
+                    if (QuestFields.inBackup(rel)) continue;   // 0.6.4: our backup copies are not quests
                     // any file name works: "Meine Quest.json" is justquests:meine_quest (0.6.1)
                     String id = "justquests:" + fileId(rel.substring(0, rel.length() - 5));
                     JsonObject json;
@@ -315,7 +316,7 @@ public final class QuestRegistry {
 
     private void add(Map<String, Quest> into, String id, JsonObject json, String where) {
         try {
-            into.put(id, Quest.parse(id, json));
+            into.put(id, Quest.parse(id, QuestFields.withoutNulls(json).getAsJsonObject()));   // 0.6.4: null = not set
         } catch (RuntimeException e) {
             log.warning("Quest " + id + " (" + where + ") skipped: " + e.getMessage());
         }

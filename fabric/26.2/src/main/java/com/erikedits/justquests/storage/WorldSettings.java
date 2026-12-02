@@ -104,6 +104,7 @@ public final class WorldSettings {
                 Files.createDirectories(file.getParent());
                 JsonObject template = new JsonObject();
                 template.addProperty("_help", GLOBAL_HELP);
+                template.add(QuestFields.SECTION, QuestFields.template());
                 Files.writeString(file, GSON.toJson(template));
                 return;
             }
@@ -111,7 +112,7 @@ public final class WorldSettings {
             if (!root.isJsonObject()) return;
             JsonObject known = toJson();
             for (java.util.Map.Entry<String, JsonElement> e : root.getAsJsonObject().entrySet()) {
-                if (e.getKey().startsWith("_")) continue;
+                if (e.getKey().startsWith("_") || e.getKey().equals(QuestFields.SECTION)) continue;
                 if (known.has(e.getKey())) global.add(e.getKey(), e.getValue());
                 else JustQuests.LOG.warn("config/justquests.json: unknown setting {}", e.getKey());
             }

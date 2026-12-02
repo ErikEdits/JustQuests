@@ -137,3 +137,20 @@ generator:
   stats: true
   # let the generator tune its time estimates from how long quests really take
   adaptiveBalancing: false
+
+# After each JustQuests update, fields a quest doesn't have yet are written into the quest files of the
+# quests folders (plugins/JustQuests/quests and the main world's datapack folders, sub-folders too; never
+# jars, zips or generated quests), each as null - null means not set, nothing changes until you fill one in.
+# Everything is copied to backup/ in that quests folder first; the files are checked afterwards and the
+# backup is deleted after 3 days when all is fine. /quest fields does it any time.
+questFileFields:
+  # do it once after each update
+  enabled: true
+  # the fields of the quest itself
+  quest: true
+  # also the fields of each goal (objective)
+  goals: false
+  # also the fields of each reward
+  rewards: false
+  # field names never to write, e.g. [permission, team]
+  skip: []

@@ -48,6 +48,7 @@
   "justquests.plugin.help.book": "クエストブックを受け取る",
   "justquests.plugin.help.discord": "JustQuests の Discord",
   "justquests.plugin.help.reload": "config.yml とカスタムクエストを再読み込み",
+  "justquests.plugin.help.fields": "足りないクエスト項目を null でクエストファイルに書き込む",
   "justquests.plugin.help.mainquests": "内蔵クエストのオン/オフ",
   "justquests.plugin.help.admin": "プレイヤーのクエストを表示・リセット・達成",
   "justquests.plugin.no_permission": "§c権限がありません。",

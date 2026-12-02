@@ -48,6 +48,7 @@
   "justquests.plugin.help.book": "get a quest book",
   "justquests.plugin.help.discord": "the JustQuests Discord",
   "justquests.plugin.help.reload": "reload config.yml and the custom quests",
+  "justquests.plugin.help.fields": "write the missing quest fields (as null) into the quest files",
   "justquests.plugin.help.mainquests": "switch the built-in quests on or off",
   "justquests.plugin.help.admin": "view, reset or complete a player's quests",
   "justquests.plugin.no_permission": "§cYou don't have permission for that.",

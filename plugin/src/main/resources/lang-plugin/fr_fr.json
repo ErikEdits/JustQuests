@@ -48,6 +48,7 @@
   "justquests.plugin.help.book": "obtenir un livre de quêtes",
   "justquests.plugin.help.discord": "le Discord de JustQuests",
   "justquests.plugin.help.reload": "recharger config.yml et les quêtes personnalisées",
+  "justquests.plugin.help.fields": "écrire les champs de quête manquants (à null) dans les fichiers de quêtes",
   "justquests.plugin.help.mainquests": "activer ou désactiver les quêtes intégrées",
   "justquests.plugin.help.admin": "voir, réinitialiser ou terminer les quêtes d'un joueur",
   "justquests.plugin.no_permission": "§cVous n'avez pas la permission.",
