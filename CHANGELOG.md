@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.6.4] - 2026-12-02
+## [0.6.4] - 2026-12-02 (alpha)
 
 ### Added
 - **Quest files get the new fields by themselves.** The first time a world (or the plugin) starts with a new
@@ -14,7 +14,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
     `plugins/JustQuests/quests/`) and the quests folder of each datapack folder in the world's `datapacks/`
     (`data/<namespace>/justquests/quests/`). Never files in jars or zips, never quests of the generator.
   - Only text is added after the last field of each quest; order, spacing, line endings and comments stay as they
-    were. A file that can't be read safely is left alone (the log says which).
+    were. A file that can't be read safely is left alone (the log says which), and so is a file over 16 MB.
+    Tested with 20 000 quests in 5 000 files at once (one of them with 15 000 quests): about 10 seconds at the
+    first start after the update; a normal pack takes a blink.
   - Before it writes, everything in that quests folder is copied to `backup/<version>_<time>/` inside it. Then each
     changed file is read again and must read exactly like before (apart from the nulls), and every quest in it must
     still load - or the file is put back. When everything is fine, the backup is deleted after 3 days; otherwise it

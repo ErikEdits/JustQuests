@@ -64,7 +64,7 @@ public final class QuestFieldsHost {
             o.addProperty("version", version);
             Files.createDirectories(marker.getParent());
             Files.writeString(marker, new GsonBuilder().setPrettyPrinting().create().toJson(o), StandardCharsets.UTF_8);
-        } catch (Exception e) {
+        } catch (Exception | StackOverflowError e) {
             JustQuests.LOG.error("Quest fields: could not check the quest files", e);
         }
     }

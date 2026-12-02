@@ -61,7 +61,7 @@ public final class PluginQuestFields {
             o.addProperty("version", version);
             Files.createDirectories(marker.getParent());
             Files.writeString(marker, new GsonBuilder().setPrettyPrinting().create().toJson(o), StandardCharsets.UTF_8);
-        } catch (Exception e) {
+        } catch (Exception | StackOverflowError e) {
             log.warning("Quest fields: could not check the quest files (" + e + ")");
         }
     }

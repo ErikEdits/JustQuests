@@ -54,7 +54,10 @@ public final class QuestFields {
      */
     public static final String INFO = "backup-info.txt";
     private static final long KEEP_MS = 3L * 24 * 60 * 60 * 1000;
-    private static final long MAX_BYTES = 4L * 1024 * 1024;
+    /** Bigger files are left as they are (about 18 000 quests in one file). */
+    private static final long MAX_BYTES = 16L * 1024 * 1024;
+    /** Deeper nested JSON is left as it is (a quest file is about 6 levels deep). */
+    private static final int MAX_DEPTH = 128;
     /** backup/&lt;version&gt;_&lt;yyyy-MM-dd_HH-mm-ss&gt;: lower case, so a datapack's backup copies stay valid ids. */
     private static final Pattern RUN = Pattern.compile("[a-z0-9._-]*_\\d{4}-\\d{2}-\\d{2}_\\d{2}-\\d{2}-\\d{2}(-\\d+)?");
     private static final DateTimeFormatter STAMP = DateTimeFormatter.ofPattern("yyyy-MM-dd_HH-mm-ss");
@@ -181,7 +184,7 @@ public final class QuestFields {
         for (Folder f : folders) {
             try {
                 runFolder(f, settings, version, check, out, result);
-            } catch (Exception e) {
+            } catch (Exception | StackOverflowError e) {
                 result.problems.add(f.name() + ": " + e);
                 out.warn("Quest fields: " + f.name() + " was not changed (" + e + ")");
             }
@@ -194,11 +197,19 @@ public final class QuestFields {
         List<Path> files = jsonFiles(f.dir());
         Map<Path, byte[]> original = new LinkedHashMap<>();
         Map<Path, Plan> plans = new LinkedHashMap<>();
+        // files too big to read safely: left as they are, but copied into the backup too
+        List<Path> big = new ArrayList<>();
         for (Path p : files) {
             String rel = rel(f.dir(), p);
             byte[] bytes;
             try {
-                if (Files.size(p) > MAX_BYTES) continue;
+                long size = Files.size(p);
+                if (size > MAX_BYTES) {
+                    big.add(p);
+                    out.info("Quest fields: left " + f.name() + "/" + rel + " as it is (" + size / (1024 * 1024)
+                        + " MB, more than the " + MAX_BYTES / (1024 * 1024) + " MB it reads)");
+                    continue;
+                }
                 bytes = Files.readAllBytes(p);
             } catch (IOException e) {
                 out.warn("Quest fields: could not read " + f.name() + "/" + rel + " (" + e.getMessage() + ")");
@@ -208,7 +219,7 @@ public final class QuestFields {
             try {
                 Plan plan = plan(bytes, f.datapack(), s);
                 if (plan != null) plans.put(p, plan);
-            } catch (RuntimeException e) {
+            } catch (RuntimeException | StackOverflowError e) {
                 out.info("Quest fields: left " + f.name() + "/" + rel + " as it is (" + e.getMessage() + ")");
             }
         }
@@ -221,6 +232,12 @@ public final class QuestFields {
             Files.createDirectories(to.getParent());
             Files.write(to, e.getValue());
             if (!Arrays.equals(Files.readAllBytes(to), e.getValue())) throw new IOException("the backup of " + rel(f.dir(), e.getKey()) + " is not complete");
+        }
+        for (Path p : big) {
+            Path to = run.resolve(rel(f.dir(), p));
+            Files.createDirectories(to.getParent());
+            Files.copy(p, to, StandardCopyOption.REPLACE_EXISTING);
+            if (Files.size(to) != Files.size(p)) throw new IOException("the backup of " + rel(f.dir(), p) + " is not complete");
         }
         List<String> changed = new ArrayList<>();
         for (Path p : plans.keySet()) changed.add(rel(f.dir(), p));
@@ -235,8 +252,8 @@ public final class QuestFields {
             try {
                 writeAtomic(p, e.getValue().bytes);
                 why = verify(Files.readAllBytes(p), original.get(p), e.getValue(), f.datapack(), check);
-            } catch (Exception ex) {
-                why = "could not write it: " + ex.getMessage();
+            } catch (Exception | StackOverflowError ex) {
+                why = "could not write or check it: " + ex.getMessage();
             }
             if (why == null) {
                 result.files++;
@@ -393,6 +410,8 @@ public final class QuestFields {
     static Plan plan(byte[] bytes, boolean datapack, Settings s) {
         boolean bom = bytes.length >= 3 && bytes[0] == BOM[0] && bytes[1] == BOM[1] && bytes[2] == BOM[2];
         String text = utf8(bom ? Arrays.copyOfRange(bytes, 3, bytes.length) : bytes);
+        // our own reader first: it gives up on deep nesting before Gson could run out of stack
+        Node root = new Scan(text).document();
         JsonElement parsed;
         try {
             parsed = JsonParser.parseString(text);
@@ -400,7 +419,6 @@ public final class QuestFields {
             throw new IllegalStateException("not valid JSON");
         }
         if (!parsed.isJsonObject()) return null;
-        Node root = new Scan(text).document();
         List<Node> quests = quests(root, datapack);
         if (quests.isEmpty()) return null;
         String nl = text.contains("\r\n") ? "\r\n" : "\n";
@@ -429,9 +447,17 @@ public final class QuestFields {
             if (inserts.size() > before) touched++;
         }
         if (inserts.isEmpty()) return null;
-        inserts.sort((a, b) -> Integer.compare(b.at, a.at));
-        StringBuilder out = new StringBuilder(text);
-        for (Insert i : inserts) out.insert(i.at, i.text);
+        // one pass through the text, so a file with thousands of quests takes no longer than reading it
+        inserts.sort((a, b) -> Integer.compare(a.at, b.at));
+        int extra = 0;
+        for (Insert i : inserts) extra += i.text.length();
+        StringBuilder out = new StringBuilder(text.length() + extra);
+        int from = 0;
+        for (Insert i : inserts) {
+            out.append(text, from, i.at).append(i.text);
+            from = i.at;
+        }
+        out.append(text, from, text.length());
         byte[] body = out.toString().getBytes(StandardCharsets.UTF_8);
         if (bom) {
             byte[] withBom = new byte[body.length + 3];
@@ -510,8 +536,15 @@ public final class QuestFields {
      */
     private static String indent(String text, Node obj) {
         int keyAt = obj.keyStarts.get(obj.keyStarts.size() - 1);
-        int lineStart = text.lastIndexOf('\n', keyAt - 1) + 1;
-        if (lineStart <= obj.start) return null;
+        // only within the object: a file on one line must not be searched back to its start for every quest
+        int lineStart = -1;
+        for (int i = keyAt - 1; i > obj.start; i--) {
+            if (text.charAt(i) == '\n') {
+                lineStart = i + 1;
+                break;
+            }
+        }
+        if (lineStart < 0) return null;
         int end = lineStart;
         while (end < keyAt && (text.charAt(end) == ' ' || text.charAt(end) == '\t')) end++;
         return text.substring(lineStart, end);
@@ -675,6 +708,7 @@ public final class QuestFields {
     static final class Scan {
         private final String t;
         private int i;
+        private int depth;
 
         Scan(String t) {
             this.t = t;
@@ -690,8 +724,12 @@ public final class QuestFields {
         private Node value() {
             skip();
             char c = peek();
-            if (c == '{') return object();
-            if (c == '[') return array();
+            if (c == '{' || c == '[') {
+                if (++depth > MAX_DEPTH) throw fail("nested deeper than " + MAX_DEPTH + " levels");
+                Node n = c == '{' ? object() : array();
+                depth--;
+                return n;
+            }
             int s = i;
             Node n = new Node('v', s);
             if (c == '"' || c == '\'') {

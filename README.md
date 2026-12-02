@@ -454,7 +454,8 @@ works exactly as before until you fill one in, and you see every field you can u
 - It covers every `.json` in the quests folders, sub-folders too: `<world>/justquests/quests/` (the plugin:
   `plugins/JustQuests/quests/`) and `data/<namespace>/justquests/quests/` of each datapack folder in the world's
   `datapacks/`. Files in jars or zips and quests of the generator are never touched.
-- Only the new lines are added; the rest of the file stays as it was. A file that can't be read safely is left alone.
+- Only the new lines are added; the rest of the file stays as it was. A file that can't be read safely, or one over
+  16 MB, is left alone.
 - Everything in the quests folder is copied to `backup/<version>_<time>/` in it first. Afterwards each file is read
   again and checked; one that doesn't read like before is put back. A clean backup is deleted after 3 days.
 - `/quest fields` does it any time. The section `questFileFields` in `config/justquests.json` (the plugin:
