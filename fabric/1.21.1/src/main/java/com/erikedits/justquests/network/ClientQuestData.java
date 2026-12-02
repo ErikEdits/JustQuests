@@ -27,6 +27,8 @@ public final class ClientQuestData {
     private static int version = 0;
     /** Generated quests held under exclusive claims (from GenV2.claimsJson); free ones are absent. */
     private static Map<ResourceLocation, Claim> claims = Collections.emptyMap();
+    /** count_earlier (#28): what the statistics already count for quests not taken yet, one number per goal. */
+    private static Map<ResourceLocation, int[]> earlier = Collections.emptyMap();
     /** Counts every sync (and clear), so the open book notices progress changes. */
     private static int syncs = 0;
     /** This player's place on the server leaderboard; null in singleplayer. */
@@ -55,6 +57,7 @@ public final class ClientQuestData {
         Map<ResourceLocation, Quest> q = new LinkedHashMap<>();
         PlayerQuestData p = new PlayerQuestData();
         Map<ResourceLocation, Claim> c = new LinkedHashMap<>();
+        Map<ResourceLocation, int[]> ea = new LinkedHashMap<>();
         boolean hasQuests = false;
         Rank r = null;
         try {
@@ -94,6 +97,15 @@ public final class ClientQuestData {
                         o.has("state") && "completed".equals(o.get("state").getAsString())));
                 }
             }
+            if (root.has("earlier")) {
+                for (Map.Entry<String, com.google.gson.JsonElement> e : root.getAsJsonObject("earlier").entrySet()) {
+                    ResourceLocation id = ResourceLocation.tryParse(e.getKey());
+                    com.google.gson.JsonArray goals = e.getValue().getAsJsonArray();
+                    int[] n = new int[goals.size()];
+                    for (int i = 0; i < n.length; i++) n[i] = goals.get(i).getAsInt();
+                    if (id != null) ea.put(id, n);
+                }
+            }
             if (root.has("discord")) {
                 JsonObject o = root.getAsJsonObject("discord");
                 discord = new Discord(o.has("enabled") && o.get("enabled").getAsBoolean(),
@@ -113,6 +125,7 @@ public final class ClientQuestData {
         }
         progress = p;
         claims = c;
+        earlier = ea;
         rank = r;
         trackActive(p);
         syncs++;
@@ -134,6 +147,7 @@ public final class ClientQuestData {
         quests = Collections.emptyMap();
         progress = new PlayerQuestData();
         claims = Collections.emptyMap();
+        earlier = Collections.emptyMap();
         rank = null;
         badges = Collections.emptyMap();
         discord = new Discord(false, null, "");
@@ -171,4 +185,7 @@ public final class ClientQuestData {
 
     /** The claim on a generated quest, or null if it is free (or claims are not exclusive). */
     public static Claim claim(ResourceLocation id) { return claims.get(id); }
+
+    /** count_earlier (#28): what the statistics already count for this quest not taken yet (null: nothing to show). */
+    public static int[] earlier(ResourceLocation id) { return earlier.get(id); }
 }

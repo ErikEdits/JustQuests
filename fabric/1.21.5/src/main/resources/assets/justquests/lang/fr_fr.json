@@ -375,6 +375,7 @@
   "justquests.goal.submit": "Remettre %s",
   "justquests.book.submit": "› Remettre %s",
   "justquests.book.submit_none": "Tu n'as rien de tout cela à remettre.",
+  "justquests.book.earlier": "Compte déjà ce que tu as mangé et bu avant.",
   "justquests.submit.done": "§a✓ %s objets remis.",
   "justquests.submit.nothing_wanted": "§cAucune quête active ne demande d'objets.",
   "justquests.submit.none_held": "§cTu n'as aucun des objets demandés.",

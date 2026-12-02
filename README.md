@@ -8,7 +8,7 @@ quests and a handful of commands. A focused, server-friendly alternative to FTB 
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cMTGE9QCja)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
-Current version: **0.6.2 (beta)** — see the [changelog](CHANGELOG.md).
+Current version: **0.6.3** — see the [changelog](CHANGELOG.md).
 
 **Documentation:** the [wiki](https://github.com/ErikEdits/JustQuests/wiki) explains every command, quest
 field and setting, with examples.
@@ -275,7 +275,8 @@ when the player dies - for a team quest when any member dies; the quest book say
 `count_earlier` (`true`: what the player did before accepting counts at once, default `false`. It works for
 the eat and drink goals, `consume_item`, from Minecraft's "Times Used" statistic: a `distinct` goal counts every
 food eaten before, a normal one how many were eaten. A goal with a potion, enchantment or name filter and team
-quests start at zero; for food that can be planted, like carrots, planting counts too),
+quests start at zero; for food that can be planted, like carrots, planting counts too. The quest book shows
+these numbers before the quest is taken; a repeat of a repeatable quest starts at zero),
 `objectives`, `rewards`. `title` and `description` can
 be a string or a per-language map (`{"en_us": "...", "de_de": "..."}`); players see their own
 language with English as fallback.

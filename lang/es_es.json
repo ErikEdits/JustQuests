@@ -375,6 +375,7 @@
   "justquests.goal.submit": "Entrega %s",
   "justquests.book.submit": "› Entregar %s",
   "justquests.book.submit_none": "No tienes nada de esto para entregar.",
+  "justquests.book.earlier": "Ya cuenta lo que comiste y bebiste antes.",
   "justquests.submit.done": "§a✓ Entregaste %s objetos.",
   "justquests.submit.nothing_wanted": "§cNinguna misión activa pide entregar objetos.",
   "justquests.submit.none_held": "§cNo tienes ninguno de los objetos a entregar.",

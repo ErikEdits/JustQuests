@@ -189,6 +189,7 @@ public class PlayerQuestEvents {
             if (item.isEmpty()) return;
             QuestProgressService.advance(player, QuestProgressService.kind(item), obj ->
                 (obj instanceof ConsumeItemObjective c && c.matches(item)) ? 1 : 0);
+            QuestProgressService.ate(player, item);   // count_earlier (#28): the book's numbers
         }
     }
 

@@ -375,6 +375,7 @@
   "justquests.goal.submit": "Hand in %s",
   "justquests.book.submit": "› Hand in %s",
   "justquests.book.submit_none": "You have none of these to hand in.",
+  "justquests.book.earlier": "Already counts what you ate and drank before.",
   "justquests.submit.done": "§a✓ Handed in %s items.",
   "justquests.submit.nothing_wanted": "§cNo active quest wants items handed in.",
   "justquests.submit.none_held": "§cYou have none of the items to hand in.",

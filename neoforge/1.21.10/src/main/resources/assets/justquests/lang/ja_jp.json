@@ -375,6 +375,7 @@
   "justquests.goal.submit": "%sを納品する",
   "justquests.book.submit": "› %s個を納品する",
   "justquests.book.submit_none": "納品できるアイテムを持っていません。",
+  "justquests.book.earlier": "以前に食べたり飲んだりしたものも、すでに数えています。",
   "justquests.submit.done": "§a✓ %s個のアイテムを納品しました。",
   "justquests.submit.nothing_wanted": "§c納品を求めている進行中のクエストはありません。",
   "justquests.submit.none_held": "§c納品するアイテムを持っていません。",
