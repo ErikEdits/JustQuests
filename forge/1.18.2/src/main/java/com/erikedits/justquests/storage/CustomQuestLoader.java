@@ -97,7 +97,7 @@ public final class CustomQuestLoader {
         if (folder != null && Files.isDirectory(folder)) {
             java.util.List<Path> files = new java.util.ArrayList<>();
             try (java.util.stream.Stream<Path> walk = Files.walk(folder)) {
-                walk.filter(p -> Files.isRegularFile(p) && p.toString().endsWith(".json")).sorted().forEach(files::add);
+                walk.filter(p -> Files.isRegularFile(p) && p.toString().endsWith(".json") && !QuestFields.inBackup(folder.relativize(p).toString())).sorted().forEach(files::add);
             } catch (Exception e) {
                 JustQuests.LOG.error("Could not read the quests folder", e);
             }

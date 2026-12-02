@@ -43,7 +43,7 @@ import java.util.stream.Collectors;
 public final class QuestCommand implements TabExecutor {
     public static final List<String> PLAYER = List.of("open", "list", "categories", "stats", "leaderboard", "progress",
         "accept", "abandon", "claim", "submit", "track", "bossbar", "book", "goal", "team", "discord", "autoaccept", "badges");
-    public static final List<String> ADMIN = List.of("reload", "reroll", "mainquests", "difficulty", "generator", "npc", "test", "admin");
+    public static final List<String> ADMIN = List.of("reload", "fields", "reroll", "mainquests", "difficulty", "generator", "npc", "test", "admin");
 
     private final JustQuestsPlugin plugin;
 
@@ -151,6 +151,11 @@ public final class QuestCommand implements TabExecutor {
             case "reload" -> {
                 int n = plugin.reload();
                 say(sender, "justquests.plugin.reload.done", n);
+            }
+            case "fields" -> {
+                com.erikedits.justquests.plugin.quest.QuestFields.Result r = plugin.questFields();
+                say(sender, r.fields > 0 ? "justquests.fields.done" : "justquests.fields.none", r.fields, r.quests, r.files);
+                if (!r.problems.isEmpty()) say(sender, "justquests.fields.problems", r.problems.size());
             }
             case "mainquests" -> mainQuests(sender, rest);
             case "test" -> plugin.selfTest().forEach(line -> say(sender, Text.lit(line)));

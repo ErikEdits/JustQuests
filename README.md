@@ -8,7 +8,7 @@ quests and a handful of commands. A focused, server-friendly alternative to FTB 
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cMTGE9QCja)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
-Current version: **0.6.3** — see the [changelog](CHANGELOG.md).
+Current version: **0.6.4** — see the [changelog](CHANGELOG.md).
 
 **Documentation:** the [wiki](https://github.com/ErikEdits/JustQuests/wiki) explains every command, quest
 field and setting, with examples.
@@ -212,6 +212,7 @@ Operator commands (permission level 2, or the node from [Permissions](#permissio
 | Command | What it does |
 |---|---|
 | `/quest reload` | Reload custom quests and `settings.json` |
+| `/quest fields` | Write the fields a quest doesn't have yet into the quest files now, as `null` (see [Quest files after an update](#quest-files-after-an-update)) |
 | `/quest mainquests on\|off` | Show or hide the built-in quests |
 | `/quest difficulty [easy\|normal\|hard]` | Difficulty of generated quests |
 | `/quest reroll` | New set of generated quests now |
@@ -443,6 +444,23 @@ Filters are checked on the item the event is about, so they are most useful for 
 
 A complete [example datapack](docs/example-datapack) has one quest for every objective and reward
 type, plus tags, filters, chains, repeatable and multi-language quests.
+
+### Quest files after an update
+
+The first time a world (or the plugin) starts with a new JustQuests version, every quest in the quest files gets the
+fields it doesn't have yet, each as `null`, for example `"count_earlier": null`. `null` means "not set": the quest
+works exactly as before until you fill one in, and you see every field you can use without rewriting your files.
+
+- It covers every `.json` in the quests folders, sub-folders too: `<world>/justquests/quests/` (the plugin:
+  `plugins/JustQuests/quests/`) and `data/<namespace>/justquests/quests/` of each datapack folder in the world's
+  `datapacks/`. Files in jars or zips and quests of the generator are never touched.
+- Only the new lines are added; the rest of the file stays as it was. A file that can't be read safely, or one over
+  16 MB, is left alone.
+- Everything in the quests folder is copied to `backup/<version>_<time>/` in it first. Afterwards each file is read
+  again and checked; one that doesn't read like before is put back. A clean backup is deleted after 3 days.
+- `/quest fields` does it any time. The section `questFileFields` in `config/justquests.json` (the plugin:
+  `config.yml`) turns it off after updates (`"enabled": false`), adds the fields of goals and rewards too
+  (`"goals": true`, `"rewards": true`) or leaves fields out (`"skip": ["permission"]`).
 
 ## Badges on your own Discord
 

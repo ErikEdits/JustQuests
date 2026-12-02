@@ -25,6 +25,7 @@ public class ServerStorageEvents {
     public void onServerStarting(ServerStartingEvent event) {
         WorldQuestStore.load(event.getServer());
         WorldSettings.load(event.getServer());
+        com.erikedits.justquests.storage.QuestFieldsHost.start(event.getServer(), net.minecraftforge.fml.ModList.get().getModContainerById(com.erikedits.justquests.JustQuests.MOD_ID).map(c -> c.getModInfo().getVersion().toString()).orElse("?"));   // 0.6.4: missing quest fields, once after an update
         CustomQuestLoader.init(event.getServer());
         com.erikedits.justquests.generator.GenV2.start(event.getServer());
         // badges as roles on the JustQuests Discord (0.6.0)

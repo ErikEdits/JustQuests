@@ -118,6 +118,10 @@ public final class DiscordLink {
     private static final long RESEND = 24L * 3600_000L;
 
     private static MinecraftServer server;
+    /** When tick() last ran (0.6.4): a singleplayer game paused by a screen such as the quest book doesn't tick the server. */
+    private static volatile long lastTick;
+    /** Runs tick() on the server thread while the server doesn't tick, so badges still go to Discord (0.6.4). */
+    private static java.util.concurrent.ScheduledExecutorService heartbeat;
     private static JsonObject info = new JsonObject();
     private static Path linksFile, requestsFile;
     /** uuid -> {token, user, since, synced} */
@@ -155,12 +159,39 @@ public final class DiscordLink {
         if (enabled()) requestBadges();
         // the pack's own Discord (0.6.2): with a token from the JustQuests bot's panel
         DiscordPack.init(s, info);
+        // while the game is paused the server doesn't tick: the heartbeat keeps the badges going (0.6.4)
+        lastTick = System.currentTimeMillis();
+        if (heartbeat == null) {
+            heartbeat = java.util.concurrent.Executors.newSingleThreadScheduledExecutor(r -> {
+                Thread t = new Thread(r, "JustQuests Discord heartbeat");
+                t.setDaemon(true);
+                return t;
+            });
+            heartbeat.scheduleAtFixedRate(DiscordLink::heartbeat, 2, 1, java.util.concurrent.TimeUnit.SECONDS);
+        }
+    }
+
+    /** From the heartbeat thread: when the server hasn't ticked for 2 seconds (a paused game), tick() runs on its thread. */
+    private static void heartbeat() {
+        MinecraftServer s = server;
+        if (s == null || System.currentTimeMillis() - lastTick < 2000) return;
+        try {
+            s.execute(() -> {
+                if (server != null && System.currentTimeMillis() - lastTick >= 2000) tick();
+            });
+        } catch (RuntimeException ignored) {
+            // the server is stopping
+        }
     }
 
     public static void stop() {
         server = null;
         due.clear();
         DiscordPack.stop();
+        if (heartbeat != null) {
+            heartbeat.shutdownNow();
+            heartbeat = null;
+        }
     }
 
     private static boolean enabled() {
@@ -174,6 +205,7 @@ public final class DiscordLink {
 
     /** Once a second: sends the badges that are due, within the rate limit. */
     public static void tick() {
+        lastTick = System.currentTimeMillis();
         DiscordPack.tick();
         if (!enabled() || due.isEmpty()) return;
         long now = System.currentTimeMillis();

@@ -54,6 +54,7 @@ public class QuestManager extends SimpleJsonResourceReloadListener<Quest> implem
     protected void apply(Map<ResourceLocation, Quest> map, ResourceManager resourceManager, ProfilerFiller profiler) {
         Map<ResourceLocation, Quest> loaded = new HashMap<>();
         map.forEach((id, quest) -> {
+            if (com.erikedits.justquests.storage.QuestFields.inBackup(id.getPath())) return;   // 0.6.4: our backup copies are not quests
             if (quest.objectives().isEmpty()) {
                 JustQuests.LOG.warn("Quest {} has no objectives - skipping", id);
             } else if (quest.objectives().stream().anyMatch(o -> o.requiredCount() <= 0)) {

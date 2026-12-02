@@ -162,6 +162,9 @@ public class QuestCommand {
             .then(Commands.literal("reload")
                 .requires(Perms.admin("reload"))
                 .executes(QuestCommand::reload))
+            .then(Commands.literal("fields")
+                .requires(Perms.admin("fields"))
+                .executes(QuestCommand::fields))
             .then(Commands.literal("reroll")
                 .requires(Perms.admin("reroll"))
                 .executes(QuestCommand::reroll))
@@ -772,6 +775,15 @@ public class QuestCommand {
             com.erikedits.justquests.storage.WorldSettings.save(server);
         }
         ctx.getSource().sendSuccess((enabled ? Msg.tr("justquests.mainquests.enabled") : Msg.tr("justquests.mainquests.disabled_list")), false);
+        return 1;
+    }
+
+    /** /quest fields (0.6.4): writes the missing quest fields (as null) into the world's quest files now. */
+    private static int fields(CommandContext<CommandSourceStack> ctx) {
+        com.erikedits.justquests.storage.QuestFields.Result r = com.erikedits.justquests.storage.QuestFieldsHost.runNow(ctx.getSource().getServer());
+        com.erikedits.justquests.storage.CustomQuestLoader.load();
+        ctx.getSource().sendSuccess(Msg.tr(r.fields > 0 ? "justquests.fields.done" : "justquests.fields.none", r.fields, r.quests, r.files), false);
+        if (!r.problems.isEmpty()) ctx.getSource().sendSuccess(Msg.tr("justquests.fields.problems", r.problems.size()), false);
         return 1;
     }
 

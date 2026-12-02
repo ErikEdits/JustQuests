@@ -48,6 +48,7 @@
   "justquests.plugin.help.book": "obtener un libro de misiones",
   "justquests.plugin.help.discord": "el Discord de JustQuests",
   "justquests.plugin.help.reload": "recargar config.yml y las misiones personalizadas",
+  "justquests.plugin.help.fields": "escribir los campos que faltan (como null) en los archivos de misiones",
   "justquests.plugin.help.mainquests": "activar o desactivar las misiones incluidas",
   "justquests.plugin.help.admin": "ver, reiniciar o completar las misiones de un jugador",
   "justquests.plugin.no_permission": "§cNo tienes permiso para eso.",
