@@ -375,6 +375,7 @@
   "justquests.goal.submit": "Gib %s ab",
   "justquests.book.submit": "› %s abgeben",
   "justquests.book.submit_none": "Du hast nichts davon zum Abgeben.",
+  "justquests.book.earlier": "Zählt schon mit, was du vorher gegessen und getrunken hast.",
   "justquests.submit.done": "§a✓ %s Items abgegeben.",
   "justquests.submit.nothing_wanted": "§cKeine aktive Quest will Items haben.",
   "justquests.submit.none_held": "§cDu hast keins der gesuchten Items.",

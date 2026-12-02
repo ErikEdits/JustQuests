@@ -126,7 +126,8 @@ public final class QuestProgressService {
         if (quest == null || !quest.countEarlier() || quest.team() || store == null) return;
         PlayerQuestData data = store.peek(player.getUUID());
         QuestProgress progress = data == null ? null : data.active.get(id);
-        if (progress == null) return;
+        // a repeat starts at zero: else the statistics would finish it again at once
+        if (progress == null || data.isCompleted(id)) return;
         for (int i = 0; i < quest.objectives().size(); i++) {
             if (!(quest.objectives().get(i) instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c)) continue;
             if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) continue;

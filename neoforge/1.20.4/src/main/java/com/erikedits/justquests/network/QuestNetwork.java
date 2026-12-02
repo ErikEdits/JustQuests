@@ -99,6 +99,9 @@ public final class QuestNetwork {
         PlayerQuestData own = store != null ? store.peek(player.getUUID()) : null;
         root.addProperty("autoAccept", own != null && own.autoAccept.isPresent() ? own.autoAccept.get()
             : com.erikedits.justquests.storage.WorldSettings.autoAccept());
+        // count_earlier (#28): what the statistics already count for quests not taken yet, for the book
+        JsonObject earlier = com.erikedits.justquests.progress.QuestProgressService.earlierJson(player, own);
+        if (!earlier.entrySet().isEmpty()) root.add("earlier", earlier);
         root.add("claims", com.erikedits.justquests.generator.GenV2.claimsJson(player.getUUID()));
         JsonObject rank = QuestRank.json(player.getUUID());
         if (rank != null) root.add("rank", rank);

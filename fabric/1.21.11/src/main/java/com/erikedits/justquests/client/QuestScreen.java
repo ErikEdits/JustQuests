@@ -686,6 +686,9 @@ public class QuestScreen extends Screen {
         dy += 3;
         text(g, Component.translatable("justquests.book.objectives"), dx, dy, HEAD);
         dy += 11;
+        // count_earlier (#28): a quest not taken yet already shows what the player ate and drank before
+        int[] early = prog == null && st != Status.COMPLETED && st != Status.CLAIM ? ClientQuestData.earlier(selected) : null;
+        if (early != null) dy = lines(g, I18n.get("justquests.book.earlier"), dx, dy, dw, MUTED) + 1;
         List<QuestObjective> objs = q.objectives();
         boolean finished = st == Status.COMPLETED || st == Status.CLAIM;
         java.util.function.IntPredicate goalDone = j -> finished || prog != null && prog.get(j) >= objs.get(j).requiredCount();
@@ -696,7 +699,7 @@ public class QuestScreen extends Screen {
                 dy += 10;
             }
             int need = objs.get(i).requiredCount();
-            int cur = finished ? need : prog != null ? Math.min(prog.get(i), need) : 0;
+            int cur = finished ? need : prog != null ? Math.min(prog.get(i), need) : early != null && i < early.length ? Math.min(early[i], need) : 0;
             boolean done = cur >= need;
             boolean otherWay = !done && q.alternativeDone(i, goalDone);
             // a long goal wraps onto the next line instead of being cut off

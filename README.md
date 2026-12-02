@@ -275,7 +275,8 @@ when the player dies - for a team quest when any member dies; the quest book say
 `count_earlier` (`true`: what the player did before accepting counts at once, default `false`. It works for
 the eat and drink goals, `consume_item`, from Minecraft's "Times Used" statistic: a `distinct` goal counts every
 food eaten before, a normal one how many were eaten. A goal with a potion, enchantment or name filter and team
-quests start at zero; for food that can be planted, like carrots, planting counts too),
+quests start at zero; for food that can be planted, like carrots, planting counts too. The quest book shows
+these numbers before the quest is taken; a repeat of a repeatable quest starts at zero),
 `objectives`, `rewards`. `title` and `description` can
 be a string or a per-language map (`{"en_us": "...", "de_de": "..."}`); players see their own
 language with English as fallback.

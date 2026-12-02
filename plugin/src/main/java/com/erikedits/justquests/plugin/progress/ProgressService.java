@@ -497,7 +497,8 @@ public final class ProgressService {
         if (!quest.countEarlier()) return;
         String id = quest.id();
         Map<Integer, Integer> progress = data.active.get(id);
-        if (progress == null) return;
+        // a repeat starts at zero: else the statistics would finish it again at once
+        if (progress == null || data.isCompleted(id)) return;
         boolean counted = false;
         for (int i = 0; i < quest.objectives().size(); i++) {
             if (!(quest.objectives().get(i) instanceof Objective.Consume c)
@@ -524,6 +525,43 @@ public final class ProgressService {
         }
         // a quest done by it is finished next tick, once the accepting is over
         if (counted) com.erikedits.justquests.plugin.Tasks.at(plugin, player, () -> advance(player, o -> 0));
+    }
+
+    /**
+     * count_earlier (#28) in the quest menu: whether the quest shows what the statistics already count before it
+     * is taken. Not a team quest, not active or waiting to be claimed, never done (a repeat starts at zero), and
+     * with a goal the statistics can count.
+     */
+    public boolean earlierShown(PlayerData data, Quest quest) {
+        if (!quest.countEarlier() || quest.team()) return false;
+        String id = quest.id();
+        if (data != null && (data.isActive(id) || data.isClaimable(id) || data.isCompleted(id))) return false;
+        for (Objective o : quest.objectives()) {
+            if (o instanceof Objective.Consume c && !(c.item() instanceof com.erikedits.justquests.plugin.quest.Matchers.Filtered)) return true;
+        }
+        return false;
+    }
+
+    /** What the statistics already count for each goal of the quest (0 where they can't tell). */
+    public int[] earlier(Player player, Quest quest) {
+        int[] out = new int[quest.objectives().size()];
+        for (int i = 0; i < out.length; i++) {
+            if (!(quest.objectives().get(i) instanceof Objective.Consume c)
+                || c.item() instanceof com.erikedits.justquests.plugin.quest.Matchers.Filtered) continue;
+            long n = 0;
+            for (org.bukkit.Material m : org.bukkit.Material.values()) {
+                if (m.isLegacy() || !m.isItem() || !c.item().matchesType(m)) continue;
+                int used;
+                try {
+                    used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+                } catch (IllegalArgumentException e) {
+                    continue;
+                }
+                if (used > 0) n += c.distinct() ? 1 : used;
+            }
+            out[i] = (int) Math.min(n, c.requiredCount());
+        }
+        return out;
     }
 
     /** A team quest is taken for the whole team; the others hear about it. */

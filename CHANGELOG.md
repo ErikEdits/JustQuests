@@ -3,6 +3,17 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.6.3] - unreleased
+
+### Changed
+- **`count_earlier` shows in the quest book before the quest is taken** (#28): a quest that is still locked or not
+  accepted yet shows what the player already ate and drank, with the line "Already counts what you ate and drank
+  before." The numbers follow along while the player eats. The plugin's quest menu shows them too.
+
+### Fixed
+- A repeatable quest with `count_earlier` was done again the moment it was accepted again, because the statistic
+  still held everything from before. Only the first time counts what came before now; a repeat starts at zero.
+
 ## [0.6.2] - 2026-12-01 (beta)
 
 ### Added

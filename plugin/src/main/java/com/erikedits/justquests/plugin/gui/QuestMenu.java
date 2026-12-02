@@ -61,21 +61,34 @@ public final class QuestMenu extends Menu {
             if (missing != null) lore.add(Text.lit("§c" + plugin.progress().lockedLine(lang, data, q, missing)));
             String gen = plugin.generated().bookLine(id, player.getUniqueId(), lang);
             if (gen != null) lore.add(Text.lit("§7" + gen));
+            // count_earlier (#28): what the player ate and drank before already counts here too
+            if (plugin.progress().earlierShown(data, q)) {
+                int[] early = plugin.progress().earlier(player, q);
+                lore.add(Text.lit("§7" + legacy("justquests.book.earlier")));
+                for (int i : q.shownOrder()) {
+                    BaseComponent line = Text.lit("§e" + early[i] + "/" + q.objectives().get(i).requiredCount() + " §f");
+                    line.addExtra(q.shown(i, lang));
+                    lore.add(line);
+                }
+            }
             set(49, item(Material.IRON_BARS, Text.lit("§8" + legacy("justquests.book.locked")), lore));
             return;
         }
 
         boolean active = data != null && data.isActive(id);
+        // count_earlier (#28): a quest not taken yet already shows what the player ate and drank before
+        int[] early = !active && plugin.progress().earlierShown(data, q) ? plugin.progress().earlier(player, q) : null;
         List<Integer> order = q.shownOrder();
         for (int n = 0; n < order.size() && n < GOAL_SLOTS.length; n++) {
             int i = order.get(n);
             Objective o = q.objectives().get(i);
-            int have = active ? Math.min(data.progress(id, i), o.requiredCount()) : 0;
+            int have = active ? Math.min(data.progress(id, i), o.requiredCount()) : early != null ? early[i] : 0;
             boolean done = active && have >= o.requiredCount();
             List<BaseComponent> lore = new ArrayList<>();
-            if (active) {
+            if (active || early != null) {
                 lore.add(Text.lit((done ? "§a✓ " : "§e") + have + "/" + o.requiredCount()));
                 lore.add(Text.lit(bar(have, o.requiredCount())));
+                if (early != null) lore.add(Text.lit("§7" + legacy("justquests.book.earlier")));
             }
             // an alternative of the objective before it reads "or ..."
             BaseComponent name = Text.lit(q.orBefore(i) ? "§7" + legacy("justquests.goal.or") + " " + (done ? "§a" : "§f") : done ? "§a" : "§f");
