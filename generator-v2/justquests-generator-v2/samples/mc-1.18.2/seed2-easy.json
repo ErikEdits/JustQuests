@@ -1,134 +1,98 @@
 {
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Make Hay Blocks",
-      "de_de": "Strohballen anfertigen",
-      "fr_fr": "Façonner : botte de paille",
-      "es_es": "Hacer bala de heno",
-      "ja_jp": "干草の俵作り"
+      "en_us": "Gardening Path I",
+      "de_de": "Weg: Gartenarbeit I",
+      "fr_fr": "Chemin : Jardinage I",
+      "es_es": "Camino: Jardinería I",
+      "ja_jp": "園芸の道 I"
     },
     "description": {
-      "en_us": "Make 3 hay blocks. Nine wheat make a hay bale. Grow them on a farm.",
-      "de_de": "Fertige 3× Strohballen an. Neun Weizen ergeben einen Strohballen. Baue sie auf einem Feld an.",
-      "fr_fr": "Façonnez 3× botte de paille. Neuf blés font une botte de paille. Cultivez-les dans une ferme.",
-      "es_es": "Haz 3× bala de heno. Nueve de trigo forman una bala de heno. Cultívalos en una granja.",
-      "ja_jp": "干草の俵3個の製作をこなそう。小麦9個で干草の俵になる。畑で育てよう。"
+      "en_us": "The first step: gather 24 glow lichen. Finish it to unlock the next part. Found in caves. Use shears.",
+      "de_de": "Der erste Schritt: Trage 24× Leuchtflechte zusammen. Schaffst du das, wird der nächste Teil frei. In Höhlen zu finden. Benutze eine Schere.",
+      "fr_fr": "Première étape : rassemblez 24× lichen lumineux. Terminez-la pour débloquer la partie suivante. Se trouve dans les grottes.",
+      "es_es": "El primer paso: reúne 24× liquen luminoso. Termínala para desbloquear la siguiente parte. Se encuentra en cuevas. Usa tijeras.",
+      "ja_jp": "最初の一歩：ヒカリゴケ24個の採集。達成すると次の章が解放される。洞窟で見つかる。ハサミを使う。"
     },
     "category": "generated",
-    "sort": 4,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:hay_block",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:apple",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 12
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Bring Jungle Logs",
-      "de_de": "Tropenbaumstamm bringen",
-      "fr_fr": "Apporter : bûche d'acajou",
-      "es_es": "Traer tronco de jungla",
-      "ja_jp": "ジャングルの原木を届けよう"
-    },
-    "description": {
-      "en_us": "Stock up for later: gather 32 jungle logs. Look in jungles.",
-      "de_de": "Leg dir einen Vorrat an: Trage 32× Tropenbaumstamm zusammen. Suche in Dschungeln.",
-      "fr_fr": "Faites des provisions : rassemblez 32× bûche d'acajou. Cherchez dans les jungles.",
-      "es_es": "Haz acopio: reúne 32× tronco de jungla. Busca en junglas.",
-      "ja_jp": "備えておこう：ジャングルの原木32個の採集。ジャングルを探そう。"
-    },
-    "category": "generated",
-    "sort": 4,
+    "sort": 5,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "minecraft:jungle_log",
-        "count": 32
+        "item": "minecraft:glow_lichen",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 3
+        "item": "minecraft:copper_ingot",
+        "count": 24
       },
       {
         "type": "justquests:xp",
-        "amount": 11
+        "amount": 14
       }
     ]
   },
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Beekeeping Saga I",
-      "de_de": "Saga: Imkerei I",
-      "fr_fr": "Saga : Apiculture I",
-      "es_es": "Saga: Apicultura I",
-      "ja_jp": "養蜂の物語 I"
+      "en_us": "Snowball Volley",
+      "de_de": "Salve: Schneeball",
+      "fr_fr": "Volée : boule de neige",
+      "es_es": "Ráfaga de bola de nieve",
+      "ja_jp": "雪玉の連投"
     },
     "description": {
-      "en_us": "The first step: breed 3 bees. Finish it to unlock the next part. Bees breed with flowers. Needs bees and flowers.",
-      "de_de": "Der erste Schritt: Züchte 3× Biene. Schaffst du das, wird der nächste Teil frei. Bienen vermehren sich mit Blumen.",
-      "fr_fr": "Première étape : élevez 3× abeille. Terminez-la pour débloquer la partie suivante. Les abeilles se reproduisent avec des fleurs.",
-      "es_es": "El primer paso: cría 3× abeja. Termínala para desbloquear la siguiente parte. Las abejas se reproducen con flores. Necesita abejas y flores.",
-      "ja_jp": "最初の一歩：ミツバチ3匹の繁殖。達成すると次の章が解放される。ミツバチは花で繁殖する。ミツバチと花が必要。"
+      "en_us": "Throw 48 snowballs. Shovel snow and throw the snowballs. Look in snowy biomes.",
+      "de_de": "Wirf 48× Schneeball. Schaufle Schnee und wirf die Schneebälle. Suche in verschneiten Biomen.",
+      "fr_fr": "Lancez 48× boule de neige. Pelletez de la neige et lancez les boules. Cherchez dans les biomes enneigés.",
+      "es_es": "Lanza 48× bola de nieve. Recoge nieve con la pala y lanza las bolas. Busca en biomas nevados.",
+      "ja_jp": "雪玉48個の投てきをこなそう。雪を掘って雪玉を投げる。雪のバイオームを探そう。"
     },
     "category": "generated",
     "sort": 5,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:bee",
-        "count": 3
+        "type": "justquests:use_item",
+        "item": "minecraft:snowball",
+        "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:sugar",
-        "count": 32
+        "item": "minecraft:redstone",
+        "count": 19
       },
       {
         "type": "justquests:xp",
-        "amount": 26
+        "amount": 14
       }
     ]
   },
-  "justquests:gen/1790510400_10": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Craft Buckets",
-      "de_de": "Eimer herstellen",
-      "fr_fr": "Fabriquer : seau",
-      "es_es": "Fabricar cubo",
-      "ja_jp": "バケツを作ろう"
+      "en_us": "Hot Smooth Stone",
+      "de_de": "Glühend: Glatter Stein",
+      "fr_fr": "Brûlant : roche lisse",
+      "es_es": "Al rojo: piedra lisa",
+      "ja_jp": "アツアツの滑らかな石"
     },
     "description": {
-      "en_us": "Make 3 buckets.",
-      "de_de": "Fertige 3× Eimer an.",
-      "fr_fr": "Façonnez 3× seau.",
-      "es_es": "Haz 3× cubo.",
-      "ja_jp": "バケツ3個の製作をこなそう。"
+      "en_us": "Smelt 32 smooth stone. Smelt stone a second time.",
+      "de_de": "Schmelze 32× Glatter Stein. Brenne Stein ein zweites Mal.",
+      "fr_fr": "Faites fondre 32× roche lisse. Faites cuire la roche une seconde fois.",
+      "es_es": "Funde 32× piedra lisa. Funde la piedra una segunda vez.",
+      "ja_jp": "滑らかな石32個の製錬をこなそう。石をもう一度焼く。"
     },
     "category": "generated",
     "sort": 5,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:bucket",
-        "count": 3
+        "type": "justquests:smelt_item",
+        "item": "minecraft:smooth_stone",
+        "count": 32
       }
     ],
     "rewards": [
@@ -143,28 +107,64 @@
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Cobblestone Run",
-      "de_de": "Sammeltour: Bruchstein",
-      "fr_fr": "Tournée : pierres",
-      "es_es": "Ronda de roca",
-      "ja_jp": "丸石集めの旅"
+      "en_us": "Make Bricks",
+      "de_de": "Ziegelsteine anfertigen",
+      "fr_fr": "Façonner : briques",
+      "es_es": "Hacer ladrillos",
+      "ja_jp": "レンガ作り"
     },
     "description": {
-      "en_us": "Pick up 128 cobblestone. Mine stone with a pickaxe.",
-      "de_de": "Hebe 128× Bruchstein auf. Baue Stein mit einer Spitzhacke ab.",
-      "fr_fr": "Ramassez 128× pierres. Minez de la roche avec une pioche.",
-      "es_es": "Recolecta 128× roca. Mina piedra con un pico.",
-      "ja_jp": "丸石128個の回収をこなそう。ツルハシで石を掘る。"
+      "en_us": "Make 5 bricks. Four bricks make a brick block.",
+      "de_de": "Fertige 5× Ziegelsteine an. Vier Ziegel ergeben einen Ziegelsteinblock.",
+      "fr_fr": "Façonnez 5× briques. Quatre briques font un bloc de briques.",
+      "es_es": "Haz 5× ladrillos. Cuatro ladrillos forman un bloque de ladrillos.",
+      "ja_jp": "レンガ5個の製作をこなそう。レンガ4個でレンガブロックになる。"
     },
     "category": "generated",
     "sort": 5,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:cobblestone",
-        "count": 128
+        "type": "justquests:craft_item",
+        "item": "minecraft:bricks",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:baked_potato",
+        "count": 14
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 12
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Mine Birch Logs",
+      "de_de": "Birkenstamm abbauen",
+      "fr_fr": "Extraction de bûche de bouleau",
+      "es_es": "Minar tronco de abedul",
+      "ja_jp": "シラカバの原木を掘ろう"
+    },
+    "description": {
+      "en_us": "Mine 48 birch logs.",
+      "de_de": "Baue 48× Birkenstamm ab.",
+      "fr_fr": "Minez 48× bûche de bouleau.",
+      "es_es": "Mina 48× tronco de abedul.",
+      "ja_jp": "シラカバの原木48個の採掘をこなそう。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:birch_log",
+        "count": 48
       }
     ],
     "rewards": [
@@ -175,39 +175,44 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 18
+        "amount": 14
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Peony Delivery",
-      "de_de": "Lieferung: Pfingstrose",
-      "fr_fr": "Livraison de pivoine",
-      "es_es": "Entrega de peonía",
-      "ja_jp": "ボタンの配達"
+      "en_us": "Taste Glow Berries",
+      "de_de": "Leuchtbeeren probieren",
+      "fr_fr": "Goûter : baies lumineuses",
+      "es_es": "Probar bayas luminosas",
+      "ja_jp": "グロウベリーを味わおう"
     },
     "description": {
-      "en_us": "Supplies are running low: pick up 16 peonies.",
-      "de_de": "Die Vorräte werden knapp: Hebe 16× Pfingstrose auf.",
-      "fr_fr": "Les réserves s'épuisent : ramassez 16× pivoine.",
-      "es_es": "Las provisiones escasean: recolecta 16× peonía.",
-      "ja_jp": "蓄えが足りない：ボタン16個の回収。"
+      "en_us": "Eat 8 glow berries. Look in lush caves.",
+      "de_de": "Iss 8× Leuchtbeeren. Suche in üppigen Höhlen.",
+      "fr_fr": "Mangez 8× baies lumineuses. Cherchez dans les cavernes luxuriantes.",
+      "es_es": "Come 8× bayas luminosas. Busca en cuevas frondosas.",
+      "ja_jp": "グロウベリー8個の実食をこなそう。繁茂した洞窟を探そう。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:peony",
-        "count": 16
+        "type": "justquests:consume_item",
+        "item": "minecraft:glow_berries",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:rabbit_foot",
+        "item": "minecraft:bucket",
         "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:amethyst_shard",
+        "count": 7
       },
       {
         "type": "justquests:xp",
@@ -217,37 +222,37 @@
   },
   "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Beekeeping Saga II",
-      "de_de": "Saga: Imkerei II",
-      "fr_fr": "Saga : Apiculture II",
-      "es_es": "Saga: Apicultura II",
-      "ja_jp": "養蜂の物語 II"
+      "en_us": "Gardening Path II",
+      "de_de": "Weg: Gartenarbeit II",
+      "fr_fr": "Chemin : Jardinage II",
+      "es_es": "Camino: Jardinería II",
+      "ja_jp": "園芸の道 II"
     },
     "description": {
-      "en_us": "Good work so far. Now: gather 6 honeycombs. Finish it to unlock the next part. Shear a full bee nest. Needs bees and flowers.",
-      "de_de": "Gut gemacht bis hier. Jetzt: Trage 6× Honigwabe zusammen. Schaffst du das, wird der nächste Teil frei. Schere ein volles Bienennest.",
-      "fr_fr": "Bon travail jusqu'ici. Maintenant : rassemblez 6× rayon de miel. Terminez-la pour débloquer la partie suivante.",
-      "es_es": "Buen trabajo hasta ahora. Ahora: reúne 6× panal. Termínala para desbloquear la siguiente parte. Esquila una colmena llena.",
-      "ja_jp": "ここまでお見事。次は：ハニカム6個の採集。達成すると次の章が解放される。満タンのミツバチの巣をハサミで採る。ミツバチと花が必要。"
+      "en_us": "Good work so far. Now: make 40 scaffolding. Finish it to unlock the next part. Recipe: bamboo and string. Look in jungles.",
+      "de_de": "Gut gemacht bis hier. Jetzt: Fertige 40× Gerüst an. Schaffst du das, wird der nächste Teil frei. Rezept: Bambus und Faden.",
+      "fr_fr": "Bon travail jusqu'ici. Maintenant : façonnez 40× échafaudage. Terminez-la pour débloquer la partie suivante. Recette : bambou et ficelle.",
+      "es_es": "Buen trabajo hasta ahora. Ahora: haz 40× andamio. Termínala para desbloquear la siguiente parte. Receta: bambú e hilo. Busca en junglas.",
+      "ja_jp": "ここまでお見事。次は：足場40個の製作。達成すると次の章が解放される。レシピ：竹と糸。ジャングルを探そう。"
     },
     "category": "generated",
     "sort": 7,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:honeycomb",
-        "count": 6
+        "type": "justquests:craft_item",
+        "item": "minecraft:scaffolding",
+        "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:bread",
-        "count": 12
+        "item": "minecraft:white_wool",
+        "count": 20
       },
       {
         "type": "justquests:xp",
-        "amount": 22
+        "amount": 21
       }
     ],
     "requires": [
@@ -255,35 +260,35 @@
     ],
     "auto_accept": false
   },
-  "justquests:gen/1790510400_11": {
+  "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Skeleton Trouble",
-      "de_de": "Ärger: Skelett",
-      "fr_fr": "Ennuis : squelette",
-      "es_es": "Problema: esqueleto",
-      "ja_jp": "スケルトン騒動"
+      "en_us": "More Cats",
+      "de_de": "Nachwuchs: Katze",
+      "fr_fr": "Portée : chat",
+      "es_es": "Camada de gato",
+      "ja_jp": "ネコを増やそう"
     },
     "description": {
-      "en_us": "The locals ask for help: hunt 8 skeletons. They spawn at night and in dark caves.",
-      "de_de": "Die Leute bitten um Hilfe: Jage 8× Skelett. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Les habitants demandent de l'aide : chassez 8× squelette. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Los vecinos piden ayuda: caza 8× esqueleto. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "住民が助けを求めている：スケルトン8体の狩猟。夜や暗い洞窟に出現する。"
+      "en_us": "Breed 3 cats. Tamed cats breed with raw fish. Villages often have them.",
+      "de_de": "Züchte 3× Katze. Gezähmte Katzen vermehren sich mit rohem Fisch. In Dörfern gibt es sie oft.",
+      "fr_fr": "Élevez 3× chat. Les chats apprivoisés se reproduisent avec du poisson cru. Les villages en ont souvent.",
+      "es_es": "Cría 3× gato. Los gatos domesticados se reproducen con pescado crudo. Los pueblos suelen tenerlos.",
+      "ja_jp": "ネコ3匹の繁殖をこなそう。飼いネコは生魚で繁殖する。村によくある。"
     },
     "category": "generated",
     "sort": 7,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:skeleton",
-        "count": 8
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:cat",
+        "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 5
+        "item": "minecraft:slime_ball",
+        "count": 4
       },
       {
         "type": "justquests:xp",
@@ -291,152 +296,162 @@
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_11": {
     "title": {
-      "en_us": "Raw Porkchop Stockpile",
-      "de_de": "Vorrat: Rohes Schweinefleisch",
-      "fr_fr": "Tâche : côtelette de porc crue",
-      "es_es": "Tarea: chuleta de cerdo cruda",
-      "ja_jp": "生の豚肉の備蓄"
+      "en_us": "Stray Cleanup",
+      "de_de": "Säuberung: Eiswanderer",
+      "fr_fr": "Nettoyage : vagabond",
+      "es_es": "Limpieza de errante",
+      "ja_jp": "ストレイの掃討"
     },
     "description": {
-      "en_us": "Stock up for later: collect 24 raw porkchops.",
-      "de_de": "Leg dir einen Vorrat an: Sammle 24× Rohes Schweinefleisch.",
-      "fr_fr": "Faites des provisions : récoltez 24× côtelette de porc crue.",
-      "es_es": "Haz acopio: recoge 24× chuleta de cerdo cruda.",
-      "ja_jp": "備えておこう：生の豚肉24個の収集。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:porkchop",
-        "count": 24
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal",
-        "count": 22
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Dried Kelp Block Order",
-      "de_de": "Getrockneter Seetangblock",
-      "fr_fr": "Tâche : bloc d'algues séchées",
-      "es_es": "Pedido de bloque de algas secas",
-      "ja_jp": "乾燥した昆布ブロックの注文"
-    },
-    "description": {
-      "en_us": "The workshop needs it: craft 6 dried kelp blocks. Look in and near oceans.",
-      "de_de": "Die Werkstatt braucht es: Stelle 6× Getrockneter Seetangblock her. Suche in und an Ozeanen.",
-      "fr_fr": "L'atelier en a besoin : fabriquez 6× bloc d'algues séchées. Cherchez dans les océans et à proximité.",
-      "es_es": "El taller lo necesita: fabrica 6× bloque de algas secas. Busca en los océanos y cerca de ellos.",
-      "ja_jp": "工房が必要としている：乾燥した昆布ブロック6個の作成。海の中や近くを探そう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:dried_kelp_block",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:redstone_block",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 22
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Dig Deepslate Iron Ore",
-      "de_de": "Aufgabe: Tiefenschiefer-Eisenerz",
-      "fr_fr": "Minerai de fer des abîmes",
-      "es_es": "Mena de hierro de pizarra",
-      "ja_jp": "深層鉄鉱石を掘り出そう"
-    },
-    "description": {
-      "en_us": "Grab your tools: mine 12 deepslate iron ore. Found deep underground. Needs a stone pickaxe or better.",
-      "de_de": "Pack dein Werkzeug ein: Baue 12× Tiefenschiefer-Eisenerz ab. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Prenez vos outils : minez 12× minerai de fer des abîmes. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
-      "es_es": "Coge tus herramientas: mina 12× mena de hierro de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
-      "ja_jp": "道具を持って出かけよう：深層鉄鉱石12個の採掘。地下深くで見つかる。石のツルハシ以上が必要。"
+      "en_us": "Slay 5 strays. Look in snowy biomes. They spawn at night and in dark caves.",
+      "de_de": "Erlege 5× Eiswanderer. Suche in verschneiten Biomen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Terrassez 5× vagabond. Cherchez dans les biomes enneigés. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Abate 5× errante. Busca en biomas nevados. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ストレイ5体の撃破をこなそう。雪のバイオームを探そう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 8,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_iron_ore",
-        "count": 12
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:stray",
+        "count": 5
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honey_bottle",
-        "count": 5
+        "item": "minecraft:cookie",
+        "count": 32
       },
       {
         "type": "justquests:xp",
-        "amount": 23
+        "amount": 48
       }
     ]
   },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Beekeeping Saga III",
-      "de_de": "Saga: Imkerei III",
-      "fr_fr": "Saga : Apiculture III",
-      "es_es": "Saga: Apicultura III",
-      "ja_jp": "養蜂の物語 III"
+      "en_us": "Gardening Path III",
+      "de_de": "Weg: Gartenarbeit III",
+      "fr_fr": "Chemin : Jardinage III",
+      "es_es": "Camino: Jardinería III",
+      "ja_jp": "園芸の道 III"
     },
     "description": {
-      "en_us": "Final step: craft 6 candles. Needs bees and flowers.",
-      "de_de": "Letzter Schritt: Stelle 6× Kerze her. Braucht Bienen und Blumen.",
-      "fr_fr": "Dernière étape : fabriquez 6× bougie. Il faut des abeilles et des fleurs.",
-      "es_es": "Último paso: fabrica 6× vela. Necesita abejas y flores.",
-      "ja_jp": "最後の段階：ろうそく6個の作成。ミツバチと花が必要。"
+      "en_us": "One last task: pick up 32 lily pads. Look in swamps.",
+      "de_de": "Eine letzte Aufgabe: Hebe 32× Seerosenblatt auf. Suche in Sümpfen.",
+      "fr_fr": "Une dernière tâche : ramassez 32× nénuphar. Cherchez dans les marais.",
+      "es_es": "Una última tarea: recolecta 32× nenúfar. Busca en pantanos.",
+      "ja_jp": "最後の仕事：スイレンの葉32個の回収。沼地を探そう。"
     },
     "category": "generated",
-    "sort": 9,
+    "sort": 8,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:candle",
-        "count": 6
+        "type": "justquests:collect_item",
+        "item": "minecraft:lily_pad",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 11
+        "item": "minecraft:rabbit_foot",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 37
+        "amount": 55
       }
     ],
     "requires": [
       "justquests:gen/1790510400_1"
     ],
     "auto_accept": false
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Gunpowder Delivery",
+      "de_de": "Lieferung: Schwarzpulver",
+      "fr_fr": "Livraison de poudre à canon",
+      "es_es": "Entrega de pólvora",
+      "ja_jp": "火薬の配達"
+    },
+    "description": {
+      "en_us": "Stock up for later: pick up 8 gunpowder. Creepers drop gunpowder. They spawn at night and in dark caves.",
+      "de_de": "Leg dir einen Vorrat an: Hebe 8× Schwarzpulver auf. Creeper lassen Schwarzpulver fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Faites des provisions : ramassez 8× poudre à canon. Les creepers donnent de la poudre à canon.",
+      "es_es": "Haz acopio: recolecta 8× pólvora. Los creepers sueltan pólvora. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "備えておこう：火薬8個の回収。クリーパーは火薬を落とす。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:gunpowder",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:string",
+        "count": 15
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 24
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "The village thanks you!",
+          "de_de": "Das Dorf dankt dir!",
+          "fr_fr": "Le village vous remercie !",
+          "es_es": "¡El pueblo te lo agradece!",
+          "ja_jp": "村のみんなが感謝しているよ！"
+        }
+      }
+    ]
+  },
+  "justquests:gen/1790510400_10": {
+    "title": {
+      "en_us": "More Rabbits",
+      "de_de": "Nachwuchs: Kaninchen",
+      "fr_fr": "Portée : lapin",
+      "es_es": "Camada de conejo",
+      "ja_jp": "ウサギを増やそう"
+    },
+    "description": {
+      "en_us": "Grow the farm: breed 4 rabbits. Rabbits breed with carrots or dandelions. Look in deserts.",
+      "de_de": "Lass den Hof wachsen: Züchte 4× Kaninchen. Kaninchen vermehren sich mit Karotten oder Löwenzahn. Suche in Wüsten.",
+      "fr_fr": "Agrandissez la ferme : élevez 4× lapin. Les lapins se reproduisent avec des carottes ou des pissenlits. Cherchez dans les déserts.",
+      "es_es": "Haz crecer la granja: cría 4× conejo. Los conejos se reproducen con zanahorias o dientes de león. Busca en desiertos.",
+      "ja_jp": "農場を大きくしよう：ウサギ4匹の繁殖。ウサギはニンジンかタンポポで繁殖する。砂漠を探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:rabbit",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bread",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 38
+      }
+    ]
   }
 }

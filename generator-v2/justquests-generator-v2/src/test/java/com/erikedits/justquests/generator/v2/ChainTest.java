@@ -71,6 +71,14 @@ class ChainTest {
                     if (i > 0) {
                         assertFalse(q.objectives.get(0).c().target().equals(chain.get(i - 1).objectives.get(0).c().target()), ctx);
                     }
+                    var cq = q.objectives.get(0).c();
+                    for (int j = 0; j < i; j++) {
+                        var cp = chain.get(j).objectives.get(0).c();
+                        if (cq.profile().equals(cp.profile()) && cq.entry().key().equals(cp.entry().key())) {
+                            assertTrue(cq.entry().targets().indexOf(cq.def()) > cp.entry().targets().indexOf(cp.def()),
+                                "a later part never goes back in its entry (smooth red sandstone before red sandstone): " + ctx);
+                        }
+                    }
                 }
                 QuestDraft first = chain.get(0), lastPart = chain.get(len - 1);
                 assertTrue(lastPart.estMinutes > first.estMinutes, "the chain grows: " + ctx);

@@ -135,7 +135,7 @@ MORE = [
           hint="Baby turtles drop a scute when they grow up."),
     ], hints=["beach"], notes="minecraft:scute was renamed to turtle_scute in 1.20.5; both ids are tried."),
     # ------------------------------------------------------------ monsters & drops
-    E("silverfish", "arthropods", 1, [T("kill_mob", "minecraft:silverfish", 1.5, 4, 12, minDifficulty="normal",
+    E("silverfish", "monsters", 1, [T("kill_mob", "minecraft:silverfish", 1.5, 4, 12, minDifficulty="normal",
       hint="They hide in infested stone in mountains and strongholds.")], hints=["mountains"]),
     E("phantoms", "undead", 1, [
         T("kill_mob", "minecraft:phantom", 3.0, 2, 6, minDifficulty="hard", hint="Phantoms come after three nights without sleep."),
@@ -283,7 +283,7 @@ MORE = [
     E("use_items", "use_items", 0, [
         T("use_item", "minecraft:snowball", 0.08, 16, 64, hints=["snowy", "throw"], stack=16,
           hint="Shovel snow and throw the snowballs."),
-        T("use_item", "minecraft:egg", 0.6, 4, 16, hints=["farm", "throw"], stack=16, hint="Chickens lay eggs."),
+        T("use_item", "minecraft:egg", 0.6, 4, 16, hints=["throw"], stack=16, hint="Chickens lay eggs."),
         T("use_item", "minecraft:ender_pearl", 2.5, 2, 8, tier=2, hints=["night", "throw"], stack=16,
           hint="Endermen drop ender pearls."),
         T("use_item", "minecraft:bone_meal", 0.15, 8, 48, hints=["night"], hint="Use bone meal on crops or grass."),

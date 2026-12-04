@@ -2,105 +2,105 @@
 
 Generator v2: enabled, difficulty normal, 11 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_0  "Masonry Chronicle I"  (NORMAL, cycle 1790510400, seed 0x2897…)
-chain stonework part 1/2
-objective craft_item minecraft:bricks ×8
-  effort 0.90 min/unit → 7.2 min (target 9.8, range 8–20 min)
-  tier 0 (always available), family stonework, profile vanilla
-estimated 7.2 min (quick)
-reward give_item farmersdelight:bacon_sandwich ×4 (value 7.2) + xp 17 (value 1.4)  → 8.6 / budget 8.6
+justquests:gen/1790510400_2  "Craft Detector Rails"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:detector_rail ×8
+  effort 1.00 min/unit → 8.0 min (target 8.2, range 8–20 min)
+  tier 1 (always available), family transport, profile vanilla
+estimated 8.0 min (quick)
+reward give_item farmersdelight:honey_cookie ×32 (value 6.4) + xp 38 (value 3.2)  → 9.6 / budget 9.6
+rejected alternatives: craft_item minecraft:oak_boat (max count takes only 1.2 min)
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Stuffed Potato Order"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective craft_item farmersdelight:stuffed_potato ×4
-  effort 1.80 min/unit → 7.2 min (target 8.4, range 8–20 min)
-  tier 1 (always available), family fd_plates, profile farmersdelight
-estimated 7.2 min (quick)
-reward give_item create:zinc_block ×1 (value 7.6) + xp 12 (value 1.0)  → 8.6 / budget 8.6
+justquests:gen/1790510400_7  "Deepslate Quarry"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective mine_block minecraft:deepslate ×96
+  effort 0.08 min/unit (×1.10 deep) → 8.4 min (target 8.8, range 8–20 min)
+  tier 1 (always available), family stone, profile vanilla, tool wood, hints deep
+estimated 8.4 min (quick)
+reward give_item minecraft:redstone_block ×4 (value 7.2) + xp 35 (value 2.9)  → 10.1 / budget 10.1
 state: AVAILABLE
 
-justquests:gen/1790510400_1  "Masonry Chronicle II"  (NORMAL, cycle 1790510400, seed 0x2897…)
-chain stonework part 2/2 (unlocked by part 1), reward ×1.5
-objective craft_item minecraft:blast_furnace ×3
-  effort 3.00 min/unit → 9.0 min (target 16.0, range 8–20 min)
-  tier 1 (always available), family stonework, profile vanilla
-estimated 9.0 min (quick)
-reward give_item minecraft:diamond ×2 (value 10.0) + xp 75 (value 6.3)  → 16.3 / budget 16.2
+justquests:gen/1790510400_0  "Farm Saga I"  (NORMAL, cycle 1790510400, seed 0x2897…)
+chain crops part 1/2
+objective collect_item minecraft:beetroot ×40
+  effort 0.20 min/unit (×1.20 village) → 9.6 min (target 10.5, range 8–20 min)
+  tier 0 (always available), family crops, profile vanilla, hints village/farm
+estimated 9.6 min (quick)
+reward give_item mekanism:fluorite_gem ×25 (value 8.8) + xp 33 (value 2.8)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "White Carpet Builder"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective place_block minecraft:white_carpet ×48
-  effort 0.18 min/unit → 8.6 min (target 8.8, range 8–20 min)
-  tier 0 (always available), family decor, profile vanilla
-estimated 8.6 min (quick)
-reward give_item minecraft:bread ×16 (value 7.2) + xp 38 (value 3.2)  → 10.4 / budget 10.4
+justquests:gen/1790510400_4  "Make Bacon Sandwiches"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective craft_item farmersdelight:bacon_sandwich ×6
+  effort 1.70 min/unit → 10.2 min (target 11.2, range 8–20 min)
+  tier 1 (always available), family fd_meals, profile farmersdelight
+estimated 10.2 min (quick)
+reward give_item minecraft:emerald ×4 (value 10.0) + xp 27 (value 2.3)  → 12.3 / budget 12.2
 state: AVAILABLE
 
-justquests:gen/1790510400_10  "Venison Supplies"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective consume_item twilightforest:cooked_venison ×2
-  effort 1.10 min/unit → 2.2 min (target 10.4, range 8–20 min)
-  tier 2 (always available), family tf_game, profile twilightforest, twilightforest:twilight_forest
-objective collect_item twilightforest:raw_venison ×3
-  effort 0.90 min/unit → 2.7 min (target 10.4, range 8–20 min)
-  tier 2 (always available), family tf_game, profile twilightforest, twilightforest:twilight_forest
+justquests:gen/1790510400_8  "Slime Menace"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective kill_mob minecraft:slime ×5
+  effort 1.50 min/unit (×1.30 swamp) → 9.8 min (target 9.8, range 8–20 min)
+  tier 1 (always available), family monsters, profile vanilla, hints swamp
+estimated 9.8 min (quick)
+reward give_item mekanism:ingot_steel ×3 (value 9.0) + xp 32 (value 2.7)  → 11.7 / budget 11.7
+state: AVAILABLE
+
+justquests:gen/1790510400_10  "Twilight Timber Chores"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective mine_block twilightforest:mangrove_log ×16
+  effort 0.20 min/unit → 3.2 min (target 11.4, range 8–20 min)
+  tier 2 (always available), family tf_wood, profile twilightforest, twilightforest:twilight_forest
+objective craft_item twilightforest:canopy_planks ×64
+  effort 0.04 min/unit → 2.6 min (target 11.4, range 8–20 min)
+  tier 2 (always available), family tf_wood, profile twilightforest, twilightforest:twilight_forest
 travel overhead 5.0 min
-combo within family tf_game
-estimated 9.9 min (quick)
-reward give_item twilightforest:liveroot ×16 (value 9.6) + xp 42 (value 3.5) + message  → 13.1 / budget 13.1
+combo within family tf_wood
+estimated 10.8 min (quick)
+reward give_item minecraft:iron_ingot ×18 (value 10.8) + xp 41 (value 3.4)  → 14.2 / budget 14.2
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Rabbit Hide Bundle"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:rabbit_hide ×8
-  effort 1.00 min/unit (×1.30 desert) → 10.4 min (target 18.2, range 8–20 min)
-  tier 0 (always available), family wild_animals, profile vanilla, hints desert
-estimated 10.4 min (quick)
-reward give_item minecraft:phantom_membrane ×3 (value 9.0) + xp 42 (value 3.5)  → 12.5 / budget 12.5
+justquests:gen/1790510400_1  "Farm Saga II"  (NORMAL, cycle 1790510400, seed 0x2897…)
+chain crops part 2/2 (unlocked by part 1), reward ×1.5
+objective collect_item minecraft:carrot ×64
+  effort 0.15 min/unit (×1.20 village) → 11.5 min (target 18.4, range 8–20 min)
+  tier 0 (always available), family crops, profile vanilla, hints village/farm
+estimated 11.5 min (quick)
+reward give_item minecraft:music_disc_cat ×1 (value 6.0) + give_item minecraft:gold_ingot ×7 (value 9.1) + xp 70 (value 5.8)  → 20.9 / budget 20.7
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Raw Mutton Stockpile"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:mutton ×32
-  effort 0.35 min/unit → 11.2 min (target 10.5, range 8–20 min)
-  tier 0 (always available), family wool, profile vanilla
-estimated 11.2 min (quick)
-reward give_item minecraft:honey_bottle ×8 (value 9.6) + xp 46 (value 3.8) + message  → 13.4 / budget 13.4
+justquests:gen/1790510400_5  "Beekeeping Supplies"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective consume_item minecraft:honey_bottle ×3
+  effort 1.80 min/unit (×1.20 bees) → 6.5 min (target 9.6, range 8–20 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees/drink
+objective breed_animal minecraft:bee ×3
+  effort 1.50 min/unit (×1.20 bees) → 5.4 min (target 9.6, range 8–20 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees
+combo within family bees
+estimated 11.9 min (quick)
+reward give_item minecraft:book ×8 (value 9.6) + xp 75 (value 6.3)  → 15.9 / budget 15.7
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Osmium Ingot Smeltery"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective smelt_item mekanism:ingot_osmium ×16
-  effort 0.75 min/unit → 12.0 min (target 13.7, range 8–20 min)
-  tier 1 (always available), family mek_osmium, profile mekanism, tool stone, hints caves
-estimated 12.0 min
-reward give_item minecraft:baked_potato ×32 (value 8.0) + xp 75 (value 6.3)  → 14.3 / budget 14.4
-rejected alternatives: collect_item mekanism:osmium_ore (drops raw osmium, needs Silk Touch); craft_item mekanism:block_osmium (tier 1 above NORMAL cap)
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Redstone Duty"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:deepslate_redstone_ore ×8
-  effort 0.90 min/unit (×1.10 deep) → 7.9 min (target 18.5, range 8–20 min)
-  tier 2 (always available), family redstone, profile vanilla, tool iron, hints deep
-objective mine_block minecraft:redstone_ore ×8
-  effort 0.90 min/unit (×1.10 deep) → 7.9 min (target 18.5, range 8–20 min)
-  tier 2 (always available), family redstone, profile vanilla, tool iron, hints deep
-combo within family redstone
-estimated 15.8 min
-reward give_item farmersdelight:cabbage ×32 (value 4.8) + give_item minecraft:slime_ball ×7 (value 10.5) + xp 65 (value 5.4)  → 20.7 / budget 20.9
+justquests:gen/1790510400_3  "Hot Lead Ingots"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective smelt_item mekanism:ingot_lead ×16
+  effort 0.85 min/unit → 13.6 min (target 12.5, range 8–20 min)
+  tier 1 (always available), family mek_lead, profile mekanism, tool stone, hints caves
+estimated 13.6 min
+reward give_item minecraft:saddle ×1 (value 6.0) + give_item mekanism:ingot_steel ×2 (value 6.0) + xp 50 (value 4.2)  → 16.2 / budget 16.3
 state: AVAILABLE
 
 justquests:gen/1790510400_6  "Make Livingwood Planks"  (NORMAL, cycle 1790510400, seed 0x2897…)
 objective craft_item botania:livingwood_planks ×16
-  effort 1.00 min/unit → 16.0 min (target 18.5, range 8–20 min)
+  effort 1.00 min/unit → 16.0 min (target 11.6, range 8–20 min)
   tier 2 (always available), family bot_livingwood, profile botania
 estimated 16.0 min
-reward give_item botania:manasteel_ingot ×4 (value 14.0) + xp 60 (value 5.0)  → 19.0 / budget 19.2
+reward give_item minecraft:golden_apple ×2 (value 18.0) + xp 14 (value 1.2)  → 19.2 / budget 19.2
 rejected alternatives: collect_item botania:livingwood_log (a Pure Daisy converts logs in place; nothing is picked up)
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Mine Zinc Ore"  (NORMAL, cycle 1790510400, seed 0x2897…)
+justquests:gen/1790510400_9  "Zinc Ore Dig"  (NORMAL, cycle 1790510400, seed 0x2897…)
 objective mine_block create:zinc_ore ×24
-  effort 0.80 min/unit → 19.2 min (target 19.5, range 8–20 min)
+  effort 0.80 min/unit → 19.2 min (target 19.3, range 8–20 min)
   tier 1 (always available), family create_zinc, profile create, tool iron, hints caves
 estimated 19.2 min
-reward give_item mekanism:basic_control_circuit ×4 (value 16.0) + xp 85 (value 7.1)  → 23.1 / budget 23.0
+reward give_item mekanism:alloy_infused ×5 (value 17.5) + xp 65 (value 5.4)  → 22.9 / budget 23.0
 rejected alternatives: collect_item create:zinc_ore (drops raw zinc, needs Silk Touch); craft_item create:zinc_block (tier 1 above NORMAL cap)
 state: AVAILABLE
 

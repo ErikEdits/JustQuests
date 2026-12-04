@@ -2,12 +2,16 @@
 
 Generator v2: enabled, difficulty normal, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.18.2 (forge)
 
-justquests:gen/1790510400_7  "Iron Bars Batch"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:iron_bars ×32
-  effort 0.25 min/unit → 8.0 min (target 10.8, range 8–20 min)
-  tier 1 (always available), family iron_works, profile vanilla
-estimated 8.0 min (quick)
-reward give_item minecraft:iron_ingot ×12 (value 7.2) + xp 29 (value 2.4)  → 9.6 / budget 9.6
+justquests:gen/1790510400_9  "Redstone Order"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:compass ×1
+  effort 2.40 min/unit → 2.4 min (target 10.5, range 8–20 min)
+  tier 2 (always available), family redstone, profile vanilla
+objective craft_item minecraft:repeater ×5
+  effort 1.00 min/unit → 5.0 min (target 10.5, range 8–20 min)
+  tier 2 (always available), family redstone, profile vanilla
+combo within family redstone
+estimated 7.4 min (quick)
+reward give_item minecraft:cookie ×32 (value 3.8) + give_item minecraft:pumpkin_pie ×3 (value 3.0) + xp 35 (value 2.9)  → 9.8 / budget 9.8
 state: AVAILABLE
 
 justquests:gen/1790510400_6  "Blast Furnace Workshop"  (NORMAL, cycle 1790510400, seed 0xEE71…)
@@ -16,6 +20,14 @@ objective craft_item minecraft:blast_furnace ×3
   tier 1 (always available), family stonework, profile vanilla
 estimated 9.0 min (quick)
 reward give_item minecraft:cooked_salmon ×9 (value 8.1) + xp 32 (value 2.7)  → 10.8 / budget 10.8
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Gather Raw Rabbit"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:rabbit ×8
+  effort 1.00 min/unit (×1.30 desert) → 10.4 min (target 12.6, range 8–20 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints desert
+estimated 10.4 min (quick)
+reward give_item minecraft:iron_block ×2 (value 10.8) + xp 20 (value 1.7)  → 12.5 / budget 12.5
 state: AVAILABLE
 
 justquests:gen/1790510400_0  "Raw Salmon Run"  (NORMAL, cycle 1790510400, seed 0xEE71…)
@@ -47,19 +59,6 @@ estimated 11.5 min (quick)
 reward give_item minecraft:book ×8 (value 9.6) + xp 65 (value 5.4)  → 15.0 / budget 15.2
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Leatherworker"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective breed_animal minecraft:rabbit ×4
-  effort 2.00 min/unit (×1.30 desert) → 10.4 min (target 19.9, range 8–20 min)
-  tier 0 (always available), family wild_animals, profile vanilla, hints desert
-objective craft_item minecraft:leather_leggings ×1
-  effort 3.00 min/unit → 3.0 min (target 19.9, range 8–20 min)
-  tier 0 (always available), family leather_armor, profile vanilla, hints plains
-theme leatherworker
-estimated 13.4 min
-reward give_item minecraft:cooked_chicken ×16 (value 8.0) + xp 115 (value 9.6)  → 17.6 / budget 17.7
-rejected alternatives: craft_item minecraft:leather_helmet (max count takes only 2.2 min); craft_item minecraft:leather_boots (max count takes only 1.8 min)
-state: AVAILABLE
-
 justquests:gen/1790510400_2  "Market Fair"  (NORMAL, cycle 1790510400, seed 0xEE71…)
 objective craft_item minecraft:rabbit_stew ×2
   effort 3.00 min/unit (×1.30 desert) → 7.8 min (target 10.5, range 8–20 min)
@@ -70,15 +69,6 @@ objective breed_animal minecraft:pig ×6
 theme village_fair
 estimated 13.8 min
 reward give_item minecraft:lead ×2 (value 3.6) + give_item minecraft:arrow ×32 (value 4.8) + xp 120 (value 10.0)  → 18.4 / budget 18.2
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "Iron Ingot Smeltery"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective smelt_item minecraft:iron_ingot ×32
-  effort 0.55 min/unit → 17.6 min (target 17.8, range 8–20 min)
-  tier 1 (always available), family metals, profile vanilla, tool stone, hints caves
-estimated 17.6 min
-reward give_item minecraft:name_tag ×1 (value 8.0) + give_item minecraft:string ×16 (value 6.4) + xp 80 (value 6.7)  → 21.1 / budget 21.1
-rejected alternatives: collect_item minecraft:iron_ore (drops raw_iron, needs Silk Touch)
 state: AVAILABLE
 
 justquests:gen/1790510400_4  "Ender Pearl Pitch"  (NORMAL, cycle 1790510400, seed 0xEE71…)
@@ -95,5 +85,14 @@ objective kill_mob minecraft:witch ×2
   tier 1 (always available), family monsters, profile vanilla, hints swamp/rare
 estimated 20.8 min
 reward give_item minecraft:emerald ×7 (value 17.5) + xp 90 (value 7.5)  → 25.0 / budget 25.0
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Fire Up Iron Ingots"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective smelt_item minecraft:iron_ingot ×40
+  effort 0.55 min/unit → 22.0 min (target 19.9, range 8–20 min)
+  tier 1 (always available), family metals, profile vanilla, tool stone, hints caves
+estimated 22.0 min
+reward give_item minecraft:honey_bottle ×8 (value 9.6) + give_item minecraft:lapis_block ×4 (value 7.2) + xp 115 (value 9.6)  → 26.4 / budget 26.4
+rejected alternatives: collect_item minecraft:iron_ore (drops raw_iron, needs Silk Touch)
 state: AVAILABLE
 

@@ -1,233 +1,33 @@
 {
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Masonry Chronicle I",
-      "de_de": "Chronik: Mauerwerk I",
-      "fr_fr": "Chronique : Maçonnerie I",
-      "es_es": "Crónica: Albañilería I",
-      "ja_jp": "石工の記録 I"
+      "en_us": "Mine Prismarine",
+      "de_de": "Prismarin abbauen",
+      "fr_fr": "Extraction de prismarine",
+      "es_es": "Minar prismarina",
+      "ja_jp": "プリズマリンを掘ろう"
     },
     "description": {
-      "en_us": "It all starts here: craft 8 bricks. Finish it to unlock the next part. Four bricks make a brick block.",
-      "de_de": "Hier fängt alles an: Stelle 8× Ziegelsteine her. Schaffst du das, wird der nächste Teil frei. Vier Ziegel ergeben einen Ziegelsteinblock.",
-      "fr_fr": "Tout commence ici : fabriquez 8× briques. Terminez-la pour débloquer la partie suivante. Quatre briques font un bloc de briques.",
-      "es_es": "Todo empieza aquí: fabrica 8× ladrillos. Termínala para desbloquear la siguiente parte. Cuatro ladrillos forman un bloque de ladrillos.",
-      "ja_jp": "すべてはここから：レンガ8個の作成。達成すると次の章が解放される。レンガ4個でレンガブロックになる。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:bricks",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_chicken",
-        "count": 13
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 26
-      }
-    ]
-  },
-  "justquests:gen/1790510400_10": {
-    "title": {
-      "en_us": "New Workshop",
-      "de_de": "Neue Werkstatt",
-      "fr_fr": "Nouvel atelier",
-      "es_es": "Nuevo taller",
-      "ja_jp": "新しい工房"
-    },
-    "description": {
-      "en_us": "Every village needs a workshop: make 2 smithing tables and craft a jukebox.",
-      "de_de": "Jedes Dorf braucht eine Werkstatt: Fertige 2× Schmiedetisch an und stelle 1× Plattenspieler her.",
-      "fr_fr": "Chaque village a besoin d'un atelier : façonnez 2× table de forge et fabriquez 1× jukebox.",
-      "es_es": "Todo pueblo necesita un taller: haz 2× mesa de herrería y fabrica 1× tocadiscos.",
-      "ja_jp": "どの村にも工房が必要だ：鍛冶台2個の製作とジュークボックス1個の作成。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:smithing_table",
-        "count": 2
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:jukebox",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:prismarine_crystals",
-        "count": 5
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 38
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Masonry Chronicle II",
-      "de_de": "Chronik: Mauerwerk II",
-      "fr_fr": "Chronique : Maçonnerie II",
-      "es_es": "Crónica: Albañilería II",
-      "ja_jp": "石工の記録 II"
-    },
-    "description": {
-      "en_us": "Final step: craft 3 blast furnaces.",
-      "de_de": "Letzter Schritt: Stelle 3× Schmelzofen her.",
-      "fr_fr": "Dernière étape : fabriquez 3× haut fourneau.",
-      "es_es": "Último paso: fabrica 3× alto horno.",
-      "ja_jp": "最後の段階：溶鉱炉3個の作成。"
+      "en_us": "Grab your tools: break 16 prismarine. Found at ocean monuments. Needs an iron pickaxe or better.",
+      "de_de": "Pack dein Werkzeug ein: Zerstöre 16× Prismarin. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Prenez vos outils : cassez 16× prismarine. Se trouve dans les monuments sous-marins. Il faut au moins une pioche en fer.",
+      "es_es": "Coge tus herramientas: rompe 16× prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
+      "ja_jp": "道具を持って出かけよう：プリズマリン16個の破壊。海底神殿で見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
     "sort": 9,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:blast_furnace",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 20
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 50
-      }
-    ],
-    "requires": [
-      "justquests:gen/1790510400_0"
-    ],
-    "auto_accept": false
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Cooked Chicken Batch",
-      "de_de": "Charge: Gebratenes Hühnchen",
-      "fr_fr": "Fournée de poulet rôti",
-      "es_es": "Hornada de pollo asado",
-      "ja_jp": "焼き鳥のまとめ作り"
-    },
-    "description": {
-      "en_us": "Cook 24 chicken. Raw chicken cooks in a furnace, smoker or on a campfire.",
-      "de_de": "Bereite 24× Gebratenes Hühnchen zu. Rohes Hühnchen gart im Ofen, Räucherofen oder auf dem Lagerfeuer.",
-      "fr_fr": "Cuisinez 24× poulet rôti. Le poulet cru cuit au fourneau, au fumoir ou sur un feu de camp.",
-      "es_es": "Cocina 24× pollo asado. El pollo crudo se cocina en un horno, ahumador o fogata.",
-      "ja_jp": "焼き鳥24個の調理をこなそう。生の鶏肉はかまど・燻製器・焚き火で焼ける。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_chicken",
-        "count": 24
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 29
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Well done, adventurer.",
-          "de_de": "Gut gemacht, Abenteurer.",
-          "fr_fr": "Bien joué, aventurier.",
-          "es_es": "Bien hecho, aventurero.",
-          "ja_jp": "よくやった、冒険者よ。"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Egg Pitch",
-      "de_de": "Weitwurf: Ei",
-      "fr_fr": "Tir : oeuf",
-      "es_es": "Tiro de huevo",
-      "ja_jp": "卵のピッチング"
-    },
-    "description": {
-      "en_us": "Put it to good use: throw 16 eggs. Chickens lay eggs. Grow them on a farm.",
-      "de_de": "Setz es gut ein: Wirf 16× Ei. Hühner legen Eier. Baue sie auf einem Feld an.",
-      "fr_fr": "Faites-en bon usage : lancez 16× oeuf. Les poules pondent des œufs. Cultivez-les dans une ferme.",
-      "es_es": "Dale buen uso: lanza 16× huevo. Los pollos ponen huevos. Cultívalos en una granja.",
-      "ja_jp": "役立てよう：卵16個の投てき。ニワトリが卵を産む。畑で育てよう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:egg",
+        "type": "justquests:mine_block",
+        "block": "minecraft:prismarine",
         "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honey_bottle",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 37
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Break Calcite",
-      "de_de": "Kalzit abtragen",
-      "fr_fr": "Casser : calcite",
-      "es_es": "Romper calcita",
-      "ja_jp": "方解石を壊そう"
-    },
-    "description": {
-      "en_us": "Mine 32 calcite. Look inside amethyst geodes.",
-      "de_de": "Baue 32× Kalzit ab. Suche in Amethystgeoden.",
-      "fr_fr": "Minez 32× calcite. Cherchez dans les géodes d'améthyste.",
-      "es_es": "Mina 32× calcita. Busca dentro de geodas de amatista.",
-      "ja_jp": "方解石32個の採掘をこなそう。アメジストジオードの中を探そう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:calcite",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 8
+        "item": "minecraft:iron_ingot",
+        "count": 13
       },
       {
         "type": "justquests:xp",
@@ -235,35 +35,71 @@
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "New Friend",
-      "de_de": "Neuer Freund",
-      "fr_fr": "Nouvel ami",
-      "es_es": "Nuevo amigo",
-      "ja_jp": "新しい友達"
+      "en_us": "Farm Saga I",
+      "de_de": "Saga: Hof I",
+      "fr_fr": "Saga : Ferme I",
+      "es_es": "Saga: Granja I",
+      "ja_jp": "農場の物語 I"
     },
     "description": {
-      "en_us": "Tame 2 cats. Tame stray cats with raw cod or salmon. Villages often have them.",
-      "de_de": "Zähme 2× Katze. Zähme streunende Katzen mit rohem Kabeljau oder Lachs. In Dörfern gibt es sie oft.",
-      "fr_fr": "Apprivoisez 2× chat. Apprivoisez les chats errants avec de la morue ou du saumon cru. Les villages en ont souvent.",
-      "es_es": "Domestica 2× gato. Domestica gatos callejeros con bacalao o salmón crudo. Los pueblos suelen tenerlos.",
-      "ja_jp": "ネコ2匹の飼いならしをこなそう。野良ネコは生鱈か生鮭で飼いならす。村によくある。"
+      "en_us": "The first step: pick up 40 beetroots. Finish it to unlock the next part. Villages often have them. Grow them on a farm.",
+      "de_de": "Der erste Schritt: Hebe 40× Rote Bete auf. Schaffst du das, wird der nächste Teil frei. In Dörfern gibt es sie oft.",
+      "fr_fr": "Première étape : ramassez 40× betterave. Terminez-la pour débloquer la partie suivante. Les villages en ont souvent.",
+      "es_es": "El primer paso: recolecta 40× remolacha. Termínala para desbloquear la siguiente parte. Los pueblos suelen tenerlos.",
+      "ja_jp": "最初の一歩：ビートルート40個の回収。達成すると次の章が解放される。村によくある。畑で育てよう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:tame_animal",
-        "entity": "minecraft:cat",
-        "count": 2
+        "type": "justquests:collect_item",
+        "item": "minecraft:beetroot",
+        "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honeycomb",
-        "count": 8
+        "item": "minecraft:white_wool",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 42
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Craft Powered Rails",
+      "de_de": "Antriebsschiene herstellen",
+      "fr_fr": "Fabriquer : rails de propulsion",
+      "es_es": "Fabricar raíl propulsor",
+      "ja_jp": "パワードレールを作ろう"
+    },
+    "description": {
+      "en_us": "Get crafting: make 6 powered rails. Recipe: gold ingots, a stick and redstone.",
+      "de_de": "Ran an die Werkbank: Fertige 6× Antriebsschiene an. Rezept: Goldbarren, ein Stock und Redstone.",
+      "fr_fr": "À l'établi : façonnez 6× rails de propulsion. Recette : des lingots d'or, un bâton et de la redstone.",
+      "es_es": "Manos a la mesa de trabajo: haz 6× raíl propulsor. Receta: lingotes de oro, un palo y redstone.",
+      "ja_jp": "作業台の出番だ：パワードレール6個の製作。レシピ：金インゴット、棒、レッドストーン。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:powered_rail",
+        "count": 6
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:ghast_tear",
+        "count": 2
       },
       {
         "type": "justquests:xp",
@@ -273,32 +109,108 @@
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Bookworm",
-      "de_de": "Bücherwurm",
-      "fr_fr": "Rat de bibliothèque",
-      "es_es": "Ratón de biblioteca",
-      "ja_jp": "本の虫"
+      "en_us": "Tannery Order",
+      "de_de": "Gerbereiauftrag",
+      "fr_fr": "Commande de tannerie",
+      "es_es": "Encargo de la curtiduría",
+      "ja_jp": "なめし屋の注文"
     },
     "description": {
-      "en_us": "The librarian needs books: collect 64 sugar cane and craft 6 books. Look along rivers.",
-      "de_de": "Der Bibliothekar braucht Bücher: Sammle 64× Zuckerrohr und stelle 6× Buch her. Suche an Flüssen.",
-      "fr_fr": "Le bibliothécaire a besoin de livres : récoltez 64× canne à sucre et fabriquez 6× livre. Cherchez le long des rivières.",
-      "es_es": "El bibliotecario necesita libros: recoge 64× caña de azúcar y fabrica 6× libro. Busca a lo largo de los ríos.",
-      "ja_jp": "司書が本を求めている：サトウキビ64個の収集と本6個の作成。川沿いを探そう。"
+      "en_us": "The tannery is busy: breed 5 cows and make 8 item frames. Cows breed with wheat. Look in plains.",
+      "de_de": "Die Gerberei hat viel zu tun: Züchte 5× Kuh und fertige 8× Rahmen an. Kühe vermehren sich mit Weizen. Suche in Ebenen.",
+      "fr_fr": "La tannerie est débordée : élevez 5× vache et façonnez 8× cadre. Les vaches se reproduisent avec du blé. Cherchez dans les plaines.",
+      "es_es": "La curtiduría está ocupada: cría 5× vaca y haz 8× marco. Las vacas se reproducen con trigo. Busca en llanuras.",
+      "ja_jp": "なめし屋は大忙し：ウシ5匹の繁殖と額縁8個の製作。ウシは小麦で繁殖する。平原を探そう。"
     },
     "category": "generated",
-    "sort": 14,
+    "sort": 11,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:sugar_cane",
-        "count": 64
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:cow",
+        "count": 5
       },
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:book",
-        "count": 6
+        "item": "minecraft:item_frame",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:white_wool",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 70
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Farm Saga II",
+      "de_de": "Saga: Hof II",
+      "fr_fr": "Saga : Ferme II",
+      "es_es": "Saga: Granja II",
+      "ja_jp": "農場の物語 II"
+    },
+    "description": {
+      "en_us": "Final step: collect 64 carrots. Villages often have them. Grow them on a farm.",
+      "de_de": "Letzter Schritt: Sammle 64× Karotte. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
+      "fr_fr": "Dernière étape : récoltez 64× carotte. Les villages en ont souvent. Cultivez-les dans une ferme.",
+      "es_es": "Último paso: recoge 64× zanahoria. Los pueblos suelen tenerlos. Cultívalos en una granja.",
+      "ja_jp": "最後の段階：ニンジン64個の収集。村によくある。畑で育てよう。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:carrot",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 13
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 60
+      }
+    ],
+    "requires": [
+      "justquests:gen/1790510400_0"
+    ],
+    "auto_accept": false
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Fire Up Iron Ingots",
+      "de_de": "Feuer frei: Eisenbarren",
+      "fr_fr": "Allumez : lingot de fer",
+      "es_es": "A fundir: lingote de hierro",
+      "ja_jp": "鉄インゴットに火を入れよう"
+    },
+    "description": {
+      "en_us": "Smelt 24 iron ingots. Smelt raw iron in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Schmelze 24× Eisenbarren. Schmelze Roheisen im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Faites fondre 24× lingot de fer. Faites fondre du fer brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Funde 24× lingote de hierro. Funde hierro en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "鉄インゴット24個の製錬をこなそう。鉄の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 13,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:iron_ingot",
+        "count": 24
       }
     ],
     "rewards": [
@@ -308,9 +220,45 @@
         "count": 16
       },
       {
+        "type": "justquests:xp",
+        "amount": 95
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Deepslate Coal Ore Dig",
+      "de_de": "Tiefenschiefer-Steinkohle",
+      "fr_fr": "Minerai de charbon des abîmes",
+      "es_es": "Mena de carbón de pizarra",
+      "ja_jp": "深層石炭鉱石掘り"
+    },
+    "description": {
+      "en_us": "Mine 20 deepslate coal ore. Found deep underground.",
+      "de_de": "Baue 20× Tiefenschiefer-Steinkohle ab. Tief unter der Erde zu finden.",
+      "fr_fr": "Minez 20× minerai de charbon des abîmes. Se trouve en profondeur.",
+      "es_es": "Mina 20× mena de carbón de pizarra profunda. Se encuentra a gran profundidad.",
+      "ja_jp": "深層石炭鉱石20個の採掘をこなそう。地下深くで見つかる。"
+    },
+    "category": "generated",
+    "sort": 13,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate_coal_ore",
+        "count": 20
+      }
+    ],
+    "rewards": [
+      {
         "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 22
+        "item": "minecraft:bone_meal",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:powered_rail",
+        "count": 5
       },
       {
         "type": "justquests:xp",
@@ -318,116 +266,168 @@
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_10": {
     "title": {
-      "en_us": "Cook Mutton",
-      "de_de": "Arbeit: Gebratenes Hammelfleisch",
-      "fr_fr": "Cuisiner : mouton cuit",
-      "es_es": "Cocinar cordero asado",
-      "ja_jp": "焼き羊肉を料理しよう"
+      "en_us": "Orchard Errand",
+      "de_de": "Besorgung: Obstgarten",
+      "fr_fr": "Course : Verger",
+      "es_es": "Recado: Huerto",
+      "ja_jp": "果樹園のおつかい"
     },
     "description": {
-      "en_us": "Keep the furnace busy: cook 32 mutton.",
-      "de_de": "Halt den Ofen am Laufen: Bereite 32× Gebratenes Hammelfleisch zu.",
-      "fr_fr": "Gardez le fourneau en marche : cuisinez 32× mouton cuit.",
-      "es_es": "Mantén el horno encendido: cocina 32× cordero asado.",
-      "ja_jp": "かまどを休ませるな：焼き羊肉32個の調理。"
+      "en_us": "Pick up 80 melon slices and collect 48 sweet berries. Look in jungles. Look in taigas.",
+      "de_de": "Hebe 80× Melonenscheibe auf und sammle 48× Süßbeeren. Suche in Dschungeln. Suche in Taigas.",
+      "fr_fr": "Ramassez 80× tranche de pastèque et récoltez 48× baies sucrées. Cherchez dans les jungles. Cherchez dans les taïgas.",
+      "es_es": "Recolecta 80× rodaja de sandía y recoge 48× bayas dulces. Busca en junglas. Busca en taigas.",
+      "ja_jp": "スイカの薄切り80個の回収とスイートベリー48個の収集をこなそう。ジャングルを探そう。タイガを探そう。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:melon_slice",
+        "count": 80
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:sweet_berries",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glow_ink_sac",
+        "count": 8
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/village/village_weaponsmith"
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 36
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Craft Bookshelves",
+      "de_de": "Bücherregal herstellen",
+      "fr_fr": "Fabriquer : bibliothèque",
+      "es_es": "Fabricar librería",
+      "ja_jp": "本棚を作ろう"
+    },
+    "description": {
+      "en_us": "The workshop needs it: craft 3 bookshelves. Each shelf needs three books.",
+      "de_de": "Die Werkstatt braucht es: Stelle 3× Bücherregal her. Jedes Regal braucht drei Bücher.",
+      "fr_fr": "L'atelier en a besoin : fabriquez 3× bibliothèque. Chaque bibliothèque demande trois livres.",
+      "es_es": "El taller lo necesita: fabrica 3× librería. Cada librería necesita tres libros.",
+      "ja_jp": "工房が必要としている：本棚3個の作成。本棚1つに本が3冊必要。"
     },
     "category": "generated",
     "sort": 14,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_mutton",
-        "count": 32
+        "type": "justquests:craft_item",
+        "item": "minecraft:bookshelf",
+        "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 22
+        "item": "minecraft:baked_potato",
+        "count": 32
       },
       {
         "type": "justquests:xp",
-        "amount": 49
+        "amount": 100
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Stop the Endermen",
-      "de_de": "Enderman aufhalten",
-      "fr_fr": "Stopper : enderman",
-      "es_es": "Detener: enderman",
-      "ja_jp": "エンダーマンを止めろ"
+      "en_us": "Breed Foxes",
+      "de_de": "Fuchs züchten",
+      "fr_fr": "Élever : renard",
+      "es_es": "Criar: zorro",
+      "ja_jp": "キツネを繁殖させよう"
     },
     "description": {
-      "en_us": "The locals ask for help: hunt 6 endermen. They spawn at night and in dark caves.",
-      "de_de": "Die Leute bitten um Hilfe: Jage 6× Enderman. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Les habitants demandent de l'aide : chassez 6× enderman. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Los vecinos piden ayuda: caza 6× enderman. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "住民が助けを求めている：エンダーマン6体の狩猟。夜や暗い洞窟に出現する。"
+      "en_us": "Grow the farm: breed 3 foxes. Sneak up on foxes with sweet berries. Look in taigas.",
+      "de_de": "Lass den Hof wachsen: Züchte 3× Fuchs. Schleiche dich mit Süßbeeren an Füchse heran. Suche in Taigas.",
+      "fr_fr": "Agrandissez la ferme : élevez 3× renard. Approchez les renards accroupi avec des baies sucrées. Cherchez dans les taïgas.",
+      "es_es": "Haz crecer la granja: cría 3× zorro. Acércate agachado a los zorros con bayas dulces. Busca en taigas.",
+      "ja_jp": "農場を大きくしよう：キツネ3匹の繁殖。スイートベリーを持ってキツネに忍び寄る。タイガを探そう。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 14,
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:fox",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_beef",
+        "count": 16
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:luck",
+        "seconds": 600,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 75
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Drowned Menace",
+      "de_de": "Bedrohung: Ertrunkener",
+      "fr_fr": "Menace : noyé",
+      "es_es": "Amenaza: ahogado",
+      "ja_jp": "ドラウンドの脅威"
+    },
+    "description": {
+      "en_us": "Slay 12 drowned. Look in and near oceans. They spawn at night and in dark caves.",
+      "de_de": "Erlege 12× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Terrassez 12× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Abate 12× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ドラウンド12体の撃破をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 17,
     "objectives": [
       {
         "type": "justquests:kill_mob",
-        "entity": "minecraft:enderman",
-        "count": 6
+        "entity": "minecraft:drowned",
+        "count": 12
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 23
+        "item": "minecraft:string",
+        "count": 16
       },
       {
-        "type": "justquests:xp",
-        "amount": 50
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Cut Copper Crafter",
-      "de_de": "Geschnittener Kupferblock",
-      "fr_fr": "Artisan : cuivre taillé",
-      "es_es": "Artesano de cobre cortado",
-      "ja_jp": "切り込み入りの銅職人"
-    },
-    "description": {
-      "en_us": "Make 16 cut copper. Four copper blocks make four cut copper.",
-      "de_de": "Fertige 16× Geschnittener Kupferblock an. Vier Kupferblöcke ergeben vier geschnittene Kupferblöcke.",
-      "fr_fr": "Façonnez 16× cuivre taillé. Quatre blocs de cuivre donnent quatre cuivres taillés.",
-      "es_es": "Haz 16× cobre cortado. Cuatro bloques de cobre dan cuatro de cobre cortado.",
-      "ja_jp": "切り込み入りの銅16個の製作をこなそう。銅ブロック4個で切り込み入りの銅が4個できる。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:cut_copper",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
         "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
+        "item": "minecraft:glow_ink_sac",
         "count": 8
       },
       {
-        "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 7
-      },
-      {
         "type": "justquests:xp",
-        "amount": 85
+        "amount": 75
       }
     ]
   }

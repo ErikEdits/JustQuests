@@ -1,37 +1,48 @@
 {
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Iron Bars Batch",
-      "de_de": "Charge: Eisengitter",
-      "fr_fr": "Fournée de barreaux de fer",
-      "es_es": "Lote de barrotes de hierro",
-      "ja_jp": "鉄格子の量産"
+      "en_us": "Redstone Order",
+      "de_de": "Auftrag: Redstone",
+      "fr_fr": "Commande : Redstone",
+      "es_es": "Pedido: Redstone",
+      "ja_jp": "レッドストーンの注文"
     },
     "description": {
-      "en_us": "The workshop needs it: craft 32 iron bars.",
-      "de_de": "Die Werkstatt braucht es: Stelle 32× Eisengitter her.",
-      "fr_fr": "L'atelier en a besoin : fabriquez 32× barreaux de fer.",
-      "es_es": "El taller lo necesita: fabrica 32× barrotes de hierro.",
-      "ja_jp": "工房が必要としている：鉄格子32個の作成。"
+      "en_us": "Make a compass and craft 5 repeaters.",
+      "de_de": "Fertige 1× Kompass an und stelle 5× Redstone-Verstärker her.",
+      "fr_fr": "Façonnez 1× boussole et fabriquez 5× répéteur de redstone.",
+      "es_es": "Haz 1× brújula y fabrica 5× repetidor de redstone.",
+      "ja_jp": "コンパス1個の製作とレッドストーンリピーター5個の作成をこなそう。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 7,
+    "mode": "all",
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:iron_bars",
-        "count": 32
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:repeater",
+        "count": 5
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 12
+        "item": "minecraft:cookie",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:pumpkin_pie",
+        "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 29
+        "amount": 35
       }
     ]
   },
@@ -68,6 +79,42 @@
       {
         "type": "justquests:xp",
         "amount": 32
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Gather Raw Rabbit",
+      "de_de": "Kaninchen sammeln",
+      "fr_fr": "Récolte de lapin",
+      "es_es": "Recolectar conejo",
+      "ja_jp": "ウサギを集めよう"
+    },
+    "description": {
+      "en_us": "Gather 8 raw rabbit. Look in deserts.",
+      "de_de": "Trage 8× Kaninchen zusammen. Suche in Wüsten.",
+      "fr_fr": "Rassemblez 8× lapin. Cherchez dans les déserts.",
+      "es_es": "Reúne 8× conejo. Busca en desiertos.",
+      "ja_jp": "ウサギ8個の採集をこなそう。砂漠を探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:rabbit",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:iron_block",
+        "count": 2
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 20
       }
     ]
   },
@@ -195,48 +242,6 @@
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Leatherworker",
-      "de_de": "Lederer",
-      "fr_fr": "Maroquinier",
-      "es_es": "Peletero",
-      "ja_jp": "革職人"
-    },
-    "description": {
-      "en_us": "The tannery is busy: breed 4 rabbits and craft a pair of leather leggings. Rabbits breed with carrots or dandelions. Look in deserts.",
-      "de_de": "Die Gerberei hat viel zu tun: Züchte 4× Kaninchen und stelle 1× Lederhose her. Kaninchen vermehren sich mit Karotten oder Löwenzahn.",
-      "fr_fr": "La tannerie est débordée : élevez 4× lapin et fabriquez 1× pantalon en cuir. Les lapins se reproduisent avec des carottes ou des pissenlits.",
-      "es_es": "La curtiduría está ocupada: cría 4× conejo y fabrica 1× pantalones de cuero. Los conejos se reproducen con zanahorias o dientes de león.",
-      "ja_jp": "なめし屋は大忙し：ウサギ4匹の繁殖と革のズボン1個の作成。ウサギはニンジンかタンポポで繁殖する。砂漠を探そう。平原を探そう。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:rabbit",
-        "count": 4
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:leather_leggings",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_chicken",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 115
-      }
-    ]
-  },
   "justquests:gen/1790510400_2": {
     "title": {
       "en_us": "Market Fair",
@@ -281,47 +286,6 @@
       {
         "type": "justquests:xp",
         "amount": 120
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Iron Ingot Smeltery",
-      "de_de": "Schmelzerei: Eisenbarren",
-      "fr_fr": "Fonderie : lingot de fer",
-      "es_es": "Fundición de lingote de hierro",
-      "ja_jp": "鉄インゴット製錬所"
-    },
-    "description": {
-      "en_us": "Smelt 32 iron ingots. Smelt raw iron in a furnace. Found in caves. Needs a stone pickaxe or better.",
-      "de_de": "Schmelze 32× Eisenbarren. Schmelze Roheisen im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Faites fondre 32× lingot de fer. Faites fondre du fer brut dans un fourneau. Se trouve dans les grottes.",
-      "es_es": "Funde 32× lingote de hierro. Funde hierro en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
-      "ja_jp": "鉄インゴット32個の製錬をこなそう。鉄の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 18,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:iron_ingot",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:name_tag",
-        "count": 1
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:string",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 80
       }
     ]
   },
@@ -400,6 +364,47 @@
       {
         "type": "justquests:xp",
         "amount": 90
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Fire Up Iron Ingots",
+      "de_de": "Feuer frei: Eisenbarren",
+      "fr_fr": "Allumez : lingot de fer",
+      "es_es": "A fundir: lingote de hierro",
+      "ja_jp": "鉄インゴットに火を入れよう"
+    },
+    "description": {
+      "en_us": "Keep the furnace busy: smelt 40 iron ingots. Smelt raw iron in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Halt den Ofen am Laufen: Schmelze 40× Eisenbarren. Schmelze Roheisen im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Gardez le fourneau en marche : faites fondre 40× lingot de fer. Faites fondre du fer brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Mantén el horno encendido: funde 40× lingote de hierro. Funde hierro en bruto en un horno. Se encuentra en cuevas.",
+      "ja_jp": "かまどを休ませるな：鉄インゴット40個の製錬。鉄の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 22,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:iron_ingot",
+        "count": 40
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:honey_bottle",
+        "count": 8
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:lapis_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 115
       }
     ]
   }

@@ -1,43 +1,84 @@
 {
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Cave Survey",
-      "de_de": "Höhlenerkundung",
-      "fr_fr": "Relevé des grottes",
-      "es_es": "Estudio de cuevas",
-      "ja_jp": "洞窟調査"
+      "en_us": "Ghast Bounty",
+      "de_de": "Kopfgeld: Ghast",
+      "fr_fr": "Prime : ghast",
+      "es_es": "Recompensa: ghast",
+      "ja_jp": "ガストの懸賞金"
     },
     "description": {
-      "en_us": "Head underground: mine 8 deepslate lapis ore and mine 128 stone. Found deep underground. Needs a stone pickaxe or better.",
-      "de_de": "Ab unter die Erde: Baue 8× Tiefenschiefer-Lapislazulierz ab und baue 128× Stein ab. Tief unter der Erde zu finden.",
-      "fr_fr": "Descendez sous terre : minez 8× minerai de lapis-lazuli des abîmes et minez 128× roche. Se trouve en profondeur.",
-      "es_es": "Baja bajo tierra: mina 8× mena de lapislázuli de pizarra profunda y mina 128× piedra. Se encuentra a gran profundidad.",
-      "ja_jp": "地下へ向かおう：深層ラピスラズリ鉱石8個の採掘と石128個の採掘。地下深くで見つかる。石のツルハシ以上が必要。"
+      "en_us": "Defeat 4 ghasts. Found in soul sand valleys.",
+      "de_de": "Besiege 4× Ghast. In Seelensandtälern zu finden.",
+      "fr_fr": "Vainquez 4× ghast. Se trouve dans les vallées des âmes.",
+      "es_es": "Derrota 4× ghast. Se encuentra en valles de almas.",
+      "ja_jp": "ガスト4体の討伐をこなそう。ソウルサンドの谷で見つかる。"
     },
     "category": "generated",
-    "sort": 16,
-    "mode": "all",
+    "sort": 17,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_lapis_ore",
-        "count": 8
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:stone",
-        "count": 128
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:ghast",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:ghast_tear",
+        "item": "minecraft:bookshelf",
         "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 130
+        "amount": 95
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Lumber Duty",
+      "de_de": "Dienst: Holz",
+      "fr_fr": "Service : Bois",
+      "es_es": "Deber: Madera",
+      "ja_jp": "木材の任務"
+    },
+    "description": {
+      "en_us": "Smelt 64 charcoal and mine 96 oak logs. Smelt logs in a furnace. Chop any kind of tree.",
+      "de_de": "Schmelze 64× Holzkohle und baue 96× Eichenstamm ab. Brenne Stämme im Ofen. Fälle Bäume jeder Art.",
+      "fr_fr": "Faites fondre 64× charbon de bois et minez 96× bûche de chêne. Faites cuire des bûches dans un fourneau. Abattez n'importe quel arbre.",
+      "es_es": "Funde 64× carbón vegetal y mina 96× tronco de roble. Funde troncos en un horno. Tala cualquier tipo de árbol.",
+      "ja_jp": "木炭64個の製錬とオークの原木96個の採掘をこなそう。原木をかまどで焼く。種類を問わず木を切る。"
+    },
+    "category": "generated",
+    "sort": 18,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:charcoal",
+        "count": 64
+      },
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:oak_log",
+        "count": 96
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:saddle",
+        "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_salmon",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 115
       }
     ]
   },
@@ -89,6 +130,47 @@
       }
     ]
   },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Ender Pearl Toss",
+      "de_de": "Wurf: Enderperle",
+      "fr_fr": "Lancer : perle de l'Ender",
+      "es_es": "Lanzamiento: perla de ender",
+      "ja_jp": "エンダーパール投げ"
+    },
+    "description": {
+      "en_us": "Put it to good use: throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
+      "de_de": "Setz es gut ein: Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Faites-en bon usage : lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender.",
+      "es_es": "Dale buen uso: lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "役立てよう：エンダーパール8個の投てき。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 20,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:ender_pearl",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_beef",
+        "count": 16
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:blaze_powder",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 90
+      }
+    ]
+  },
   "justquests:gen/1790510400_3": {
     "title": {
       "en_us": "Sand and Sun",
@@ -131,44 +213,39 @@
       }
     ]
   },
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Netherite Scrap Supply",
-      "de_de": "Nachschub: Netheritplatten",
-      "fr_fr": "Stock de fragments de netherite",
-      "es_es": "Tarea: fragmentos de netherita",
-      "ja_jp": "ネザライトの欠片の補給"
+      "en_us": "Craft Cut Copper",
+      "de_de": "Geschnittener Kupferblock",
+      "fr_fr": "Fabriquer : cuivre taillé",
+      "es_es": "Fabricar cobre cortado",
+      "ja_jp": "切り込み入りの銅を作ろう"
     },
     "description": {
-      "en_us": "Smelt one netherite scrap. Rare, so take your time. Found in the Nether. Needs a diamond pickaxe.",
-      "de_de": "Schmelze 1× Netheritplatten. Selten, also lass dir Zeit. Zu finden im Nether. Braucht eine Diamantspitzhacke.",
-      "fr_fr": "Faites fondre 1× fragments de netherite. Rare, alors prenez votre temps. Se trouve dans le Nether. Il faut une pioche en diamant.",
-      "es_es": "Funde 1× fragmentos de netherita. Es raro, tómatelo con calma. Se encuentra en el Nether. Necesita un pico de diamante.",
-      "ja_jp": "ネザライトの欠片1個の製錬をこなそう。珍しいので気長に探そう。ネザーで見つかる。ダイヤモンドのツルハシが必要。"
+      "en_us": "The workshop needs it: craft 16 cut copper. Four copper blocks make four cut copper.",
+      "de_de": "Die Werkstatt braucht es: Stelle 16× Geschnittener Kupferblock her. Vier Kupferblöcke ergeben vier geschnittene Kupferblöcke.",
+      "fr_fr": "L'atelier en a besoin : fabriquez 16× cuivre taillé. Quatre blocs de cuivre donnent quatre cuivres taillés.",
+      "es_es": "El taller lo necesita: fabrica 16× cobre cortado. Cuatro bloques de cobre dan cuatro de cobre cortado.",
+      "ja_jp": "工房が必要としている：切り込み入りの銅16個の作成。銅ブロック4個で切り込み入りの銅が4個できる。"
     },
     "category": "generated",
-    "sort": 21,
+    "sort": 22,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:netherite_scrap",
-        "count": 1
+        "type": "justquests:craft_item",
+        "item": "minecraft:cut_copper",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 8
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal_block",
-        "count": 4
+        "item": "minecraft:emerald_block",
+        "count": 1
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 135
       }
     ]
   },
@@ -216,37 +293,73 @@
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Craft Diamond Helmet",
-      "de_de": "Diamanthelm herstellen",
-      "fr_fr": "Fabriquer : casque en diamant",
-      "es_es": "Fabricar casco de diamante",
-      "ja_jp": "ダイヤモンドのヘルメットを作ろう"
+      "en_us": "Prismarine Crystals Supply",
+      "de_de": "Nachschub: Prismarinkristalle",
+      "fr_fr": "Stock de cristaux de prismarine",
+      "es_es": "Tarea: cristales de prismarina",
+      "ja_jp": "プリズマリンクリスタルの補給"
     },
     "description": {
-      "en_us": "Your crafting table has work: craft a diamond helmet.",
-      "de_de": "Deine Werkbank hat zu tun: Stelle 1× Diamanthelm her.",
-      "fr_fr": "Votre établi a du travail : fabriquez 1× casque en diamant.",
-      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 1× casco de diamante.",
-      "ja_jp": "クラフトの時間：ダイヤモンドのヘルメット1個の作成。"
+      "en_us": "The storehouse needs more: gather 8 prismarine crystals. Found at ocean monuments. Needs an iron pickaxe or better.",
+      "de_de": "Das Lager braucht Nachschub: Trage 8× Prismarinkristalle zusammen. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "L'entrepôt en redemande : rassemblez 8× cristaux de prismarine. Se trouve dans les monuments sous-marins.",
+      "es_es": "El almacén necesita más: reúne 8× cristales de prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
+      "ja_jp": "倉庫が補充を待っている：プリズマリンクリスタル8個の採集。海底神殿で見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 25,
+    "sort": 26,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:diamond_helmet",
-        "count": 1
+        "type": "justquests:collect_item",
+        "item": "minecraft:prismarine_crystals",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:ender_pearl",
-        "count": 8
+        "item": "minecraft:golden_apple",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 210
+        "amount": 245
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Powered Rail Batch",
+      "de_de": "Charge: Antriebsschiene",
+      "fr_fr": "Fournée de rails de propulsion",
+      "es_es": "Lote de raíl propulsor",
+      "ja_jp": "パワードレールの量産"
+    },
+    "description": {
+      "en_us": "Get crafting: make 16 powered rails. Recipe: gold ingots, a stick and redstone.",
+      "de_de": "Ran an die Werkbank: Fertige 16× Antriebsschiene an. Rezept: Goldbarren, ein Stock und Redstone.",
+      "fr_fr": "À l'établi : façonnez 16× rails de propulsion. Recette : des lingots d'or, un bâton et de la redstone.",
+      "es_es": "Manos a la mesa de trabajo: haz 16× raíl propulsor. Receta: lingotes de oro, un palo y redstone.",
+      "ja_jp": "作業台の出番だ：パワードレール16個の製作。レシピ：金インゴット、棒、レッドストーン。"
+    },
+    "category": "generated",
+    "sort": 26,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:powered_rail",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 12
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 100
       }
     ]
   },
@@ -259,149 +372,41 @@
       "ja_jp": "採掘遠征"
     },
     "description": {
-      "en_us": "Head underground: mine 40 copper ore and pick up 64 redstone dust. Found in caves. Redstone ore drops dust. Found deep underground.",
-      "de_de": "Ab unter die Erde: Baue 40× Kupfererz ab und hebe 64× Redstone-Staub auf. In Höhlen zu finden. Redstone-Erz lässt Staub fallen.",
-      "fr_fr": "Descendez sous terre : minez 40× minerai de cuivre et ramassez 64× poudre de redstone. Se trouve dans les grottes. Se trouve en profondeur.",
-      "es_es": "Baja bajo tierra: mina 40× mena de cobre y recolecta 64× polvo de redstone. Se encuentra en cuevas. La mena de redstone suelta polvo.",
-      "ja_jp": "地下へ向かおう：銅鉱石40個の採掘とレッドストーンダスト64個の回収。洞窟で見つかる。レッドストーン鉱石からダストが出る。地下深くで見つかる。鉄のツルハシ以上が必要。"
+      "en_us": "Head underground: mine 24 iron ore and break one emerald ore. Found in caves. Look in the mountains. Rare, so take your time.",
+      "de_de": "Ab unter die Erde: Baue 24× Eisenerz ab und zerstöre 1× Smaragderz. In Höhlen zu finden. Suche in den Bergen. Selten, also lass dir Zeit.",
+      "fr_fr": "Descendez sous terre : minez 24× minerai de fer et cassez 1× minerai d'émeraude. Se trouve dans les grottes. Cherchez dans les montagnes.",
+      "es_es": "Baja bajo tierra: mina 24× mena de hierro y rompe 1× mena de esmeralda. Se encuentra en cuevas. Busca en las montañas.",
+      "ja_jp": "地下へ向かおう：鉄鉱石24個の採掘とエメラルド鉱石1個の破壊。洞窟で見つかる。山を探そう。珍しいので気長に探そう。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 26,
+    "sort": 27,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:copper_ore",
-        "count": 40
+        "block": "minecraft:iron_ore",
+        "count": 24
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:redstone",
-        "count": 64
+        "type": "justquests:mine_block",
+        "block": "minecraft:emerald_ore",
+        "count": 1
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:arrow",
-        "count": 32
+        "item": "minecraft:cooked_porkchop",
+        "count": 16
       },
       {
         "type": "justquests:give_item",
-        "item": "minecraft:magma_cream",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 325
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Wither Skeleton Menace",
-      "de_de": "Bedrohung: Wither-Skelett",
-      "fr_fr": "Menace : wither squelette",
-      "es_es": "Amenaza: esqueleto del wither",
-      "ja_jp": "ウィザースケルトンの脅威"
-    },
-    "description": {
-      "en_us": "Slay 6 wither skeletons. Found in Nether fortresses.",
-      "de_de": "Erlege 6× Wither-Skelett. In Netherfestungen zu finden.",
-      "fr_fr": "Terrassez 6× wither squelette. Se trouve dans les forteresses du Nether.",
-      "es_es": "Abate 6× esqueleto del wither. Se encuentra en fortalezas del Nether.",
-      "ja_jp": "ウィザースケルトン6体の撃破をこなそう。ネザー要塞で見つかる。"
-    },
-    "category": "generated",
-    "sort": 26,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:wither_skeleton",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bookshelf",
+        "item": "minecraft:phantom_membrane",
         "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 260
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Pillager Slayer",
-      "de_de": "Plünderer-Bezwinger",
-      "fr_fr": "Tueur de pillard",
-      "es_es": "Cazador de saqueador",
-      "ja_jp": "ピリジャースレイヤー"
-    },
-    "description": {
-      "en_us": "Hunt 8 pillagers. Found at pillager outposts.",
-      "de_de": "Jage 8× Plünderer. An Plündererposten zu finden.",
-      "fr_fr": "Chassez 8× pillard. Se trouve aux avant-postes de pillards.",
-      "es_es": "Caza 8× saqueador. Se encuentra en puestos de saqueadores.",
-      "ja_jp": "ピリジャー8体の狩猟をこなそう。ピリジャーの前哨基地で見つかる。"
-    },
-    "category": "generated",
-    "sort": 26,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:pillager",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:ender_pearl",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 230
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Prismarine Shard Run",
-      "de_de": "Sammeltour: Prismarinscherbe",
-      "fr_fr": "Tournée : éclat de prismarine",
-      "es_es": "Ronda de fragmento de prismarina",
-      "ja_jp": "プリズマリンの欠片集めの旅"
-    },
-    "description": {
-      "en_us": "Gather 16 prismarine shards. Found at ocean monuments. Needs an iron pickaxe or better.",
-      "de_de": "Trage 16× Prismarinscherbe zusammen. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Rassemblez 16× éclat de prismarine. Se trouve dans les monuments sous-marins. Il faut au moins une pioche en fer.",
-      "es_es": "Reúne 16× fragmento de prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
-      "ja_jp": "プリズマリンの欠片16個の採集をこなそう。海底神殿で見つかる。鉄のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 38,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:prismarine_shard",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 210
+        "amount": 285
       }
     ]
   }

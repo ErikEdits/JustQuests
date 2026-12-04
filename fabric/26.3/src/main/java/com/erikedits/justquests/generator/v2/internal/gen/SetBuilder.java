@@ -227,6 +227,33 @@ public final class SetBuilder {
         }
     }
 
+    /**
+     * When {@code x} and {@code earlier} come from the same catalog entry: {@code x}'s place in it minus
+     * {@code earlier}'s (positive = {@code x} is made later). -1 for different entries.
+     */
+    private static int entryIndex(Candidate x, Candidate earlier) {
+        if (!x.profile().equals(earlier.profile()) || !x.entry().key().equals(earlier.entry().key())) {
+            return -1;
+        }
+        int a = x.entry().targets().indexOf(x.def());
+        int b = earlier.entry().targets().indexOf(earlier.def());
+        return a < 0 || b < 0 ? -1 : (a > b ? a - b : -1);
+    }
+
+    /** True when {@code x} comes before an earlier chain part's goal in the same entry (the chain would go back). */
+    private static boolean backInEntry(Candidate x, List<Candidate> before) {
+        for (Candidate p : before) {
+            if (x.profile().equals(p.profile()) && x.entry().key().equals(p.entry().key())) {
+                int a = x.entry().targets().indexOf(x.def());
+                int b = p.entry().targets().indexOf(p.def());
+                if (a >= 0 && b >= 0 && a < b) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
     /** Kinds of goals a chain part may have: counted ones (a chain grows) and no dimension trips. */
     private static boolean chainable(Candidate c) {
         return c.type().counted() && c.type() != ObjectiveType.VISIT_DIMENSION;
@@ -314,12 +341,19 @@ public final class SetBuilder {
                 }
             }
             Candidate last = prev == null ? null : prev.objectives.get(0).c();
+            List<Candidate> before = new ArrayList<>();
+            for (QuestDraft p : parts) {
+                before.add(p.objectives.get(0).c());
+            }
             // a chain reads best when the steps differ and go forward (mine, then smelt, then craft) and
-            // climb in tier; the first part leans to gathering
-            Candidate c = rng.weighted(options, x -> weight(x) * capacity(x, target)
+            // climb in tier; the first part leans to gathering. An entry lists its goals in the order they
+            // are made (red sandstone before smooth red sandstone): a later part never goes back in it.
+            Candidate c = rng.weighted(options, x -> backInEntry(x, before) ? 0.0 : weight(x) * capacity(x, target)
                 * (last == null ? (chainStage(x.type()) == 0 ? 1.0 : 0.4)
                     : (x.type() == last.type() ? 0.3 : 1.0)
-                    * (chainStage(x.type()) < chainStage(last.type()) ? 0.15 : 1.0)
+                    * (chainStage(x.type()) < chainStage(last.type()) && entryIndex(x, last) < 0 ? 0.15 : 1.0)
+                    // the next step of the same thing (iron ore, then iron ingots) tells the best story
+                    * (entryIndex(x, last) > 0 ? 2.5 : 1.0)
                     * (x.tier() < last.tier() ? 0.25 : 1.0)));
             if (c == null) {
                 acceptedCount = startCount;

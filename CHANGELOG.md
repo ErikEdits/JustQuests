@@ -12,7 +12,8 @@ kinds of goals and makes quest chains.
 - **Quest chains on the generated board.** Now and then the board holds a chain of 2 or 3 quests of one theme,
   such as *Lumber Saga I*, *II* and *III*: each part is unlocked by the one before, the parts get longer, and the
   last one pays half as much again. The steps go forward where they can (gather, then smelt, then craft, then
-  use). The chain takes one place on the board - its later parts are locked follow-ups on top, so players still
+  use) and never back (red sandstone comes before smooth red sandstone, not after it); the next step of the same
+  thing, such as iron ore and then iron ingots, is picked more often. The chain takes one place on the board - its later parts are locked follow-ups on top, so players still
   see as many open quests as before.
   - A chain somebody started stays on the board through up to 3 new boards and through `/quest reroll`, so it can
     be finished; a chain nobody touched leaves with its board, and so does a finished one.

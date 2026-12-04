@@ -352,36 +352,36 @@
       "ja_jp": "アンデッドの雑用"
     },
     "description": {
-      "en_us": "Hunt 8 drowned and defeat 4 phantoms. Look in and near oceans. They spawn at night and in dark caves.",
-      "de_de": "Jage 8× Ertrunkener und besiege 4× Phantom. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Chassez 8× noyé et vainquez 4× phantom. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Caza 8× ahogado y derrota 4× fantasma. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "ドラウンド8体の狩猟とファントム4体の討伐をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。ファントムは3晩眠らないとやって来る。"
+      "en_us": "Hunt 8 strays and collect 3 phantom membranes. Look in snowy biomes. They spawn at night and in dark caves.",
+      "de_de": "Jage 8× Eiswanderer und sammle 3× Phantomhaut. Suche in verschneiten Biomen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Chassez 8× vagabond et récoltez 3× membrane de phantom. Cherchez dans les biomes enneigés.",
+      "es_es": "Caza 8× errante y recoge 3× membrana de fantasma. Busca en biomas nevados. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ストレイ8体の狩猟とファントムの皮膜3個の収集をこなそう。雪のバイオームを探そう。夜や暗い洞窟に出現する。ファントムは3晩眠らないとやって来る。"
     },
     "category": "generated",
-    "sort": 24,
+    "sort": 23,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:kill_mob",
-        "entity": "minecraft:drowned",
+        "entity": "minecraft:stray",
         "count": 8
       },
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:phantom",
-        "count": 4
+        "type": "justquests:collect_item",
+        "item": "minecraft:phantom_membrane",
+        "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "minecraft:emerald",
-        "count": 12
+        "count": 11
       },
       {
         "type": "justquests:xp",
-        "amount": 105
+        "amount": 125
       }
     ]
   },

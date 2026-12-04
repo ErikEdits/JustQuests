@@ -95,15 +95,15 @@ reward give_item minecraft:experience_bottle ×16 (value 19.2) + xp 195 (value 1
 state: AVAILABLE
 
 justquests:gen/1790510400_8  "Undead Chores"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective kill_mob minecraft:drowned ×8
-  effort 1.20 min/unit (×1.20 ocean) → 11.5 min (target 22.6, range 15–35 min)
-  tier 0 (always available), family undead, profile vanilla, hints ocean/night
-objective kill_mob minecraft:phantom ×4
-  effort 3.00 min/unit → 12.0 min (target 22.6, range 15–35 min)
+objective kill_mob minecraft:stray ×8
+  effort 1.20 min/unit (×1.30 snowy) → 12.5 min (target 22.6, range 15–35 min)
+  tier 1 (always available), family undead, profile vanilla, hints snowy/night
+objective collect_item minecraft:phantom_membrane ×3
+  effort 3.50 min/unit → 10.5 min (target 22.6, range 15–35 min)
   tier 1 (always available), family undead, profile vanilla
 combo within family undead
-estimated 23.5 min
-reward give_item minecraft:emerald ×12 (value 30.0) + xp 105 (value 8.8)  → 38.8 / budget 38.8
+estimated 23.0 min
+reward give_item minecraft:emerald ×11 (value 27.5) + xp 125 (value 10.4)  → 37.9 / budget 37.9
 state: AVAILABLE
 
 justquests:gen/1790510400_7  "Slimeball Haul"  (HARD, cycle 1790510400, seed 0xEE71…)

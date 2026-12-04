@@ -1,145 +1,33 @@
 {
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Masonry Chronicle I",
-      "de_de": "Chronik: Mauerwerk I",
-      "fr_fr": "Chronique : Maçonnerie I",
-      "es_es": "Crónica: Albañilería I",
-      "ja_jp": "石工の記録 I"
+      "en_us": "Craft Detector Rails",
+      "de_de": "Sensorschiene herstellen",
+      "fr_fr": "Fabriquer : rails détecteurs",
+      "es_es": "Fabricar raíl detector",
+      "ja_jp": "ディテクターレールを作ろう"
     },
     "description": {
-      "en_us": "It all starts here: craft 8 bricks. Finish it to unlock the next part. Four bricks make a brick block.",
-      "de_de": "Hier fängt alles an: Stelle 8× Ziegelsteine her. Schaffst du das, wird der nächste Teil frei. Vier Ziegel ergeben einen Ziegelsteinblock.",
-      "fr_fr": "Tout commence ici : fabriquez 8× briques. Terminez-la pour débloquer la partie suivante. Quatre briques font un bloc de briques.",
-      "es_es": "Todo empieza aquí: fabrica 8× ladrillos. Termínala para desbloquear la siguiente parte. Cuatro ladrillos forman un bloque de ladrillos.",
-      "ja_jp": "すべてはここから：レンガ8個の作成。達成すると次の章が解放される。レンガ4個でレンガブロックになる。"
+      "en_us": "Get crafting: make 8 detector rails.",
+      "de_de": "Ran an die Werkbank: Fertige 8× Sensorschiene an.",
+      "fr_fr": "À l'établi : façonnez 8× rails détecteurs.",
+      "es_es": "Manos a la mesa de trabajo: haz 8× raíl detector.",
+      "ja_jp": "作業台の出番だ：ディテクターレール8個の製作。"
     },
     "category": "generated",
-    "sort": 7,
+    "sort": 8,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:bricks",
+        "item": "minecraft:detector_rail",
         "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 17
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Stuffed Potato Order",
-      "de_de": "Bestellung: Gefüllte Kartoffel",
-      "fr_fr": "Tâche : pomme de terre farcie",
-      "es_es": "Pedido de patata rellena",
-      "ja_jp": "スタッフドポテトの注文"
-    },
-    "description": {
-      "en_us": "Make 4 stuffed potatoes.",
-      "de_de": "Fertige 4× Gefüllte Kartoffel an.",
-      "fr_fr": "Façonnez 4× pomme de terre farcie.",
-      "es_es": "Haz 4× patata rellena.",
-      "ja_jp": "スタッフドポテト4個の製作をこなそう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "farmersdelight:stuffed_potato",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:zinc_block",
-        "count": 1
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 12
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Masonry Chronicle II",
-      "de_de": "Chronik: Mauerwerk II",
-      "fr_fr": "Chronique : Maçonnerie II",
-      "es_es": "Crónica: Albañilería II",
-      "ja_jp": "石工の記録 II"
-    },
-    "description": {
-      "en_us": "Final step: craft 3 blast furnaces.",
-      "de_de": "Letzter Schritt: Stelle 3× Schmelzofen her.",
-      "fr_fr": "Dernière étape : fabriquez 3× haut fourneau.",
-      "es_es": "Último paso: fabrica 3× alto horno.",
-      "ja_jp": "最後の段階：溶鉱炉3個の作成。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:blast_furnace",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:diamond",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 75
-      }
-    ],
-    "requires": [
-      "justquests:gen/1790510400_0"
-    ],
-    "auto_accept": false
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "White Carpet Builder",
-      "de_de": "Baumeister: Weißer Teppich",
-      "fr_fr": "Bâtisseur : tapis blanc",
-      "es_es": "Constructor: alfombra blanca",
-      "ja_jp": "白色のカーペットの建築家"
-    },
-    "description": {
-      "en_us": "Place 48 white carpets.",
-      "de_de": "Platziere 48× Weißer Teppich.",
-      "fr_fr": "Posez 48× tapis blanc.",
-      "es_es": "Coloca 48× alfombra blanca.",
-      "ja_jp": "白色のカーペット48個の設置をこなそう。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:white_carpet",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bread",
-        "count": 16
+        "item": "farmersdelight:honey_cookie",
+        "count": 32
       },
       {
         "type": "justquests:xp",
@@ -147,169 +35,272 @@
       }
     ]
   },
-  "justquests:gen/1790510400_10": {
-    "title": {
-      "en_us": "Venison Supplies",
-      "de_de": "Vorräte: Wildbret",
-      "fr_fr": "Fournitures : Gibier",
-      "es_es": "Suministros: Venado",
-      "ja_jp": "鹿肉の物資"
-    },
-    "description": {
-      "en_us": "Eat 2 venison steaks and pick up 3 raw venison. Found in the Twilight Forest. Deer drop venison.",
-      "de_de": "Iss 2× Hirschsteak und hebe 3× Rohes Hirschfleisch auf. Zu finden im Dämmerwald. Hirsche lassen Hirschfleisch fallen.",
-      "fr_fr": "Mangez 2× steak de chevreuil et ramassez 3× chevreuil cru. Se trouve dans la Forêt du Crépuscule. Les cerfs donnent du chevreuil.",
-      "es_es": "Come 2× filete de venado y recolecta 3× venado crudo. Se encuentra en el Bosque crepuscular. Los ciervos sueltan carne de venado.",
-      "ja_jp": "鹿肉ステーキ2個の実食と生の鹿肉3個の回収をこなそう。黄昏の森で見つかる。黄昏鹿は鹿肉を落とす。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:consume_item",
-        "item": "twilightforest:cooked_venison",
-        "count": 2
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "twilightforest:raw_venison",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "twilightforest:liveroot",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 42
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "The village thanks you!",
-          "de_de": "Das Dorf dankt dir!",
-          "fr_fr": "Le village vous remercie !",
-          "es_es": "¡El pueblo te lo agradece!",
-          "ja_jp": "村のみんなが感謝しているよ！"
-        }
-      }
-    ]
-  },
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Rabbit Hide Bundle",
-      "de_de": "Bündel: Kaninchenfell",
-      "fr_fr": "Lot de peau de lapin",
-      "es_es": "Lote de piel de conejo",
-      "ja_jp": "ウサギの皮の束"
+      "en_us": "Deepslate Quarry",
+      "de_de": "Steinbruch: Tiefenschiefer",
+      "fr_fr": "Carrière d'ardoise des abîmes",
+      "es_es": "Cantera de pizarra profunda",
+      "ja_jp": "深層岩の採石場"
     },
     "description": {
-      "en_us": "The storehouse needs more: pick up 8 rabbit hides. Look in deserts.",
-      "de_de": "Das Lager braucht Nachschub: Hebe 8× Kaninchenfell auf. Suche in Wüsten.",
-      "fr_fr": "L'entrepôt en redemande : ramassez 8× peau de lapin. Cherchez dans les déserts.",
-      "es_es": "El almacén necesita más: recolecta 8× piel de conejo. Busca en desiertos.",
-      "ja_jp": "倉庫が補充を待っている：ウサギの皮8個の回収。砂漠を探そう。"
+      "en_us": "Break 96 deepslate. Found deep underground.",
+      "de_de": "Zerstöre 96× Tiefenschiefer. Tief unter der Erde zu finden.",
+      "fr_fr": "Cassez 96× ardoise des abîmes. Se trouve en profondeur.",
+      "es_es": "Rompe 96× pizarra profunda. Se encuentra a gran profundidad.",
+      "ja_jp": "深層岩96個の破壊をこなそう。地下深くで見つかる。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate",
+        "count": 96
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 35
+      }
+    ]
+  },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Farm Saga I",
+      "de_de": "Saga: Hof I",
+      "fr_fr": "Saga : Ferme I",
+      "es_es": "Saga: Granja I",
+      "ja_jp": "農場の物語 I"
+    },
+    "description": {
+      "en_us": "The first step: pick up 40 beetroots. Finish it to unlock the next part. Villages often have them. Grow them on a farm.",
+      "de_de": "Der erste Schritt: Hebe 40× Rote Bete auf. Schaffst du das, wird der nächste Teil frei. In Dörfern gibt es sie oft.",
+      "fr_fr": "Première étape : ramassez 40× betterave. Terminez-la pour débloquer la partie suivante. Les villages en ont souvent.",
+      "es_es": "El primer paso: recolecta 40× remolacha. Termínala para desbloquear la siguiente parte. Los pueblos suelen tenerlos.",
+      "ja_jp": "最初の一歩：ビートルート40個の回収。達成すると次の章が解放される。村によくある。畑で育てよう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "minecraft:rabbit_hide",
-        "count": 8
+        "item": "minecraft:beetroot",
+        "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:phantom_membrane",
+        "item": "mekanism:fluorite_gem",
+        "count": 25
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 33
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Make Bacon Sandwiches",
+      "de_de": "Specksandwich anfertigen",
+      "fr_fr": "Façonner : sandwich au bacon",
+      "es_es": "Hacer sándwich de tocino",
+      "ja_jp": "ベーコンサンド作り"
+    },
+    "description": {
+      "en_us": "Make 6 bacon sandwiches.",
+      "de_de": "Fertige 6× Specksandwich an.",
+      "fr_fr": "Façonnez 6× sandwich au bacon.",
+      "es_es": "Haz 6× sándwich de tocino.",
+      "ja_jp": "ベーコンサンド6個の製作をこなそう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "farmersdelight:bacon_sandwich",
+        "count": 6
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 27
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Slime Menace",
+      "de_de": "Bedrohung: Schleim",
+      "fr_fr": "Menace : slime",
+      "es_es": "Amenaza: slime",
+      "ja_jp": "スライムの脅威"
+    },
+    "description": {
+      "en_us": "Keep the area safe: slay 5 slimes. Look in swamps.",
+      "de_de": "Sorg für Sicherheit: Erlege 5× Schleim. Suche in Sümpfen.",
+      "fr_fr": "Sécurisez les environs : terrassez 5× slime. Cherchez dans les marais.",
+      "es_es": "Mantén la zona segura: abate 5× slime. Busca en pantanos.",
+      "ja_jp": "辺りの安全を守ろう：スライム5体の撃破。沼地を探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:slime",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:ingot_steel",
         "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 42
+        "amount": 32
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_10": {
     "title": {
-      "en_us": "Raw Mutton Stockpile",
-      "de_de": "Vorrat: Rohes Hammelfleisch",
-      "fr_fr": "Réserve de mouton cru",
-      "es_es": "Reserva de cordero crudo",
-      "ja_jp": "生の羊肉の備蓄"
+      "en_us": "Twilight Timber Chores",
+      "de_de": "Arbeiten: Dämmerholz",
+      "fr_fr": "Corvées : Bois du Crépuscule",
+      "es_es": "Tareas: Madera crepuscular",
+      "ja_jp": "黄昏の木材の雑用"
     },
     "description": {
-      "en_us": "The storehouse needs more: collect 32 raw mutton.",
-      "de_de": "Das Lager braucht Nachschub: Sammle 32× Rohes Hammelfleisch.",
-      "fr_fr": "L'entrepôt en redemande : récoltez 32× mouton cru.",
-      "es_es": "El almacén necesita más: recoge 32× cordero crudo.",
-      "ja_jp": "倉庫が補充を待っている：生の羊肉32個の収集。"
+      "en_us": "Mine 16 mangrove logs and make 64 canopy planks. Twilight mangroves stand in the swamps. Found in the Twilight Forest.",
+      "de_de": "Baue 16× Mangrovenstamm ab und fertige 64× Baldachinholzbretter an. Dämmerungsmangroven stehen in den Sümpfen. Zu finden im Dämmerwald.",
+      "fr_fr": "Minez 16× bûche de mangrove et façonnez 64× planches de canopée. Les palétuviers du Crépuscule se dressent dans les marais.",
+      "es_es": "Mina 16× tronco de manglar y haz 64× tablones de dosel. Los manglares crepusculares se alzan en los pantanos.",
+      "ja_jp": "マングローブの原木16個の採掘と林冠木の板材64個の製作をこなそう。黄昏のマングローブは沼地に生えている。黄昏の森で見つかる。林冠木の原木1個で板材が4個できる。"
     },
     "category": "generated",
     "sort": 11,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:mutton",
-        "count": 32
+        "type": "justquests:mine_block",
+        "block": "twilightforest:mangrove_log",
+        "count": 16
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "twilightforest:canopy_planks",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honey_bottle",
-        "count": 8
+        "item": "minecraft:iron_ingot",
+        "count": 18
       },
       {
         "type": "justquests:xp",
-        "amount": 46
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Well done, adventurer.",
-          "de_de": "Gut gemacht, Abenteurer.",
-          "fr_fr": "Bien joué, aventurier.",
-          "es_es": "Bien hecho, aventurero.",
-          "ja_jp": "よくやった、冒険者よ。"
-        }
+        "amount": 41
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Osmium Ingot Smeltery",
-      "de_de": "Schmelzerei: Osmiumbarren",
-      "fr_fr": "Fonderie : lingot d'osmium",
-      "es_es": "Fundición de lingote de osmio",
-      "ja_jp": "オスミウムインゴット製錬所"
+      "en_us": "Farm Saga II",
+      "de_de": "Saga: Hof II",
+      "fr_fr": "Saga : Ferme II",
+      "es_es": "Saga: Granja II",
+      "ja_jp": "農場の物語 II"
     },
     "description": {
-      "en_us": "Smelt 16 osmium ingots. Smelt raw osmium in a furnace. Found in caves. Needs a stone pickaxe or better.",
-      "de_de": "Schmelze 16× Osmiumbarren. Schmelze rohes Osmium im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Faites fondre 16× lingot d'osmium. Faites fondre de l'osmium brut dans un fourneau. Se trouve dans les grottes.",
-      "es_es": "Funde 16× lingote de osmio. Funde osmio en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
-      "ja_jp": "オスミウムインゴット16個の製錬をこなそう。オスミウムの原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+      "en_us": "Final step: collect 64 carrots. Villages often have them. Grow them on a farm.",
+      "de_de": "Letzter Schritt: Sammle 64× Karotte. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
+      "fr_fr": "Dernière étape : récoltez 64× carotte. Les villages en ont souvent. Cultivez-les dans une ferme.",
+      "es_es": "Último paso: recoge 64× zanahoria. Los pueblos suelen tenerlos. Cultívalos en una granja.",
+      "ja_jp": "最後の段階：ニンジン64個の収集。村によくある。畑で育てよう。"
     },
     "category": "generated",
     "sort": 12,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "mekanism:ingot_osmium",
-        "count": 16
+        "type": "justquests:collect_item",
+        "item": "minecraft:carrot",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:baked_potato",
-        "count": 32
+        "item": "minecraft:music_disc_cat",
+        "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:gold_ingot",
+        "count": 7
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 70
+      }
+    ],
+    "requires": [
+      "justquests:gen/1790510400_0"
+    ],
+    "auto_accept": false
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Beekeeping Supplies",
+      "de_de": "Vorräte: Imkerei",
+      "fr_fr": "Fournitures : Apiculture",
+      "es_es": "Suministros: Apicultura",
+      "ja_jp": "養蜂の物資"
+    },
+    "description": {
+      "en_us": "Drink 3 honey bottles and breed 3 bees. Use a glass bottle on a full hive. Needs bees and flowers. Bees breed with flowers.",
+      "de_de": "Trink 3× Honigflasche und züchte 3× Biene. Benutze eine Glasflasche an einem vollen Bienenstock. Braucht Bienen und Blumen.",
+      "fr_fr": "Buvez 3× fiole de miel et élevez 3× abeille. Utilisez une fiole sur une ruche pleine. Il faut des abeilles et des fleurs.",
+      "es_es": "Bebe 3× frasco con miel y cría 3× abeja. Usa un frasco de cristal en un apiario lleno. Necesita abejas y flores.",
+      "ja_jp": "ハチミツ入りの瓶3個の飲用とミツバチ3匹の繁殖をこなそう。満タンの巣にガラス瓶を使う。ミツバチと花が必要。ミツバチは花で繁殖する。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:consume_item",
+        "item": "minecraft:honey_bottle",
+        "count": 3
+      },
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:bee",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:book",
+        "count": 8
       },
       {
         "type": "justquests:xp",
@@ -317,50 +308,44 @@
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Redstone Duty",
-      "de_de": "Dienst: Redstone",
-      "fr_fr": "Service : Redstone",
-      "es_es": "Deber: Redstone",
-      "ja_jp": "レッドストーンの任務"
+      "en_us": "Hot Lead Ingots",
+      "de_de": "Glühend: Bleibarren",
+      "fr_fr": "Brûlant : lingot de plomb",
+      "es_es": "Al rojo: lingote de plomo",
+      "ja_jp": "アツアツの鉛インゴット"
     },
     "description": {
-      "en_us": "Break 8 deepslate redstone ore and mine 8 redstone ore. Found deep underground. Needs an iron pickaxe or better.",
-      "de_de": "Zerstöre 8× Tiefenschiefer-Redstone-Erz und baue 8× Redstone-Erz ab. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Cassez 8× minerai de redstone des abîmes et minez 8× minerai de redstone. Se trouve en profondeur. Il faut au moins une pioche en fer.",
-      "es_es": "Rompe 8× mena de redstone de pizarra profunda y mina 8× mena de redstone. Se encuentra a gran profundidad.",
-      "ja_jp": "深層レッドストーン鉱石8個の破壊とレッドストーン鉱石8個の採掘をこなそう。地下深くで見つかる。鉄のツルハシ以上が必要。"
+      "en_us": "Keep the furnace busy: smelt 16 lead ingots. Smelt raw lead in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Halt den Ofen am Laufen: Schmelze 16× Bleibarren. Schmelze Rohblei im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Gardez le fourneau en marche : faites fondre 16× lingot de plomb. Faites fondre du plomb brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Mantén el horno encendido: funde 16× lingote de plomo. Funde plomo en bruto en un horno. Se encuentra en cuevas.",
+      "ja_jp": "かまどを休ませるな：鉛インゴット16個の製錬。鉛の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 16,
-    "mode": "all",
+    "sort": 14,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_redstone_ore",
-        "count": 8
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:redstone_ore",
-        "count": 8
+        "type": "justquests:smelt_item",
+        "item": "mekanism:ingot_lead",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:cabbage",
-        "count": 32
+        "item": "minecraft:saddle",
+        "count": 1
       },
       {
         "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 7
+        "item": "mekanism:ingot_steel",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 65
+        "amount": 50
       }
     ]
   },
@@ -373,11 +358,11 @@
       "ja_jp": "リビングウッドの木材作り"
     },
     "description": {
-      "en_us": "Get crafting: craft 16 livingwood planks. A Pure Daisy turns logs placed around it into livingwood.",
-      "de_de": "Ran an die Werkbank: Stelle 16× Lebeholzbretter her. Ein Reines Gänseblümchen verwandelt Stämme um sich herum in Lebeholz.",
-      "fr_fr": "À l'établi : fabriquez 16× planches de vifbois. Une pâquerette pure transforme les bûches posées autour d'elle en vifbois.",
-      "es_es": "Manos a la mesa de trabajo: fabrica 16× tabla de madera viviente.",
-      "ja_jp": "作業台の出番だ：リビングウッドの木材16個の作成。ピュアデイジーはまわりに置いた原木をリビングウッドに変える。"
+      "en_us": "Craft 16 livingwood planks. A Pure Daisy turns logs placed around it into livingwood.",
+      "de_de": "Stelle 16× Lebeholzbretter her. Ein Reines Gänseblümchen verwandelt Stämme um sich herum in Lebeholz.",
+      "fr_fr": "Fabriquez 16× planches de vifbois. Une pâquerette pure transforme les bûches posées autour d'elle en vifbois.",
+      "es_es": "Fabrica 16× tabla de madera viviente. Una margarita pura convierte los troncos a su alrededor en madera viviente.",
+      "ja_jp": "リビングウッドの木材16個の作成をこなそう。ピュアデイジーはまわりに置いた原木をリビングウッドに変える。"
     },
     "category": "generated",
     "sort": 16,
@@ -391,22 +376,22 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "botania:manasteel_ingot",
-        "count": 4
+        "item": "minecraft:golden_apple",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 60
+        "amount": 14
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Mine Zinc Ore",
-      "de_de": "Zinkerz abbauen",
-      "fr_fr": "Extraction de minerai de zinc",
-      "es_es": "Minar mena de cinc",
-      "ja_jp": "亜鉛鉱石を掘ろう"
+      "en_us": "Zinc Ore Dig",
+      "de_de": "Grabung: Zinkerz",
+      "fr_fr": "Fouille : minerai de zinc",
+      "es_es": "Excavación de mena de cinc",
+      "ja_jp": "亜鉛鉱石掘り"
     },
     "description": {
       "en_us": "Grab your tools: mine 24 zinc ore. Found in caves. Needs an iron pickaxe or better.",
@@ -427,12 +412,12 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:basic_control_circuit",
-        "count": 4
+        "item": "mekanism:alloy_infused",
+        "count": 5
       },
       {
         "type": "justquests:xp",
-        "amount": 85
+        "amount": 65
       }
     ]
   }

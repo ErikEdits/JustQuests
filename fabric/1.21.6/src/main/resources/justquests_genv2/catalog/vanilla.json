@@ -4843,7 +4843,7 @@
     },
     {
       "key": "silverfish",
-      "family": "arthropods",
+      "family": "monsters",
       "tier": 1,
       "dimension": "minecraft:overworld",
       "tool": "none",
@@ -5936,7 +5936,6 @@
           "min": 4,
           "max": 16,
           "hints": [
-            "farm",
             "throw"
           ],
           "hint": "Chickens lay eggs.",

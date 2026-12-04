@@ -1,119 +1,301 @@
 {
-  "justquests:gen/1790510400_10": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Mystical Red Petal Request",
-      "de_de": "Mystisches Red Blütenblatt",
-      "fr_fr": "Demande : pétale mystique rouge",
-      "es_es": "Solicitud de pétalo místico rojo",
-      "ja_jp": "赤色の神秘的な花びらのリクエスト"
+      "en_us": "Sand Path I",
+      "de_de": "Weg: Sand I",
+      "fr_fr": "Chemin : Sable I",
+      "es_es": "Camino: Arena I",
+      "ja_jp": "砂の道 I"
     },
     "description": {
-      "en_us": "Craft 32 mystical red petals. One mystical flower makes two petals.",
-      "de_de": "Stelle 32× Mystisches Red Blütenblatt her. Eine mystische Blume ergibt zwei Blütenblätter.",
-      "fr_fr": "Fabriquez 32× pétale mystique rouge. Une fleur mystique donne deux pétales.",
-      "es_es": "Fabrica 32× pétalo místico rojo. Una flor mística da dos pétalos.",
-      "ja_jp": "赤色の神秘的な花びら32個の作成をこなそう。神秘の花1本で花びらが2枚できる。"
+      "en_us": "The first step: collect 128 sand. Finish it to unlock the next part. Dig sand with a shovel. Look along beaches.",
+      "de_de": "Der erste Schritt: Sammle 128× Sand. Schaffst du das, wird der nächste Teil frei. Grabe Sand mit einer Schaufel. Suche an Stränden.",
+      "fr_fr": "Première étape : récoltez 128× sable. Terminez-la pour débloquer la partie suivante. Creusez du sable avec une pelle.",
+      "es_es": "El primer paso: recoge 128× arena. Termínala para desbloquear la siguiente parte. Excava arena con una pala. Busca en las playas.",
+      "ja_jp": "最初の一歩：砂128個の収集。達成すると次の章が解放される。シャベルで砂を掘る。砂浜を探そう。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
+        "type": "justquests:collect_item",
+        "item": "minecraft:sand",
+        "count": 128
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:slime_ball",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 24
+      }
+    ]
+  },
+  "justquests:gen/1790510400_10": {
+    "title": {
+      "en_us": "Red Petal Block Order",
+      "de_de": "Bestellung: Roter Blütenblock",
+      "fr_fr": "Tâche : bloc de pétales rouges",
+      "es_es": "Tarea: bloque de pétalos rojos",
+      "ja_jp": "赤色の花びらブロックの注文"
+    },
+    "description": {
+      "en_us": "Craft 4 red petal blocks. Recipe: nine mystical red petals.",
+      "de_de": "Stelle 4× Roter Blütenblock her. Rezept: Neun mystische rote Blütenblätter.",
+      "fr_fr": "Fabriquez 4× bloc de pétales rouges. Recette : neuf pétales mystiques rouges.",
+      "es_es": "Fabrica 4× bloque de pétalos rojos. Receta: nueve pétalos místicos rojos.",
+      "ja_jp": "赤色の花びらブロック4個の作成をこなそう。レシピ：赤色の神秘的な花びら9枚。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
         "type": "justquests:craft_item",
-        "item": "botania:red_petal",
+        "item": "botania:red_petal_block",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:book",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 29
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Sandwich Chores",
+      "de_de": "Arbeiten: Sandwich",
+      "fr_fr": "Corvées : Sandwich",
+      "es_es": "Tareas: Sándwich",
+      "ja_jp": "サンドイッチの雑用"
+    },
+    "description": {
+      "en_us": "Make 2 bacon sandwiches and eat 2 hamburgers.",
+      "de_de": "Fertige 2× Specksandwich an und iss 2× Hamburger.",
+      "fr_fr": "Façonnez 2× sandwich au bacon et mangez 2× hamburger.",
+      "es_es": "Haz 2× sándwich de tocino y come 2× hamburguesa.",
+      "ja_jp": "ベーコンサンド2個の製作とハンバーガー2個の実食をこなそう。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "farmersdelight:bacon_sandwich",
+        "count": 2
+      },
+      {
+        "type": "justquests:consume_item",
+        "item": "farmersdelight:hamburger",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 29
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Cut Crimsite Layout",
+      "de_de": "Aufgabe: Geschnittenes Karmesit",
+      "fr_fr": "Plan : crimsite coupée",
+      "es_es": "Plano de carmesita cortada",
+      "ja_jp": "研がれた真紅岩のレイアウト"
+    },
+    "description": {
+      "en_us": "Build with 48 cut crimsite. Cut crimsite on a stonecutter, then build. Found in thick stone layers underground.",
+      "de_de": "Baue mit 48× Geschnittenes Karmesit. Schneide Karmesit auf der Steinsäge und baue dann.",
+      "fr_fr": "Construisez avec 48× crimsite coupée. Taillez de la crimsite au tailleur de pierre, puis construisez.",
+      "es_es": "Construye con 48× carmesita cortada. Corta carmesita en un cortapiedras y luego construye.",
+      "ja_jp": "研がれた真紅岩48個での建築をこなそう。石切台で真紅岩を加工してから建てる。地下の厚い岩の層で見つかる。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "objectives": [
+      {
+        "type": "justquests:place_block",
+        "block": "create:cut_crimsite",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 18
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Charcoal Supply",
+      "de_de": "Nachschub: Holzkohle",
+      "fr_fr": "Stock de charbon de bois",
+      "es_es": "Suministro de carbón vegetal",
+      "ja_jp": "木炭の補給"
+    },
+    "description": {
+      "en_us": "Smelt 64 charcoal. Smelt logs in a furnace.",
+      "de_de": "Schmelze 64× Holzkohle. Brenne Stämme im Ofen.",
+      "fr_fr": "Faites fondre 64× charbon de bois. Faites cuire des bûches dans un fourneau.",
+      "es_es": "Funde 64× carbón vegetal. Funde troncos en un horno.",
+      "ja_jp": "木炭64個の製錬をこなそう。原木をかまどで焼く。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:charcoal",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:ingot_osmium",
+        "count": 10
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 30
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Travel Gear",
+      "de_de": "Reiseausrüstung",
+      "fr_fr": "Équipement de voyage",
+      "es_es": "Equipo de viaje",
+      "ja_jp": "旅の装備"
+    },
+    "description": {
+      "en_us": "Pack for the road: make 2 shields and craft 4 leads. Recipe: string and a slimeball.",
+      "de_de": "Pack für die Reise: Fertige 2× Schild an und stelle 4× Leine her. Rezept: Faden und ein Schleimball.",
+      "fr_fr": "Préparez vos bagages : façonnez 2× bouclier et fabriquez 4× laisse. Recette : de la ficelle et une boule de slime.",
+      "es_es": "Prepara el equipaje: haz 2× escudo y fabrica 4× rienda. Receta: hilo y una bola de slime.",
+      "ja_jp": "旅の支度をしよう：盾2個の製作とリード4個の作成。レシピ：糸とスライムボール。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:shield",
+        "count": 2
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:lead",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:linear_chassis",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 37
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Raw Gold Pickup",
+      "de_de": "Abholung: Rohgold",
+      "fr_fr": "Ramassage : or brut",
+      "es_es": "Recogida de oro en bruto",
+      "ja_jp": "金の原石の回収"
+    },
+    "description": {
+      "en_us": "Pick up 8 raw gold. Gold ore drops raw gold. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Hebe 8× Rohgold auf. Golderz lässt Rohgold fallen. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Ramassez 8× or brut. Le minerai d'or donne de l'or brut. Se trouve en profondeur. Il faut au moins une pioche en fer.",
+      "es_es": "Recolecta 8× oro en bruto. La mena de oro suelta oro en bruto. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
+      "ja_jp": "金の原石8個の回収をこなそう。金鉱石から金の原石が出る。地下深くで見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 11,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:raw_gold",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:phantom_membrane",
+        "count": 3
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 44
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Sand Path II",
+      "de_de": "Weg: Sand II",
+      "fr_fr": "Chemin : Sable II",
+      "es_es": "Camino: Arena II",
+      "ja_jp": "砂の道 II"
+    },
+    "description": {
+      "en_us": "Good work so far. Now: craft 32 red sandstone. Finish it to unlock the next part. Recipe: four red sand. Look in badlands.",
+      "de_de": "Gut gemacht bis hier. Jetzt: Stelle 32× Roter Sandstein her. Schaffst du das, wird der nächste Teil frei. Rezept: Vier roter Sand.",
+      "fr_fr": "Bon travail jusqu'ici. Maintenant : fabriquez 32× grès rouge. Terminez-la pour débloquer la partie suivante. Recette : quatre sables rouges.",
+      "es_es": "Buen trabajo hasta ahora. Ahora: fabrica 32× arenisca roja. Termínala para desbloquear la siguiente parte. Receta: cuatro de arena roja.",
+      "ja_jp": "ここまでお見事。次は：赤い砂岩32個の作成。達成すると次の章が解放される。レシピ：赤い砂4個。荒野を探そう。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:red_sandstone",
         "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:lantern",
-        "count": 8
+        "item": "minecraft:phantom_membrane",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 19
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Field Work Path I",
-      "de_de": "Weg: Feldarbeit I",
-      "fr_fr": "Chemin : Terrain I",
-      "es_es": "Camino: Trabajo de campo I",
-      "ja_jp": "野外作業の道 I"
-    },
-    "description": {
-      "en_us": "It all starts here: launch 16 firework rockets. Finish it to unlock the next part. Craft rockets from paper and gunpowder.",
-      "de_de": "Hier fängt alles an: Zünde 16× Feuerwerksrakete. Schaffst du das, wird der nächste Teil frei.",
-      "fr_fr": "Tout commence ici : tirez 16× fusée de feu d'artifice. Terminez-la pour débloquer la partie suivante.",
-      "es_es": "Todo empieza aquí: dispara 16× cohete de fuegos artificiales. Termínala para desbloquear la siguiente parte.",
-      "ja_jp": "すべてはここから：ロケット花火16個の打ち上げ。達成すると次の章が解放される。紙と火薬でロケット花火を作る。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:firework_rocket",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:jukebox",
-        "count": 1
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 49
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Someone will write songs about this.",
-          "de_de": "Darüber wird man noch Lieder singen.",
-          "fr_fr": "On en fera des chansons.",
-          "es_es": "Alguien compondrá canciones sobre esto.",
-          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Field Work Path II",
-      "de_de": "Weg: Feldarbeit II",
-      "fr_fr": "Chemin : Terrain II",
-      "es_es": "Camino: Trabajo de campo II",
-      "ja_jp": "野外作業の道 II"
-    },
-    "description": {
-      "en_us": "Next step: throw 16 eggs. Finish it to unlock the next part. Chickens lay eggs. Grow them on a farm.",
-      "de_de": "Nächster Schritt: Wirf 16× Ei. Schaffst du das, wird der nächste Teil frei. Hühner legen Eier. Baue sie auf einem Feld an.",
-      "fr_fr": "Étape suivante : lancez 16× oeuf. Terminez-la pour débloquer la partie suivante. Les poules pondent des œufs. Cultivez-les dans une ferme.",
-      "es_es": "Siguiente paso: lanza 16× huevo. Termínala para desbloquear la siguiente parte. Los pollos ponen huevos. Cultívalos en una granja.",
-      "ja_jp": "次の段階：卵16個の投てき。達成すると次の章が解放される。ニワトリが卵を産む。畑で育てよう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:egg",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:andesite_alloy",
-        "count": 25
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 33
+        "amount": 75
       }
     ],
     "requires": [
@@ -121,345 +303,137 @@
     ],
     "auto_accept": false
   },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Polished Cut Veridium Layout",
-      "de_de": "Poliertes geschnittenes Veridium",
-      "fr_fr": "Plan : veridium coupé poli",
-      "es_es": "Plano de veridio cortado pulido",
-      "ja_jp": "磨かれた研がれた緑青岩のレイアウト"
-    },
-    "description": {
-      "en_us": "Build something nice: build with 48 polished cut veridium. Found in thick stone layers underground.",
-      "de_de": "Bau etwas Schönes: Baue mit 48× Poliertes geschnittenes Veridium. In dicken Gesteinsschichten unter der Erde zu finden.",
-      "fr_fr": "Construisez quelque chose de beau : construisez avec 48× veridium coupé poli. Se trouve dans les épaisses couches de roche souterraines.",
-      "es_es": "Construye algo bonito: construye con 48× veridio cortado pulido. Se encuentra en gruesas capas de roca subterráneas.",
-      "ja_jp": "すてきな物を建てよう：磨かれた研がれた緑青岩48個での建築。地下の厚い岩の層で見つかる。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "create:polished_cut_veridium",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:tnt",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Word of your deeds spreads.",
-          "de_de": "Deine Taten sprechen sich herum.",
-          "fr_fr": "Vos exploits font parler d'eux.",
-          "es_es": "Tus hazañas corren de boca en boca.",
-          "ja_jp": "あなたの活躍が噂になっている。"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Drowned Trouble",
-      "de_de": "Ärger: Ertrunkener",
-      "fr_fr": "Ennuis : noyé",
-      "es_es": "Problema: ahogado",
-      "ja_jp": "ドラウンド騒動"
-    },
-    "description": {
-      "en_us": "Keep the area safe: slay 8 drowned. Look in and near oceans. They spawn at night and in dark caves.",
-      "de_de": "Sorg für Sicherheit: Erlege 8× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Sécurisez les environs : terrassez 8× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Mantén la zona segura: abate 8× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "辺りの安全を守ろう：ドラウンド8体の撃破。海の中や近くを探そう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 12,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:drowned",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 6
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 36
-      }
-    ]
-  },
   "justquests:gen/1790510400_11": {
     "title": {
-      "en_us": "Mushgloom Supply",
-      "de_de": "Nachschub: Düsterpilz",
-      "fr_fr": "Stock de champignon lumineux",
-      "es_es": "Suministro de hongo sombrío",
-      "ja_jp": "ヒカリタケの補給"
+      "en_us": "Bighorn Sheep Breeder",
+      "de_de": "Züchter: Dickhornschaf",
+      "fr_fr": "Éleveur : mouflon d'Amérique",
+      "es_es": "Tarea: carnero de las Rocosas",
+      "ja_jp": "オオツノヒツジブリーダー"
     },
     "description": {
-      "en_us": "Stock up for later: gather 16 mushglooms. Mushglooms glow in the Mushroom Forest. Found in the Twilight Forest.",
-      "de_de": "Leg dir einen Vorrat an: Trage 16× Düsterpilz zusammen. Düsterpilze leuchten im Pilzwald. Zu finden im Dämmerwald.",
-      "fr_fr": "Faites des provisions : rassemblez 16× champignon lumineux. Les champignons lumineux brillent dans la Forêt de Champignons.",
-      "es_es": "Haz acopio: reúne 16× hongo sombrío. Los hongos sombríos brillan en el Bosque de setas. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "備えておこう：ヒカリタケ16個の採集。ヒカリダケはキノコの森で光っている。黄昏の森で見つかる。"
+      "en_us": "Breed 6 bighorn sheep. Bighorn sheep breed with wheat. Found in the Twilight Forest.",
+      "de_de": "Züchte 6× Dickhornschaf. Dickhornschafe vermehren sich mit Weizen. Zu finden im Dämmerwald.",
+      "fr_fr": "Élevez 6× mouflon d'Amérique. Les mouflons se reproduisent avec du blé. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Cría 6× carnero de las Rocosas. Los carneros de las Rocosas se reproducen con trigo. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "オオツノヒツジ6匹の繁殖をこなそう。オオツノヒツジは小麦で繁殖する。黄昏の森で見つかる。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 17,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "twilightforest:mushgloom",
-        "count": 16
+        "type": "justquests:breed_animal",
+        "entity": "twilightforest:bighorn_sheep",
+        "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:raw_osmium",
-        "count": 19
+        "item": "minecraft:arrow",
+        "count": 32
       },
       {
-        "type": "justquests:xp",
-        "amount": 50
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Orchard Order",
-      "de_de": "Auftrag: Obstgarten",
-      "fr_fr": "Commande : Verger",
-      "es_es": "Pedido: Huerto",
-      "ja_jp": "果樹園の注文"
-    },
-    "description": {
-      "en_us": "Break 16 melons and collect 80 melon slices. Look in jungles.",
-      "de_de": "Zerstöre 16× Melone und sammle 80× Melonenscheibe. Suche in Dschungeln.",
-      "fr_fr": "Cassez 16× pastèque et récoltez 80× tranche de pastèque. Cherchez dans les jungles.",
-      "es_es": "Rompe 16× sandía y recoge 80× rodaja de sandía. Busca en junglas.",
-      "ja_jp": "スイカ16個の破壊とスイカの薄切り80個の収集をこなそう。ジャングルを探そう。"
-    },
-    "category": "generated",
-    "sort": 16,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:melon",
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_chicken",
         "count": 16
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:melon_slice",
-        "count": 80
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "farmersdelight:fried_rice",
-        "count": 4
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:jump_boost",
-        "seconds": 300,
-        "amplifier": 0
-      },
-      {
         "type": "justquests:xp",
-        "amount": 115
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Cull the Creepers",
-      "de_de": "Creeper dezimieren",
-      "fr_fr": "Éliminer : creeper",
-      "es_es": "Purga de creeper",
-      "ja_jp": "クリーパーを間引こう"
-    },
-    "description": {
-      "en_us": "Time to clear the area: defeat 16 creepers. They spawn at night and in dark caves.",
-      "de_de": "Zeit, aufzuräumen: Besiege 16× Creeper. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Il est temps de faire le ménage : vainquez 16× creeper. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Hora de limpiar la zona: derrota 16× creeper. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "一掃する時だ：クリーパー16体の討伐。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 16,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:creeper",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_tin",
-        "count": 17
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 55
+        "amount": 90
       }
     ]
   },
   "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Break Deepslate Fluorite Ore",
-      "de_de": "Tiefenschiefer Fluoriterz",
-      "fr_fr": "Minerais de fluorite des abîmes",
-      "es_es": "Mena de Fluorita de Pizarra",
-      "ja_jp": "深層蛍石鉱石を壊そう"
+      "en_us": "Raw Osmium Run",
+      "de_de": "Sammeltour: Rohes Osmium",
+      "fr_fr": "Tournée : osmium brut",
+      "es_es": "Ronda de osmio en bruto",
+      "ja_jp": "オスミウムの原石集めの旅"
     },
     "description": {
-      "en_us": "Break 16 deepslate fluorite ore. Found deep underground. Needs a stone pickaxe or better.",
-      "de_de": "Zerstöre 16× Tiefenschiefer Fluoriterz. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Cassez 16× minerais de fluorite des abîmes. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
-      "es_es": "Rompe 16× mena de fluorita de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
-      "ja_jp": "深層蛍石鉱石16個の破壊をこなそう。地下深くで見つかる。石のツルハシ以上が必要。"
+      "en_us": "The storehouse needs more: collect 24 raw osmium. Osmium ore drops raw osmium. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Das Lager braucht Nachschub: Sammle 24× Rohes Osmium. Osmiumerz lässt rohes Osmium fallen. In Höhlen zu finden.",
+      "fr_fr": "L'entrepôt en redemande : récoltez 24× osmium brut. Le minerai d'osmium donne de l'osmium brut. Se trouve dans les grottes.",
+      "es_es": "El almacén necesita más: recoge 24× osmio en bruto. La mena de osmio suelta osmio en bruto. Se encuentra en cuevas.",
+      "ja_jp": "倉庫が補充を待っている：オスミウムの原石24個の収集。オスミウム鉱石からオスミウムの原石が出る。洞窟で見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 18,
+    "sort": 17,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "mekanism:deepslate_fluorite_ore",
-        "count": 16
+        "type": "justquests:collect_item",
+        "item": "mekanism:raw_osmium",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
-        "count": 12
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 65
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Seafood Order",
-      "de_de": "Auftrag: Meeresfrüchte",
-      "fr_fr": "Commande : Fruits de mer",
-      "es_es": "Pedido: Marisco",
-      "ja_jp": "海の幸の注文"
-    },
-    "description": {
-      "en_us": "Cook 16 cod slices and craft 6 kelp rolls. Slice cod on a cutting board, then cook. Use a fishing rod. Recipe: rice, kelp and a carrot.",
-      "de_de": "Bereite 16× Gebratene Kabeljauscheibe zu und stelle 6× Seetangrolle her. Schneide Kabeljau auf dem Schneidebrett und brate ihn dann.",
-      "fr_fr": "Cuisinez 16× filet de morue cuit et fabriquez 6× rouleau aux algues. Tranchez de la morue sur une planche à découper, puis faites cuire.",
-      "es_es": "Cocina 16× rebanada de bacalao cocido y fabrica 6× rollos de sargazo. Corta bacalao en una tabla de picar y luego cocínalo.",
-      "ja_jp": "焼き鱈の切り身16個の調理と巻き寿司6個の作成をこなそう。まな板で鱈を切り身にしてから焼く。釣竿を使う。レシピ：米、コンブ、ニンジン。"
-    },
-    "category": "generated",
-    "sort": 19,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "farmersdelight:cooked_cod_slice",
+        "item": "minecraft:cooked_salmon",
         "count": 16
       },
       {
-        "type": "justquests:craft_item",
-        "item": "farmersdelight:kelp_roll",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:zinc_ingot",
-        "count": 14
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/simple_dungeon"
-      },
-      {
         "type": "justquests:xp",
-        "amount": 47
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Breed Camels",
-      "de_de": "Dromedar züchten",
-      "fr_fr": "Élever : dromadaire",
-      "es_es": "Criar: camello",
-      "ja_jp": "ラクダを繁殖させよう"
-    },
-    "description": {
-      "en_us": "Grow the farm: breed 3 camels. Camels breed with cactus. Look in deserts. Villages often have them.",
-      "de_de": "Lass den Hof wachsen: Züchte 3× Dromedar. Dromedare vermehren sich mit Kaktus. Suche in Wüsten. In Dörfern gibt es sie oft.",
-      "fr_fr": "Agrandissez la ferme : élevez 3× dromadaire. Les dromadaires se reproduisent avec des cactus. Cherchez dans les déserts.",
-      "es_es": "Haz crecer la granja: cría 3× camello. Los camellos se reproducen con cactus. Busca en desiertos. Los pueblos suelen tenerlos.",
-      "ja_jp": "農場を大きくしよう：ラクダ3匹の繁殖。ラクダはサボテンで繁殖する。砂漠を探そう。村によくある。"
-    },
-    "category": "generated",
-    "sort": 19,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:camel",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 32
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 6
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 65
+        "amount": 70
       }
     ]
   },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Field Work Path III",
-      "de_de": "Weg: Feldarbeit III",
-      "fr_fr": "Chemin : Terrain III",
-      "es_es": "Camino: Trabajo de campo III",
-      "ja_jp": "野外作業の道 III"
+      "en_us": "Sand Path III",
+      "de_de": "Weg: Sand III",
+      "fr_fr": "Chemin : Sable III",
+      "es_es": "Camino: Arena III",
+      "ja_jp": "砂の道 III"
     },
     "description": {
-      "en_us": "One last task: throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
-      "de_de": "Eine letzte Aufgabe: Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Une dernière tâche : lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender.",
-      "es_es": "Una última tarea: lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "最後の仕事：エンダーパール8個の投てき。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
+      "en_us": "Final step: smelt 32 smooth red sandstone. Look in badlands.",
+      "de_de": "Letzter Schritt: Schmelze 32× Glatter roter Sandstein. Suche in Tafelbergen.",
+      "fr_fr": "Dernière étape : faites fondre 32× grès rouge lisse. Cherchez dans les badlands.",
+      "es_es": "Último paso: funde 32× arenisca roja lisa. Busca en tierras baldías.",
+      "ja_jp": "最後の段階：滑らかな赤い砂岩32個の製錬。荒野を探そう。"
+    },
+    "category": "generated",
+    "sort": 18,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:smooth_red_sandstone",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 10
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 85
+      }
+    ],
+    "requires": [
+      "justquests:gen/1790510400_1"
+    ],
+    "auto_accept": false
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Ender Pearl Volley",
+      "de_de": "Salve: Enderperle",
+      "fr_fr": "Volée : perle de l'Ender",
+      "es_es": "Ráfaga de perla de ender",
+      "ja_jp": "エンダーパールの連投"
+    },
+    "description": {
+      "en_us": "Put it to good use: throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
+      "de_de": "Setz es gut ein: Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Faites-en bon usage : lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender.",
+      "es_es": "Dale buen uso: lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "役立てよう：エンダーパール8個の投てき。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 20,
@@ -473,17 +447,13 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
+        "item": "minecraft:obsidian",
         "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 180
+        "amount": 95
       }
-    ],
-    "requires": [
-      "justquests:gen/1790510400_1"
-    ],
-    "auto_accept": false
+    ]
   }
 }
