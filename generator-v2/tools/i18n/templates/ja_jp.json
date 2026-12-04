@@ -82,7 +82,9 @@
   },
   "fallbackTitles": ["{Name}のタスク", "{Name}のおつかい", "{Name}の任務", "{Name}ミッション", "{Name}の作業"],
   "comboTitles": ["{Family}の注文", "{Family}のおつかい", "{Family}の物資", "{Family}の任務", "{Family}の雑用"],
-  "sentences": {"tag": "{noun}なら種類は問わない。", "dimension": "{dimension}で見つかる。", "list": "{list}をこなそう", "recipe": "レシピ：{hint}"},
+  "chainTitles": ["{Family}の物語", "{Family}の伝説", "{Family}の記録", "{Family}の道"],
+  "chainLeads": {"first": ["最初の一歩：{list}", "すべてはここから：{list}"], "next": ["次の段階：{list}", "ここまでお見事。次は：{list}"], "final": ["最後の段階：{list}", "最後の仕事：{list}"]},
+  "sentences": {"tag": "{noun}なら種類は問わない。", "dimension": "{dimension}で見つかる。", "list": "{list}をこなそう", "recipe": "レシピ：{hint}", "chainNext": "達成すると次の章が解放される。"},
   "leads": {
     "collect_item": ["蓄えが足りない：{list}", "備えておこう：{list}", "倉庫が補充を待っている：{list}"],
     "mine_block": ["掘りに行こう：{list}", "道具を持って出かけよう：{list}"],

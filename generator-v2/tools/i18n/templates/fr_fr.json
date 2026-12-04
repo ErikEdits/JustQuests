@@ -82,7 +82,9 @@
   },
   "fallbackTitles": ["Tâche : {name}", "Course : {name}", "Devoir : {name}", "Mission : {name}", "Travail : {name}"],
   "comboTitles": ["Commande : {Family}", "Course : {Family}", "Fournitures : {Family}", "Service : {Family}", "Corvées : {Family}"],
-  "sentences": {"tag": "Toutes les variétés comptent.", "dimension": "Se trouve {dimension_in}.", "list": "{list}", "recipe": "Recette : {hint}"},
+  "chainTitles": ["Saga : {Family}", "Récit : {Family}", "Chronique : {Family}", "Chemin : {Family}"],
+  "chainLeads": {"first": ["Première étape : {list}", "Tout commence ici : {list}"], "next": ["Étape suivante : {list}", "Bon travail jusqu'ici. Maintenant : {list}"], "final": ["Dernière étape : {list}", "Une dernière tâche : {list}"]},
+  "sentences": {"tag": "Toutes les variétés comptent.", "dimension": "Se trouve {dimension_in}.", "list": "{list}", "recipe": "Recette : {hint}", "chainNext": "Terminez-la pour débloquer la partie suivante."},
   "leads": {
     "collect_item": ["Les réserves s'épuisent : {list}", "Faites des provisions : {list}", "L'entrepôt en redemande : {list}"],
     "mine_block": ["Au travail : {list}", "Prenez vos outils : {list}"],

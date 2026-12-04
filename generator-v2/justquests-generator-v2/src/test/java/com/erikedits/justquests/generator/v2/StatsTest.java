@@ -60,7 +60,9 @@ class StatsTest {
         }
         assertTrue(host.store.files.get("generator_v2_stats.json").length() < 256 * 1024, "stats file size");
         assertTrue(host.store.files.get("generator_v2.json").length() < 256 * 1024, "state file size");
-        assertEquals(180L * 20 + 20, g.stats().questsGenerated());
+        // 20 board slots per rotation; the later parts of a quest chain come on top (0.6.5)
+        assertTrue(g.stats().questsGenerated() >= 180L * 20 + 20 && g.stats().questsGenerated() <= 180L * 22 + 22,
+            "generated " + g.stats().questsGenerated());
     }
 
     @Test

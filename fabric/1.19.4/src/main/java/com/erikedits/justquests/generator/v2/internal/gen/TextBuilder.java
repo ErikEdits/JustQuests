@@ -34,6 +34,9 @@ public final class TextBuilder {
     static final int SRC_TYPE = 2;
     static final int SRC_FALLBACK = 3;
     static final int SRC_NUMERAL = 4;
+    /** 0.6.5: a part of a quest chain ("Lumber Saga II"). */
+    static final int SRC_CHAIN = 5;
+    private static final String[] CHAIN_NUMERALS = {" I", " II", " III", " IV", " V"};
     private static final String[] NUMERALS = {"", " II", " III", " IV", " V", " VI", " VII", " VIII", " IX", " X"};
     private static final Pattern COLON_LIST = Pattern.compile("[:：]\\s*\\{list\\}");
 
@@ -64,6 +67,14 @@ public final class TextBuilder {
 
     /** Picks a title not in {@code used} (lower-case set; not modified). Returns null if none fits. */
     public String title(QuestDraft d, Set<String> used, Rng rng) {
+        if (d.chainPart > 0 && d.chainFamily != null) {
+            String s = chainTitle(en, d);
+            if (!used.contains(s.toLowerCase(Locale.ROOT))) {
+                d.titleSource = SRC_CHAIN;
+                d.titleIndex = d.chainTitleChoice;
+                return s;
+            }
+        }
         List<Option> options = new ArrayList<>();
         for (int i : order(d.themeNames.size(), rng)) {
             options.add(new Option(d.themeNames.get(i), SRC_THEME, i));
@@ -105,6 +116,35 @@ public final class TextBuilder {
         return pick.text();
     }
 
+    /** A random chain title template for a new chain (all its parts use it). */
+    public int pickChainTitle(Rng rng) {
+        return t.chainTitles.isEmpty() ? 0 : rng.nextInt(t.chainTitles.size());
+    }
+
+    /**
+     * "Lumber Saga II": the chain's template, or the next one that still fits with the chain's longest
+     * numeral (so all parts read alike), else the family name alone with the numeral.
+     */
+    private String chainTitle(Localization l, QuestDraft d) {
+        List<String> tpls = l.templates.chainTitles;
+        String numeral = CHAIN_NUMERALS[Math.min(CHAIN_NUMERALS.length, Math.max(1, d.chainPart)) - 1];
+        String longest = CHAIN_NUMERALS[Math.min(CHAIN_NUMERALS.length, Math.max(1, d.chainLength)) - 1];
+        String family = familyName(l, d.chainFamily);
+        for (int k = 0; k < tpls.size(); k++) {
+            String tpl = tpls.get(Math.floorMod(d.chainTitleChoice + k, tpls.size()));
+            String base = Localization.capitalize(tpl.replace("{Family}", family));
+            if (base.length() + longest.length() <= TITLE_MAX && !base.contains("{")) {
+                return base + numeral;
+            }
+        }
+        return shortenWords(Localization.capitalize(family), TITLE_MAX - longest.length()) + numeral;
+    }
+
+    /** Which lead-ins a chain part takes: "first", "next" or "final". */
+    private static String chainStage(QuestDraft d) {
+        return d.chainPart <= 1 ? "first" : d.chainPart >= d.chainLength ? "final" : "next";
+    }
+
     private static List<String> typeTitles(Templates tpl, QuestDraft.Objective main) {
         List<String> typeTitles = tpl.titles.getOrDefault(main.c().type(), List.of());
         List<String> variantTitles = tpl.variant(main.c().hints(), "titles");
@@ -144,8 +184,15 @@ public final class TextBuilder {
     private String fill(Localization l, String tpl, QuestDraft.Objective o) {
         Candidate c = o.c();
         if (l.english) {
-            return English.capitalize(tpl.replace("{Name}", c.name())
-                .replace("{Names}", c.plural())
+            // 0.6.5: one thing is named in the singular ("Cull the Witch"), and "Cook" never meets "Cooked"
+            String name = c.name();
+            String names = o.count() == 1 ? c.name() : c.plural();
+            if (tpl.startsWith("Cook ") && c.hints().contains("cook")) {
+                name = stripCooked(name);
+                names = stripCooked(names);
+            }
+            return English.capitalize(tpl.replace("{Name}", name)
+                .replace("{Names}", names)
                 .replace("{Dimension}", dimensionName(l, c.target())));
         }
         String name = name(l, c);
@@ -155,6 +202,11 @@ public final class TextBuilder {
             .replace("{name}", inSentence)
             .replace("{de_name}", l.de(inSentence))
             .replace("{Dimension}", dimensionName(l, c.target())));
+    }
+
+    /** "Cooked Chicken" → "Chicken" (for "Cook {Names}"); a name that is only "Cooked" stays. */
+    private static String stripCooked(String s) {
+        return s.regionMatches(true, 0, "cooked ", 0, 7) && s.length() > 7 ? English.capitalize(s.substring(7)) : s;
     }
 
     public String familyName(String family) {
@@ -247,18 +299,27 @@ public final class TextBuilder {
         }
         List<String> variant = t.variant(c.hints(), "phrases");
         String nameSingular = English.inSentence(c.name());
-        String names = o.count() == 1 ? nameSingular : English.inSentence(c.plural());
+        String namePlural = English.inSentence(c.plural());
         if (c.isTag() && c.tagNoun() != null) {
             nameSingular = c.tagNoun();
-            names = o.count() == 1 ? c.tagNoun() : English.plural(c.tagNoun());
+            namePlural = English.plural(c.tagNoun());
         }
         if (variant != null && c.hints().contains("cook")) {
             // "Cook 16 cooked bacon" → "Cook 16 bacon"
             nameSingular = nameSingular.replaceFirst("^cooked ", "");
-            names = names.replaceFirst("^cooked ", "");
+            namePlural = namePlural.replaceFirst("^cooked ", "");
         }
-        if (o.count() == 1 && tpl.contains("{count} {names}")) {
-            tpl = tpl.replace("{count} {names}", "{a_name}");
+        String names = o.count() == 1 ? nameSingular : namePlural;
+        // 0.6.5: "Ring a bell once", "Fill a composter twice", "Eat a slice of cake"
+        if (tpl.contains("{count} times")) {
+            tpl = tpl.replace("{count} times", o.count() == 1 ? "once" : o.count() == 2 ? "twice" : o.count() + " times");
+        }
+        if (o.count() == 1 && tpl.contains("{count} slices of")) {
+            tpl = tpl.replace("{count} slices of", "a slice of");
+        }
+        if (tpl.contains("{count} {names}")) {
+            // 0.6.5: "a pair of diamond boots", "3 bowls of rabbit stew", "1 gunpowder"
+            tpl = tpl.replace("{count} {names}", English.counted(nameSingular, namePlural, o.count()));
         }
         return tpl.replace("{count}", Integer.toString(o.count()))
             .replace("{names}", names)
@@ -286,10 +347,26 @@ public final class TextBuilder {
             phraseIdx[i] = pool.isEmpty() ? -1 : rng.nextInt(pool.size());
         }
         int themeIdx = themeTemplates != null && !themeTemplates.isEmpty() ? rng.nextInt(themeTemplates.size()) : -1;
+        // 0.6.5: a quest with one objective and no theme sometimes gets a short lead-in
+        int leadIdx = -1;
+        if (d.chainPart > 0) {
+            // a chain part always says where in the chain it stands
+            List<String> leads = t.chainLeads.getOrDefault(chainStage(d), List.of());
+            leadIdx = leads.isEmpty() ? -1 : rng.nextInt(leads.size());
+        } else if (themeIdx < 0 && d.objectives.size() == 1) {
+            List<String> leads = t.leads.getOrDefault(d.objectives.get(0).c().type(), List.of());
+            if (!leads.isEmpty() && rng.chance(LEAD_CHANCE)) {
+                leadIdx = rng.nextInt(leads.size());
+            }
+        }
         d.phraseChoice = phraseIdx;
         d.themeDescriptionChoice = themeIdx;
+        d.leadChoice = leadIdx;
         return description(en, d, themeTemplates);
     }
+
+    /** How often a quest with one objective gets a lead-in such as "Supplies are running low: ...". */
+    static final double LEAD_CHANCE = 0.45;
 
     private String description(Localization l, QuestDraft d, List<String> themeTemplates) {
         List<String> phrases = new ArrayList<>();
@@ -303,6 +380,11 @@ public final class TextBuilder {
         List<String> sentences = new ArrayList<>();
         String tpl = themeTemplates != null && d.themeDescriptionChoice >= 0
             && d.themeDescriptionChoice < themeTemplates.size() ? themeTemplates.get(d.themeDescriptionChoice) : null;
+        if (tpl == null && d.leadChoice >= 0 && d.objectives.size() == 1) {
+            List<String> leads = d.chainPart > 0 ? l.templates.chainLeads.get(chainStage(d))
+                : l.templates.leads.get(d.objectives.get(0).c().type());
+            tpl = leads != null && d.leadChoice < leads.size() ? leads.get(d.leadChoice) : null;
+        }
         if (tpl != null) {
             boolean lower = l.english ? tpl.contains(": {list}") : l.lowerAfterColon && COLON_LIST.matcher(tpl).find();
             String inList = lower ? Localization.lowerFirst(list) : list;
@@ -313,6 +395,9 @@ public final class TextBuilder {
         String bestTool = null;
         int bestLevel = -1;
         for (QuestDraft.Objective o : d.objectives) {
+            if (!TOOL_TYPES.contains(o.c().type())) {
+                continue;
+            }
             String tool = o.c().tool();
             int lvl = toolRank(tool);
             if (lvl > bestLevel && t.tools.containsKey(tool)) {
@@ -321,6 +406,12 @@ public final class TextBuilder {
             }
         }
         Set<String> hints = new LinkedHashSet<>();
+        if (d.chainPart > 0 && d.chainPart < d.chainLength) {
+            String next = l.templates.sentence("chainNext", null);
+            if (next != null && !next.isBlank()) {
+                hints.add(next);   // before the other hints: the most useful thing to know
+            }
+        }
         for (QuestDraft.Objective o : d.objectives) {
             for (Hint h : hints(o.c())) {
                 // only the strongest pickaxe requirement is mentioned
@@ -415,6 +506,9 @@ public final class TextBuilder {
             case SRC_FALLBACK:
                 s = at(l.templates.fallbackTitles, idx);
                 s = s == null ? null : fill(l, s, main);
+                break;
+            case SRC_CHAIN:
+                s = chainTitle(l, d);
                 break;
             default:
                 break;
@@ -512,29 +606,75 @@ public final class TextBuilder {
         static final int DIMENSION = 4;
     }
 
-    /** Hints for one candidate, most useful first. */
+    /** 0.6.5: objectives where the tool matters for getting the thing (not for killing, breeding, enchanting ...). */
+    private static final java.util.Set<ObjectiveType> TOOL_TYPES = java.util.EnumSet.of(ObjectiveType.MINE_BLOCK,
+        ObjectiveType.COLLECT_ITEM, ObjectiveType.SMELT_ITEM, ObjectiveType.CRAFT_ITEM, ObjectiveType.CONSUME_ITEM,
+        ObjectiveType.SUBMIT_ITEM, ObjectiveType.CUT_ITEM, ObjectiveType.COOK_ITEM);
+    /** 0.6.5: hint words that already say the dimension, so "Found in the Nether." is not said as well. */
+    private static final Map<String, String> WORD_DIMENSION = Map.of("fortress", "minecraft:the_nether",
+        "bastion", "minecraft:the_nether", "crimson_forest", "minecraft:the_nether", "warped_forest", "minecraft:the_nether",
+        "soul_sand_valley", "minecraft:the_nether", "basalt_deltas", "minecraft:the_nether",
+        "end_city", "minecraft:the_end", "outer_islands", "minecraft:the_end");
+    /** 0.6.5: a tool hint is left out when the catalog hint already names the tool ("Shear sheep." / "Use shears."). */
+    private static final Map<String, String> TOOL_WORDS = Map.of("shears", "shear", "fishing_rod", "fishing",
+        "knife", "knife", "shovel", "shovel");
+
+    /**
+     * Hints for one candidate, most useful first: how to get it (catalog, tag), where (biome, structure,
+     * dimension), then the tool. Decided on the English data only, so every language says the same.
+     */
     private List<Hint> hints(Candidate c) {
         List<Hint> out = new ArrayList<>();
+        String catalog = "";
         if (c.def().hint() != null && !c.def().hint().isBlank()) {
             out.add(new Hint(Hint.CATALOG, c.def().hint().trim()));
+            catalog = c.def().hint().toLowerCase(Locale.ROOT);
         }
         if (c.isTag() && c.tagNoun() != null) {
             out.add(new Hint(Hint.TAG, c.def().tagConcept()));
         }
-        String tool = c.tool();
-        if (tool != null && !tool.equals("none") && !tool.equals("wood") && t.tools.get(tool) != null) {
-            out.add(new Hint(Hint.TOOL, tool));
-        }
+        boolean deep = c.hints().contains("deep");
+        String implied = null;
         for (String h : c.hints()) {
-            if (t.hints.get(h) != null) {
-                out.add(new Hint(Hint.WORD, h));
+            if (t.hints.get(h) == null) {
+                continue;
+            }
+            // "Found in caves." says less than "Found deep underground."
+            if (h.equals("caves") && deep) {
+                continue;
+            }
+            // "They spawn at night" needs the mob named before it ("Skeletons drop bones."), else "they" is the
+            // item: bone meal or TNT would "spawn at night"
+            if (h.equals("night") && c.type() != ObjectiveType.KILL_MOB && !catalog.contains(" drop")) {
+                continue;
+            }
+            out.add(new Hint(Hint.WORD, h));
+            if (WORD_DIMENSION.containsKey(h)) {
+                implied = WORD_DIMENSION.get(h);
             }
         }
         if (c.type() != ObjectiveType.VISIT_DIMENSION && c.dimension() != null
-            && !"minecraft:overworld".equals(c.dimension())) {
+            && !"minecraft:overworld".equals(c.dimension()) && !c.dimension().equals(implied)) {
             out.add(new Hint(Hint.DIMENSION, c.dimension()));
         }
+        String tool = c.tool();
+        if (tool != null && !tool.equals("none") && !tool.equals("wood") && t.tools.get(tool) != null
+            && TOOL_TYPES.contains(c.type())
+            && !(TOOL_WORDS.containsKey(tool) && catalog.contains(TOOL_WORDS.get(tool)))) {
+            out.add(new Hint(Hint.TOOL, tool));
+        }
         return out;
+    }
+
+    /** "Nine iron ingots." → "nine iron ingots." for "Recipe: ..."; Nether, End and TNT keep their capital. */
+    private static String lowerFirstWord(String s) {
+        int sp = s.indexOf(' ');
+        String first = sp < 0 ? s : s.substring(0, sp);
+        if (first.startsWith("Nether") || first.startsWith("End") || first.startsWith("TNT")
+            || first.length() > 1 && Character.isUpperCase(first.charAt(1))) {
+            return s;
+        }
+        return Localization.lowerFirst(s);
     }
 
     /** A hint as a sentence in a language; null when the language has no text for it. */
@@ -543,7 +683,19 @@ public final class TextBuilder {
         switch (h.kind()) {
             case Hint.CATALOG: {
                 String s = l.english ? h.key() : l.hints.get(h.key());
-                return s == null || s.isBlank() ? null : l.ensureEnd(s.trim());
+                if (s == null || s.isBlank()) {
+                    return null;
+                }
+                s = s.trim();
+                // 0.6.5: the ingredients of a crafted thing read as a recipe ("Recipe: nine iron ingots.")
+                if (c.type() == ObjectiveType.CRAFT_ITEM && t.recipeHints.contains(h.key())) {
+                    String tpl = l.english ? t.sentence("recipe", "Recipe: {hint}") : lt.sentences.get("recipe");
+                    if (tpl != null) {
+                        String inner = l.english ? lowerFirstWord(s) : l.lowerAfterColon ? Localization.lowerFirst(s) : s;
+                        s = tpl.replace("{hint}", inner);
+                    }
+                }
+                return l.ensureEnd(s);
             }
             case Hint.TAG: {
                 if (l.english) {

@@ -2,84 +2,85 @@
 
 Generator v2: enabled, difficulty easy, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_7  "Hot Beef Patties"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective smelt_item farmersdelight:beef_patty ×8
-  effort 0.50 min/unit → 4.0 min (target 4.1, range 4–10 min)
-  tier 0 (always available), family fd_butchery, profile farmersdelight, tool knife, hints cook
-estimated 4.0 min (quick)
-reward give_item minecraft:copper_ingot ×20 (value 3.0) + xp 12 (value 1.0)  → 4.0 / budget 4.0
+justquests:gen/1790510400_2  "Oak Log Quarry"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:oak_log ×48
+  effort 0.09 min/unit → 4.3 min (target 4.0, range 4–10 min)
+  tier 0 (always available), family wood, profile vanilla
+estimated 4.3 min (quick)
+reward give_item minecraft:redstone ×16 (value 3.2) + xp 13 (value 1.1)  → 4.3 / budget 4.3
 state: AVAILABLE
 
-justquests:gen/1790510400_0  "Make Mystical Red Petals"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective craft_item botania:red_petal ×24
-  effort 0.20 min/unit → 4.8 min (target 5.5, range 4–10 min)
+justquests:gen/1790510400_7  "Beef Stew Snack"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective consume_item farmersdelight:beef_stew ×2
+  effort 2.20 min/unit → 4.4 min (target 5.1, range 4–10 min)
+  tier 1 (always available), family fd_stews, profile farmersdelight
+estimated 4.4 min (quick)
+reward give_item minecraft:coal ×13 (value 3.3) + xp 14 (value 1.2)  → 4.4 / budget 4.4
+rejected alternatives: craft_item farmersdelight:beef_stew (Cooking Pot output is not a crafting grid)
+state: AVAILABLE
+
+justquests:gen/1790510400_0  "Mystical White Petal Request"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item botania:white_petal ×24
+  effort 0.20 min/unit → 4.8 min (target 5.0, range 4–10 min)
   tier 1 (always available), family bot_petals, profile botania
 estimated 4.8 min (quick)
-reward give_item minecraft:lapis_block ×2 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
+reward give_item mekanism:basic_control_circuit ×1 (value 4.0) + xp 10 (value 0.8)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Cull the Skeletons"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective kill_mob minecraft:skeleton ×6
-  effort 0.90 min/unit → 5.4 min (target 5.4, range 4–10 min)
-  tier 0 (always available), family undead, profile vanilla, hints night
-estimated 5.4 min (quick)
-reward give_item minecraft:string ×10 (value 4.0) + xp 17 (value 1.4) + message  → 5.4 / budget 5.4
+justquests:gen/1790510400_1  "White Stained Glass Commission"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:white_stained_glass ×24
+  effort 0.20 min/unit → 4.8 min (target 5.0, range 4–10 min)
+  tier 0 (always available), family decor, profile vanilla
+estimated 4.8 min (quick)
+reward give_item farmersdelight:sweet_berry_cookie ×24 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Shaft Layout"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective place_block create:shaft ×64
-  effort 0.08 min/unit → 5.1 min (target 9.8, range 4–10 min)
+justquests:gen/1790510400_9  "Dig Diorite"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:diorite ×96
+  effort 0.05 min/unit → 4.8 min (target 7.9, range 4–10 min)
+  tier 0 (always available), family stone, profile vanilla, tool wood
+estimated 4.8 min (quick)
+reward give_item minecraft:lead ×2 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
+state: AVAILABLE
+
+justquests:gen/1790510400_4  "Book Crafting"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:book ×5
+  effort 1.20 min/unit → 6.0 min (target 5.5, range 4–10 min)
+  tier 0 (always available), family library, profile vanilla
+estimated 6.0 min
+reward give_item minecraft:redstone_block ×3 (value 5.4) + xp 7 (value 0.6)  → 6.0 / budget 6.0
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Beetroot Seeds Run"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:beetroot_seeds ×32
+  effort 0.15 min/unit (×1.20 village) → 5.8 min (target 5.6, range 4–10 min)
+  tier 0 (always available), family crops, profile vanilla, hints village
+estimated 5.8 min (quick)
+reward give_item farmersdelight:tomato ×29 (value 4.4) + xp 17 (value 1.4)  → 5.8 / budget 5.8
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Cogwheel Project"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective place_block create:cogwheel ×32
+  effort 0.25 min/unit → 8.0 min (target 9.1, range 4–10 min)
   tier 1 (always available), family create_kinetics, profile create
-estimated 5.1 min (quick)
-reward give_item minecraft:cooked_porkchop ×8 (value 4.0) + xp 13 (value 1.1)  → 5.1 / budget 5.1
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Fire Up Tin Ingots"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective smelt_item mekanism:ingot_tin ×6
-  effort 0.75 min/unit → 4.5 min (target 4.5, range 4–10 min)
-  tier 1 (always available), family mek_tin, profile mekanism, tool stone, hints caves
-estimated 4.5 min (quick)
-reward give_item farmersdelight:rope ×32 (value 2.6) + xp 23 (value 1.9)  → 4.5 / budget 4.5
-state: AVAILABLE
-
-justquests:gen/1790510400_1  "Red Sand Bundle"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:red_sand ×64
-  effort 0.06 min/unit (×1.60 badlands) → 6.1 min (target 6.7, range 4–10 min)
-  tier 0 (always available), family sand, profile vanilla, hints badlands
-estimated 6.1 min
-reward give_item mekanism:ingot_tin ×5 (value 4.3) + xp 23 (value 1.9)  → 6.2 / budget 6.1
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Taste Melon Slice"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective consume_item minecraft:melon_slice ×16
-  effort 0.28 min/unit (×1.40 jungle) → 6.3 min (target 10.0, range 4–10 min)
-  tier 0 (always available), family fruit, profile vanilla, hints jungle
-estimated 6.3 min
-reward give_item minecraft:experience_bottle ×4 (value 4.8) + xp 18 (value 1.5)  → 6.3 / budget 6.3
-state: AVAILABLE
-
-justquests:gen/1790510400_2  "Cactus Run"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:cactus ×48
-  effort 0.12 min/unit (×1.30 desert) → 7.5 min (target 8.0, range 4–10 min)
-  tier 0 (always available), family plants, profile vanilla, hints desert
-estimated 7.5 min
-reward give_item create:experience_nugget ×19 (value 5.7) + xp 21 (value 1.8)  → 7.5 / budget 7.5
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "Firework Rocket Show"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective use_item minecraft:firework_rocket ×16
-  effort 0.50 min/unit → 8.0 min (target 7.3, range 4–10 min)
-  tier 1 (always available), family use_items, profile vanilla, hints launch
 estimated 8.0 min
-reward give_item create:andesite_alloy ×17 (value 5.9) + xp 25 (value 2.1)  → 8.0 / budget 8.0
-rejected alternatives: use_item minecraft:ender_pearl (tier 2 above EASY cap)
+reward give_item minecraft:crossbow ×1 (value 2.2) + give_item minecraft:white_wool ×15 (value 3.8) + xp 25 (value 2.1)  → 8.0 / budget 8.0
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Oak Log Dig"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective mine_block minecraft:oak_log ×96
-  effort 0.09 min/unit → 8.6 min (target 9.5, range 4–10 min)
-  tier 0 (always available), family wood, profile vanilla
-estimated 8.6 min
-reward give_item create:zinc_ingot ×7 (value 6.3) + xp 28 (value 2.3)  → 8.6 / budget 8.6
+justquests:gen/1790510400_6  "Fluorite Bundle"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective collect_item mekanism:fluorite_gem ×24
+  effort 0.32 min/unit → 7.7 min (target 8.7, range 4–10 min)
+  tier 1 (always available), family mek_fluorite, profile mekanism, tool stone, hints caves
+estimated 7.7 min
+reward give_item farmersdelight:honey_cookie ×29 (value 5.8) + xp 23 (value 1.9)  → 7.7 / budget 7.7
+rejected alternatives: craft_item mekanism:block_fluorite (tier 1 above EASY cap)
+state: AVAILABLE
+
+justquests:gen/1790510400_3  "Baby Camels"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective breed_animal minecraft:camel ×2
+  effort 4.00 min/unit (×1.30 desert ×1.20 village) → 12.5 min (target 5.2, range 4–10 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints desert/village
+estimated 12.5 min
+reward give_item minecraft:saddle ×1 (value 6.0) + xp 80 (value 6.7)  → 12.7 / budget 12.5
 state: AVAILABLE
 

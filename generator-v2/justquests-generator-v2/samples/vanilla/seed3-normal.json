@@ -1,193 +1,116 @@
 {
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Spider Watch",
-      "de_de": "Wache: Spinne",
-      "fr_fr": "Veille : araignée",
-      "es_es": "Vigilancia: araña",
-      "ja_jp": "クモの見張り"
+      "en_us": "Bamboo Stockpile",
+      "de_de": "Vorrat: Bambus",
+      "fr_fr": "Réserve de bambou",
+      "es_es": "Reserva de bambú",
+      "ja_jp": "竹の備蓄"
     },
     "description": {
-      "en_us": "Slay 12 spiders. They spawn at night and in dark caves.",
-      "de_de": "Erlege 12× Spinne. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Terrassez 12× araignée. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Abate 12× araña. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "クモ12体の撃破をこなそう。夜や暗い洞窟に出現する。"
+      "en_us": "Collect 128 bamboo. Look in jungles.",
+      "de_de": "Sammle 128× Bambus. Suche in Dschungeln.",
+      "fr_fr": "Récoltez 128× bambou. Cherchez dans les jungles.",
+      "es_es": "Recoge 128× bambú. Busca en junglas.",
+      "ja_jp": "竹128個の収集をこなそう。ジャングルを探そう。"
     },
     "category": "generated",
-    "sort": 10,
+    "sort": 9,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:spider",
-        "count": 12
+        "type": "justquests:collect_item",
+        "item": "minecraft:bamboo",
+        "count": 128
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:phantom_membrane",
+        "item": "minecraft:coal",
+        "count": 26
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:dolphins_grace",
+        "seconds": 300,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 27
+      }
+    ]
+  },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Ink Sac Run",
+      "de_de": "Sammeltour: Tintenbeutel",
+      "fr_fr": "Tournée : poche d'encre",
+      "es_es": "Ronda de saco de tinta",
+      "ja_jp": "イカスミ集めの旅"
+    },
+    "description": {
+      "en_us": "Collect 16 ink sacs. Squid drop ink sacs. Look in and near oceans.",
+      "de_de": "Sammle 16× Tintenbeutel. Tintenfische lassen Tintenbeutel fallen. Suche in und an Ozeanen.",
+      "fr_fr": "Récoltez 16× poche d'encre. Les poulpes donnent des poches d'encre. Cherchez dans les océans et à proximité.",
+      "es_es": "Recoge 16× saco de tinta. Los calamares sueltan sacos de tinta. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "イカスミ16個の収集をこなそう。イカはイカスミを落とす。海の中や近くを探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:ink_sac",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:tnt",
         "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 30
+        "amount": 48
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Quarry Duty",
-      "de_de": "Dienst: Steinbruch",
-      "fr_fr": "Service : Carrière",
-      "es_es": "Deber: Cantera",
-      "ja_jp": "採石の任務"
+      "en_us": "Deepslate Diamond Ore Shift",
+      "de_de": "Tiefenschiefer-Diamanterz",
+      "fr_fr": "Minerai de diamant des abîmes",
+      "es_es": "Mena de diamante de pizarra",
+      "ja_jp": "深層ダイヤモンド鉱石採掘シフト"
     },
     "description": {
-      "en_us": "Break 16 calcite and mine 96 andesite. Look inside amethyst geodes.",
-      "de_de": "Zerstöre 16× Kalzit und baue 96× Andesit ab. Suche in Amethystgeoden.",
-      "fr_fr": "Cassez 16× calcite et minez 96× andésite. Cherchez dans les géodes d'améthyste.",
-      "es_es": "Rompe 16× calcita y mina 96× andesita. Busca dentro de geodas de amatista.",
-      "ja_jp": "方解石16個の破壊と安山岩96個の採掘をこなそう。アメジストジオードの中を探そう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:calcite",
-        "count": 16
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:andesite",
-        "count": 96
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 41
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Build with Snow Block",
-      "de_de": "Bauen mit Schneeblock",
-      "fr_fr": "Bâtir en bloc de neige",
-      "es_es": "Construir con bloque de nieve",
-      "ja_jp": "雪ブロックで建てよう"
-    },
-    "description": {
-      "en_us": "Build something nice: place 48 snow blocks. Look in snowy biomes.",
-      "de_de": "Bau etwas Schönes: Platziere 48× Schneeblock. Suche in verschneiten Biomen.",
-      "fr_fr": "Construisez quelque chose de beau : posez 48× bloc de neige. Cherchez dans les biomes enneigés.",
-      "es_es": "Construye algo bonito: coloca 48× bloque de nieve. Busca en biomas nevados.",
-      "ja_jp": "すてきな物を建てよう：雪ブロック48個の設置。雪のバイオームを探そう。"
+      "en_us": "Mine 2 deepslate diamond ore. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Baue 2× Tiefenschiefer-Diamanterz ab. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Minez 2× minerai de diamant des abîmes. Se trouve en profondeur. Il faut au moins une pioche en fer.",
+      "es_es": "Mina 2× mena de diamante de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
+      "ja_jp": "深層ダイヤモンド鉱石2個の採掘をこなそう。地下深くで見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
     "sort": 11,
     "objectives": [
       {
-        "type": "justquests:place_block",
-        "block": "minecraft:snow_block",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 55
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "The traders are impressed.",
-          "de_de": "Die Händler sind beeindruckt.",
-          "fr_fr": "Les marchands sont impressionnés.",
-          "es_es": "Los comerciantes están impresionados.",
-          "ja_jp": "商人たちも感心している。"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Stray Hunt",
-      "de_de": "Jagd: Eiswanderer",
-      "fr_fr": "Chasse : vagabond",
-      "es_es": "Caza de errante",
-      "ja_jp": "ストレイ狩り"
-    },
-    "description": {
-      "en_us": "Time to clear the area: defeat 8 strays. Look in snowy biomes. They spawn at night and in dark caves.",
-      "de_de": "Zeit, aufzuräumen: Besiege 8× Eiswanderer. Suche in verschneiten Biomen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Il est temps de faire le ménage : vainquez 8× vagabond. Cherchez dans les biomes enneigés.",
-      "es_es": "Hora de limpiar la zona: derrota 8× errante. Busca en biomas nevados. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "一掃する時だ：ストレイ8体の討伐。雪のバイオームを探そう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 12,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:stray",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:rabbit_foot",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 85
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Dig Deepslate Gold Ore",
-      "de_de": "Tiefenschiefer-Golderz ausgraben",
-      "fr_fr": "Tâche : minerai d'or des abîmes",
-      "es_es": "Mena de oro de pizarra profunda",
-      "ja_jp": "深層金鉱石を掘り出そう"
-    },
-    "description": {
-      "en_us": "Mine 10 deepslate gold ore. Found deep underground. Needs an iron pickaxe or better.",
-      "de_de": "Baue 10× Tiefenschiefer-Golderz ab. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Minez 10× minerai d'or des abîmes. Se trouve en profondeur. Il faut au moins une pioche en fer.",
-      "es_es": "Mina 10× mena de oro de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
-      "ja_jp": "深層金鉱石10個の採掘をこなそう。地下深くで見つかる。鉄のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "objectives": [
-      {
         "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_gold_ore",
-        "count": 10
+        "block": "minecraft:deepslate_diamond_ore",
+        "count": 2
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 5
+        "item": "minecraft:amethyst_shard",
+        "count": 16
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:baked_potato",
+        "count": 17
       },
       {
         "type": "justquests:xp",
@@ -195,43 +118,81 @@
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Need Prismarine Shards",
-      "de_de": "Prismarinscherbe gesucht",
-      "fr_fr": "On cherche : éclat de prismarine",
-      "es_es": "Tarea: fragmento de prismarina",
-      "ja_jp": "プリズマリンの欠片求む"
+      "en_us": "Earthworks Duty",
+      "de_de": "Dienst: Erdarbeiten",
+      "fr_fr": "Service : Terrassement",
+      "es_es": "Deber: Excavación",
+      "ja_jp": "土木の任務"
     },
     "description": {
-      "en_us": "Gather 6 prismarine shards. Found at ocean monuments. Needs an iron pickaxe or better.",
-      "de_de": "Trage 6× Prismarinscherbe zusammen. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Rassemblez 6× éclat de prismarine. Se trouve dans les monuments sous-marins. Il faut au moins une pioche en fer.",
-      "es_es": "Reúne 6× fragmento de prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
-      "ja_jp": "プリズマリンの欠片6個の採集をこなそう。海底神殿で見つかる。鉄のツルハシ以上が必要。"
+      "en_us": "Break 96 gravel and smelt 48 bricks. Smelt clay balls. Look along rivers.",
+      "de_de": "Zerstöre 96× Kies und schmelze 48× Ziegel. Brenne Tonklumpen. Suche an Flüssen.",
+      "fr_fr": "Cassez 96× gravier et faites fondre 48× brique. Faites cuire des mottes d'argile. Cherchez le long des rivières.",
+      "es_es": "Rompe 96× grava y funde 48× ladrillo. Cuece bolas de arcilla. Busca a lo largo de los ríos.",
+      "ja_jp": "砂利96個の破壊とレンガ48個の製錬をこなそう。粘土玉を焼く。川沿いを探そう。"
     },
     "category": "generated",
-    "sort": 14,
+    "sort": 11,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:prismarine_shard",
-        "count": 6
+        "type": "justquests:mine_block",
+        "block": "minecraft:gravel",
+        "count": 96
+      },
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:brick",
+        "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 7
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/simple_dungeon"
+        "item": "minecraft:book",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 27
+        "amount": 50
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Golden Carrot Order",
+      "de_de": "Bestellung: Goldene Karotte",
+      "fr_fr": "Commande de carotte dorée",
+      "es_es": "Pedido de zanahoria dorada",
+      "ja_jp": "金のニンジンの注文"
+    },
+    "description": {
+      "en_us": "Make 8 golden carrots.",
+      "de_de": "Fertige 8× Goldene Karotte an.",
+      "fr_fr": "Façonnez 8× carotte dorée.",
+      "es_es": "Haz 8× zanahoria dorada.",
+      "ja_jp": "金のニンジン8個の製作をこなそう。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:golden_carrot",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 55
       }
     ]
   },
@@ -282,106 +243,28 @@
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Redstone Dust Run",
-      "de_de": "Sammeltour: Redstone-Staub",
-      "fr_fr": "Tournée : poudre de redstone",
-      "es_es": "Ronda de polvo de redstone",
-      "ja_jp": "レッドストーンダスト集めの旅"
+      "en_us": "Cooked Mutton Batch",
+      "de_de": "Charge: Gebratenes Hammelfleisch",
+      "fr_fr": "Fournée de mouton cuit",
+      "es_es": "Hornada de cordero asado",
+      "ja_jp": "焼き羊肉のまとめ作り"
     },
     "description": {
-      "en_us": "Supplies are running low: pick up 64 redstone dust. Redstone ore drops dust. Found deep underground. Needs an iron pickaxe or better.",
-      "de_de": "Die Vorräte werden knapp: Hebe 64× Redstone-Staub auf. Redstone-Erz lässt Staub fallen. Tief unter der Erde zu finden.",
-      "fr_fr": "Les réserves s'épuisent : ramassez 64× poudre de redstone. Le minerai de redstone donne de la poudre. Se trouve en profondeur.",
-      "es_es": "Las provisiones escasean: recolecta 64× polvo de redstone. La mena de redstone suelta polvo. Se encuentra a gran profundidad.",
-      "ja_jp": "蓄えが足りない：レッドストーンダスト64個の回収。レッドストーン鉱石からダストが出る。地下深くで見つかる。鉄のツルハシ以上が必要。"
+      "en_us": "Cook 32 mutton.",
+      "de_de": "Bereite 32× Gebratenes Hammelfleisch zu.",
+      "fr_fr": "Cuisinez 32× mouton cuit.",
+      "es_es": "Cocina 32× cordero asado.",
+      "ja_jp": "焼き羊肉32個の調理をこなそう。"
     },
     "category": "generated",
     "sort": 14,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:redstone",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:blaze_powder",
-        "count": 14
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 50
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Mushroom Errand",
-      "de_de": "Besorgung: Pilze",
-      "fr_fr": "Course : Champignons",
-      "es_es": "Recado: Setas",
-      "ja_jp": "キノコのおつかい"
-    },
-    "description": {
-      "en_us": "Pick up 16 red mushrooms and eat 4 bowls of mushroom stew. Dark forests have plenty. A bowl with a red and a brown mushroom.",
-      "de_de": "Hebe 16× Roter Pilz auf und iss 4× Pilzsuppe. Dunkle Wälder haben jede Menge. Eine Schüssel mit einem roten und einem braunen Pilz.",
-      "fr_fr": "Ramassez 16× champignon rouge et mangez 4× soupe de champignons. Les forêts sombres en regorgent.",
-      "es_es": "Recolecta 16× champiñón rojo y come 4× estofado de champiñones. Los bosques oscuros tienen muchos.",
-      "ja_jp": "赤色のキノコ16個の回収とキノコシチュー4個の実食をこなそう。暗い森にたくさんある。ボウルと赤色・茶色のキノコ。"
-    },
-    "category": "generated",
-    "sort": 15,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:red_mushroom",
-        "count": 16
-      },
-      {
-        "type": "justquests:consume_item",
-        "item": "minecraft:mushroom_stew",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 95
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Book Enchantment",
-      "de_de": "Verzauberung: Buch",
-      "fr_fr": "Enchantement : livre",
-      "es_es": "Encantamiento: libro",
-      "ja_jp": "本のエンチャント"
-    },
-    "description": {
-      "en_us": "A little magic helps: enchant 5 books. Enchant books on an enchanting table; any enchantment counts.",
-      "de_de": "Ein wenig Magie hilft: Verzaubere 5× Buch. Verzaubere Bücher am Zaubertisch; jede Verzauberung zählt.",
-      "fr_fr": "Un peu de magie aide : enchantez 5× livre. Enchantez des livres sur une table d'enchantement ; tout enchantement compte.",
-      "es_es": "Un poco de magia ayuda: encanta 5× libro. Encanta libros en una mesa de encantamientos; vale cualquier encantamiento.",
-      "ja_jp": "少し魔法が必要だ：本5個へのエンチャント。エンチャントテーブルで本にエンチャントする。種類は問わない。"
-    },
-    "category": "generated",
-    "sort": 18,
-    "objectives": [
-      {
-        "type": "justquests:enchant_item",
-        "item": "minecraft:enchanted_book",
-        "count": 5
+        "type": "justquests:smelt_item",
+        "item": "minecraft:cooked_mutton",
+        "count": 32
       }
     ],
     "rewards": [
@@ -391,13 +274,127 @@
         "count": 32
       },
       {
+        "type": "justquests:xp",
+        "amount": 110
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Railway Builder",
+      "de_de": "Gleisbauer",
+      "fr_fr": "Constructeur de voies",
+      "es_es": "Constructor de vías",
+      "ja_jp": "線路づくり"
+    },
+    "description": {
+      "en_us": "Lay down a new line: make 8 detector rails and build with 20 rails. Build a railway.",
+      "de_de": "Verlege eine neue Strecke: Fertige 8× Sensorschiene an und baue mit 20× Schiene. Baue eine Bahnstrecke.",
+      "fr_fr": "Posez une nouvelle ligne : façonnez 8× rails détecteurs et construisez avec 20× rails. Construisez une voie ferrée.",
+      "es_es": "Tiende una nueva línea: haz 8× raíl detector y construye con 20× raíl. Construye una vía férrea.",
+      "ja_jp": "新しい路線を敷こう：ディテクターレール8個の製作とレール20個での建築。線路を敷こう。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:detector_rail",
+        "count": 8
+      },
+      {
+        "type": "justquests:place_block",
+        "block": "minecraft:rail",
+        "count": 20
+      }
+    ],
+    "rewards": [
+      {
         "type": "justquests:give_item",
-        "item": "minecraft:golden_carrot",
-        "count": 5
+        "item": "minecraft:iron_ingot",
+        "count": 23
       },
       {
         "type": "justquests:xp",
-        "amount": 65
+        "amount": 55
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Stop the Drowned",
+      "de_de": "Ertrunkener aufhalten",
+      "fr_fr": "Stopper : noyé",
+      "es_es": "Detener: ahogado",
+      "ja_jp": "ドラウンドを止めろ"
+    },
+    "description": {
+      "en_us": "Defeat 12 drowned. Look in and near oceans. They spawn at night and in dark caves.",
+      "de_de": "Besiege 12× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Vainquez 12× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Derrota 12× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ドラウンド12体の討伐をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 17,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:drowned",
+        "count": 12
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bookshelf",
+        "count": 3
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 85
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Camel Nursery",
+      "de_de": "Kinderstube: Dromedar",
+      "fr_fr": "Nurserie : dromadaire",
+      "es_es": "Guardería: camello",
+      "ja_jp": "ラクダの育児室"
+    },
+    "description": {
+      "en_us": "Breed 3 camels. Camels breed with cactus. Look in deserts. Villages often have them.",
+      "de_de": "Züchte 3× Dromedar. Dromedare vermehren sich mit Kaktus. Suche in Wüsten. In Dörfern gibt es sie oft.",
+      "fr_fr": "Élevez 3× dromadaire. Les dromadaires se reproduisent avec des cactus. Cherchez dans les déserts. Les villages en ont souvent.",
+      "es_es": "Cría 3× camello. Los camellos se reproducen con cactus. Busca en desiertos. Los pueblos suelen tenerlos.",
+      "ja_jp": "ラクダ3匹の繁殖をこなそう。ラクダはサボテンで繁殖する。砂漠を探そう。村によくある。"
+    },
+    "category": "generated",
+    "sort": 19,
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:camel",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:honeycomb",
+        "count": 8
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:white_wool",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 80
       }
     ]
   }

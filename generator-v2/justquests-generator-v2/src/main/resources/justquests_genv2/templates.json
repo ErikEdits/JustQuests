@@ -849,7 +849,28 @@
     "ruined_portal": "Look around ruined portals.",
     "deep_dark": "Found in the deep dark."
   },
+  "chainTitles": [
+    "{Family} Saga",
+    "{Family} Story",
+    "{Family} Chronicle",
+    "{Family} Path"
+  ],
+  "chainLeads": {
+    "first": [
+      "The first step: {list}",
+      "It all starts here: {list}"
+    ],
+    "next": [
+      "Next step: {list}",
+      "Good work so far. Now: {list}"
+    ],
+    "final": [
+      "Final step: {list}",
+      "One last task: {list}"
+    ]
+  },
   "sentences": {
+    "chainNext": "Finish it to unlock the next part.",
     "recipe": "Recipe: {hint}",
     "tag": "Any {noun} counts.",
     "dimension": "Found in {dimension}."

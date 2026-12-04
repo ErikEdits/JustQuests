@@ -1,85 +1,104 @@
 # vanilla | world seed 2 | EASY | 10 quests | day 30, Nether and End unlocked
 
-Generator v2: enabled, difficulty easy, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
+Generator v2: enabled, difficulty easy, 12 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_3  "Leather Stockpile"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective collect_item minecraft:leather ×8
-  effort 0.40 min/unit → 3.2 min (target 4.5, range 4–10 min)
-  tier 0 (always available), family livestock, profile vanilla, hints plains
-estimated 3.2 min (quick)
-reward give_item minecraft:coal_block ×1 (value 2.3) + xp 11 (value 0.9)  → 3.2 / budget 3.2
+justquests:gen/1790510400_0  "Beekeeping Saga I"  (EASY, cycle 1790510400, seed 0xDC9F…)
+chain bees part 1/3
+objective breed_animal minecraft:bee ×3
+  effort 1.50 min/unit (×1.20 bees) → 5.4 min (target 4.9, range 4–10 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees
+estimated 5.4 min (quick)
+reward give_item minecraft:sugar ×32 (value 3.2) + xp 26 (value 2.2)  → 5.4 / budget 5.4
 state: AVAILABLE
 
-justquests:gen/1790510400_0  "Jungle Log Quarry"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:jungle_log ×32
-  effort 0.10 min/unit (×1.40 jungle) → 4.5 min (target 4.6, range 4–10 min)
-  tier 0 (always available), family wood, profile vanilla, hints jungle
-estimated 4.5 min (quick)
-reward give_item minecraft:iron_ingot ×6 (value 3.6) + xp 11 (value 0.9)  → 4.5 / budget 4.5
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Dried Kelp Meal"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective consume_item minecraft:dried_kelp ×16
-  effort 0.22 min/unit (×1.20 ocean) → 4.2 min (target 5.9, range 4–10 min)
-  tier 0 (always available), family ocean, profile vanilla, hints ocean
-estimated 4.2 min (quick)
-reward give_item minecraft:glow_berries ×13 (value 3.3) + xp 12 (value 1.0) + message  → 4.3 / budget 4.2
-state: AVAILABLE
-
-justquests:gen/1790510400_1  "Fire Up Terracotta"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective smelt_item minecraft:terracotta ×16
-  effort 0.35 min/unit → 5.6 min (target 5.0, range 4–10 min)
-  tier 0 (always available), family soil, profile vanilla, hints river
-estimated 5.6 min (quick)
-reward give_item minecraft:cooked_porkchop ×8 (value 4.0) + xp 19 (value 1.6)  → 5.6 / budget 5.6
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Beetroot Soup Snack"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective consume_item minecraft:beetroot_soup ×3
-  effort 2.00 min/unit (×1.20 village) → 7.2 min (target 7.6, range 4–10 min)
-  tier 0 (always available), family crops, profile vanilla, hints village/farm
-estimated 7.2 min
-reward give_item minecraft:cooked_salmon ×6 (value 5.4) + xp 22 (value 1.8)  → 7.2 / budget 7.2
-state: AVAILABLE
-
-justquests:gen/1790510400_7  "Sky Firework Rockets"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective use_item minecraft:firework_rocket ×16
-  effort 0.50 min/unit → 8.0 min (target 5.7, range 4–10 min)
-  tier 1 (always available), family use_items, profile vanilla, hints launch
-estimated 8.0 min
-reward give_item minecraft:experience_bottle ×5 (value 6.0) + xp 24 (value 2.0)  → 8.0 / budget 8.0
+justquests:gen/1790510400_10  "Bone Meal Practice"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective use_item minecraft:bone_meal ×32
+  effort 0.15 min/unit → 4.8 min (target 4.7, range 4–10 min)
+  tier 0 (always available), family use_items, profile vanilla, hints night
+estimated 4.8 min (quick)
+reward give_item minecraft:honeycomb ×4 (value 4.0) + xp 10 (value 0.8)  → 4.8 / budget 4.8
 rejected alternatives: use_item minecraft:ender_pearl (tier 2 above EASY cap)
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Creeper Slayer"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective kill_mob minecraft:creeper ×10
-  effort 1.00 min/unit → 10.0 min (target 9.8, range 4–10 min)
-  tier 0 (always available), family monsters, profile vanilla, hints night
-estimated 10.0 min
-reward give_item minecraft:glow_ink_sac ×8 (value 8.0) + xp 24 (value 2.0)  → 10.0 / budget 10.0
+justquests:gen/1790510400_9  "Glass Supply"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective smelt_item minecraft:glass ×48
+  effort 0.10 min/unit → 4.8 min (target 4.9, range 4–10 min)
+  tier 0 (always available), family glass, profile vanilla
+estimated 4.8 min (quick)
+reward give_item minecraft:cooked_salmon ×4 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Book Crafting"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective craft_item minecraft:book ×8
-  effort 1.20 min/unit → 9.6 min (target 9.6, range 4–10 min)
-  tier 0 (always available), family library, profile vanilla
-estimated 9.6 min
-reward give_item minecraft:string ×16 (value 6.4) + xp 38 (value 3.2) + message  → 9.6 / budget 9.6
+justquests:gen/1790510400_3  "Oak Sapling Layout"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective place_block minecraft:oak_sapling ×32
+  effort 0.18 min/unit → 5.8 min (target 6.0, range 4–10 min)
+  tier 0 (always available), family forestry, profile vanilla
+estimated 5.8 min (quick)
+reward give_item minecraft:cake ×1 (value 3.0) + xp 33 (value 2.8)  → 5.8 / budget 5.8
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "White Wool Works"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective place_block minecraft:white_wool ×32
-  effort 0.30 min/unit → 9.6 min (target 9.5, range 4–10 min)
-  tier 0 (always available), family wool, profile vanilla
-estimated 9.6 min
-reward give_item minecraft:cooked_porkchop ×14 (value 7.0) + xp 31 (value 2.6)  → 9.6 / budget 9.6
+justquests:gen/1790510400_5  "Brown Mushroom Bundle"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:brown_mushroom ×16
+  effort 0.30 min/unit (×1.30 dark_forest) → 6.2 min (target 7.4, range 4–10 min)
+  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
+estimated 6.2 min
+reward give_item minecraft:arrow ×31 (value 4.6) + xp 19 (value 1.6)  → 6.2 / budget 6.2
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Coal Ore Shift"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:coal_ore ×40
-  effort 0.25 min/unit → 10.0 min (target 9.6, range 4–10 min)
-  tier 0 (always available), family coal, profile vanilla, tool wood, hints caves
-estimated 10.0 min
-reward give_item minecraft:cooked_chicken ×15 (value 7.5) + xp 30 (value 2.5)  → 10.0 / budget 10.0
+justquests:gen/1790510400_1  "Beekeeping Saga II"  (EASY, cycle 1790510400, seed 0xDC9F…)
+chain bees part 2/3 (unlocked by part 1)
+objective collect_item minecraft:honeycomb ×6
+  effort 1.00 min/unit (×1.20 bees) → 7.2 min (target 6.9, range 4–10 min)
+  tier 0 (always available), family bees, profile vanilla, tool shears, hints bees
+estimated 7.2 min
+reward give_item minecraft:bread ×12 (value 5.4) + xp 22 (value 1.8)  → 7.2 / budget 7.2
+state: AVAILABLE
+
+justquests:gen/1790510400_11  "Raw Porkchop Collector"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:porkchop ×24
+  effort 0.30 min/unit → 7.2 min (target 7.3, range 4–10 min)
+  tier 0 (always available), family livestock, profile vanilla
+estimated 7.2 min
+reward give_item minecraft:experience_bottle ×5 (value 6.0) + xp 14 (value 1.2)  → 7.2 / budget 7.2
+state: AVAILABLE
+
+justquests:gen/1790510400_4  "Hot Green Dyes"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective smelt_item minecraft:green_dye ×32
+  effort 0.16 min/unit (×1.30 desert) → 6.7 min (target 6.7, range 4–10 min)
+  tier 0 (always available), family plants, profile vanilla, hints desert
+estimated 6.7 min
+reward give_item minecraft:glass ×32 (value 3.2) + xp 41 (value 3.4)  → 6.6 / budget 6.7
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Mud Bricks Workshop"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective craft_item minecraft:mud_bricks ×16
+  effort 0.30 min/unit (×1.50 mangrove_swamp) → 7.2 min (target 6.6, range 4–10 min)
+  tier 0 (always available), family soil, profile vanilla, hints mangrove_swamp
+estimated 7.2 min
+reward give_item minecraft:lapis_lazuli ×27 (value 5.4) + xp 22 (value 1.8)  → 7.2 / budget 7.2
+state: AVAILABLE
+
+justquests:gen/1790510400_6  "Crafter Order"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective craft_item minecraft:crafter ×3
+  effort 2.50 min/unit → 7.5 min (target 7.0, range 4–10 min)
+  tier 1 (always available), family workstations, profile vanilla, tool stone
+estimated 7.5 min
+reward give_item minecraft:clock ×1 (value 5.0) + xp 30 (value 2.5)  → 7.5 / budget 7.5
+state: AVAILABLE
+
+justquests:gen/1790510400_2  "Beekeeping Saga III"  (EASY, cycle 1790510400, seed 0xDC9F…)
+chain bees part 3/3 (unlocked by part 2), reward ×1.5
+objective craft_item minecraft:candle ×6
+  effort 1.20 min/unit (×1.20 bees) → 8.6 min (target 8.1, range 4–10 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees
+estimated 8.6 min
+reward give_item minecraft:cooked_salmon ×11 (value 9.9) + xp 37 (value 3.1)  → 13.0 / budget 13.0
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Husk Bounty"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective kill_mob minecraft:husk ×8
+  effort 1.00 min/unit (×1.30 desert) → 10.4 min (target 9.4, range 4–10 min)
+  tier 0 (always available), family undead, profile vanilla, hints desert/night
+estimated 10.4 min
+reward give_item minecraft:pumpkin_pie ×8 (value 8.0) + xp 29 (value 2.4)  → 10.4 / budget 10.4
 state: AVAILABLE
 

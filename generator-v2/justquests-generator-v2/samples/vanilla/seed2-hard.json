@@ -1,41 +1,5 @@
 {
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Packed Ice Excavation",
-      "de_de": "Ausgrabung: Packeis",
-      "fr_fr": "Excavation : glace compactée",
-      "es_es": "Extracción de hielo compacto",
-      "ja_jp": "氷塊の発掘"
-    },
-    "description": {
-      "en_us": "Grab your tools: mine 32 packed ice. Look in snowy biomes. Rare, so take your time.",
-      "de_de": "Pack dein Werkzeug ein: Baue 32× Packeis ab. Suche in verschneiten Biomen. Selten, also lass dir Zeit.",
-      "fr_fr": "Prenez vos outils : minez 32× glace compactée. Cherchez dans les biomes enneigés. Rare, alors prenez votre temps.",
-      "es_es": "Coge tus herramientas: mina 32× hielo compacto. Busca en biomas nevados. Es raro, tómatelo con calma.",
-      "ja_jp": "道具を持って出かけよう：氷塊32個の採掘。雪のバイオームを探そう。珍しいので気長に探そう。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:packed_ice",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:honey_bottle",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 125
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_1": {
     "title": {
       "en_us": "Cave Survey",
       "de_de": "Höhlenerkundung",
@@ -44,326 +8,66 @@
       "ja_jp": "洞窟調査"
     },
     "description": {
-      "en_us": "Head underground: break 16 deepslate copper ore and mine 64 tuff. Found deep underground. Needs a stone pickaxe or better.",
-      "de_de": "Ab unter die Erde: Zerstöre 16× Tiefenschiefer-Kupfererz und baue 64× Tuffstein ab. Tief unter der Erde zu finden.",
-      "fr_fr": "Descendez sous terre : cassez 16× minerai de cuivre des abîmes et minez 64× tuf. Se trouve en profondeur.",
-      "es_es": "Baja bajo tierra: rompe 16× mena de cobre de pizarra profunda y mina 64× toba. Se encuentra a gran profundidad.",
-      "ja_jp": "地下へ向かおう：深層銅鉱石16個の破壊と凝灰岩64個の採掘。地下深くで見つかる。石のツルハシ以上が必要。"
+      "en_us": "Head underground: mine 8 deepslate lapis ore and mine 128 stone. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Ab unter die Erde: Baue 8× Tiefenschiefer-Lapislazulierz ab und baue 128× Stein ab. Tief unter der Erde zu finden.",
+      "fr_fr": "Descendez sous terre : minez 8× minerai de lapis-lazuli des abîmes et minez 128× roche. Se trouve en profondeur.",
+      "es_es": "Baja bajo tierra: mina 8× mena de lapislázuli de pizarra profunda y mina 128× piedra. Se encuentra a gran profundidad.",
+      "ja_jp": "地下へ向かおう：深層ラピスラズリ鉱石8個の採掘と石128個の採掘。地下深くで見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 13,
+    "sort": 16,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_copper_ore",
-        "count": 16
+        "block": "minecraft:deepslate_lapis_ore",
+        "count": 8
       },
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:tuff",
-        "count": 64
+        "block": "minecraft:stone",
+        "count": 128
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 12
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:invisibility",
-        "seconds": 300,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 48
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Enderman Menace",
-      "de_de": "Bedrohung: Enderman",
-      "fr_fr": "Menace : enderman",
-      "es_es": "Amenaza: enderman",
-      "ja_jp": "エンダーマンの脅威"
-    },
-    "description": {
-      "en_us": "Keep the area safe: slay 6 endermen. They spawn at night and in dark caves.",
-      "de_de": "Sorg für Sicherheit: Erlege 6× Enderman. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Sécurisez les environs : terrassez 6× enderman. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Mantén la zona segura: abate 6× enderman. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "辺りの安全を守ろう：エンダーマン6体の撃破。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 15,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:enderman",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:quartz",
-        "count": 32
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:fire_resistance",
-        "seconds": 480,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 90
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "More Llamas",
-      "de_de": "Nachwuchs: Lama",
-      "fr_fr": "Portée : lama",
-      "es_es": "Camada de llama",
-      "ja_jp": "ラマを増やそう"
-    },
-    "description": {
-      "en_us": "Breed 6 llamas. Llamas breed with hay bales. Look in savannas.",
-      "de_de": "Züchte 6× Lama. Lamas vermehren sich mit Strohballen. Suche in Savannen.",
-      "fr_fr": "Élevez 6× lama. Les lamas se reproduisent avec des bottes de paille. Cherchez dans les savanes.",
-      "es_es": "Cría 6× llama. Las llamas se reproducen con balas de heno. Busca en sabanas.",
-      "ja_jp": "ラマ6匹の繁殖をこなそう。ラマは干草の俵で繁殖する。サバンナを探そう。"
-    },
-    "category": "generated",
-    "sort": 18,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:llama",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bookshelf",
+        "item": "minecraft:ghast_tear",
         "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 110
+        "amount": 130
       }
     ]
   },
   "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Sweet Tooth",
-      "de_de": "Naschkatze",
-      "fr_fr": "Bec sucré",
-      "es_es": "Goloso",
-      "ja_jp": "甘党"
+      "en_us": "Village Fair",
+      "de_de": "Dorffest",
+      "fr_fr": "Fête du village",
+      "es_es": "Feria del pueblo",
+      "ja_jp": "村祭り"
     },
     "description": {
-      "en_us": "The village bake sale needs you: craft 24 bread and gather 96 melon slices. Three wheat make a loaf. Look in jungles.",
-      "de_de": "Der Kuchenbasar im Dorf braucht dich: Stelle 24× Brot her und trage 96× Melonenscheibe zusammen. Drei Weizen ergeben ein Brot.",
-      "fr_fr": "La vente de pâtisseries du village a besoin de vous : fabriquez 24× pain et rassemblez 96× tranche de pastèque. Trois blés font un pain.",
-      "es_es": "La venta de pasteles del pueblo te necesita: fabrica 24× pan y reúne 96× rodaja de sandía. Tres de trigo hacen un pan. Busca en junglas.",
-      "ja_jp": "村の焼き菓子バザーがあなたを待っている：パン24個の作成とスイカの薄切り96個の採集。小麦3個でパンが1個できる。ジャングルを探そう。"
+      "en_us": "The fair opens soon: make 64 cookies and breed 12 cows. Recipe: wheat and cocoa beans. Cows breed with wheat. Look in plains.",
+      "de_de": "Der Markt öffnet bald: Fertige 64× Keks an und züchte 12× Kuh. Rezept: Weizen und Kakaobohnen. Kühe vermehren sich mit Weizen.",
+      "fr_fr": "La foire ouvre bientôt : façonnez 64× cookie et élevez 12× vache. Recette : du blé et des fèves de cacao. Cherchez dans les plaines.",
+      "es_es": "La feria abre pronto: haz 64× galleta y cría 12× vaca. Receta: trigo y semillas de cacao. Las vacas se reproducen con trigo.",
+      "ja_jp": "もうすぐお祭りが始まる：クッキー64個の製作とウシ12匹の繁殖。レシピ：小麦とカカオ豆。ウシは小麦で繁殖する。平原を探そう。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 18,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:bread",
-        "count": 24
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:melon_slice",
-        "count": 96
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:copper_ingot",
-        "count": 32
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 145
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Eye of Ender Order",
-      "de_de": "Bestellung: Enderauge",
-      "fr_fr": "Commande d'oeil de l'Ender",
-      "es_es": "Pedido de ojo de ender",
-      "ja_jp": "エンダーアイの注文"
-    },
-    "description": {
-      "en_us": "Make 4 eyes of ender. Recipe: blaze powder and an ender pearl.",
-      "de_de": "Fertige 4× Enderauge an. Rezept: Lohenstaub und eine Enderperle.",
-      "fr_fr": "Façonnez 4× oeil de l'Ender. Recette : de la poudre de Blaze et une perle de l'Ender.",
-      "es_es": "Haz 4× ojo de ender. Receta: polvo de blaze y una perla de ender.",
-      "ja_jp": "エンダーアイ4個の製作をこなそう。レシピ：ブレイズパウダーとエンダーパール。"
-    },
-    "category": "generated",
-    "sort": 20,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:ender_eye",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:sea_lantern",
-        "count": 2
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:dolphins_grace",
-        "seconds": 300,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 205
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Campfire Dinner",
-      "de_de": "Lagerfeueressen",
-      "fr_fr": "Dîner au feu de camp",
-      "es_es": "Cena junto al fuego",
-      "ja_jp": "焚き火のディナー"
-    },
-    "description": {
-      "en_us": "Feed the camp: cook 8 salmon and eat 6 cooked cod. Use a fishing rod.",
-      "de_de": "Versorge das Lager: Bereite 8× Gebratener Lachs zu und iss 6× Gebratener Kabeljau. Benutze eine Angel.",
-      "fr_fr": "Nourrissez le camp : cuisinez 8× saumon cuit et mangez 6× morue cuite. Utilisez une canne à pêche.",
-      "es_es": "Alimenta el campamento: cocina 8× salmón ahumado y come 6× bacalao cocinado. Usa una caña de pescar.",
-      "ja_jp": "キャンプのみんなに食事を：焼き鮭8個の調理と焼き鱈6個の実食。釣竿を使う。"
-    },
-    "category": "generated",
-    "sort": 21,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 8
-      },
-      {
-        "type": "justquests:consume_item",
-        "item": "minecraft:cooked_cod",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal_block",
-        "count": 4
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_lazuli",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 230
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Hot Popped Chorus Fruit",
-      "de_de": "Glühend: Geplatzte Chorusfrucht",
-      "fr_fr": "Brûlant : chorus éclaté",
-      "es_es": "Al rojo: fruta chorus horneada",
-      "ja_jp": "アツアツの焼いたコーラスフルーツ"
-    },
-    "description": {
-      "en_us": "Smelt 48 popped chorus fruit. Grows on the outer End islands.",
-      "de_de": "Schmelze 48× Geplatzte Chorusfrucht. Wächst auf den äußeren Endinseln.",
-      "fr_fr": "Faites fondre 48× chorus éclaté. Pousse sur les îles extérieures de l'End.",
-      "es_es": "Funde 48× fruta chorus horneada. Crece en las islas exteriores del End.",
-      "ja_jp": "焼いたコーラスフルーツ48個の製錬をこなそう。エンドの外縁の島に生える。"
-    },
-    "category": "generated",
-    "sort": 21,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:popped_chorus_fruit",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bookshelf",
-        "count": 4
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/village/village_weaponsmith"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 70
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Ranch Hand",
-      "de_de": "Rancharbeiter",
-      "fr_fr": "Garçon de ferme",
-      "es_es": "Peón del rancho",
-      "ja_jp": "牧場の手伝い"
-    },
-    "description": {
-      "en_us": "The ranch needs a hand: breed 12 sheep and breed 12 chickens. Sheep breed with wheat. Chickens breed with seeds.",
-      "de_de": "Die Ranch braucht Hilfe: Züchte 12× Schaf und züchte 12× Huhn. Schafe vermehren sich mit Weizen. Hühner vermehren sich mit Samen.",
-      "fr_fr": "Le ranch a besoin d'un coup de main : élevez 12× mouton et élevez 12× poule. Les moutons se reproduisent avec du blé.",
-      "es_es": "El rancho necesita ayuda: cría 12× oveja y cría 12× pollo. Las ovejas se reproducen con trigo. Los pollos se reproducen con semillas.",
-      "ja_jp": "牧場が人手を求めている：ヒツジ12匹の繁殖とニワトリ12匹の繁殖。ヒツジは小麦で繁殖する。ニワトリは種で繁殖する。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:sheep",
-        "count": 12
+        "item": "minecraft:cookie",
+        "count": 64
       },
       {
         "type": "justquests:breed_animal",
-        "entity": "minecraft:chicken",
+        "entity": "minecraft:cow",
         "count": 12
       }
     ],
@@ -374,53 +78,330 @@
         "count": 15
       },
       {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/desert_pyramid"
+        "type": "justquests:effect",
+        "effect": "minecraft:speed",
+        "seconds": 480,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 85
+        "amount": 75
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Gather Breeze Rods",
-      "de_de": "Böenrute sammeln",
-      "fr_fr": "Récolte de bâton de breeze",
-      "es_es": "Recolectar vara de breeze",
-      "ja_jp": "ブリーズロッドを集めよう"
+      "en_us": "Sand and Sun",
+      "de_de": "Sand und Sonne",
+      "fr_fr": "Sable et soleil",
+      "es_es": "Arena y sol",
+      "ja_jp": "砂と太陽"
     },
     "description": {
-      "en_us": "Supplies are running low: pick up 6 breeze rods. Breezes drop breeze rods. Found in trial chambers.",
-      "de_de": "Die Vorräte werden knapp: Hebe 6× Böenrute auf. Böen lassen Böenruten fallen. In Prüfungskammern zu finden.",
-      "fr_fr": "Les réserves s'épuisent : ramassez 6× bâton de breeze. Les breezes donnent des bâtons de Breeze. Se trouve dans les chambres des épreuves.",
-      "es_es": "Las provisiones escasean: recolecta 6× vara de breeze. Los breezes sueltan varas de breeze. Se encuentra en cámaras de desafío.",
-      "ja_jp": "蓄えが足りない：ブリーズロッド6個の回収。ブリーズはブリーズロッドを落とす。トライアルチャンバーで見つかる。"
+      "en_us": "Brave the desert: smelt 48 green dyes and hunt 8 husks. Smelt cactus. Look in deserts. They spawn at night and in dark caves.",
+      "de_de": "Trotze der Wüste: Schmelze 48× Grüner Farbstoff und jage 8× Wüstenzombie. Schmelze Kaktus. Suche in Wüsten.",
+      "fr_fr": "Bravez le désert : faites fondre 48× teinture verte et chassez 8× momifié. Faites cuire des cactus. Cherchez dans les déserts.",
+      "es_es": "Desafía el desierto: funde 48× tinte verde y caza 8× disecado. Funde cactus. Busca en desiertos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "砂漠に挑もう：緑色の染料48個の製錬とハスク8体の狩猟。サボテンを焼く。砂漠を探そう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 23,
+    "sort": 20,
+    "mode": "all",
     "objectives": [
       {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:green_dye",
+        "count": 48
+      },
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:husk",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 10
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 105
+      }
+    ]
+  },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Netherite Scrap Supply",
+      "de_de": "Nachschub: Netheritplatten",
+      "fr_fr": "Stock de fragments de netherite",
+      "es_es": "Tarea: fragmentos de netherita",
+      "ja_jp": "ネザライトの欠片の補給"
+    },
+    "description": {
+      "en_us": "Smelt one netherite scrap. Rare, so take your time. Found in the Nether. Needs a diamond pickaxe.",
+      "de_de": "Schmelze 1× Netheritplatten. Selten, also lass dir Zeit. Zu finden im Nether. Braucht eine Diamantspitzhacke.",
+      "fr_fr": "Faites fondre 1× fragments de netherite. Rare, alors prenez votre temps. Se trouve dans le Nether. Il faut une pioche en diamant.",
+      "es_es": "Funde 1× fragmentos de netherita. Es raro, tómatelo con calma. Se encuentra en el Nether. Necesita un pico de diamante.",
+      "ja_jp": "ネザライトの欠片1個の製錬をこなそう。珍しいので気長に探そう。ネザーで見つかる。ダイヤモンドのツルハシが必要。"
+    },
+    "category": "generated",
+    "sort": 21,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:netherite_scrap",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:slime_ball",
+        "count": 8
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 115
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Cold Snap",
+      "de_de": "Kälteeinbruch",
+      "fr_fr": "Vague de froid",
+      "es_es": "Ola de frío",
+      "ja_jp": "寒波到来"
+    },
+    "description": {
+      "en_us": "Get ready for the cold: break 32 packed ice and gather 48 wool. Look in snowy biomes. Rare, so take your time. Shear sheep. Any wool counts.",
+      "de_de": "Mach dich bereit für die Kälte: Zerstöre 32× Packeis und trage 48× Wolle zusammen. Suche in verschneiten Biomen. Selten, also lass dir Zeit.",
+      "fr_fr": "Préparez-vous au froid : cassez 32× glace compactée et rassemblez 48× laine. Cherchez dans les biomes enneigés. Tondez des moutons.",
+      "es_es": "Prepárate para el frío: rompe 32× hielo compacto y reúne 48× lana. Busca en biomas nevados. Es raro, tómatelo con calma. Esquila ovejas.",
+      "ja_jp": "寒さに備えよう：氷塊32個の破壊と羊毛48個の採集。雪のバイオームを探そう。珍しいので気長に探そう。ヒツジの毛を刈る。羊毛なら種類は問わない。"
+    },
+    "category": "generated",
+    "sort": 25,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:packed_ice",
+        "count": 32
+      },
+      {
         "type": "justquests:collect_item",
-        "item": "minecraft:breeze_rod",
+        "item": "#minecraft:wool",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 13
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 110
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Craft Diamond Helmet",
+      "de_de": "Diamanthelm herstellen",
+      "fr_fr": "Fabriquer : casque en diamant",
+      "es_es": "Fabricar casco de diamante",
+      "ja_jp": "ダイヤモンドのヘルメットを作ろう"
+    },
+    "description": {
+      "en_us": "Your crafting table has work: craft a diamond helmet.",
+      "de_de": "Deine Werkbank hat zu tun: Stelle 1× Diamanthelm her.",
+      "fr_fr": "Votre établi a du travail : fabriquez 1× casque en diamant.",
+      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 1× casco de diamante.",
+      "ja_jp": "クラフトの時間：ダイヤモンドのヘルメット1個の作成。"
+    },
+    "category": "generated",
+    "sort": 25,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:diamond_helmet",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:ender_pearl",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 210
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Mining Expedition",
+      "de_de": "Bergbau-Expedition",
+      "fr_fr": "Expédition minière",
+      "es_es": "Expedición minera",
+      "ja_jp": "採掘遠征"
+    },
+    "description": {
+      "en_us": "Head underground: mine 40 copper ore and pick up 64 redstone dust. Found in caves. Redstone ore drops dust. Found deep underground.",
+      "de_de": "Ab unter die Erde: Baue 40× Kupfererz ab und hebe 64× Redstone-Staub auf. In Höhlen zu finden. Redstone-Erz lässt Staub fallen.",
+      "fr_fr": "Descendez sous terre : minez 40× minerai de cuivre et ramassez 64× poudre de redstone. Se trouve dans les grottes. Se trouve en profondeur.",
+      "es_es": "Baja bajo tierra: mina 40× mena de cobre y recolecta 64× polvo de redstone. Se encuentra en cuevas. La mena de redstone suelta polvo.",
+      "ja_jp": "地下へ向かおう：銅鉱石40個の採掘とレッドストーンダスト64個の回収。洞窟で見つかる。レッドストーン鉱石からダストが出る。地下深くで見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 26,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:copper_ore",
+        "count": 40
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:redstone",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:arrow",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:magma_cream",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 325
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Wither Skeleton Menace",
+      "de_de": "Bedrohung: Wither-Skelett",
+      "fr_fr": "Menace : wither squelette",
+      "es_es": "Amenaza: esqueleto del wither",
+      "ja_jp": "ウィザースケルトンの脅威"
+    },
+    "description": {
+      "en_us": "Slay 6 wither skeletons. Found in Nether fortresses.",
+      "de_de": "Erlege 6× Wither-Skelett. In Netherfestungen zu finden.",
+      "fr_fr": "Terrassez 6× wither squelette. Se trouve dans les forteresses du Nether.",
+      "es_es": "Abate 6× esqueleto del wither. Se encuentra en fortalezas del Nether.",
+      "ja_jp": "ウィザースケルトン6体の撃破をこなそう。ネザー要塞で見つかる。"
+    },
+    "category": "generated",
+    "sort": 26,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:wither_skeleton",
         "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:netherite_scrap",
-        "count": 1
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_block",
+        "item": "minecraft:bookshelf",
         "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 175
+        "amount": 260
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Pillager Slayer",
+      "de_de": "Plünderer-Bezwinger",
+      "fr_fr": "Tueur de pillard",
+      "es_es": "Cazador de saqueador",
+      "ja_jp": "ピリジャースレイヤー"
+    },
+    "description": {
+      "en_us": "Hunt 8 pillagers. Found at pillager outposts.",
+      "de_de": "Jage 8× Plünderer. An Plündererposten zu finden.",
+      "fr_fr": "Chassez 8× pillard. Se trouve aux avant-postes de pillards.",
+      "es_es": "Caza 8× saqueador. Se encuentra en puestos de saqueadores.",
+      "ja_jp": "ピリジャー8体の狩猟をこなそう。ピリジャーの前哨基地で見つかる。"
+    },
+    "category": "generated",
+    "sort": 26,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:pillager",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:ender_pearl",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 230
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Prismarine Shard Run",
+      "de_de": "Sammeltour: Prismarinscherbe",
+      "fr_fr": "Tournée : éclat de prismarine",
+      "es_es": "Ronda de fragmento de prismarina",
+      "ja_jp": "プリズマリンの欠片集めの旅"
+    },
+    "description": {
+      "en_us": "Gather 16 prismarine shards. Found at ocean monuments. Needs an iron pickaxe or better.",
+      "de_de": "Trage 16× Prismarinscherbe zusammen. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Rassemblez 16× éclat de prismarine. Se trouve dans les monuments sous-marins. Il faut au moins une pioche en fer.",
+      "es_es": "Reúne 16× fragmento de prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
+      "ja_jp": "プリズマリンの欠片16個の採集をこなそう。海底神殿で見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 38,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:prismarine_shard",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 210
       }
     ]
   }

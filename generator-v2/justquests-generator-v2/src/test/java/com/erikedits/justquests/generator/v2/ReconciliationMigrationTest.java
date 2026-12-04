@@ -101,7 +101,7 @@ class ReconciliationMigrationTest {
         assertTrue(g.servedQuests().containsKey(active), "active v1 quest is retained");
         assertFalse(g.servedQuests().containsKey("justquests:gen/1789990000000_1"), "inactive v1 quest is dropped");
         assertEquals(ClaimState.CLAIMED, g.claim(active).state());
-        assertEquals(5 + 1, g.servedQuests().size());
+        assertEquals(5 + 1, TestSupport.boardSlots(g.servedQuests()));
         GenState s = GenState.fromJson(Json.parseObject(host.store.files.get(GenState.FILE)));
         assertTrue(s.history.containsKey("collect_item:minecraft:oak_log"), "v1 history converted");
         assertTrue(s.history.containsKey("kill_mob:minecraft:husk"));

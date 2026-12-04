@@ -61,6 +61,17 @@ public final class QuestDraft {
     public double budget;
     public double rewardValue;
     public boolean quick;
+    /**
+     * 0.6.5 quest chains: this quest's part (1 = first, 0 = not in a chain), the number of parts, the part
+     * before it (its id goes into "requires"), the chain's family and title template, and the reward factor
+     * (the last part pays more).
+     */
+    public int chainPart;
+    public int chainLength;
+    public QuestDraft chainPrev;
+    public String chainFamily;
+    public int chainTitleChoice;
+    public double rewardBonus = 1.0;
 
     public int tier() {
         int t = 0;

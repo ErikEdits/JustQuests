@@ -137,6 +137,8 @@ generator:
   stats: true
   # let the generator tune its time estimates from how long quests really take
   adaptiveBalancing: false
+  # a set may hold a chain of 2-3 quests, each unlocked by the one before; the last one pays more
+  questChains: true
 
 # After each JustQuests update, fields a quest doesn't have yet are written into the quest files of the
 # quests folders (plugins/JustQuests/quests and the main world's datapack folders, sub-folders too; never

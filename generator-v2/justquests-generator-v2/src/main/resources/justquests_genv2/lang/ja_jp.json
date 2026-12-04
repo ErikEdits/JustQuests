@@ -630,11 +630,32 @@
         "金床が待っている：{list}"
       ]
     },
+    "chainTitles": [
+      "{Family}の物語",
+      "{Family}の伝説",
+      "{Family}の記録",
+      "{Family}の道"
+    ],
+    "chainLeads": {
+      "first": [
+        "最初の一歩：{list}",
+        "すべてはここから：{list}"
+      ],
+      "next": [
+        "次の段階：{list}",
+        "ここまでお見事。次は：{list}"
+      ],
+      "final": [
+        "最後の段階：{list}",
+        "最後の仕事：{list}"
+      ]
+    },
     "sentences": {
       "tag": "{noun}なら種類は問わない。",
       "dimension": "{dimension}で見つかる。",
       "list": "{list}をこなそう",
-      "recipe": "レシピ：{hint}"
+      "recipe": "レシピ：{hint}",
+      "chainNext": "達成すると次の章が解放される。"
     },
     "tools": {
       "stone": "石のツルハシ以上が必要",

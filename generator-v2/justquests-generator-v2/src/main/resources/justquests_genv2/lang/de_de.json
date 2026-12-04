@@ -630,11 +630,32 @@
         "Der Amboss wartet: {list}"
       ]
     },
+    "chainTitles": [
+      "Saga: {Family}",
+      "Geschichte: {Family}",
+      "Chronik: {Family}",
+      "Weg: {Family}"
+    ],
+    "chainLeads": {
+      "first": [
+        "Der erste Schritt: {list}",
+        "Hier fängt alles an: {list}"
+      ],
+      "next": [
+        "Nächster Schritt: {list}",
+        "Gut gemacht bis hier. Jetzt: {list}"
+      ],
+      "final": [
+        "Letzter Schritt: {list}",
+        "Eine letzte Aufgabe: {list}"
+      ]
+    },
     "sentences": {
       "tag": "Jede Sorte zählt.",
       "dimension": "Zu finden {dimension_in}.",
       "list": "{list}",
-      "recipe": "Rezept: {hint}"
+      "recipe": "Rezept: {hint}",
+      "chainNext": "Schaffst du das, wird der nächste Teil frei."
     },
     "tools": {
       "stone": "Braucht mindestens eine Steinspitzhacke",

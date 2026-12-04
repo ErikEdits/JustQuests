@@ -100,8 +100,10 @@ def build(templates, themes, profiles, messages, tags):
         _aligned(where + ".fallbackTitles", templates["fallbackTitles"], local.get("fallbackTitles"), problems)
         _aligned(where + ".comboTitles", templates["comboTitles"], local.get("comboTitles"), problems)
         _aligned(where + ".leads", templates["leads"], local.get("leads"), problems)   # 0.6.5
+        _aligned(where + ".chainTitles", templates["chainTitles"], local.get("chainTitles"), problems)
+        _aligned(where + ".chainLeads", templates["chainLeads"], local.get("chainLeads"), problems)
         sentences = local.get("sentences", {})
-        for k in ("tag", "dimension", "list", "recipe"):
+        for k in ("tag", "dimension", "list", "recipe", "chainNext"):
             if not sentences.get(k):
                 problems.append("%s.sentences: missing %s" % (where, k))
         tpl = {
@@ -111,6 +113,8 @@ def build(templates, themes, profiles, messages, tags):
             "fallbackTitles": local.get("fallbackTitles"),
             "comboTitles": local.get("comboTitles"),
             "leads": local.get("leads"),
+            "chainTitles": local.get("chainTitles"),
+            "chainLeads": local.get("chainLeads"),
             "sentences": sentences,
             "tools": _pick(common["tools"], idx, "common.tools", templates["tools"], problems),
             "hints": _pick(common["hints"], idx, "common.hints", templates["hints"], problems),

@@ -34,6 +34,9 @@ public final class TextBuilder {
     static final int SRC_TYPE = 2;
     static final int SRC_FALLBACK = 3;
     static final int SRC_NUMERAL = 4;
+    /** 0.6.5: a part of a quest chain ("Lumber Saga II"). */
+    static final int SRC_CHAIN = 5;
+    private static final String[] CHAIN_NUMERALS = {" I", " II", " III", " IV", " V"};
     private static final String[] NUMERALS = {"", " II", " III", " IV", " V", " VI", " VII", " VIII", " IX", " X"};
     private static final Pattern COLON_LIST = Pattern.compile("[:：]\\s*\\{list\\}");
 
@@ -64,6 +67,14 @@ public final class TextBuilder {
 
     /** Picks a title not in {@code used} (lower-case set; not modified). Returns null if none fits. */
     public String title(QuestDraft d, Set<String> used, Rng rng) {
+        if (d.chainPart > 0 && d.chainFamily != null) {
+            String s = chainTitle(en, d);
+            if (!used.contains(s.toLowerCase(Locale.ROOT))) {
+                d.titleSource = SRC_CHAIN;
+                d.titleIndex = d.chainTitleChoice;
+                return s;
+            }
+        }
         List<Option> options = new ArrayList<>();
         for (int i : order(d.themeNames.size(), rng)) {
             options.add(new Option(d.themeNames.get(i), SRC_THEME, i));
@@ -103,6 +114,35 @@ public final class TextBuilder {
         d.titleSource = pick.src();
         d.titleIndex = pick.idx();
         return pick.text();
+    }
+
+    /** A random chain title template for a new chain (all its parts use it). */
+    public int pickChainTitle(Rng rng) {
+        return t.chainTitles.isEmpty() ? 0 : rng.nextInt(t.chainTitles.size());
+    }
+
+    /**
+     * "Lumber Saga II": the chain's template, or the next one that still fits with the chain's longest
+     * numeral (so all parts read alike), else the family name alone with the numeral.
+     */
+    private String chainTitle(Localization l, QuestDraft d) {
+        List<String> tpls = l.templates.chainTitles;
+        String numeral = CHAIN_NUMERALS[Math.min(CHAIN_NUMERALS.length, Math.max(1, d.chainPart)) - 1];
+        String longest = CHAIN_NUMERALS[Math.min(CHAIN_NUMERALS.length, Math.max(1, d.chainLength)) - 1];
+        String family = familyName(l, d.chainFamily);
+        for (int k = 0; k < tpls.size(); k++) {
+            String tpl = tpls.get(Math.floorMod(d.chainTitleChoice + k, tpls.size()));
+            String base = Localization.capitalize(tpl.replace("{Family}", family));
+            if (base.length() + longest.length() <= TITLE_MAX && !base.contains("{")) {
+                return base + numeral;
+            }
+        }
+        return shortenWords(Localization.capitalize(family), TITLE_MAX - longest.length()) + numeral;
+    }
+
+    /** Which lead-ins a chain part takes: "first", "next" or "final". */
+    private static String chainStage(QuestDraft d) {
+        return d.chainPart <= 1 ? "first" : d.chainPart >= d.chainLength ? "final" : "next";
     }
 
     private static List<String> typeTitles(Templates tpl, QuestDraft.Objective main) {
@@ -309,7 +349,11 @@ public final class TextBuilder {
         int themeIdx = themeTemplates != null && !themeTemplates.isEmpty() ? rng.nextInt(themeTemplates.size()) : -1;
         // 0.6.5: a quest with one objective and no theme sometimes gets a short lead-in
         int leadIdx = -1;
-        if (themeIdx < 0 && d.objectives.size() == 1) {
+        if (d.chainPart > 0) {
+            // a chain part always says where in the chain it stands
+            List<String> leads = t.chainLeads.getOrDefault(chainStage(d), List.of());
+            leadIdx = leads.isEmpty() ? -1 : rng.nextInt(leads.size());
+        } else if (themeIdx < 0 && d.objectives.size() == 1) {
             List<String> leads = t.leads.getOrDefault(d.objectives.get(0).c().type(), List.of());
             if (!leads.isEmpty() && rng.chance(LEAD_CHANCE)) {
                 leadIdx = rng.nextInt(leads.size());
@@ -337,7 +381,8 @@ public final class TextBuilder {
         String tpl = themeTemplates != null && d.themeDescriptionChoice >= 0
             && d.themeDescriptionChoice < themeTemplates.size() ? themeTemplates.get(d.themeDescriptionChoice) : null;
         if (tpl == null && d.leadChoice >= 0 && d.objectives.size() == 1) {
-            List<String> leads = l.templates.leads.get(d.objectives.get(0).c().type());
+            List<String> leads = d.chainPart > 0 ? l.templates.chainLeads.get(chainStage(d))
+                : l.templates.leads.get(d.objectives.get(0).c().type());
             tpl = leads != null && d.leadChoice < leads.size() ? leads.get(d.leadChoice) : null;
         }
         if (tpl != null) {
@@ -361,6 +406,12 @@ public final class TextBuilder {
             }
         }
         Set<String> hints = new LinkedHashSet<>();
+        if (d.chainPart > 0 && d.chainPart < d.chainLength) {
+            String next = l.templates.sentence("chainNext", null);
+            if (next != null && !next.isBlank()) {
+                hints.add(next);   // before the other hints: the most useful thing to know
+            }
+        }
         for (QuestDraft.Objective o : d.objectives) {
             for (Hint h : hints(o.c())) {
                 // only the strongest pickaxe requirement is mentioned
@@ -455,6 +506,9 @@ public final class TextBuilder {
             case SRC_FALLBACK:
                 s = at(l.templates.fallbackTitles, idx);
                 s = s == null ? null : fill(l, s, main);
+                break;
+            case SRC_CHAIN:
+                s = chainTitle(l, d);
                 break;
             default:
                 break;

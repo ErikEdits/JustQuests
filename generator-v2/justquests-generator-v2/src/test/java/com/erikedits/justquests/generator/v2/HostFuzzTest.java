@@ -357,7 +357,7 @@ class HostFuzzTest {
         h.capabilitiesThrow = false;
         h.validatorReturnsNull = false;
         assertDoesNotThrow(g::reroll);
-        assertEquals(10, g.servedQuests().size(), base.log.lines.toString());
+        assertEquals(10, TestSupport.boardSlots(g.servedQuests()), base.log.lines.toString());
         assertServedSane(h, g, "recovered");
     }
 

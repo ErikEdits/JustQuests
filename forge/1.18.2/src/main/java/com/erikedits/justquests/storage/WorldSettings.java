@@ -46,6 +46,7 @@ public final class WorldSettings {
     private static List<String> generatorDisabledProfiles = new ArrayList<>();
     private static boolean generatorAdaptiveBalancing = false;
     private static boolean generatorStats = true;
+    private static boolean generatorQuestChains = true;   // 0.6.5
     // badges and the JustQuests Discord (0.6.0)
     private static boolean discordLink = true;
     private static String discordApi = com.erikedits.justquests.discord.DiscordLink.DEFAULT_API;
@@ -161,6 +162,7 @@ public final class WorldSettings {
         }
         generatorAdaptiveBalancing = bool(o, "generatorAdaptiveBalancing", generatorAdaptiveBalancing);
         generatorStats = bool(o, "generatorStats", generatorStats);
+        generatorQuestChains = bool(o, "generatorQuestChains", generatorQuestChains);
         discordLink = bool(o, "discordLink", discordLink);
         discordApi = string(o, "discordApi", discordApi);
         badgeInName = bool(o, "badgeInName", badgeInName);
@@ -262,6 +264,7 @@ public final class WorldSettings {
         o.add("generatorDisabledProfiles", profiles);
         o.addProperty("generatorAdaptiveBalancing", generatorAdaptiveBalancing);
         o.addProperty("generatorStats", generatorStats);
+        o.addProperty("generatorQuestChains", generatorQuestChains);
         o.addProperty("discordLink", discordLink);
         o.addProperty("discordApi", discordApi);
         o.addProperty("badgeInName", badgeInName);
@@ -318,6 +321,8 @@ public final class WorldSettings {
 
     public static boolean generatorStats() { return generatorStats; }
 
+    public static boolean generatorQuestChains() { return generatorQuestChains; }
+
     public static boolean discordLink() { return discordLink; }
 
     public static String discordApi() { return discordApi; }
@@ -345,6 +350,7 @@ public final class WorldSettings {
         generatorDisabledProfiles = new ArrayList<>();
         generatorAdaptiveBalancing = false;
         generatorStats = true;
+        generatorQuestChains = true;
         discordLink = true;
         discordApi = com.erikedits.justquests.discord.DiscordLink.DEFAULT_API;
         badgeInName = true;
@@ -371,6 +377,7 @@ public final class WorldSettings {
         + "generatorDisabledProfiles: mod profiles to ignore, e.g. [\"create\"]. "
         + "generatorAdaptiveBalancing: let the generator tune its time estimates from how long quests really take. "
         + "generatorStats: record anonymous statistics in justquests/generator_v2_stats.json. "
+        + "generatorQuestChains: a set of generated quests may hold a chain of 2-3 quests, each unlocked by the one before. "
         + "discordLink: players may link their badges to the JustQuests Discord with /quest discord link <code> (nothing is sent before they do; false turns it off). "
         + "discordApi: the Discord bot's address (an own bot with the same API can be used). "
         + "badgeInName: the sign of a player's badge stands before their name in the chat and the tab list. "

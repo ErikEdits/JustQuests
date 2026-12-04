@@ -1,194 +1,143 @@
 {
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Stable Hand",
-      "de_de": "Stallbursche",
-      "fr_fr": "Palefrenier",
-      "es_es": "Mozo de cuadra",
-      "ja_jp": "厩務員"
+      "en_us": "Construction Job",
+      "de_de": "Baustellenjob",
+      "fr_fr": "Travaux de construction",
+      "es_es": "Trabajo de obra",
+      "ja_jp": "建設の仕事"
     },
     "description": {
-      "en_us": "The stable needs work: breed 2 donkeys and make 5 hay blocks. Donkeys breed with golden carrots or apples. Look in plains.",
-      "de_de": "Im Stall gibt es Arbeit: Züchte 2× Esel und fertige 5× Strohballen an. Esel vermehren sich mit goldenen Karotten oder Äpfeln.",
-      "fr_fr": "L'écurie a besoin de bras : élevez 2× âne et façonnez 5× botte de paille. Les ânes se reproduisent avec des carottes dorées ou des pommes.",
-      "es_es": "El establo necesita trabajo: cría 2× burro y haz 5× bala de heno. Los burros se reproducen con zanahorias doradas o manzanas.",
-      "ja_jp": "厩舎に仕事がある：ロバ2匹の繁殖と干草の俵5個の製作。ロバは金のニンジンかリンゴで繁殖する。平原を探そう。小麦9個で干草の俵になる。畑で育てよう。"
+      "en_us": "The builders need material: smelt 48 deepslate and place 64 glass. Smelt cobbled deepslate. Found deep underground.",
+      "de_de": "Die Bauleute brauchen Material: Schmelze 48× Tiefenschiefer und platziere 64× Glas. Brenne Bruchtiefenschiefer.",
+      "fr_fr": "Les bâtisseurs ont besoin de matériaux : faites fondre 48× ardoise des abîmes et posez 64× verre. Faites cuire des pierres des abîmes.",
+      "es_es": "Los constructores necesitan material: funde 48× pizarra profunda y coloca 64× cristal. Funde pizarra profunda rocosa.",
+      "ja_jp": "建築家たちが資材を求めている：深層岩48個の製錬とガラス64個の設置。深層岩の丸石を焼く。地下深くで見つかる。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 14,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:donkey",
-        "count": 2
+        "type": "justquests:smelt_item",
+        "item": "minecraft:deepslate",
+        "count": 48
       },
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:hay_block",
-        "count": 5
+        "type": "justquests:place_block",
+        "block": "minecraft:glass",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:amethyst_shard",
-        "count": 16
+        "item": "minecraft:bone_meal",
+        "count": 32
       },
       {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/village/village_weaponsmith"
+        "type": "justquests:give_item",
+        "item": "minecraft:gold_ingot",
+        "count": 11
       },
       {
         "type": "justquests:xp",
-        "amount": 145
+        "amount": 70
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Lumber Duty",
-      "de_de": "Dienst: Holz",
-      "fr_fr": "Service : Bois",
-      "es_es": "Deber: Madera",
-      "ja_jp": "木材の任務"
+      "en_us": "Chorus Chores",
+      "de_de": "Arbeiten: Chorus",
+      "fr_fr": "Corvées : Chorus",
+      "es_es": "Tareas: Chorus",
+      "ja_jp": "コーラスの雑用"
     },
     "description": {
-      "en_us": "Break 64 jungle logs and break 64 oak logs. Look in jungles.",
-      "de_de": "Zerstöre 64× Tropenbaumstamm und zerstöre 64× Eichenstamm. Suche in Dschungeln.",
-      "fr_fr": "Cassez 64× bûche d'acajou et cassez 64× bûche de chêne. Cherchez dans les jungles.",
-      "es_es": "Rompe 64× tronco de jungla y rompe 64× tronco de roble. Busca en junglas.",
-      "ja_jp": "ジャングルの原木64個の破壊とオークの原木64個の破壊をこなそう。ジャングルを探そう。"
+      "en_us": "Eat 16 chorus fruit and smelt 16 popped chorus fruit. Grows on the outer End islands.",
+      "de_de": "Iss 16× Chorusfrucht und schmelze 16× Geplatzte Chorusfrucht. Wächst auf den äußeren Endinseln.",
+      "fr_fr": "Mangez 16× chorus et faites fondre 16× chorus éclaté. Pousse sur les îles extérieures de l'End.",
+      "es_es": "Come 16× fruta chorus y funde 16× fruta chorus horneada. Crece en las islas exteriores del End.",
+      "ja_jp": "コーラスフルーツ16個の実食と焼いたコーラスフルーツ16個の製錬をこなそう。エンドの外縁の島に生える。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 14,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:jungle_log",
-        "count": 64
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:oak_log",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_chicken",
+        "type": "justquests:consume_item",
+        "item": "minecraft:chorus_fruit",
         "count": 16
       },
       {
-        "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 110
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Sand and Sun",
-      "de_de": "Sand und Sonne",
-      "fr_fr": "Sable et soleil",
-      "es_es": "Arena y sol",
-      "ja_jp": "砂と太陽"
-    },
-    "description": {
-      "en_us": "Brave the desert: pick up 128 sand and hunt 8 husks. Dig sand with a shovel. Look along beaches. Look in deserts.",
-      "de_de": "Trotze der Wüste: Hebe 128× Sand auf und jage 8× Wüstenzombie. Grabe Sand mit einer Schaufel. Suche an Stränden. Suche in Wüsten.",
-      "fr_fr": "Bravez le désert : ramassez 128× sable et chassez 8× momifié. Creusez du sable avec une pelle. Cherchez le long des plages.",
-      "es_es": "Desafía el desierto: recolecta 128× arena y caza 8× disecado. Excava arena con una pala. Busca en las playas. Busca en desiertos.",
-      "ja_jp": "砂漠に挑もう：砂128個の回収とハスク8体の狩猟。シャベルで砂を掘る。砂浜を探そう。砂漠を探そう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:sand",
-        "count": 128
-      },
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:husk",
-        "count": 8
+        "type": "justquests:smelt_item",
+        "item": "minecraft:popped_chorus_fruit",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 8
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:iron_block",
-        "count": 2
+        "item": "minecraft:diamond_pickaxe",
+        "count": 1
       },
       {
         "type": "justquests:xp",
-        "amount": 55
+        "amount": 90
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Bring Glow Berries",
-      "de_de": "Leuchtbeeren bringen",
-      "fr_fr": "Apporter : baies lumineuses",
-      "es_es": "Traer bayas luminosas",
-      "ja_jp": "グロウベリーを届けよう"
+      "en_us": "Nether Quartz Run",
+      "de_de": "Sammeltour: Netherquarz",
+      "fr_fr": "Tournée : quartz du Nether",
+      "es_es": "Ronda de cuarzo del Nether",
+      "ja_jp": "ネザークォーツ集めの旅"
     },
     "description": {
-      "en_us": "Gather 48 glow berries. Look in lush caves.",
-      "de_de": "Trage 48× Leuchtbeeren zusammen. Suche in üppigen Höhlen.",
-      "fr_fr": "Rassemblez 48× baies lumineuses. Cherchez dans les cavernes luxuriantes.",
-      "es_es": "Reúne 48× bayas luminosas. Busca en cuevas frondosas.",
-      "ja_jp": "グロウベリー48個の採集をこなそう。繁茂した洞窟を探そう。"
+      "en_us": "Collect 48 Nether quartz. Found in the Nether.",
+      "de_de": "Sammle 48× Netherquarz. Zu finden im Nether.",
+      "fr_fr": "Récoltez 48× quartz du Nether. Se trouve dans le Nether.",
+      "es_es": "Recoge 48× cuarzo del Nether. Se encuentra en el Nether.",
+      "ja_jp": "ネザークォーツ48個の収集をこなそう。ネザーで見つかる。"
     },
     "category": "generated",
     "sort": 17,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "minecraft:glow_berries",
+        "item": "minecraft:quartz",
         "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 8
+        "item": "minecraft:diamond",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 60
+        "amount": 75
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Fishing Chores",
-      "de_de": "Arbeiten: Angeln",
-      "fr_fr": "Corvées : Pêche",
-      "es_es": "Tareas: Pesca",
-      "ja_jp": "釣りの雑用"
+      "en_us": "Spore Season",
+      "de_de": "Sporenzeit",
+      "fr_fr": "Saison des spores",
+      "es_es": "Temporada de esporas",
+      "ja_jp": "胞子の季節"
     },
     "description": {
-      "en_us": "Eat 6 cooked cod and collect 6 raw salmon. Use a fishing rod.",
-      "de_de": "Iss 6× Gebratener Kabeljau und sammle 6× Roher Lachs. Benutze eine Angel.",
-      "fr_fr": "Mangez 6× morue cuite et récoltez 6× saumon cru. Utilisez une canne à pêche.",
-      "es_es": "Come 6× bacalao cocinado y recoge 6× salmón crudo. Usa una caña de pescar.",
-      "ja_jp": "焼き鱈6個の実食と生鮭6個の収集をこなそう。釣竿を使う。"
+      "en_us": "The cook wants mushrooms: eat 4 bowls of mushroom stew and break 48 brown mushroom blocks. A bowl with a red and a brown mushroom.",
+      "de_de": "Der Koch will Pilze: Iss 4× Pilzsuppe und zerstöre 48× Brauner Pilzblock. Eine Schüssel mit einem roten und einem braunen Pilz.",
+      "fr_fr": "Le cuisinier veut des champignons : mangez 4× soupe de champignons et cassez 48× bloc de champignon brun. Les forêts sombres en regorgent.",
+      "es_es": "El cocinero quiere setas: come 4× estofado de champiñones y rompe 48× bloque de champiñón marrón. Los bosques oscuros tienen muchos.",
+      "ja_jp": "料理人がキノコを欲しがっている：キノコシチュー4個の実食と茶色のキノコブロック48個の破壊。ボウルと赤色・茶色のキノコ。暗い森にたくさんある。"
     },
     "category": "generated",
     "sort": 17,
@@ -196,144 +145,61 @@
     "objectives": [
       {
         "type": "justquests:consume_item",
-        "item": "minecraft:cooked_cod",
-        "count": 6
+        "item": "minecraft:mushroom_stew",
+        "count": 4
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:salmon",
-        "count": 6
+        "type": "justquests:mine_block",
+        "block": "minecraft:brown_mushroom_block",
+        "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:redstone",
-        "count": 32
+        "item": "minecraft:hay_block",
+        "count": 8
       },
       {
         "type": "justquests:effect",
-        "effect": "minecraft:fire_resistance",
-        "seconds": 480,
+        "effect": "minecraft:jump_boost",
+        "seconds": 300,
         "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 200
+        "amount": 175
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Golden Supplies",
-      "de_de": "Vorräte: Gold",
-      "fr_fr": "Fournitures : Doré",
-      "es_es": "Suministros: Dorado",
-      "ja_jp": "黄金の物資"
+      "en_us": "Village Fair",
+      "de_de": "Dorffest",
+      "fr_fr": "Fête du village",
+      "es_es": "Feria del pueblo",
+      "ja_jp": "村祭り"
     },
     "description": {
-      "en_us": "Eat 4 golden carrots and make a golden apple.",
-      "de_de": "Iss 4× Goldene Karotte und fertige 1× Goldener Apfel an.",
-      "fr_fr": "Mangez 4× carotte dorée et façonnez 1× pomme dorée.",
-      "es_es": "Come 4× zanahoria dorada y haz 1× manzana dorada.",
-      "ja_jp": "金のニンジン4個の実食と金のリンゴ1個の製作をこなそう。"
+      "en_us": "The fair opens soon: craft 64 sugar and breed 12 pigs. Crafted from sugar cane. Pigs breed with carrots, potatoes or beetroots.",
+      "de_de": "Der Markt öffnet bald: Stelle 64× Zucker her und züchte 12× Schwein. Wird aus Zuckerrohr hergestellt.",
+      "fr_fr": "La foire ouvre bientôt : fabriquez 64× sucre et élevez 12× cochon. Se fabrique à partir de canne à sucre.",
+      "es_es": "La feria abre pronto: fabrica 64× azúcar y cría 12× cerdo. Se fabrica con caña de azúcar.",
+      "ja_jp": "もうすぐお祭りが始まる：砂糖64個の作成とブタ12匹の繁殖。サトウキビから作る。ブタはニンジン、ジャガイモ、ビートルートで繁殖する。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 18,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:consume_item",
-        "item": "minecraft:golden_carrot",
-        "count": 4
-      },
-      {
         "type": "justquests:craft_item",
-        "item": "minecraft:golden_apple",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_beef",
-        "count": 16
+        "item": "minecraft:sugar",
+        "count": 64
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:night_vision",
-        "seconds": 600,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 230
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Nether Wart Delivery",
-      "de_de": "Lieferung: Netherwarze",
-      "fr_fr": "Livraison de verrues du Nether",
-      "es_es": "Entrega de verruga del Nether",
-      "ja_jp": "ネザーウォートの配達"
-    },
-    "description": {
-      "en_us": "Gather 32 Nether wart. Found in Nether fortresses.",
-      "de_de": "Trage 32× Netherwarze zusammen. In Netherfestungen zu finden.",
-      "fr_fr": "Rassemblez 32× verrues du Nether. Se trouve dans les forteresses du Nether.",
-      "es_es": "Reúne 32× verruga del Nether. Se encuentra en fortalezas del Nether.",
-      "ja_jp": "ネザーウォート32個の採集をこなそう。ネザー要塞で見つかる。"
-    },
-    "category": "generated",
-    "sort": 20,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:nether_wart",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:phantom_membrane",
-        "count": 4
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lantern",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 135
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Guardian Patrol",
-      "de_de": "Patrouille: Wächter",
-      "fr_fr": "Patrouille : gardien",
-      "es_es": "Patrulla: guardián",
-      "ja_jp": "ガーディアンパトロール"
-    },
-    "description": {
-      "en_us": "Hunt 5 guardians. Found at ocean monuments.",
-      "de_de": "Jage 5× Wächter. An Ozeanmonumenten zu finden.",
-      "fr_fr": "Chassez 5× gardien. Se trouve dans les monuments sous-marins.",
-      "es_es": "Caza 5× guardián. Se encuentra en monumentos oceánicos.",
-      "ja_jp": "ガーディアン5体の狩猟をこなそう。海底神殿で見つかる。"
-    },
-    "category": "generated",
-    "sort": 20,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:guardian",
-        "count": 5
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:pig",
+        "count": 12
       }
     ],
     "rewards": [
@@ -344,101 +210,214 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 145
+        "amount": 150
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Builder's Order",
-      "de_de": "Bauauftrag",
-      "fr_fr": "Commande du bâtisseur",
-      "es_es": "Encargo del constructor",
-      "ja_jp": "建築家の注文"
+      "en_us": "Lighthouse Keeper",
+      "de_de": "Leuchtturmwärter",
+      "fr_fr": "Gardien de phare",
+      "es_es": "Guardián del faro",
+      "ja_jp": "灯台守"
     },
     "description": {
-      "en_us": "The builders need material: make 16 bricks and build with 64 stone bricks. Four bricks make a brick block.",
-      "de_de": "Die Bauleute brauchen Material: Fertige 16× Ziegelsteine an und baue mit 64× Steinziegel. Vier Ziegel ergeben einen Ziegelsteinblock.",
-      "fr_fr": "Les bâtisseurs ont besoin de matériaux : façonnez 16× briques et construisez avec 64× pierre taillée.",
-      "es_es": "Los constructores necesitan material: haz 16× ladrillos y construye con 64× ladrillos de piedra.",
-      "ja_jp": "建築家たちが資材を求めている：レンガ16個の製作と石レンガ64個での建築。レンガ4個でレンガブロックになる。"
+      "en_us": "Light up the paths before dark: mine 40 coal ore and craft 128 torches. Found in caves. Recipe: coal or charcoal on a stick.",
+      "de_de": "Erhelle die Wege vor der Dunkelheit: Baue 40× Steinkohle ab und stelle 128× Fackel her. In Höhlen zu finden.",
+      "fr_fr": "Éclairez les chemins avant la nuit : minez 40× minerai de charbon et fabriquez 128× torche. Se trouve dans les grottes.",
+      "es_es": "Ilumina los caminos antes de que oscurezca: mina 40× mena de carbón y fabrica 128× antorcha. Se encuentra en cuevas.",
+      "ja_jp": "暗くなる前に道を照らそう：石炭鉱石40個の採掘と松明128個の作成。洞窟で見つかる。レシピ：棒の上に石炭か木炭。"
+    },
+    "category": "generated",
+    "sort": 19,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:coal_ore",
+        "count": 40
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:torch",
+        "count": 128
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_salmon",
+        "count": 16
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/simple_dungeon"
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 105
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Lapis Ore Breaker",
+      "de_de": "Lapislazulierz knacken",
+      "fr_fr": "Tâche : minerai de lapis-lazuli",
+      "es_es": "Rompedor de mena de lapislázuli",
+      "ja_jp": "ラピスラズリ鉱石ブレイカー"
+    },
+    "description": {
+      "en_us": "Time to get digging: break 16 lapis ore. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Zeit zum Graben: Zerstöre 16× Lapislazulierz. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Au travail : cassez 16× minerai de lapis-lazuli. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
+      "es_es": "Hora de cavar: rompe 16× mena de lapislázuli. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
+      "ja_jp": "掘りに行こう：ラピスラズリ鉱石16個の破壊。地下深くで見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 21,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:lapis_ore",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:netherite_scrap",
+        "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:white_wool",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 140
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Potter's Wheel",
+      "de_de": "Töpferscheibe",
+      "fr_fr": "Tour de potier",
+      "es_es": "Torno de alfarero",
+      "ja_jp": "ろくろ"
+    },
+    "description": {
+      "en_us": "The potter's kiln is waiting: mine 32 clay and craft 24 white terracotta. Look along rivers. Recipe: terracotta around white dye.",
+      "de_de": "Der Brennofen des Töpfers wartet: Baue 32× Ton ab und stelle 24× Weiße Keramik her. Suche an Flüssen. Rezept: Keramik um weißen Farbstoff.",
+      "fr_fr": "Le four du potier attend : minez 32× argile et fabriquez 24× terre cuite blanche. Cherchez le long des rivières.",
+      "es_es": "El horno del alfarero espera: mina 32× bloque de arcilla y fabrica 24× terracota blanca. Busca a lo largo de los ríos.",
+      "ja_jp": "陶芸家の窯が待っている：粘土32個の採掘と白色のテラコッタ24個の作成。川沿いを探そう。レシピ：白色の染料をテラコッタで囲む。"
+    },
+    "category": "generated",
+    "sort": 22,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:clay",
+        "count": 32
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:white_terracotta",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 195
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Undead Chores",
+      "de_de": "Arbeiten: Untote",
+      "fr_fr": "Corvées : Morts-vivants",
+      "es_es": "Tareas: No muertos",
+      "ja_jp": "アンデッドの雑用"
+    },
+    "description": {
+      "en_us": "Hunt 8 drowned and defeat 4 phantoms. Look in and near oceans. They spawn at night and in dark caves.",
+      "de_de": "Jage 8× Ertrunkener und besiege 4× Phantom. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Chassez 8× noyé et vainquez 4× phantom. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Caza 8× ahogado y derrota 4× fantasma. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ドラウンド8体の狩猟とファントム4体の討伐をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。ファントムは3晩眠らないとやって来る。"
     },
     "category": "generated",
     "sort": 24,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:bricks",
-        "count": 16
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:drowned",
+        "count": 8
       },
       {
-        "type": "justquests:place_block",
-        "block": "minecraft:stone_bricks",
-        "count": 64
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:phantom",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:mushroom_stew",
-        "count": 1
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:baked_potato",
-        "count": 32
+        "item": "minecraft:emerald",
+        "count": 12
       },
       {
         "type": "justquests:xp",
-        "amount": 355
+        "amount": 105
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Nether Mining Duty",
-      "de_de": "Dienst: Nether-Bergbau",
-      "fr_fr": "Service : Mines du Nether",
-      "es_es": "Deber: Minería del Nether",
-      "ja_jp": "ネザーの採掘の任務"
+      "en_us": "Slimeball Haul",
+      "de_de": "Ausbeute: Schleimball",
+      "fr_fr": "Butin : boule de slime",
+      "es_es": "Botín de bola de slime",
+      "ja_jp": "スライムボールの運搬"
     },
     "description": {
-      "en_us": "Smelt one netherite scrap and mine 48 Nether quartz ore. Rare, so take your time. Found in the Nether. Needs a diamond pickaxe.",
-      "de_de": "Schmelze 1× Netheritplatten und baue 48× Netherquarzerz ab. Selten, also lass dir Zeit. Zu finden im Nether. Braucht eine Diamantspitzhacke.",
-      "fr_fr": "Faites fondre 1× fragments de netherite et minez 48× minerai de quartz du Nether. Rare, alors prenez votre temps. Se trouve dans le Nether.",
-      "es_es": "Funde 1× fragmentos de netherita y mina 48× mena de cuarzo del Nether. Es raro, tómatelo con calma. Se encuentra en el Nether.",
-      "ja_jp": "ネザライトの欠片1個の製錬とネザークォーツ鉱石48個の採掘をこなそう。珍しいので気長に探そう。ネザーで見つかる。ダイヤモンドのツルハシが必要。"
+      "en_us": "Pick up 16 slimeballs. Look in swamps.",
+      "de_de": "Hebe 16× Schleimball auf. Suche in Sümpfen.",
+      "fr_fr": "Ramassez 16× boule de slime. Cherchez dans les marais.",
+      "es_es": "Recolecta 16× bola de slime. Busca en pantanos.",
+      "ja_jp": "スライムボール16個の回収をこなそう。沼地を探そう。"
     },
     "category": "generated",
-    "sort": 35,
-    "mode": "all",
+    "sort": 31,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:netherite_scrap",
-        "count": 1
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:nether_quartz_ore",
-        "count": 48
+        "type": "justquests:collect_item",
+        "item": "minecraft:slime_ball",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
-        "count": 16
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_beef",
-        "count": 16
+        "item": "minecraft:emerald",
+        "count": 14
       },
       {
         "type": "justquests:xp",
-        "amount": 345
+        "amount": 140
       }
     ]
   }

@@ -630,11 +630,32 @@
         "El yunque te espera: {list}"
       ]
     },
+    "chainTitles": [
+      "Saga: {Family}",
+      "Historia: {Family}",
+      "Crónica: {Family}",
+      "Camino: {Family}"
+    ],
+    "chainLeads": {
+      "first": [
+        "El primer paso: {list}",
+        "Todo empieza aquí: {list}"
+      ],
+      "next": [
+        "Siguiente paso: {list}",
+        "Buen trabajo hasta ahora. Ahora: {list}"
+      ],
+      "final": [
+        "Último paso: {list}",
+        "Una última tarea: {list}"
+      ]
+    },
     "sentences": {
       "tag": "Vale cualquier tipo.",
       "dimension": "Se encuentra {dimension_in}.",
       "list": "{list}",
-      "recipe": "Receta: {hint}"
+      "recipe": "Receta: {hint}",
+      "chainNext": "Termínala para desbloquear la siguiente parte."
     },
     "tools": {
       "stone": "Necesita un pico de piedra o mejor",

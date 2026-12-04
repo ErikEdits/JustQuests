@@ -15,5 +15,7 @@ public enum ContentKind {
     /** A structure id ({@code minecraft:village_plains}) or a structure #tag ({@code #minecraft:village}) (0.6.0). */
     STRUCTURE,
     /** A potion id ({@code minecraft:swiftness}) (0.6.0). */
-    POTION
+    POTION,
+    /** A statistic of the statistics screen ({@code minecraft:jump}) (0.6.5). */
+    STAT
 }

@@ -235,7 +235,7 @@ class StateFuzzTest {
         QuestGeneratorV2 g2 = new QuestGeneratorV2(after, cfg);
         var start = g2.start(Map.of(fd, a));
         assertTrue(start.deadQuestIds().contains(fd), "the held quest is reported dead: " + start);
-        assertEquals(20, g2.servedQuests().size(), "the set is topped up: " + after.log.lines);
+        assertEquals(20, TestSupport.boardSlots(g2.servedQuests()), "the set is topped up: " + after.log.lines);
         assertTrue(g2.servedQuests().values().stream().noneMatch(q -> q.toString().contains("farmersdelight:")));
         assertTrue(after.log.lines.stream().anyMatch(l -> l.contains("no longer valid")));
         assertTrue(g2.selfTest().isEmpty(), g2.selfTest().toString());

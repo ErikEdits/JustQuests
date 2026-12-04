@@ -40,6 +40,9 @@ public final class Templates {
      * across languages like the other lists.
      */
     public final Map<ObjectiveType, List<String>> leads = new EnumMap<>(ObjectiveType.class);
+    /** 0.6.5 quest chains: titles ({Family}; a numeral follows) and lead-ins of the first, middle and last part. */
+    public final List<String> chainTitles = new ArrayList<>();
+    public final Map<String, List<String>> chainLeads = new LinkedHashMap<>();
     /** 0.6.5: English catalog hints of crafted things that list the ingredients; shown as "Recipe: ...". */
     public final java.util.Set<String> recipeHints = new java.util.HashSet<>();
 
@@ -74,6 +77,16 @@ public final class Templates {
         readStrings(Json.obj(root, "familyNames"), t.familyNames);
         readTypeLists(Json.obj(root, "leads"), t.leads);
         t.recipeHints.addAll(Json.strings(root, "recipeHints"));
+        t.chainTitles.addAll(Json.strings(root, "chainTitles"));
+        JsonObject chainLeads = Json.obj(root, "chainLeads");
+        if (chainLeads != null) {
+            for (String k : new String[]{"first", "next", "final"}) {
+                List<String> list = Json.strings(chainLeads, k);
+                if (!list.isEmpty()) {
+                    t.chainLeads.put(k, list);
+                }
+            }
+        }
         return t;
     }
 

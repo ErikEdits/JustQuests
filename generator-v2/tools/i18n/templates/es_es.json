@@ -82,7 +82,9 @@
   },
   "fallbackTitles": ["Tarea: {name}", "Recado: {name}", "Deber: {name}", "Misión: {name}", "Faena: {name}"],
   "comboTitles": ["Pedido: {Family}", "Recado: {Family}", "Suministros: {Family}", "Deber: {Family}", "Tareas: {Family}"],
-  "sentences": {"tag": "Vale cualquier tipo.", "dimension": "Se encuentra {dimension_in}.", "list": "{list}", "recipe": "Receta: {hint}"},
+  "chainTitles": ["Saga: {Family}", "Historia: {Family}", "Crónica: {Family}", "Camino: {Family}"],
+  "chainLeads": {"first": ["El primer paso: {list}", "Todo empieza aquí: {list}"], "next": ["Siguiente paso: {list}", "Buen trabajo hasta ahora. Ahora: {list}"], "final": ["Último paso: {list}", "Una última tarea: {list}"]},
+  "sentences": {"tag": "Vale cualquier tipo.", "dimension": "Se encuentra {dimension_in}.", "list": "{list}", "recipe": "Receta: {hint}", "chainNext": "Termínala para desbloquear la siguiente parte."},
   "leads": {
     "collect_item": ["Las provisiones escasean: {list}", "Haz acopio: {list}", "El almacén necesita más: {list}"],
     "mine_block": ["Hora de cavar: {list}", "Coge tus herramientas: {list}"],

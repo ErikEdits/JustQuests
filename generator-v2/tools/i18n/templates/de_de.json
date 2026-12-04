@@ -82,7 +82,9 @@
   },
   "fallbackTitles": ["Aufgabe: {Name}", "Besorgung: {Name}", "Pflicht: {Name}", "Mission: {Name}", "Arbeit: {Name}"],
   "comboTitles": ["Auftrag: {Family}", "Besorgung: {Family}", "Vorräte: {Family}", "Dienst: {Family}", "Arbeiten: {Family}"],
-  "sentences": {"tag": "Jede Sorte zählt.", "dimension": "Zu finden {dimension_in}.", "list": "{list}", "recipe": "Rezept: {hint}"},
+  "chainTitles": ["Saga: {Family}", "Geschichte: {Family}", "Chronik: {Family}", "Weg: {Family}"],
+  "chainLeads": {"first": ["Der erste Schritt: {list}", "Hier fängt alles an: {list}"], "next": ["Nächster Schritt: {list}", "Gut gemacht bis hier. Jetzt: {list}"], "final": ["Letzter Schritt: {list}", "Eine letzte Aufgabe: {list}"]},
+  "sentences": {"tag": "Jede Sorte zählt.", "dimension": "Zu finden {dimension_in}.", "list": "{list}", "recipe": "Rezept: {hint}", "chainNext": "Schaffst du das, wird der nächste Teil frei."},
   "leads": {
     "collect_item": ["Die Vorräte werden knapp: {list}", "Leg dir einen Vorrat an: {list}", "Das Lager braucht Nachschub: {list}"],
     "mine_block": ["Zeit zum Graben: {list}", "Pack dein Werkzeug ein: {list}"],

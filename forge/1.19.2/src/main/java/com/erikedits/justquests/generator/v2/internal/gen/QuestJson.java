@@ -41,7 +41,13 @@ public final class QuestJson {
                 j.addProperty("count", o.count());
             }
             // profession of a trade, how a meal is cooked (0.6.0)
-            o.c().def().extras().forEach(j::addProperty);
+            o.c().def().extras().forEach((k, v) -> {
+                if ("true".equals(v) || "false".equals(v)) {
+                    j.addProperty(k, Boolean.parseBoolean(v));   // a flag such as disenchant: true
+                } else {
+                    j.addProperty(k, v);
+                }
+            });
             objs.add(j);
         }
         q.add("objectives", objs);

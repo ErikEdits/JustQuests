@@ -2,115 +2,115 @@
 
 Generator v2: enabled, difficulty hard, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.18.2 (forge)
 
-justquests:gen/1790510400_3  "Stable Hand"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective breed_animal minecraft:donkey ×2
-  effort 4.00 min/unit → 8.0 min (target 15.8, range 15–35 min)
-  tier 1 (always available), family horses, profile vanilla, hints plains
-objective craft_item minecraft:hay_block ×5
-  effort 1.40 min/unit → 7.0 min (target 15.8, range 15–35 min)
-  tier 0 (always available), family crops, profile vanilla, hints farm
-theme stable_hand
-estimated 15.0 min (quick)
-reward give_item minecraft:amethyst_shard ×16 (value 5.6) + loot_table minecraft:chests/village/village_weaponsmith (value 7.0) + xp 145 (value 12.1)  → 24.7 / budget 24.8
-rejected alternatives: tame_animal minecraft:horse (horses/donkeys/llamas are not counted on Fabric); mine_block minecraft:wheat (breaking crops at any stage counts)
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Lumber Duty"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective mine_block minecraft:jungle_log ×64
-  effort 0.10 min/unit (×1.40 jungle) → 9.0 min (target 25.8, range 15–35 min)
-  tier 0 (always available), family wood, profile vanilla, hints jungle
-objective mine_block minecraft:oak_log ×64
-  effort 0.10 min/unit → 6.4 min (target 25.8, range 15–35 min)
-  tier 0 (always available), family wood, profile vanilla
-combo within family wood
-estimated 15.4 min (quick)
-reward give_item minecraft:cooked_chicken ×16 (value 8.0) + give_item minecraft:pumpkin_pie ×8 (value 8.0) + xp 110 (value 9.2)  → 25.2 / budget 25.3
-state: AVAILABLE
-
-justquests:gen/1790510400_4  "Sand and Sun"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:sand ×128
-  effort 0.04 min/unit (×1.20 beach) → 6.1 min (target 15.9, range 15–35 min)
-  tier 0 (always available), family sand, profile vanilla, hints beach
-objective kill_mob minecraft:husk ×8
-  effort 1.00 min/unit (×1.30 desert) → 10.4 min (target 15.9, range 15–35 min)
-  tier 0 (always available), family undead, profile vanilla, hints desert/night
-theme desert_trek
-estimated 16.5 min (quick)
-reward give_item minecraft:slime_ball ×8 (value 12.0) + give_item minecraft:iron_block ×2 (value 10.8) + xp 55 (value 4.6)  → 27.4 / budget 27.3
-state: AVAILABLE
-
-justquests:gen/1790510400_7  "Bring Glow Berries"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:glow_berries ×48
-  effort 0.25 min/unit (×1.40 lush_caves) → 16.8 min (target 21.6, range 15–35 min)
-  tier 1 (always available), family lush, profile vanilla, hints lush_caves
-estimated 16.8 min (quick)
-reward give_item minecraft:emerald ×8 (value 20.0) + xp 60 (value 5.0)  → 25.0 / budget 25.2
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "Fishing Chores"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective consume_item minecraft:cooked_cod ×6
-  effort 1.50 min/unit → 9.0 min (target 19.3, range 15–35 min)
-  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod
-objective collect_item minecraft:salmon ×6
-  effort 1.40 min/unit → 8.4 min (target 19.3, range 15–35 min)
-  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod
-combo within family fishing
-estimated 17.4 min (quick)
-reward give_item minecraft:redstone ×32 (value 6.4) + effect minecraft:fire_resistance 480s (value 5.6) + xp 200 (value 16.7)  → 28.7 / budget 28.7
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Golden Supplies"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective consume_item minecraft:golden_carrot ×4
-  effort 2.20 min/unit → 8.8 min (target 24.4, range 15–35 min)
-  tier 2 (always available), family golden_food, profile vanilla
-objective craft_item minecraft:golden_apple ×1
-  effort 10.00 min/unit → 10.0 min (target 24.4, range 15–35 min)
-  tier 2 (always available), family golden_food, profile vanilla
-combo within family golden_food
-estimated 18.8 min (quick)
-reward give_item minecraft:cooked_beef ×16 (value 8.0) + effect minecraft:night_vision 600s (value 4.0) + xp 230 (value 19.2)  → 31.2 / budget 31.0
-state: AVAILABLE
-
-justquests:gen/1790510400_0  "Nether Wart Delivery"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:nether_wart ×32
-  effort 0.40 min/unit (×1.30 fortress) → 16.6 min (target 19.8, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_plants, profile vanilla, hints fortress, minecraft:the_nether
-travel overhead 3.0 min
-estimated 19.6 min (quick)
-reward give_item minecraft:phantom_membrane ×4 (value 12.0) + give_item minecraft:lantern ×8 (value 6.4) + xp 135 (value 11.3)  → 29.7 / budget 29.5
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Guardian Patrol"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective kill_mob minecraft:guardian ×5
-  effort 2.50 min/unit (×1.60 monument) → 20.0 min (target 18.7, range 15–35 min)
-  tier 2 (always available), family ocean, profile vanilla, tool iron, hints monument
-estimated 20.0 min (quick)
-reward give_item minecraft:bookshelf ×4 (value 18.0) + xp 145 (value 12.1)  → 30.1 / budget 30.0
-state: AVAILABLE
-
-justquests:gen/1790510400_1  "Builder's Order"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:bricks ×16
-  effort 0.90 min/unit → 14.4 min (target 26.3, range 15–35 min)
-  tier 0 (always available), family stonework, profile vanilla
-objective place_block minecraft:stone_bricks ×64
-  effort 0.15 min/unit → 9.6 min (target 26.3, range 15–35 min)
-  tier 0 (always available), family stonework, profile vanilla
+justquests:gen/1790510400_1  "Construction Job"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective smelt_item minecraft:deepslate ×48
+  effort 0.12 min/unit (×1.10 deep) → 6.3 min (target 15.6, range 15–35 min)
+  tier 1 (always available), family stone, profile vanilla, tool wood, hints deep
+objective place_block minecraft:glass ×64
+  effort 0.12 min/unit → 7.7 min (target 15.6, range 15–35 min)
+  tier 0 (always available), family glass, profile vanilla
 theme builders_order
-estimated 24.0 min
-reward give_item minecraft:mushroom_stew ×1 (value 2.0) + give_item minecraft:baked_potato ×32 (value 8.0) + xp 355 (value 29.6)  → 39.6 / budget 39.6
-rejected alternatives: craft_item minecraft:flower_pot (max count takes only 3.2 min)
+estimated 14.0 min (quick)
+reward give_item minecraft:bone_meal ×32 (value 3.2) + give_item minecraft:gold_ingot ×11 (value 14.3) + xp 70 (value 5.8)  → 23.3 / budget 23.1
+rejected alternatives: craft_item minecraft:glass_pane (max count takes only 3.2 min)
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Nether Mining Duty"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective smelt_item minecraft:netherite_scrap ×1
-  effort 11.00 min/unit (×1.60 rare) → 17.6 min (target 30.6, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_ores, profile vanilla, tool diamond, hints rare, minecraft:the_nether
-objective mine_block minecraft:nether_quartz_ore ×48
-  effort 0.30 min/unit → 14.4 min (target 30.6, range 15–35 min)
+justquests:gen/1790510400_5  "Chorus Chores"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective consume_item minecraft:chorus_fruit ×16
+  effort 0.20 min/unit (×1.30 outer_islands) → 4.2 min (target 15.5, range 15–35 min)
+  tier 4 (unlocked: 50% online have minecraft:story/enter_the_end), family end_plants, profile vanilla, hints outer_islands, minecraft:the_end
+objective smelt_item minecraft:popped_chorus_fruit ×16
+  effort 0.25 min/unit (×1.30 outer_islands) → 5.2 min (target 15.5, range 15–35 min)
+  tier 4 (unlocked: 50% online have minecraft:story/enter_the_end), family end_plants, profile vanilla, hints outer_islands, minecraft:the_end
+travel overhead 5.0 min
+combo within family end_plants
+estimated 14.4 min (quick)
+reward give_item minecraft:diamond_pickaxe ×1 (value 16.0) + xp 90 (value 7.5)  → 23.5 / budget 23.7
+state: AVAILABLE
+
+justquests:gen/1790510400_0  "Nether Quartz Run"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:quartz ×48
+  effort 0.30 min/unit → 14.4 min (target 18.3, range 15–35 min)
   tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_ores, profile vanilla, tool wood, minecraft:the_nether
 travel overhead 3.0 min
-combo within family nether_ores
-estimated 35.0 min
-reward give_item minecraft:gold_ingot ×16 (value 20.8) + give_item minecraft:cooked_beef ×16 (value 8.0) + xp 345 (value 28.8)  → 57.6 / budget 57.8
+estimated 17.4 min (quick)
+reward give_item minecraft:diamond ×4 (value 20.0) + xp 75 (value 6.3)  → 26.3 / budget 26.1
+state: AVAILABLE
+
+justquests:gen/1790510400_2  "Spore Season"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective consume_item minecraft:mushroom_stew ×4
+  effort 1.40 min/unit (×1.30 dark_forest) → 7.3 min (target 20.8, range 15–35 min)
+  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
+objective mine_block minecraft:brown_mushroom_block ×48
+  effort 0.15 min/unit (×1.30 dark_forest) → 9.4 min (target 20.8, range 15–35 min)
+  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
+theme mushroom_forager
+estimated 16.6 min (quick)
+reward give_item minecraft:hay_block ×8 (value 11.2) + effect minecraft:jump_boost 300s (value 1.5) + xp 175 (value 14.6)  → 27.3 / budget 27.5
+state: AVAILABLE
+
+justquests:gen/1790510400_9  "Village Fair"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:sugar ×64
+  effort 0.10 min/unit → 6.4 min (target 27.6, range 15–35 min)
+  tier 0 (always available), family baking, profile vanilla
+objective breed_animal minecraft:pig ×12
+  effort 1.00 min/unit → 12.0 min (target 27.6, range 15–35 min)
+  tier 0 (always available), family livestock, profile vanilla
+theme village_fair
+estimated 18.4 min (quick)
+reward give_item minecraft:bookshelf ×4 (value 18.0) + xp 150 (value 12.5)  → 30.5 / budget 30.4
+state: AVAILABLE
+
+justquests:gen/1790510400_3  "Lighthouse Keeper"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:coal_ore ×40
+  effort 0.25 min/unit → 10.0 min (target 21.1, range 15–35 min)
+  tier 0 (always available), family coal, profile vanilla, tool wood, hints caves
+objective craft_item minecraft:torch ×128
+  effort 0.07 min/unit → 9.0 min (target 21.1, range 15–35 min)
+  tier 0 (always available), family lighting, profile vanilla
+theme lamplighter
+estimated 19.0 min (quick)
+reward give_item minecraft:cooked_salmon ×16 (value 14.4) + loot_table minecraft:chests/simple_dungeon (value 8.0) + xp 105 (value 8.8)  → 31.2 / budget 31.3
+rejected alternatives: place_block minecraft:torch (wall torches are a different block id)
+state: AVAILABLE
+
+justquests:gen/1790510400_6  "Lapis Ore Breaker"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:lapis_ore ×16
+  effort 1.20 min/unit (×1.10 deep) → 21.1 min (target 24.3, range 15–35 min)
+  tier 2 (always available), family gems, profile vanilla, tool stone, hints deep
+estimated 21.1 min (quick)
+reward give_item minecraft:netherite_scrap ×1 (value 12.0) + give_item minecraft:white_wool ×32 (value 8.0) + xp 140 (value 11.7)  → 31.7 / budget 31.7
+state: AVAILABLE
+
+justquests:gen/1790510400_4  "Potter's Wheel"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:clay ×32
+  effort 0.30 min/unit → 9.6 min (target 24.1, range 15–35 min)
+  tier 0 (always available), family soil, profile vanilla, hints river
+objective craft_item minecraft:white_terracotta ×24
+  effort 0.50 min/unit → 12.0 min (target 24.1, range 15–35 min)
+  tier 0 (always available), family badlands, profile vanilla
+theme potter
+estimated 21.6 min (quick)
+reward give_item minecraft:experience_bottle ×16 (value 19.2) + xp 195 (value 16.3)  → 35.5 / budget 35.6
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Undead Chores"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective kill_mob minecraft:drowned ×8
+  effort 1.20 min/unit (×1.20 ocean) → 11.5 min (target 22.6, range 15–35 min)
+  tier 0 (always available), family undead, profile vanilla, hints ocean/night
+objective kill_mob minecraft:phantom ×4
+  effort 3.00 min/unit → 12.0 min (target 22.6, range 15–35 min)
+  tier 1 (always available), family undead, profile vanilla
+combo within family undead
+estimated 23.5 min
+reward give_item minecraft:emerald ×12 (value 30.0) + xp 105 (value 8.8)  → 38.8 / budget 38.8
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Slimeball Haul"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:slime_ball ×16
+  effort 1.50 min/unit (×1.30 swamp) → 31.2 min (target 22.1, range 15–35 min)
+  tier 1 (always available), family monsters, profile vanilla, hints swamp
+estimated 31.2 min
+reward give_item minecraft:emerald ×14 (value 35.0) + xp 140 (value 11.7)  → 46.7 / budget 46.8
 state: AVAILABLE
 

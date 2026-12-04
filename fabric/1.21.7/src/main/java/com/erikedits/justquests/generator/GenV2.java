@@ -373,6 +373,7 @@ public final class GenV2 {
             .disabledProfiles(new LinkedHashSet<>(WorldSettings.generatorDisabledProfiles()))
             .adaptiveBalancing(WorldSettings.generatorAdaptiveBalancing())
             .statsEnabled(WorldSettings.generatorStats())
+            .questChains(WorldSettings.generatorQuestChains())
             .build();
     }
 

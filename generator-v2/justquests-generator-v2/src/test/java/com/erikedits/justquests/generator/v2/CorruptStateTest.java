@@ -21,7 +21,7 @@ class CorruptStateTest {
             QuestGeneratorV2 g = new QuestGeneratorV2(host, TestSupport.config(Difficulty.NORMAL, 5));
             StartResult r = g.start(Map.of());
             assertTrue(r.initialRotation().changed(), "fresh generation for " + bad);
-            assertEquals(5, g.servedQuests().size());
+            assertEquals(5, TestSupport.boardSlots(g.servedQuests()));
             long backups = host.store.files.keySet().stream().filter(f -> f.startsWith("generator_v2.corrupt-")).count();
             if (!bad.equals("{\"format\": 1, \"quests\": 5}")) {
                 assertEquals(1, backups, "backup for " + bad);
@@ -39,7 +39,7 @@ class CorruptStateTest {
         FakeHost host = new FakeHost();
         QuestGeneratorV2 g = new QuestGeneratorV2(new ThrowingStoreHost(host), TestSupport.config(Difficulty.NORMAL, 5));
         g.start(Map.of());
-        assertEquals(5, g.servedQuests().size());
+        assertEquals(5, TestSupport.boardSlots(g.servedQuests()));
         g.tick();
         g.save();
         g.stop();

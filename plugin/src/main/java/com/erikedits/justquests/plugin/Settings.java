@@ -66,6 +66,7 @@ public final class Settings {
     public String moneyName = "Coins";
     public boolean generatorStats = true;
     public boolean adaptiveBalancing = false;
+    public boolean questChains = true;   // 0.6.5
 
     public void read(FileConfiguration c) {
         discordWelcome = c.getBoolean("discordWelcome", true);
@@ -122,6 +123,7 @@ public final class Settings {
         moneyName = c.getString("generator.rewards.money.name", "Coins");
         generatorStats = c.getBoolean("generator.stats", true);
         adaptiveBalancing = c.getBoolean("generator.adaptiveBalancing", false);
+        questChains = c.getBoolean("generator.questChains", true);
     }
 
     private static int clamp(int v, int min, int max) {

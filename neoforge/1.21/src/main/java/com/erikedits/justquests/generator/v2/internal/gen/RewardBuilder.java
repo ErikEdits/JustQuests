@@ -68,7 +68,8 @@ public final class RewardBuilder {
     /** Fills {@code d.rewards}; returns false if no acceptable reward set exists. */
     public boolean build(QuestDraft d, Rng rng) {
         d.rewards.clear();
-        double budget = budget(d.estMinutes, d.objectives.size());
+        // 0.6.5: the last part of a quest chain pays more (above the usual cap, it ends a longer task)
+        double budget = budget(d.estMinutes, d.objectives.size()) * Math.max(1.0, d.rewardBonus);
         d.budget = budget;
         Set<String> families = d.families();
         Set<String> targets = d.targets();

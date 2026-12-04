@@ -90,7 +90,7 @@ class OldVersionTest {
             for (long seed = 1; seed <= 40; seed++) {
                 Generation.Result r = TestSupport.generate(h, TestSupport.config(d, 20), TestSupport.unlockedProgression(h),
                     seed * 7919L, 20);
-                assertEquals(20, r.drafts().size(), version + " " + d + " seed " + seed + " did not fill the set");
+                assertEquals(20, TestSupport.slots(r.drafts()), version + " " + d + " seed " + seed + " did not fill the set");
                 for (QuestDraft q : r.drafts()) {
                     for (QuestDraft.Objective o : q.objectives) {
                         used.add(o.c().target());
@@ -132,7 +132,7 @@ class OldVersionTest {
             FakeHost h = host(v);
             Generation.Result r = TestSupport.generate(h, TestSupport.config(Difficulty.NORMAL, 20),
                 TestSupport.unlockedProgression(h), 3L, 20);
-            assertEquals(20, r.drafts().size(), "version " + v);
+            assertEquals(20, TestSupport.slots(r.drafts()), "version " + v);
             assertTrue(poolTargets(r).contains("minecraft:pale_oak_log"), "guard must be off for version " + v);
         }
     }

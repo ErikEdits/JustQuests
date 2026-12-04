@@ -28,6 +28,14 @@ public final class QuestRecord {
     public String theme;
     public List<String> explain = new ArrayList<>();
     public ClaimRecord claim = new ClaimRecord();
+    /**
+     * 0.6.5 quest chains: the id of the chain's first part (null = no chain), this part (1-based), the
+     * number of parts, and how many rotations the chain has lived through.
+     */
+    public String chainKey;
+    public int chainPart;
+    public int chainLength;
+    public int chainRotations;
 
     public String title() {
         return json == null ? "" : Json.text(json, "title", "");
@@ -57,6 +65,14 @@ public final class QuestRecord {
             m.addProperty("theme", theme);
         }
         m.add("explain", Json.toArray(explain));
+        if (chainKey != null) {
+            JsonObject ch = new JsonObject();
+            ch.addProperty("key", chainKey);
+            ch.addProperty("part", chainPart);
+            ch.addProperty("length", chainLength);
+            ch.addProperty("rotations", chainRotations);
+            m.add("chain", ch);
+        }
         o.add("meta", m);
         o.add("claim", claim.toJson());
         return o;
@@ -84,6 +100,13 @@ public final class QuestRecord {
         r.legacy = Json.bool(m, "legacy", false);
         r.theme = Json.str(m, "theme", null);
         r.explain = Json.strings(m, "explain");
+        JsonObject ch = Json.obj(m, "chain");
+        if (ch != null) {
+            r.chainKey = Json.str(ch, "key", null);
+            r.chainPart = Json.integer(ch, "part", 0);
+            r.chainLength = Json.integer(ch, "length", 0);
+            r.chainRotations = Json.integer(ch, "rotations", 0);
+        }
         JsonObject c = Json.obj(o, "claim");
         r.claim = c == null ? new ClaimRecord() : ClaimRecord.fromJson(c);
         return r;

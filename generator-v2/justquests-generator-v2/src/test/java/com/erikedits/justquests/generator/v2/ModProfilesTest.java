@@ -126,7 +126,7 @@ class ModProfilesTest {
         for (Difficulty d : Difficulty.values()) {
             for (long seed = 1; seed <= 60; seed++) {
                 Generation.Result r = TestSupport.generate(host, TestSupport.config(d, 12), p, seed, 12);
-                assertEquals(12, r.drafts().size());
+                assertEquals(12, TestSupport.slots(r.drafts()));
                 if (!r.relaxations().containsKey("modded_share")) {
                     for (String mod : List.of("farmersdelight", "create", "mekanism")) {
                         assertTrue(r.drafts().stream().anyMatch(q -> q.profiles().contains(mod)),

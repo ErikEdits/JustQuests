@@ -1,47 +1,135 @@
 {
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Fire Beetle Bounty",
-      "de_de": "Kopfgeld: Feuerkäfer",
-      "fr_fr": "Prime : coléoptère de feu",
-      "es_es": "Recompensa: escarabajo de fuego",
-      "ja_jp": "ファイヤービートルの懸賞金"
+      "en_us": "Seafood Errand",
+      "de_de": "Besorgung: Meeresfrüchte",
+      "fr_fr": "Course : Fruits de mer",
+      "es_es": "Recado: Marisco",
+      "ja_jp": "海の幸のおつかい"
     },
     "description": {
-      "en_us": "Defeat 8 fire beetles. Fire beetles crawl through the Twilight Forest at night. Found in the Twilight Forest.",
-      "de_de": "Besiege 8× Feuerkäfer. Feuerkäfer krabbeln nachts durch den Dämmerwald. Zu finden im Dämmerwald.",
-      "fr_fr": "Vainquez 8× coléoptère de feu. Les coléoptères de feu rampent la nuit dans la Forêt du Crépuscule. Se trouve dans la Forêt du Crépuscule.",
-      "es_es": "Derrota 8× escarabajo de fuego. Los escarabajos de fuego recorren el Bosque crepuscular de noche. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "ファイヤービートル8体の討伐をこなそう。ファイアビートルは夜の黄昏の森を這い回る。黄昏の森で見つかる。"
+      "en_us": "Make 5 cod rolls and eat 8 kelp roll slices. Recipe: cod slices and cooked rice.",
+      "de_de": "Fertige 5× Kabeljaurolle an und iss 8× Seetangrollen Stück. Rezept: Kabeljauscheiben und gekochter Reis.",
+      "fr_fr": "Façonnez 5× rouleau de morue et mangez 8× tranche de rouleau aux algues. Recette : des tranches de morue et du riz cuit.",
+      "es_es": "Haz 5× rollos de bacalao y come 8× rebanada de rollo de sargazo. Receta: rodajas de bacalao y arroz cocido.",
+      "ja_jp": "タラの握り寿司5個の製作と巻き寿司の一切れ8個の実食をこなそう。レシピ：鱈の切り身とご飯。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 11,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "twilightforest:fire_beetle",
+        "type": "justquests:craft_item",
+        "item": "farmersdelight:cod_roll",
+        "count": 5
+      },
+      {
+        "type": "justquests:consume_item",
+        "item": "farmersdelight:kelp_roll_slice",
         "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:quartz",
-        "count": 32
+        "item": "create:super_glue",
+        "count": 1
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:luck",
-        "seconds": 600,
-        "amplifier": 0
+        "type": "justquests:give_item",
+        "item": "minecraft:phantom_membrane",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 110
+        "amount": 44
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Nether Garden Duty",
+      "de_de": "Dienst: Nethergarten",
+      "fr_fr": "Service : Jardin du Nether",
+      "es_es": "Deber: Jardín del Nether",
+      "ja_jp": "ネザーの庭の任務"
+    },
+    "description": {
+      "en_us": "Gather 16 crimson fungi and collect 16 warped fungi. Found in crimson forests. Found in warped forests.",
+      "de_de": "Trage 16× Karmesinpilz zusammen und sammle 16× Wirrpilz. In Karmesinwäldern zu finden. In Wirrwäldern zu finden.",
+      "fr_fr": "Rassemblez 16× champignon carmin et récoltez 16× champignon biscornu. Se trouve dans les forêts carmin.",
+      "es_es": "Reúne 16× hongo carmesí y recoge 16× hongo distorsionado. Se encuentra en bosques carmesí. Se encuentra en bosques distorsionados.",
+      "ja_jp": "真紅のキノコ16個の採集と歪んだキノコ16個の収集をこなそう。真紅の森で見つかる。歪んだ森で見つかる。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:crimson_fungus",
+        "count": 16
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:warped_fungus",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glistering_melon_slice",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 145
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Deepslate Gold Ore Dig",
+      "de_de": "Grabung: Tiefenschiefer-Golderz",
+      "fr_fr": "Tâche : minerai d'or des abîmes",
+      "es_es": "Mena de oro de pizarra profunda",
+      "ja_jp": "深層金鉱石掘り"
+    },
+    "description": {
+      "en_us": "Time to get digging: break 12 deepslate gold ore. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Zeit zum Graben: Zerstöre 12× Tiefenschiefer-Golderz. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Au travail : cassez 12× minerai d'or des abîmes. Se trouve en profondeur. Il faut au moins une pioche en fer.",
+      "es_es": "Hora de cavar: rompe 12× mena de oro de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
+      "ja_jp": "掘りに行こう：深層金鉱石12個の破壊。地下深くで見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 16,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate_gold_ore",
+        "count": 12
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "farmersdelight:barbecue_stick",
+        "count": 8
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:baked_potato",
+        "count": 30
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 70
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
     "title": {
       "en_us": "Make Livingwood Planks",
       "de_de": "Lebeholzbretter anfertigen",
@@ -50,11 +138,11 @@
       "ja_jp": "リビングウッドの木材作り"
     },
     "description": {
-      "en_us": "Craft 16 livingwood planks. A Pure Daisy turns logs placed around it into livingwood.",
-      "de_de": "Stelle 16× Lebeholzbretter her. Ein Reines Gänseblümchen verwandelt Stämme um sich herum in Lebeholz.",
-      "fr_fr": "Fabriquez 16× planches de vifbois. Une pâquerette pure transforme les bûches posées autour d'elle en vifbois.",
-      "es_es": "Fabrica 16× tabla de madera viviente. Una margarita pura convierte los troncos a su alrededor en madera viviente.",
-      "ja_jp": "リビングウッドの木材16個の作成をこなそう。ピュアデイジーはまわりに置いた原木をリビングウッドに変える。"
+      "en_us": "Your crafting table has work: craft 16 livingwood planks. A Pure Daisy turns logs placed around it into livingwood.",
+      "de_de": "Deine Werkbank hat zu tun: Stelle 16× Lebeholzbretter her. Ein Reines Gänseblümchen verwandelt Stämme um sich herum in Lebeholz.",
+      "fr_fr": "Votre établi a du travail : fabriquez 16× planches de vifbois. Une pâquerette pure transforme les bûches posées autour d'elle en vifbois.",
+      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 16× tabla de madera viviente.",
+      "ja_jp": "クラフトの時間：リビングウッドの木材16個の作成。ピュアデイジーはまわりに置いた原木をリビングウッドに変える。"
     },
     "category": "generated",
     "sort": 16,
@@ -68,95 +156,8 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:basic_control_circuit",
-        "count": 3
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/simple_dungeon"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 48
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Lumber Duty",
-      "de_de": "Dienst: Holz",
-      "fr_fr": "Service : Bois",
-      "es_es": "Deber: Madera",
-      "ja_jp": "木材の任務"
-    },
-    "description": {
-      "en_us": "Mine 64 dark oak logs and gather 64 jungle logs. Dark forests have plenty. Look in jungles.",
-      "de_de": "Baue 64× Schwarzeichenstamm ab und trage 64× Tropenbaumstamm zusammen. Dunkle Wälder haben jede Menge. Suche in Dschungeln.",
-      "fr_fr": "Minez 64× bûche de chêne noir et rassemblez 64× bûche d'acajou. Les forêts sombres en regorgent. Cherchez dans les jungles.",
-      "es_es": "Mina 64× tronco de roble oscuro y reúne 64× tronco de jungla. Los bosques oscuros tienen muchos. Busca en junglas.",
-      "ja_jp": "ダークオークの原木64個の採掘とジャングルの原木64個の採集をこなそう。暗い森にたくさんある。ジャングルを探そう。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:dark_oak_log",
-        "count": 64
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:jungle_log",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:tnt",
+        "item": "create:bar_of_chocolate",
         "count": 4
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:raw_osmium",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 90
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Axolotl Herd",
-      "de_de": "Herde: Axolotl",
-      "fr_fr": "Troupeau : axolotl",
-      "es_es": "Rebaño de ajolote",
-      "ja_jp": "ウーパールーパーの群れ"
-    },
-    "description": {
-      "en_us": "The farm needs more animals: breed 4 axolotls. Axolotls breed with a bucket of tropical fish. Look in lush caves.",
-      "de_de": "Der Hof braucht mehr Tiere: Züchte 4× Axolotl. Axolotl vermehren sich mit einem Tropenfischeimer. Suche in üppigen Höhlen.",
-      "fr_fr": "La ferme a besoin de plus d'animaux : élevez 4× axolotl. Les axolotls se reproduisent avec un poisson tropical dans un seau.",
-      "es_es": "La granja necesita más animales: cría 4× ajolote. Los ajolotes se reproducen con un cubo con pez tropical. Busca en cuevas frondosas.",
-      "ja_jp": "農場に動物が足りない：ウーパールーパー4匹の繁殖。ウーパールーパーは熱帯魚入りバケツで繁殖する。繁茂した洞窟を探そう。"
-    },
-    "category": "generated",
-    "sort": 20,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:axolotl",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 32
       },
       {
         "type": "justquests:loot_table",
@@ -164,274 +165,295 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 175
+        "amount": 60
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Kitchen Rush",
-      "de_de": "Küchenstress",
-      "fr_fr": "Coup de feu",
-      "es_es": "Prisa en la cocina",
-      "ja_jp": "厨房は大忙し"
+      "en_us": "Trial Chronicle I",
+      "de_de": "Chronik: Prüfung I",
+      "fr_fr": "Chronique : Épreuve I",
+      "es_es": "Crónica: Desafío I",
+      "ja_jp": "試練の記録 I"
     },
     "description": {
-      "en_us": "Tonight's menu: make 6 bacon sandwiches and eat 4 fried rice. Cook it in a Cooking Pot.",
-      "de_de": "Das Menü heute Abend: Fertige 6× Specksandwich an und iss 4× Gebratener Reis. Koche es im Kochtopf.",
-      "fr_fr": "Au menu ce soir : façonnez 6× sandwich au bacon et mangez 4× riz sauté. Préparez-le dans une marmite.",
-      "es_es": "El menú de esta noche: haz 6× sándwich de tocino y come 4× arroz frito. Cocínalo en una olla.",
-      "ja_jp": "今夜のメニュー：ベーコンサンド6個の製作とチャーハン4個の実食。鍋で調理する。"
+      "en_us": "It all starts here: collect 5 breeze rods. Finish it to unlock the next part. Breezes drop breeze rods. Found in trial chambers.",
+      "de_de": "Hier fängt alles an: Sammle 5× Böenrute. Schaffst du das, wird der nächste Teil frei. Böen lassen Böenruten fallen.",
+      "fr_fr": "Tout commence ici : récoltez 5× bâton de breeze. Terminez-la pour débloquer la partie suivante. Les breezes donnent des bâtons de Breeze.",
+      "es_es": "Todo empieza aquí: recoge 5× vara de breeze. Termínala para desbloquear la siguiente parte. Los breezes sueltan varas de breeze.",
+      "ja_jp": "すべてはここから：ブリーズロッド5個の収集。達成すると次の章が解放される。ブリーズはブリーズロッドを落とす。トライアルチャンバーで見つかる。"
+    },
+    "category": "generated",
+    "sort": 19,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:breeze_rod",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:iron_ingot",
+        "count": 24
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 165
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Eye of Ender Crafter",
+      "de_de": "Handwerk: Enderauge",
+      "fr_fr": "Artisan : oeil de l'Ender",
+      "es_es": "Artesano de ojo de ender",
+      "ja_jp": "エンダーアイ職人"
+    },
+    "description": {
+      "en_us": "The workshop needs it: make 4 eyes of ender. Recipe: blaze powder and an ender pearl.",
+      "de_de": "Die Werkstatt braucht es: Fertige 4× Enderauge an. Rezept: Lohenstaub und eine Enderperle.",
+      "fr_fr": "L'atelier en a besoin : façonnez 4× oeil de l'Ender. Recette : de la poudre de Blaze et une perle de l'Ender.",
+      "es_es": "El taller lo necesita: haz 4× ojo de ender. Receta: polvo de blaze y una perla de ender.",
+      "ja_jp": "工房が必要としている：エンダーアイ4個の製作。レシピ：ブレイズパウダーとエンダーパール。"
     },
     "category": "generated",
     "sort": 20,
-    "mode": "all",
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 6
-      },
-      {
-        "type": "justquests:consume_item",
-        "item": "farmersdelight:fried_rice",
+        "item": "minecraft:ender_eye",
         "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
-        "count": 8
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_osmium",
-        "count": 15
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 95
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Smelt Netherite Scrap",
-      "de_de": "Netheritplatten schmelzen",
-      "fr_fr": "Tâche : fragments de netherite",
-      "es_es": "Fundir fragmentos de netherita",
-      "ja_jp": "ネザライトの欠片を製錬しよう"
-    },
-    "description": {
-      "en_us": "Keep the furnace busy: smelt one netherite scrap. Rare, so take your time. Found in the Nether. Needs a diamond pickaxe.",
-      "de_de": "Halt den Ofen am Laufen: Schmelze 1× Netheritplatten. Selten, also lass dir Zeit. Zu finden im Nether. Braucht eine Diamantspitzhacke.",
-      "fr_fr": "Gardez le fourneau en marche : faites fondre 1× fragments de netherite. Rare, alors prenez votre temps. Se trouve dans le Nether.",
-      "es_es": "Mantén el horno encendido: funde 1× fragmentos de netherita. Es raro, tómatelo con calma. Se encuentra en el Nether.",
-      "ja_jp": "かまどを休ませるな：ネザライトの欠片1個の製錬。珍しいので気長に探そう。ネザーで見つかる。ダイヤモンドのツルハシが必要。"
-    },
-    "category": "generated",
-    "sort": 21,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:netherite_scrap",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
+        "item": "minecraft:blaze_powder",
         "count": 16
       },
       {
-        "type": "justquests:xp",
-        "amount": 120
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Masonry Duty",
-      "de_de": "Dienst: Mauerwerk",
-      "fr_fr": "Service : Maçonnerie",
-      "es_es": "Deber: Albañilería",
-      "ja_jp": "石工の任務"
-    },
-    "description": {
-      "en_us": "Place 64 cut asurine and place 48 polished cut veridium. Cut asurine on a stonecutter, then build. Found in thick stone layers underground.",
-      "de_de": "Platziere 64× Geschnittenes Asurin und platziere 48× Poliertes geschnittenes Veridium. Schneide Asurin auf der Steinsäge und baue dann.",
-      "fr_fr": "Posez 64× asurine coupée et posez 48× veridium coupé poli. Taillez de l'asurine au tailleur de pierre, puis construisez.",
-      "es_es": "Coloca 64× azurina cortada y coloca 48× veridio cortado pulido. Corta azurina en un cortapiedras y luego construye.",
-      "ja_jp": "研がれた瑠璃岩64個の設置と磨かれた研がれた緑青岩48個の設置をこなそう。石切台で瑠璃岩を加工してから建てる。地下の厚い岩の層で見つかる。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "create:cut_asurine",
-        "count": 64
-      },
-      {
-        "type": "justquests:place_block",
-        "block": "create:polished_cut_veridium",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_lazuli",
-        "count": 32
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_tin",
-        "count": 24
+        "type": "justquests:effect",
+        "effect": "minecraft:resistance",
+        "seconds": 300,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 105
+        "amount": 125
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Tannery Order",
-      "de_de": "Gerbereiauftrag",
-      "fr_fr": "Commande de tannerie",
-      "es_es": "Encargo de la curtiduría",
-      "ja_jp": "なめし屋の注文"
+      "en_us": "Trial Chronicle II",
+      "de_de": "Chronik: Prüfung II",
+      "fr_fr": "Chronique : Épreuve II",
+      "es_es": "Crónica: Desafío II",
+      "ja_jp": "試練の記録 II"
     },
     "description": {
-      "en_us": "The tannery is busy: breed 12 cows and craft 3 bookshelves. Cows breed with wheat. Look in plains. Each shelf needs three books.",
-      "de_de": "Die Gerberei hat viel zu tun: Züchte 12× Kuh und stelle 3× Bücherregal her. Kühe vermehren sich mit Weizen. Suche in Ebenen.",
-      "fr_fr": "La tannerie est débordée : élevez 12× vache et fabriquez 3× bibliothèque. Les vaches se reproduisent avec du blé. Cherchez dans les plaines.",
-      "es_es": "La curtiduría está ocupada: cría 12× vaca y fabrica 3× librería. Las vacas se reproducen con trigo. Busca en llanuras.",
-      "ja_jp": "なめし屋は大忙し：ウシ12匹の繁殖と本棚3個の作成。ウシは小麦で繁殖する。平原を探そう。本棚1つに本が3冊必要。"
+      "en_us": "One last task: hunt 3 breezes. Found in trial chambers.",
+      "de_de": "Eine letzte Aufgabe: Jage 3× Böe. In Prüfungskammern zu finden.",
+      "fr_fr": "Une dernière tâche : chassez 3× breeze. Se trouve dans les chambres des épreuves.",
+      "es_es": "Una última tarea: caza 3× breeze. Se encuentra en cámaras de desafío.",
+      "ja_jp": "最後の仕事：ブリーズ3体の狩猟。トライアルチャンバーで見つかる。"
     },
     "category": "generated",
-    "sort": 26,
-    "mode": "all",
+    "sort": 23,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:cow",
-        "count": 12
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:bookshelf",
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:breeze",
         "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:ingot_osmium",
-        "count": 32
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:invisibility",
-        "seconds": 300,
-        "amplifier": 0
+        "item": "create:honeyed_apple",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 130
+        "amount": 320
       }
-    ]
+    ],
+    "requires": [
+      "justquests:gen/1790510400_0"
+    ],
+    "auto_accept": false
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_10": {
     "title": {
-      "en_us": "Make Dynamic Tanks",
-      "de_de": "Dynamischer Tank anfertigen",
-      "fr_fr": "Façonner : réservoir dynamique",
-      "es_es": "Hacer tanque dinámico",
-      "ja_jp": "ダイナミックタンク作り"
+      "en_us": "Naga Menace",
+      "de_de": "Bedrohung: Naga",
+      "fr_fr": "Menace : nâga",
+      "es_es": "Amenaza: naga",
+      "ja_jp": "ナーガの脅威"
     },
     "description": {
-      "en_us": "Your crafting table has work: craft 6 dynamic tanks. Steel ingots around a bucket; steel comes from the Metallurgic Infuser.",
-      "de_de": "Deine Werkbank hat zu tun: Stelle 6× Dynamischer Tank her. Stahlbarren um einen Eimer; Stahl kommt aus der Metallurgischen Infusionsanlage.",
-      "fr_fr": "Votre établi a du travail : fabriquez 6× réservoir dynamique.",
-      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 6× tanque dinámico. Lingotes de acero alrededor de un cubo; el acero sale del infusor metalúrgico.",
-      "ja_jp": "クラフトの時間：ダイナミックタンク6個の作成。バケツを鋼鉄インゴットで囲む。鋼鉄は冶金吹込機で作る。"
+      "en_us": "Defeat a naga. The Naga coils in a stone courtyard in the forest. Found in the Twilight Forest.",
+      "de_de": "Besiege 1× Naga. Die Naga ringelt sich in einem steinernen Hof im Wald. Zu finden im Dämmerwald.",
+      "fr_fr": "Vainquez 1× nâga. Le Nâga se love dans une cour de pierre en forêt. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Derrota 1× naga. La Naga se enrosca en un patio de piedra del bosque. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "ナーガ1体の討伐をこなそう。ナーガは森の石の中庭でとぐろを巻いている。黄昏の森で見つかる。"
     },
     "category": "generated",
-    "sort": 30,
+    "sort": 23,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "mekanism:dynamic_tank",
-        "count": 6
+        "type": "justquests:kill_mob",
+        "entity": "twilightforest:naga",
+        "count": 1
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:beef_stew",
-        "count": 4
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bookshelf",
-        "count": 4
+        "item": "create:zinc_ingot",
+        "count": 29
       },
       {
         "type": "justquests:xp",
-        "amount": 220
+        "amount": 100
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Nether Hunt Chores",
-      "de_de": "Arbeiten: Netherjagd",
-      "fr_fr": "Corvées : Chasse du Nether",
-      "es_es": "Tareas: Caza del Nether",
-      "ja_jp": "ネザーの狩りの雑用"
+      "en_us": "Tin Ingot Smeltery",
+      "de_de": "Schmelzerei: Zinnbarren",
+      "fr_fr": "Fonderie : lingot d'étain",
+      "es_es": "Fundición de lingote de estaño",
+      "ja_jp": "錫インゴット製錬所"
     },
     "description": {
-      "en_us": "Defeat 4 ghasts and collect 8 blaze rods. Found in soul sand valleys. Found in Nether fortresses.",
-      "de_de": "Besiege 4× Ghast und sammle 8× Lohenrute. In Seelensandtälern zu finden. In Netherfestungen zu finden.",
-      "fr_fr": "Vainquez 4× ghast et récoltez 8× bâton de blaze. Se trouve dans les vallées des âmes. Se trouve dans les forteresses du Nether.",
-      "es_es": "Derrota 4× ghast y recoge 8× vara de blaze. Se encuentra en valles de almas. Se encuentra en fortalezas del Nether.",
-      "ja_jp": "ガスト4体の討伐とブレイズロッド8個の収集をこなそう。ソウルサンドの谷で見つかる。ネザー要塞で見つかる。"
+      "en_us": "Smelt 32 tin ingots. Smelt raw tin in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Schmelze 32× Zinnbarren. Schmelze rohes Zinn im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Faites fondre 32× lingot d'étain. Faites fondre de l'étain brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Funde 32× lingote de estaño. Funde estaño en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "錫インゴット32個の製錬をこなそう。錫の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 24,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "mekanism:ingot_tin",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:saddle",
+        "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:ingot_lead",
+        "count": 22
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 110
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Zinc Order",
+      "de_de": "Auftrag: Zink",
+      "fr_fr": "Commande : Zinc",
+      "es_es": "Pedido: Cinc",
+      "ja_jp": "亜鉛の注文"
+    },
+    "description": {
+      "en_us": "Smelt 16 zinc ingots and make 2 zinc blocks. Smelt raw zinc in a furnace. Any zinc ingot counts. Found in caves.",
+      "de_de": "Schmelze 16× Zinkbarren und fertige 2× Zinkblock an. Schmelze Rohzink im Ofen. Jede Sorte zählt. In Höhlen zu finden.",
+      "fr_fr": "Faites fondre 16× lingot de zinc et façonnez 2× bloc de zinc. Faites fondre du zinc brut dans un fourneau. Toutes les variétés comptent.",
+      "es_es": "Funde 16× lingote de cinc y haz 2× bloque de cinc. Funde cinc en bruto en un horno. Vale cualquier tipo. Se encuentra en cuevas.",
+      "ja_jp": "亜鉛インゴット16個の製錬と亜鉛ブロック2個の製作をこなそう。亜鉛の原石をかまどで製錬する。亜鉛インゴットなら種類は問わない。洞窟で見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 29,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "#c:ingots/zinc",
+        "count": 16
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "create:zinc_block",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:powered_rail",
+        "count": 12
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:alloy_infused",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 125
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Nether Mining Supplies",
+      "de_de": "Vorräte: Nether-Bergbau",
+      "fr_fr": "Fournitures : Mines du Nether",
+      "es_es": "Suministros: Minería del Nether",
+      "ja_jp": "ネザーの採掘の物資"
+    },
+    "description": {
+      "en_us": "Gather 48 glowstone dust and mine one ancient debris. Found in the Nether. Rare, so take your time. Needs a diamond pickaxe.",
+      "de_de": "Trage 48× Leuchtsteinstaub zusammen und baue 1× Antiker Schrott ab. Zu finden im Nether. Selten, also lass dir Zeit.",
+      "fr_fr": "Rassemblez 48× poudre lumineuse et minez 1× débris antiques. Se trouve dans le Nether. Rare, alors prenez votre temps.",
+      "es_es": "Reúne 48× polvo de piedra luminosa y mina 1× escombros ancestrales. Se encuentra en el Nether. Es raro, tómatelo con calma.",
+      "ja_jp": "グロウストーンダスト48個の採集と古代の残骸1個の採掘をこなそう。ネザーで見つかる。珍しいので気長に探そう。ダイヤモンドのツルハシが必要。"
     },
     "category": "generated",
     "sort": 31,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:ghast",
-        "count": 4
+        "type": "justquests:collect_item",
+        "item": "minecraft:glowstone_dust",
+        "count": 48
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:blaze_rod",
-        "count": 8
+        "type": "justquests:mine_block",
+        "block": "minecraft:ancient_debris",
+        "count": 1
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:ingot_lead",
-        "count": 32
+        "item": "mekanism:ingot_steel",
+        "count": 9
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:fire_resistance",
-        "seconds": 480,
-        "amplifier": 0
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/bastion_other"
       },
       {
         "type": "justquests:xp",
-        "amount": 180
+        "amount": 100
       }
     ]
   }

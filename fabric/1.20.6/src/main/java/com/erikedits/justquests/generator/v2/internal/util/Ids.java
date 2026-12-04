@@ -34,6 +34,8 @@ public final class Ids {
     }
 
     /** {@code minecraft:raw_iron} → "Raw Iron"; namespace and tag marker dropped. */
+    private static final java.util.Set<String> SMALL_WORDS = java.util.Set.of("of", "the", "and", "on", "in", "a", "an", "to", "with");
+
     public static String prettify(String id) {
         String p = path(id.startsWith("#") ? id.substring(1) : id);
         int slash = p.lastIndexOf('/');
@@ -47,6 +49,11 @@ public final class Ids {
             }
             if (sb.length() > 0) {
                 sb.append(' ');
+            }
+            // 0.6.5: small words stay small ("Lily of the Valley", "Heart of the Sea"), so plurals come out right
+            if (sb.length() > 0 && SMALL_WORDS.contains(part)) {
+                sb.append(part);
+                continue;
             }
             sb.append(part.substring(0, 1).toUpperCase(Locale.ROOT)).append(part.substring(1));
         }

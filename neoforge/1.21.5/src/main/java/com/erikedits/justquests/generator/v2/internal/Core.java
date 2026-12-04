@@ -37,6 +37,7 @@ import com.erikedits.justquests.generator.v2.internal.stats.StatsBook;
 import com.erikedits.justquests.generator.v2.internal.util.Ids;
 import com.erikedits.justquests.generator.v2.internal.util.Json;
 import com.erikedits.justquests.generator.v2.internal.util.Rng;
+import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 
 import java.time.Instant;
@@ -203,10 +204,12 @@ public final class Core {
     /** Fills the current set back up to {@code questsPerCycle} after quests were dropped. */
     private void topUp(long now) {
         List<SetBuilder.Kept> kept = new ArrayList<>();
+        int slots = 0;
         for (QuestRecord r : state.current.values()) {
             kept.add(keptOf(r));
+            slots += r.chainPart <= 1 ? 1 : 0;   // a quest chain takes one slot of the board
         }
-        int n = Math.max(0, config.questsPerCycle() - kept.size());
+        int n = Math.max(0, config.questsPerCycle() - slots);
         if (n > 0 && state.cycleId > 0) {
             updateProgression();
             List<String> added = generateInto(n, kept, now, true);
@@ -357,7 +360,10 @@ public final class Core {
             if (waiting != null) {
                 r.claim.awaiting.keySet().retainAll(waiting.getOrDefault(r.id, Set.of()));
             }
-            if (state.isRetained(r.id) && !r.claim.isNeeded()) {
+        }
+        // only now, with every claim up to date: a chain is judged as a whole (0.6.5)
+        for (QuestRecord r : new ArrayList<>(state.retained.values())) {
+            if (!needed(r)) {
                 state.retained.remove(r.id);
                 servedRevision++;
             }
@@ -427,8 +433,13 @@ public final class Core {
 
     private RotationResult rotate(long newCycle, String reason, long now, List<ExpiredClaim> expired) {
         List<String> removed = new ArrayList<>();
+        for (QuestRecord r : state.served()) {
+            if (r.chainKey != null) {
+                r.chainRotations++;   // 0.6.5: a started chain stays for a few rotations only
+            }
+        }
         for (QuestRecord r : new ArrayList<>(state.current.values())) {
-            if (r.claim.isNeeded()) {
+            if (needed(r)) {
                 state.retained.put(r.id, r);
             } else {
                 removed.add(r.id);
@@ -436,7 +447,7 @@ public final class Core {
         }
         state.current.clear();
         for (QuestRecord r : new ArrayList<>(state.retained.values())) {
-            if (!r.claim.isNeeded()) {
+            if (!needed(r)) {
                 state.retained.remove(r.id);
                 removed.add(r.id);
             }
@@ -541,8 +552,10 @@ public final class Core {
             new HashSet<>(state.history.keySet()), state.nextIndex);
         long ms = (System.nanoTime() - t0) / 1_000_000L;
         List<String> added = new ArrayList<>();
+        Map<QuestDraft, QuestRecord> byDraft = new java.util.IdentityHashMap<>();
         for (QuestDraft d : run.drafts()) {
             QuestRecord r = toRecord(d, state.cycleId, state.nextIndex++, seed, now);
+            byDraft.put(d, r);
             state.current.put(r.id, r);
             state.history.put(r.signature, now);
             added.add(r.id);
@@ -550,6 +563,7 @@ public final class Core {
                 stats.onGenerated(r, now);
             }
         }
+        linkChains(byDraft);
         if (record) {
             stats.addRejections(run.rejections());
             stats.addRelaxations(run.relaxations());
@@ -562,6 +576,116 @@ public final class Core {
         }
         log.info("[GenV2] generated " + added.size() + " quest(s) in " + ms + " ms (" + config.difficulty() + ")");
         return added;
+    }
+
+    /**
+     * 0.6.5 quest chains: every part after the first needs the part before it ("requires" with its board
+     * id) and is never taken by auto-accept, so the player takes it through the claim like any board quest.
+     */
+    private static void linkChains(Map<QuestDraft, QuestRecord> byDraft) {
+        for (Map.Entry<QuestDraft, QuestRecord> e : byDraft.entrySet()) {
+            QuestDraft d = e.getKey();
+            if (d.chainPart <= 0) {
+                continue;
+            }
+            QuestDraft first = d;
+            while (first.chainPrev != null) {
+                first = first.chainPrev;
+            }
+            QuestRecord root = byDraft.get(first);
+            QuestRecord prev = d.chainPrev == null ? null : byDraft.get(d.chainPrev);
+            if (root == null || d.chainPrev != null && prev == null) {
+                continue;
+            }
+            QuestRecord r = e.getValue();
+            r.chainKey = root.id;
+            r.chainPart = d.chainPart;
+            r.chainLength = d.chainLength;
+            if (prev != null) {
+                JsonArray requires = new JsonArray();
+                requires.add(prev.id);
+                r.json.add("requires", requires);
+                r.json.addProperty("auto_accept", false);
+            }
+        }
+    }
+
+    // =================================================================== quest chains (0.6.5)
+
+    /** Whether a stored quest must stay: somebody holds it or waits for its rewards, or its chain is open. */
+    private boolean needed(QuestRecord r) {
+        return r.claim.isNeeded() || chainOpen(r);
+    }
+
+    /**
+     * A chain stays together while somebody works on one of its parts or finished a part but not the
+     * last one - for {@code chainKeepCycles} rotations at most, then only the parts held stay.
+     */
+    private boolean chainOpen(QuestRecord r) {
+        int keep = catalog == null ? 3 : catalog.balance.chainKeepCycles;
+        if (r.chainKey == null || r.chainRotations > keep) {
+            return false;
+        }
+        Set<UUID> started = new HashSet<>();
+        Set<UUID> finished = new HashSet<>();
+        for (QuestRecord p : state.served()) {
+            if (!r.chainKey.equals(p.chainKey)) {
+                continue;
+            }
+            if (p.claim.isNeeded()) {
+                return true;
+            }
+            (p.chainPart >= p.chainLength ? finished : started).addAll(p.claim.completions.keySet());
+        }
+        started.removeAll(finished);
+        return !started.isEmpty();
+    }
+
+    /** The given part of a chain on the board, or null. */
+    private QuestRecord chainPart(String key, int part) {
+        for (QuestRecord p : state.served()) {
+            if (key.equals(p.chainKey) && p.chainPart == part) {
+                return p;
+            }
+        }
+        return null;
+    }
+
+    /** Whether the player finished the part before this one (so this part is theirs to take). */
+    private boolean finishedPartBefore(QuestRecord r, UUID player) {
+        if (r.chainKey == null || r.chainPart <= 1) {
+            return false;
+        }
+        QuestRecord prev = chainPart(r.chainKey, r.chainPart - 1);
+        return prev != null && prev.claim.completions.containsKey(player);
+    }
+
+    /** Retained parts of a chain that is no longer open leave together (the held ones stay). */
+    private void dropClosedChain(String key) {
+        if (key == null) {
+            return;
+        }
+        for (QuestRecord p : new ArrayList<>(state.retained.values())) {
+            if (key.equals(p.chainKey) && !needed(p)) {
+                state.retained.remove(p.id);
+                servedRevision++;
+            }
+        }
+    }
+
+    /** A part left the board: the later parts nobody touched can never be unlocked, so they leave too. */
+    private void dropPartsAfter(QuestRecord r) {
+        if (r.chainKey == null) {
+            return;
+        }
+        for (QuestRecord p : state.served()) {
+            if (r.chainKey.equals(p.chainKey) && p.chainPart > r.chainPart && !p.claim.isNeeded()
+                && p.claim.completions.isEmpty()) {
+                state.current.remove(p.id);
+                state.retained.remove(p.id);
+                servedRevision++;
+            }
+        }
     }
 
     private QuestRecord toRecord(QuestDraft d, long cycleId, int index, long seed, long now) {
@@ -697,19 +821,28 @@ public final class Core {
         }
         List<String> removed = new ArrayList<>();
         List<SetBuilder.Kept> kept = new ArrayList<>();
+        Set<String> startedChains = new HashSet<>();   // 0.6.5: a chain somebody started stays whole
+        for (QuestRecord r : state.current.values()) {
+            if (r.chainKey != null && (!r.claim.holders.isEmpty() || !r.claim.completions.isEmpty())) {
+                startedChains.add(r.chainKey);
+            }
+        }
+        int slots = 0;
         for (QuestRecord r : new ArrayList<>(state.current.values())) {
-            if (r.claim.holders.isEmpty() && r.claim.completions.isEmpty()) {
+            if (r.claim.holders.isEmpty() && r.claim.completions.isEmpty()
+                && (r.chainKey == null || !startedChains.contains(r.chainKey))) {
                 state.current.remove(r.id);
                 removed.add(r.id);
             } else {
                 kept.add(keptOf(r));
+                slots += r.chainPart <= 1 ? 1 : 0;   // a quest chain takes one slot of the board
             }
         }
         state.rerollCounter++;
         state.difficulty = config.difficulty().name();
         state.pruneHistory(now, config.historyDays() * DAY_MS);
         updateProgression();
-        int n = Math.max(0, config.questsPerCycle() - kept.size());
+        int n = Math.max(0, config.questsPerCycle() - slots);
         List<String> added = generateInto(n, kept, now, true);
         servedRevision++;
         refreshTimers();
@@ -764,7 +897,14 @@ public final class Core {
         if (config.exclusiveClaims() && !c.holders.isEmpty()) {
             return ClaimResult.CLAIMED_BY_OTHER;
         }
-        if (state.isRetained(questId)) {
+        if (config.exclusiveClaims() && r.chainPart > 1) {
+            // 0.6.5: the next part of a chain belongs to whoever finished the part before it
+            QuestRecord prev = chainPart(r.chainKey, r.chainPart - 1);
+            if (prev != null && !prev.claim.completions.isEmpty() && !prev.claim.completions.containsKey(player)) {
+                return ClaimResult.CLAIMED_BY_OTHER;
+            }
+        }
+        if (state.isRetained(questId) && !finishedPartBefore(r, player)) {
             return ClaimResult.NOT_SERVED;
         }
         if (config.oneActivePerPlayer()) {
@@ -802,17 +942,19 @@ public final class Core {
      */
     private boolean release(QuestRecord r, UUID player, boolean makeAvailable) {
         r.claim.holders.remove(player);
-        if (r.claim.isNeeded()) {
+        if (needed(r)) {
             return false;
         }
         if (state.isRetained(r.id)) {
             state.retained.remove(r.id);
             servedRevision++;
+            dropClosedChain(r.chainKey);
             return true;
         }
         if (!makeAvailable && state.current.containsKey(r.id) && r.claim.completions.isEmpty()) {
             state.current.remove(r.id);
             servedRevision++;
+            dropPartsAfter(r);
             return true;
         }
         return false;
@@ -858,9 +1000,10 @@ public final class Core {
 
     /** Removes a retained quest nobody holds or waits for any more. */
     private void dropIfUnneeded(QuestRecord r) {
-        if (state.isRetained(r.id) && !r.claim.isNeeded()) {
+        if (state.isRetained(r.id) && !needed(r)) {
             state.retained.remove(r.id);
             servedRevision++;
+            dropClosedChain(r.chainKey);
         }
     }
 

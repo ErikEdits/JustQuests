@@ -229,6 +229,14 @@ public final class CandidateResolver {
             reject(e, t, STEP_ID, "id not present on this build");
             return null;
         }
+        // 0.6.5: the item held for an interaction, or the one in an anvil's right slot, must exist too
+        for (String extra : new String[]{"item", "with"}) {
+            String id = t.extras().get(extra);
+            if (id != null && !id.startsWith("#") && !exists(ContentKind.ITEM, id)) {
+                reject(e, t, STEP_ID, extra + " not present on this build");
+                return null;
+            }
+        }
         // step 4: hook compatibility
         String hookProblem = isTag ? null : hookProblem(type, target, t);
         if (hookProblem != null) {
@@ -479,6 +487,9 @@ public final class CandidateResolver {
                 break;
             case POTION:
                 r = safe(() -> content.potionExists(id), false);
+                break;
+            case STAT:
+                r = safe(() -> content.statExists(id), false);
                 break;
             default:
                 r = safe(() -> content.dimensionExists(id), false);

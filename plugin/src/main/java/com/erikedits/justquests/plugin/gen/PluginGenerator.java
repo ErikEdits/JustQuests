@@ -238,6 +238,7 @@ public final class PluginGenerator implements GeneratedQuests {
             .moddedShare(0.0)
             .adaptiveBalancing(s.adaptiveBalancing)
             .statsEnabled(s.generatorStats)
+            .questChains(s.questChains)
             .build();
     }
 

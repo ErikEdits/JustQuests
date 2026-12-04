@@ -33,15 +33,28 @@ import java.util.TreeSet;
  * @param disabledProfiles   profile ids that stay off even if their mod is installed ({@code generatorDisabledProfiles})
  * @param adaptiveBalancing  apply self-calibration from stats (§9.9) ({@code generatorAdaptiveBalancing})
  * @param statsEnabled       record test-phase statistics (§15) ({@code generatorStats})
+ * @param questChains        0.6.5: a set may hold a quest chain, each part unlocked by the one before
+ *                           ({@code generatorQuestChains})
  */
 public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCycle, Difficulty difficulty,
                               boolean exclusiveClaims, boolean oneActivePerPlayer, boolean releaseOnAbandon,
                               int claimExpiryHours, int cycleHours, int cycleAnchorHour, ZoneId zone,
                               int historyDays, double moddedShare, Set<String> disabledProfiles,
-                              boolean adaptiveBalancing, boolean statsEnabled) {
+                              boolean adaptiveBalancing, boolean statsEnabled, boolean questChains) {
 
     /** Largest value accepted for {@code maxPerCycle}. */
     public static final int ABSOLUTE_MAX_PER_CYCLE = 50;
+
+    /** The settings before 0.6.5 (quest chains on). */
+    public GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCycle, Difficulty difficulty,
+                           boolean exclusiveClaims, boolean oneActivePerPlayer, boolean releaseOnAbandon,
+                           int claimExpiryHours, int cycleHours, int cycleAnchorHour, ZoneId zone,
+                           int historyDays, double moddedShare, Set<String> disabledProfiles,
+                           boolean adaptiveBalancing, boolean statsEnabled) {
+        this(enabled, questsPerCycle, maxPerCycle, difficulty, exclusiveClaims, oneActivePerPlayer, releaseOnAbandon,
+            claimExpiryHours, cycleHours, cycleAnchorHour, zone, historyDays, moddedShare, disabledProfiles,
+            adaptiveBalancing, statsEnabled, true);
+    }
 
     /** Canonical constructor: replaces nulls with defaults and copies the profile set. */
     public GeneratorConfig {
@@ -63,11 +76,11 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
      *
      * @return the defaults from §13 (enabled, 5 per cycle, max 20, NORMAL, exclusive, one active,
      *         release on abandon, no expiry, 12 h cycles anchored at 00:00 system time, 6-day history,
-     *         35 % modded share, no disabled profiles, no adaptive balancing, stats on)
+     *         35 % modded share, no disabled profiles, no adaptive balancing, stats on, quest chains on)
      */
     public static GeneratorConfig defaults() {
         return new GeneratorConfig(true, 5, 20, Difficulty.NORMAL, true, true, true, 0, 12, 0,
-            ZoneId.systemDefault(), 6, 0.35, Set.of(), false, true);
+            ZoneId.systemDefault(), 6, 0.35, Set.of(), false, true, true);
     }
 
     /**
@@ -110,7 +123,7 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
         }
         GeneratorConfig out = new GeneratorConfig(enabled, perCycle, max, difficulty, exclusiveClaims,
             oneActivePerPlayer, releaseOnAbandon, expiry, hours, anchor, zone, history, share, disabledProfiles,
-            adaptiveBalancing, statsEnabled);
+            adaptiveBalancing, statsEnabled, questChains);
         return out.equals(this) ? this : out;
     }
 
@@ -220,6 +233,7 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
         private Set<String> disabledProfiles;
         private boolean adaptiveBalancing;
         private boolean statsEnabled;
+        private boolean questChains;
 
         private Builder(GeneratorConfig c) {
             enabled = c.enabled;
@@ -238,6 +252,7 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
             disabledProfiles = c.disabledProfiles;
             adaptiveBalancing = c.adaptiveBalancing;
             statsEnabled = c.statsEnabled;
+            questChains = c.questChains;
         }
 
         /**
@@ -417,6 +432,17 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
         }
 
         /**
+         * Sets {@code questChains} (0.6.5).
+         *
+         * @param v value
+         * @return this builder
+         */
+        public Builder questChains(boolean v) {
+            questChains = v;
+            return this;
+        }
+
+        /**
          * Builds the configuration.
          *
          * @return the config (not yet clamped; see {@link GeneratorConfig#sanitized(List)})
@@ -425,7 +451,7 @@ public record GeneratorConfig(boolean enabled, int questsPerCycle, int maxPerCyc
             return new GeneratorConfig(enabled, questsPerCycle, maxPerCycle, difficulty, exclusiveClaims,
                 oneActivePerPlayer, releaseOnAbandon, claimExpiryHours, cycleHours, cycleAnchorHour,
                 Objects.requireNonNullElse(zone, ZoneId.systemDefault()), historyDays, moddedShare,
-                disabledProfiles, adaptiveBalancing, statsEnabled);
+                disabledProfiles, adaptiveBalancing, statsEnabled, questChains);
         }
     }
 }

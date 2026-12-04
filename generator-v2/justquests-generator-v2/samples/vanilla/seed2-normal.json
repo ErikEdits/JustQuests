@@ -1,54 +1,18 @@
 {
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Bring Dark Oak Logs",
-      "de_de": "Schwarzeichenstamm bringen",
-      "fr_fr": "Apporter : bûche de chêne noir",
-      "es_es": "Traer tronco de roble oscuro",
-      "ja_jp": "ダークオークの原木を届けよう"
+      "en_us": "Field Work Path I",
+      "de_de": "Weg: Feldarbeit I",
+      "fr_fr": "Chemin : Terrain I",
+      "es_es": "Camino: Trabajo de campo I",
+      "ja_jp": "野外作業の道 I"
     },
     "description": {
-      "en_us": "Collect 64 dark oak logs. Dark forests have plenty.",
-      "de_de": "Sammle 64× Schwarzeichenstamm. Dunkle Wälder haben jede Menge.",
-      "fr_fr": "Récoltez 64× bûche de chêne noir. Les forêts sombres en regorgent.",
-      "es_es": "Recoge 64× tronco de roble oscuro. Los bosques oscuros tienen muchos.",
-      "ja_jp": "ダークオークの原木64個の収集をこなそう。暗い森にたくさんある。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:dark_oak_log",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:honeycomb",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 36
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Sky Firework Rockets",
-      "de_de": "Am Himmel: Feuerwerksrakete",
-      "fr_fr": "Ciel : fusée de feu d'artifice",
-      "es_es": "Cohete de fuegos artificiales",
-      "ja_jp": "空にロケット花火"
-    },
-    "description": {
-      "en_us": "Launch 16 firework rockets. Craft rockets from paper and gunpowder.",
-      "de_de": "Zünde 16× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
-      "fr_fr": "Tirez 16× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
-      "es_es": "Dispara 16× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
-      "ja_jp": "ロケット花火16個の打ち上げをこなそう。紙と火薬でロケット花火を作る。"
+      "en_us": "It all starts here: launch 16 firework rockets. Finish it to unlock the next part. Craft rockets from paper and gunpowder.",
+      "de_de": "Hier fängt alles an: Zünde 16× Feuerwerksrakete. Schaffst du das, wird der nächste Teil frei.",
+      "fr_fr": "Tout commence ici : tirez 16× fusée de feu d'artifice. Terminez-la pour débloquer la partie suivante.",
+      "es_es": "Todo empieza aquí: dispara 16× cohete de fuegos artificiales. Termínala para desbloquear la siguiente parte.",
+      "ja_jp": "すべてはここから：ロケット花火16個の打ち上げ。達成すると次の章が解放される。紙と火薬でロケット花火を作る。"
     },
     "category": "generated",
     "sort": 8,
@@ -62,105 +26,286 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:glistering_melon_slice",
+        "item": "minecraft:golden_carrot",
         "count": 5
       },
       {
         "type": "justquests:xp",
         "amount": 25
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Enchanted Iron Swords",
-      "de_de": "Verzaubert: Eisenschwert",
-      "fr_fr": "Enchanté : épée en fer",
-      "es_es": "Encantar: espada de hierro",
-      "ja_jp": "エンチャントされた鉄の剣"
-    },
-    "description": {
-      "en_us": "Enchant 3 iron swords. Any enchantment counts.",
-      "de_de": "Verzaubere 3× Eisenschwert. Jede Verzauberung zählt.",
-      "fr_fr": "Enchantez 3× épée en fer. Tout enchantement compte.",
-      "es_es": "Encanta 3× espada de hierro. Vale cualquier encantamiento.",
-      "ja_jp": "鉄の剣3個へのエンチャントをこなそう。エンチャントの種類は問わない。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:enchant_item",
-        "item": "minecraft:iron_sword",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:redstone_block",
-        "count": 4
       },
       {
-        "type": "justquests:xp",
-        "amount": 43
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Someone will write songs about this.",
+          "de_de": "Darüber wird man noch Lieder singen.",
+          "fr_fr": "On en fera des chansons.",
+          "es_es": "Alguien compondrá canciones sobre esto.",
+          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
+        }
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Stone Bricks Works",
-      "de_de": "Bauwerk: Steinziegel",
-      "fr_fr": "Ouvrage : pierre taillée",
-      "es_es": "Obras de ladrillos de piedra",
-      "ja_jp": "石レンガ工事"
+      "en_us": "Field Work Path II",
+      "de_de": "Weg: Feldarbeit II",
+      "fr_fr": "Chemin : Terrain II",
+      "es_es": "Camino: Trabajo de campo II",
+      "ja_jp": "野外作業の道 II"
     },
     "description": {
-      "en_us": "Build with 64 stone bricks.",
-      "de_de": "Baue mit 64× Steinziegel.",
-      "fr_fr": "Construisez avec 64× pierre taillée.",
-      "es_es": "Construye con 64× ladrillos de piedra.",
-      "ja_jp": "石レンガ64個での建築をこなそう。"
+      "en_us": "Next step: throw 16 eggs. Finish it to unlock the next part. Chickens lay eggs. Grow them on a farm.",
+      "de_de": "Nächster Schritt: Wirf 16× Ei. Schaffst du das, wird der nächste Teil frei. Hühner legen Eier. Baue sie auf einem Feld an.",
+      "fr_fr": "Étape suivante : lancez 16× oeuf. Terminez-la pour débloquer la partie suivante. Les poules pondent des œufs. Cultivez-les dans une ferme.",
+      "es_es": "Siguiente paso: lanza 16× huevo. Termínala para desbloquear la siguiente parte. Los pollos ponen huevos. Cultívalos en una granja.",
+      "ja_jp": "次の段階：卵16個の投てき。達成すると次の章が解放される。ニワトリが卵を産む。畑で育てよう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:place_block",
-        "block": "minecraft:stone_bricks",
+        "type": "justquests:use_item",
+        "item": "minecraft:egg",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:lead",
+        "count": 2
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:honeycomb",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 35
+      }
+    ],
+    "requires": [
+      "justquests:gen/1790510400_0"
+    ],
+    "auto_accept": false
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Craft Arrows",
+      "de_de": "Pfeil herstellen",
+      "fr_fr": "Fabriquer : flèche",
+      "es_es": "Fabricar flecha",
+      "ja_jp": "矢を作ろう"
+    },
+    "description": {
+      "en_us": "Craft 64 arrows. Recipe: flint, stick and feather.",
+      "de_de": "Stelle 64× Pfeil her. Rezept: Feuerstein, Stock und Feder.",
+      "fr_fr": "Fabriquez 64× flèche. Recette : silex, bâton et plume.",
+      "es_es": "Fabrica 64× flecha. Receta: pedernal, palo y pluma.",
+      "ja_jp": "矢64個の作成をこなそう。レシピ：火打石、棒、羽根。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:arrow",
         "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_block",
-        "count": 2
+        "item": "minecraft:redstone",
+        "count": 32
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:night_vision",
+        "seconds": 420,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 9
+        "amount": 28
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Break Calcite",
-      "de_de": "Kalzit abtragen",
-      "fr_fr": "Casser : calcite",
-      "es_es": "Romper calcita",
-      "ja_jp": "方解石を壊そう"
+      "en_us": "Drowned Trouble",
+      "de_de": "Ärger: Ertrunkener",
+      "fr_fr": "Ennuis : noyé",
+      "es_es": "Problema: ahogado",
+      "ja_jp": "ドラウンド騒動"
     },
     "description": {
-      "en_us": "Grab your tools: break 32 calcite. Look inside amethyst geodes.",
-      "de_de": "Pack dein Werkzeug ein: Zerstöre 32× Kalzit. Suche in Amethystgeoden.",
-      "fr_fr": "Prenez vos outils : cassez 32× calcite. Cherchez dans les géodes d'améthyste.",
-      "es_es": "Coge tus herramientas: rompe 32× calcita. Busca dentro de geodas de amatista.",
-      "ja_jp": "道具を持って出かけよう：方解石32個の破壊。アメジストジオードの中を探そう。"
+      "en_us": "Keep the area safe: slay 8 drowned. Look in and near oceans. They spawn at night and in dark caves.",
+      "de_de": "Sorg für Sicherheit: Erlege 8× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Sécurisez les environs : terrassez 8× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Mantén la zona segura: abate 8× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "辺りの安全を守ろう：ドラウンド8体の撃破。海の中や近くを探そう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 10,
+    "sort": 12,
     "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:drowned",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:slime_ball",
+        "count": 7
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 40
+      }
+    ]
+  },
+  "justquests:gen/1790510400_10": {
+    "title": {
+      "en_us": "White Glazed Terracotta Smeltery",
+      "de_de": "Aufgabe: Weiße glasierte Keramik",
+      "fr_fr": "Terre cuite émaillée blanche",
+      "es_es": "Fundición de azulejo blanco",
+      "ja_jp": "白色の彩釉テラコッタ製錬所"
+    },
+    "description": {
+      "en_us": "Smelt 24 white glazed terracotta. Smelt white terracotta.",
+      "de_de": "Schmelze 24× Weiße glasierte Keramik. Brenne weiße Keramik.",
+      "fr_fr": "Faites fondre 24× terre cuite émaillée blanche. Faites cuire de la terre cuite blanche.",
+      "es_es": "Funde 24× azulejo blanco. Cuece terracota blanca.",
+      "ja_jp": "白色の彩釉テラコッタ24個の製錬をこなそう。白色のテラコッタを焼く。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:white_glazed_terracotta",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 95
+      }
+    ]
+  },
+  "justquests:gen/1790510400_11": {
+    "title": {
+      "en_us": "More Foxes",
+      "de_de": "Nachwuchs: Fuchs",
+      "fr_fr": "Portée : renard",
+      "es_es": "Camada de zorro",
+      "ja_jp": "キツネを増やそう"
+    },
+    "description": {
+      "en_us": "Breed 3 foxes. Sneak up on foxes with sweet berries. Look in taigas.",
+      "de_de": "Züchte 3× Fuchs. Schleiche dich mit Süßbeeren an Füchse heran. Suche in Taigas.",
+      "fr_fr": "Élevez 3× renard. Approchez les renards accroupi avec des baies sucrées. Cherchez dans les taïgas.",
+      "es_es": "Cría 3× zorro. Acércate agachado a los zorros con bayas dulces. Busca en taigas.",
+      "ja_jp": "キツネ3匹の繁殖をこなそう。スイートベリーを持ってキツネに忍び寄る。タイガを探そう。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:fox",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bookshelf",
+        "count": 3
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 45
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Harvest Festival",
+      "de_de": "Erntefest",
+      "fr_fr": "Fête des moissons",
+      "es_es": "Fiesta de la cosecha",
+      "ja_jp": "収穫祭"
+    },
+    "description": {
+      "en_us": "Bring in the harvest: collect 32 beetroot seeds and pick up 48 potatoes. Villages often have them. Grow them on a farm.",
+      "de_de": "Bring die Ernte ein: Sammle 32× Rote-Bete-Samen und hebe 48× Kartoffel auf. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
+      "fr_fr": "Rentrez la récolte : récoltez 32× graines de betterave et ramassez 48× pomme de terre. Les villages en ont souvent.",
+      "es_es": "Recoge la cosecha: recoge 32× semillas de remolacha y recolecta 48× patata. Los pueblos suelen tenerlos. Cultívalos en una granja.",
+      "ja_jp": "収穫の時期だ：ビートルートの種32個の収集とジャガイモ48個の回収。村によくある。畑で育てよう。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:beetroot_seeds",
+        "count": 32
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:potato",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:phantom_membrane",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 85
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Rock Collector",
+      "de_de": "Steinsammler",
+      "fr_fr": "Collectionneur de roches",
+      "es_es": "Coleccionista de rocas",
+      "ja_jp": "石コレクター"
+    },
+    "description": {
+      "en_us": "The geologist wants samples: mine 96 diorite and mine 32 calcite. Look inside amethyst geodes.",
+      "de_de": "Der Geologe will Proben: Baue 96× Diorit ab und baue 32× Kalzit ab. Suche in Amethystgeoden.",
+      "fr_fr": "Le géologue veut des échantillons : minez 96× diorite et minez 32× calcite. Cherchez dans les géodes d'améthyste.",
+      "es_es": "El geólogo quiere muestras: mina 96× diorita y mina 32× calcita. Busca dentro de geodas de amatista.",
+      "ja_jp": "地質学者がサンプルを求めている：閃緑岩96個の採掘と方解石32個の採掘。アメジストジオードの中を探そう。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:diorite",
+        "count": 96
+      },
       {
         "type": "justquests:mine_block",
         "block": "minecraft:calcite",
@@ -170,79 +315,37 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honeycomb",
+        "item": "minecraft:hay_block",
         "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 55
+        "amount": 105
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Powered Rail Order",
-      "de_de": "Bestellung: Antriebsschiene",
-      "fr_fr": "Commande de rails de propulsion",
-      "es_es": "Pedido de raíl propulsor",
-      "ja_jp": "パワードレールの注文"
+      "en_us": "String Bundle",
+      "de_de": "Bündel: Faden",
+      "fr_fr": "Lot de ficelle",
+      "es_es": "Lote de hilo",
+      "ja_jp": "糸の束"
     },
     "description": {
-      "en_us": "Craft 8 powered rails. Recipe: gold ingots, a stick and redstone.",
-      "de_de": "Stelle 8× Antriebsschiene her. Rezept: Goldbarren, ein Stock und Redstone.",
-      "fr_fr": "Fabriquez 8× rails de propulsion. Recette : des lingots d'or, un bâton et de la redstone.",
-      "es_es": "Fabrica 8× raíl propulsor. Receta: lingotes de oro, un palo y redstone.",
-      "ja_jp": "パワードレール8個の作成をこなそう。レシピ：金インゴット、棒、レッドストーン。"
+      "en_us": "Supplies are running low: collect 32 string. Spiders drop string. They spawn at night and in dark caves.",
+      "de_de": "Die Vorräte werden knapp: Sammle 32× Faden. Spinnen lassen Fäden fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Les réserves s'épuisent : récoltez 32× ficelle. Les araignées donnent de la ficelle. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Las provisiones escasean: recoge 32× hilo. Las arañas sueltan cuerda. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "蓄えが足りない：糸32個の収集。クモは糸を落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 13,
+    "sort": 16,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:powered_rail",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:blaze_powder",
-        "count": 13
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 44
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Village Fair",
-      "de_de": "Dorffest",
-      "fr_fr": "Fête du village",
-      "es_es": "Feria del pueblo",
-      "ja_jp": "村祭り"
-    },
-    "description": {
-      "en_us": "The fair opens soon: craft 64 cookies and breed 8 sheep. Recipe: wheat and cocoa beans. Sheep breed with wheat.",
-      "de_de": "Der Markt öffnet bald: Stelle 64× Keks her und züchte 8× Schaf. Rezept: Weizen und Kakaobohnen. Schafe vermehren sich mit Weizen.",
-      "fr_fr": "La foire ouvre bientôt : fabriquez 64× cookie et élevez 8× mouton. Recette : du blé et des fèves de cacao.",
-      "es_es": "La feria abre pronto: fabrica 64× galleta y cría 8× oveja. Receta: trigo y semillas de cacao. Las ovejas se reproducen con trigo.",
-      "ja_jp": "もうすぐお祭りが始まる：クッキー64個の作成とヒツジ8匹の繁殖。レシピ：小麦とカカオ豆。ヒツジは小麦で繁殖する。"
-    },
-    "category": "generated",
-    "sort": 14,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:cookie",
-        "count": 64
-      },
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:sheep",
-        "count": 8
+        "type": "justquests:collect_item",
+        "item": "minecraft:string",
+        "count": 32
       }
     ],
     "rewards": [
@@ -253,132 +356,124 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 55
+        "amount": 60
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Iron Ingot Supply",
+      "de_de": "Nachschub: Eisenbarren",
+      "fr_fr": "Stock de lingot de fer",
+      "es_es": "Suministro de lingote de hierro",
+      "ja_jp": "鉄インゴットの補給"
+    },
+    "description": {
+      "en_us": "Smelt 32 iron ingots. Smelt raw iron in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Schmelze 32× Eisenbarren. Schmelze Roheisen im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Faites fondre 32× lingot de fer. Faites fondre du fer brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Funde 32× lingote de hierro. Funde hierro en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "鉄インゴット32個の製錬をこなそう。鉄の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 18,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:iron_ingot",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:powered_rail",
+        "count": 10
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 60
       }
     ]
   },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Coal Run",
-      "de_de": "Sammeltour: Kohle",
-      "fr_fr": "Tournée : charbon",
-      "es_es": "Ronda de carbón",
-      "ja_jp": "石炭集めの旅"
+      "en_us": "Field Work Path III",
+      "de_de": "Weg: Feldarbeit III",
+      "fr_fr": "Chemin : Terrain III",
+      "es_es": "Camino: Trabajo de campo III",
+      "ja_jp": "野外作業の道 III"
     },
     "description": {
-      "en_us": "Collect 64 coal. Mine coal ore. Found in caves.",
-      "de_de": "Sammle 64× Kohle. Baue Steinkohle ab. In Höhlen zu finden.",
-      "fr_fr": "Récoltez 64× charbon. Minez du minerai de charbon. Se trouve dans les grottes.",
-      "es_es": "Recoge 64× carbón. Mina menas de carbón. Se encuentra en cuevas.",
-      "ja_jp": "石炭64個の収集をこなそう。石炭鉱石を掘る。洞窟で見つかる。"
-    },
-    "category": "generated",
-    "sort": 16,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:coal",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 32
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 13
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 55
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Badlands Errand",
-      "de_de": "Besorgung: Tafelberge",
-      "fr_fr": "Course : Badlands",
-      "es_es": "Recado: Tierras baldías",
-      "ja_jp": "荒野のおつかい"
-    },
-    "description": {
-      "en_us": "Mine 64 terracotta and smelt 16 white glazed terracotta. Look in badlands. Smelt white terracotta.",
-      "de_de": "Baue 64× Keramik ab und schmelze 16× Weiße glasierte Keramik. Suche in Tafelbergen. Brenne weiße Keramik.",
-      "fr_fr": "Minez 64× terre cuite et faites fondre 16× terre cuite émaillée blanche. Cherchez dans les badlands. Faites cuire de la terre cuite blanche.",
-      "es_es": "Mina 64× terracota y funde 16× azulejo blanco. Busca en tierras baldías. Cuece terracota blanca.",
-      "ja_jp": "テラコッタ64個の採掘と白色の彩釉テラコッタ16個の製錬をこなそう。荒野を探そう。白色のテラコッタを焼く。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:terracotta",
-        "count": 64
-      },
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:white_glazed_terracotta",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 55
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Slime Bounty",
-      "de_de": "Kopfgeld: Schleim",
-      "fr_fr": "Prime : slime",
-      "es_es": "Recompensa: slime",
-      "ja_jp": "スライムの懸賞金"
-    },
-    "description": {
-      "en_us": "The locals ask for help: defeat 10 slimes. Look in swamps.",
-      "de_de": "Die Leute bitten um Hilfe: Besiege 10× Schleim. Suche in Sümpfen.",
-      "fr_fr": "Les habitants demandent de l'aide : vainquez 10× slime. Cherchez dans les marais.",
-      "es_es": "Los vecinos piden ayuda: derrota 10× slime. Busca en pantanos.",
-      "ja_jp": "住民が助けを求めている：スライム10体の討伐。沼地を探そう。"
+      "en_us": "One last task: throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
+      "de_de": "Eine letzte Aufgabe: Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Une dernière tâche : lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender.",
+      "es_es": "Una última tarea: lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "最後の仕事：エンダーパール8個の投てき。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 20,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:slime",
-        "count": 10
+        "type": "justquests:use_item",
+        "item": "minecraft:ender_pearl",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
+        "item": "minecraft:cookie",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
         "count": 16
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:jump_boost",
-        "seconds": 300,
-        "amplifier": 0
+        "type": "justquests:xp",
+        "amount": 155
+      }
+    ],
+    "requires": [
+      "justquests:gen/1790510400_1"
+    ],
+    "auto_accept": false
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Cull the Witches",
+      "de_de": "Hexe dezimieren",
+      "fr_fr": "Éliminer : sorcière",
+      "es_es": "Purga de bruja",
+      "ja_jp": "ウィッチを間引こう"
+    },
+    "description": {
+      "en_us": "Time to clear the area: defeat 2 witches. Look in swamps. Rare, so take your time.",
+      "de_de": "Zeit, aufzuräumen: Besiege 2× Hexe. Suche in Sümpfen. Selten, also lass dir Zeit.",
+      "fr_fr": "Il est temps de faire le ménage : vainquez 2× sorcière. Cherchez dans les marais. Rare, alors prenez votre temps.",
+      "es_es": "Hora de limpiar la zona: derrota 2× bruja. Busca en pantanos. Es raro, tómatelo con calma.",
+      "ja_jp": "一掃する時だ：ウィッチ2体の討伐。沼地を探そう。珍しいので気長に探そう。"
+    },
+    "category": "generated",
+    "sort": 21,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:witch",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:phantom_membrane",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 90
+        "amount": 155
       }
     ]
   }

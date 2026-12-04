@@ -630,11 +630,32 @@
         "L'enclume vous attend : {list}"
       ]
     },
+    "chainTitles": [
+      "Saga : {Family}",
+      "Récit : {Family}",
+      "Chronique : {Family}",
+      "Chemin : {Family}"
+    ],
+    "chainLeads": {
+      "first": [
+        "Première étape : {list}",
+        "Tout commence ici : {list}"
+      ],
+      "next": [
+        "Étape suivante : {list}",
+        "Bon travail jusqu'ici. Maintenant : {list}"
+      ],
+      "final": [
+        "Dernière étape : {list}",
+        "Une dernière tâche : {list}"
+      ]
+    },
     "sentences": {
       "tag": "Toutes les variétés comptent.",
       "dimension": "Se trouve {dimension_in}.",
       "list": "{list}",
-      "recipe": "Recette : {hint}"
+      "recipe": "Recette : {hint}",
+      "chainNext": "Terminez-la pour débloquer la partie suivante."
     },
     "tools": {
       "stone": "Il faut au moins une pioche en pierre",

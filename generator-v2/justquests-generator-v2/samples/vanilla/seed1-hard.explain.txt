@@ -1,115 +1,121 @@
 # vanilla | world seed 1 | HARD | 10 quests | day 30, Nether and End unlocked
 
-Generator v2: enabled, difficulty hard, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
+Generator v2: enabled, difficulty hard, 11 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_2  "Bouquet"  (HARD, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:lily_of_the_valley ×16
-  effort 0.35 min/unit (×1.40 flower_forest) → 7.8 min (target 20.1, range 15–35 min)
-  tier 0 (always available), family flowers, profile vanilla, hints flower_forest
-objective collect_item minecraft:azure_bluet ×24
-  effort 0.20 min/unit → 4.8 min (target 20.1, range 15–35 min)
-  tier 0 (always available), family flowers, profile vanilla
-theme florist
-estimated 12.6 min (quick)
-reward give_item minecraft:honey_bottle ×8 (value 9.6) + xp 135 (value 11.3)  → 20.9 / budget 20.9
-rejected alternatives: collect_item minecraft:dandelion (max count takes only 3.2 min); collect_item minecraft:poppy (max count takes only 3.2 min)
+justquests:gen/1790510400_3  "Craft Glistering Melon Slices"  (HARD, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:glistering_melon_slice ×8
+  effort 1.50 min/unit → 12.0 min (target 15.8, range 15–35 min)
+  tier 2 (always available), family brewing, profile vanilla
+estimated 12.0 min (quick)
+reward give_item minecraft:netherite_scrap ×1 (value 12.0) + xp 70 (value 5.8)  → 17.8 / budget 18.0
+rejected alternatives: craft_item minecraft:glass_bottle (max count takes only 2.9 min)
 state: AVAILABLE
 
-justquests:gen/1790510400_1  "Enderman Watch"  (HARD, cycle 1790510400, seed 0x2897…)
-objective kill_mob minecraft:enderman ×24
-  effort 0.40 min/unit → 9.6 min (target 23.7, range 15–35 min)
-  tier 4 (unlocked: 50% online have minecraft:story/enter_the_end), family end_mobs, profile vanilla, minecraft:the_end
-travel overhead 5.0 min
-estimated 14.6 min (quick)
-reward give_item minecraft:pumpkin_pie ×8 (value 8.0) + give_item minecraft:cooked_chicken ×16 (value 8.0) + xp 70 (value 5.8)  → 21.8 / budget 21.9
+justquests:gen/1790510400_6  "Dig Warped Wart Blocks"  (HARD, cycle 1790510400, seed 0x2897…)
+objective mine_block minecraft:warped_wart_block ×48
+  effort 0.15 min/unit (×1.20 warped_forest) → 8.6 min (target 22.0, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_plants, profile vanilla, hints warped_forest, minecraft:the_nether
+travel overhead 3.0 min
+estimated 11.6 min (quick)
+reward give_item minecraft:blaze_powder ×8 (value 7.2) + loot_table minecraft:chests/simple_dungeon (value 8.0) + xp 34 (value 2.8)  → 18.0 / budget 18.0
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Deepslate Iron Ore Dig"  (HARD, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:deepslate_iron_ore ×24
-  effort 0.60 min/unit (×1.10 deep) → 15.8 min (target 16.5, range 15–35 min)
-  tier 1 (always available), family metals, profile vanilla, tool stone, hints caves/deep
+justquests:gen/1790510400_4  "Glassblower"  (HARD, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:sand ×128
+  effort 0.04 min/unit (×1.20 beach) → 6.1 min (target 22.6, range 15–35 min)
+  tier 0 (always available), family sand, profile vanilla, hints beach
+objective smelt_item minecraft:glass ×64
+  effort 0.10 min/unit → 6.4 min (target 22.6, range 15–35 min)
+  tier 0 (always available), family glass, profile vanilla
+theme glassblower
+estimated 12.5 min (quick)
+reward give_item minecraft:cooked_beef ×16 (value 8.0) + give_item minecraft:white_wool ×30 (value 7.5) + xp 60 (value 5.0)  → 20.5 / budget 20.7
+rejected alternatives: craft_item minecraft:glass_pane (max count takes only 3.2 min)
+state: AVAILABLE
+
+justquests:gen/1790510400_9  "Bakery Duty"  (HARD, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:sugar ×64
+  effort 0.10 min/unit → 6.4 min (target 16.2, range 15–35 min)
+  tier 0 (always available), family baking, profile vanilla
+objective consume_item minecraft:bread ×8
+  effort 1.00 min/unit → 8.0 min (target 16.2, range 15–35 min)
+  tier 0 (always available), family baking, profile vanilla
+combo within family baking
+estimated 14.4 min (quick)
+reward give_item minecraft:tnt ×4 (value 10.0) + loot_table minecraft:chests/desert_pyramid (value 9.0) + xp 55 (value 4.6)  → 23.6 / budget 23.8
+rejected alternatives: consume_item minecraft:cake (cake is eaten as a placed block, not a use action)
+state: AVAILABLE
+
+justquests:gen/1790510400_2  "Deepslate Gold Ore Dig"  (HARD, cycle 1790510400, seed 0x2897…)
+objective mine_block minecraft:deepslate_gold_ore ×12
+  effort 1.20 min/unit (×1.10 deep) → 15.8 min (target 17.4, range 15–35 min)
+  tier 2 (always available), family metals, profile vanilla, tool iron, hints deep
 estimated 15.8 min (quick)
-reward give_item minecraft:golden_apple ×2 (value 18.0) + xp 70 (value 5.8)  → 23.8 / budget 23.8
-rejected alternatives: collect_item minecraft:iron_ore (drops raw_iron, needs Silk Touch)
+reward give_item minecraft:quartz ×32 (value 9.6) + give_item minecraft:cooked_beef ×16 (value 8.0) + xp 75 (value 6.3)  → 23.9 / budget 23.8
+rejected alternatives: collect_item minecraft:gold_ore (drops raw_gold, needs Silk Touch)
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Night Camp"  (HARD, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:spruce_log ×64
-  effort 0.10 min/unit (×1.20 taiga) → 7.7 min (target 24.2, range 15–35 min)
-  tier 0 (always available), family wood, profile vanilla, hints taiga
-objective craft_item minecraft:torch ×128
-  effort 0.07 min/unit → 9.0 min (target 24.2, range 15–35 min)
-  tier 0 (always available), family lighting, profile vanilla
-theme camp_setup
-estimated 16.6 min (quick)
-reward give_item minecraft:iron_block ×2 (value 10.8) + give_item minecraft:gold_ingot ×8 (value 10.4) + xp 75 (value 6.3)  → 27.5 / budget 27.5
-rejected alternatives: place_block minecraft:torch (wall torches are a different block id)
+justquests:gen/1790510400_10  "Busy Bees"  (HARD, cycle 1790510400, seed 0x2897…)
+objective breed_animal minecraft:bee ×5
+  effort 1.50 min/unit (×1.20 bees) → 9.0 min (target 18.4, range 15–35 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees
+objective craft_item minecraft:candle ×6
+  effort 1.20 min/unit (×1.20 bees) → 8.6 min (target 18.4, range 15–35 min)
+  tier 0 (always available), family bees, profile vanilla, hints bees
+theme beekeeper
+estimated 17.6 min (quick)
+reward give_item minecraft:cooked_salmon ×16 (value 14.4) + loot_table minecraft:chests/jungle_temple (value 9.0) + xp 70 (value 5.8)  → 29.2 / budget 29.1
 state: AVAILABLE
 
-justquests:gen/1790510400_0  "Axolotl Herd"  (HARD, cycle 1790510400, seed 0x2897…)
-objective breed_animal minecraft:axolotl ×4
-  effort 3.50 min/unit (×1.40 lush_caves) → 19.6 min (target 17.3, range 15–35 min)
-  tier 1 (always available), family wild_animals, profile vanilla, hints lush_caves
-estimated 19.6 min (quick)
-reward give_item minecraft:golden_apple ×2 (value 18.0) + loot_table minecraft:chests/village/village_weaponsmith (value 7.0) + xp 55 (value 4.6)  → 29.6 / budget 29.4
+justquests:gen/1790510400_0  "Trial Chronicle I"  (HARD, cycle 1790510400, seed 0x2897…)
+chain trial part 1/2
+objective collect_item minecraft:breeze_rod ×5
+  effort 2.50 min/unit (×1.50 trial_chambers) → 18.8 min (target 18.5, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family trial, profile vanilla, hints trial_chambers
+estimated 18.8 min (quick)
+reward give_item minecraft:paper ×32 (value 3.8) + give_item minecraft:gold_ingot ×13 (value 16.9) + xp 90 (value 7.5)  → 28.2 / budget 28.1
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Monster Patrol"  (HARD, cycle 1790510400, seed 0x2897…)
-objective kill_mob minecraft:skeleton ×12
-  effort 0.90 min/unit → 10.8 min (target 18.3, range 15–35 min)
-  tier 0 (always available), family undead, profile vanilla, hints night
-objective kill_mob minecraft:stray ×6
-  effort 1.20 min/unit (×1.30 snowy) → 9.4 min (target 18.3, range 15–35 min)
+justquests:gen/1790510400_8  "Hoglin Family"  (HARD, cycle 1790510400, seed 0x2897…)
+objective breed_animal minecraft:hoglin ×4
+  effort 4.00 min/unit (×1.20 crimson_forest) → 19.2 min (target 25.1, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_animals, profile vanilla, hints crimson_forest, minecraft:the_nether
+travel overhead 3.0 min
+estimated 22.2 min
+reward give_item minecraft:golden_apple ×2 (value 18.0) + effect minecraft:resistance 300s (value 5.0) + xp 125 (value 10.4)  → 33.4 / budget 33.3
+state: AVAILABLE
+
+justquests:gen/1790510400_1  "Trial Chronicle II"  (HARD, cycle 1790510400, seed 0x2897…)
+chain trial part 2/2 (unlocked by part 1), reward ×1.5
+objective kill_mob minecraft:breeze ×3
+  effort 5.00 min/unit (×1.50 trial_chambers) → 22.5 min (target 29.3, range 15–35 min)
+  tier 2 (always available), family trial, profile vanilla, hints trial_chambers
+estimated 22.5 min
+reward give_item minecraft:diamond_pickaxe ×1 (value 16.0) + give_item minecraft:golden_carrot ×15 (value 22.5) + xp 145 (value 12.1)  → 50.6 / budget 50.6
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Undead Purge"  (HARD, cycle 1790510400, seed 0x2897…)
+objective kill_mob minecraft:phantom ×4
+  effort 3.00 min/unit → 12.0 min (target 22.3, range 15–35 min)
+  tier 1 (always available), family undead, profile vanilla
+objective kill_mob minecraft:stray ×8
+  effort 1.20 min/unit (×1.30 snowy) → 12.5 min (target 22.3, range 15–35 min)
   tier 1 (always available), family undead, profile vanilla, hints snowy/night
 theme monster_patrol
-estimated 20.2 min (quick)
-reward give_item minecraft:obsidian ×16 (value 16.0) + xp 205 (value 17.1)  → 33.1 / budget 33.3
+estimated 24.5 min
+reward give_item minecraft:gold_ingot ×16 (value 20.8) + xp 235 (value 19.6)  → 40.4 / budget 40.4
 state: AVAILABLE
 
-justquests:gen/1790510400_6  "Sponge Supply"  (HARD, cycle 1790510400, seed 0x2897…)
-objective smelt_item minecraft:sponge ×4
-  effort 4.00 min/unit (×1.60 monument) → 25.6 min (target 32.0, range 15–35 min)
-  tier 2 (always available), family ocean, profile vanilla, hints monument
-estimated 25.6 min
-reward give_item minecraft:golden_carrot ×16 (value 24.0) + xp 175 (value 14.6)  → 38.6 / budget 38.4
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "Circuit Builder"  (HARD, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:redstone_ore ×20
-  effort 0.90 min/unit (×1.10 deep) → 19.8 min (target 34.1, range 15–35 min)
-  tier 2 (always available), family redstone, profile vanilla, tool iron, hints deep
-objective craft_item minecraft:piston ×8
-  effort 1.20 min/unit → 9.6 min (target 34.1, range 15–35 min)
-  tier 2 (always available), family redstone, profile vanilla
-theme redstone_workshop
-estimated 29.4 min
-reward give_item minecraft:emerald ×15 (value 37.5) + xp 130 (value 10.8)  → 48.3 / budget 48.5
-rejected alternatives: craft_item minecraft:compass (max count takes only 2.4 min)
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Gem Seeker"  (HARD, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:emerald_ore ×1
-  effort 7.00 min/unit (×1.30 mountains ×1.60 rare) → 14.6 min (target 28.9, range 15–35 min)
-  tier 2 (always available), family gems, profile vanilla, tool iron, hints mountains/rare
-objective mine_block minecraft:crying_obsidian ×5
-  effort 2.00 min/unit (×1.40 ruined_portal) → 14.0 min (target 28.9, range 15–35 min)
-  tier 2 (always available), family obsidian, profile vanilla, tool diamond, hints ruined_portal
-theme treasure_hunter
-estimated 28.6 min
-reward give_item minecraft:slime_ball ×8 (value 12.0) + give_item minecraft:glistering_melon_slice ×8 (value 12.0) + xp 275 (value 22.9)  → 46.9 / budget 47.1
-rejected alternatives: collect_item minecraft:emerald (villager trades do not count as pickups)
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Potion Ingredients"  (HARD, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:nether_wart ×24
-  effort 0.40 min/unit (×1.30 fortress) → 12.5 min (target 27.8, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_plants, profile vanilla, hints fortress, minecraft:the_nether
-objective craft_item minecraft:red_nether_bricks ×16
-  effort 1.00 min/unit → 16.0 min (target 27.8, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_crafts, profile vanilla, minecraft:the_nether
+justquests:gen/1790510400_7  "Nether Hunt Supplies"  (HARD, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:magma_cream ×8
+  effort 1.40 min/unit (×1.20 basalt_deltas) → 13.4 min (target 30.6, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_mobs, profile vanilla, hints basalt_deltas, minecraft:the_nether
+objective kill_mob minecraft:zombified_piglin ×16
+  effort 0.60 min/unit → 9.6 min (target 30.6, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_mobs, profile vanilla, minecraft:the_nether
 travel overhead 3.0 min
-theme brewers_supplies
-estimated 31.5 min
-reward give_item minecraft:gold_ingot ×16 (value 20.8) + give_item minecraft:golden_carrot ×12 (value 18.0) + xp 160 (value 13.3)  → 52.1 / budget 51.9
+combo within family nether_mobs
+estimated 26.0 min
+reward give_item minecraft:gold_block ×1 (value 11.7) + loot_table minecraft:chests/bastion_other (value 16.0) + xp 185 (value 15.4)  → 43.1 / budget 43.0
 state: AVAILABLE
 

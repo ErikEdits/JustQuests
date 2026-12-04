@@ -6,6 +6,10 @@ public final class NiceNumbers {
     private static final int[] STACK64 = {1, 2, 3, 4, 5, 6, 8, 16, 24, 32, 40, 48, 64, 80, 96, 128};
     private static final int[] STACK16 = {1, 2, 3, 4, 8, 12, 16, 20, 24, 32, 48, 64};
     private static final int[] UNSTACKABLE = {1, 2, 3, 4, 5};
+    /** 0.6.5: pass as the stack size for distances (blocks walked, swum ...): 50 ... 5000. */
+    public static final int DISTANCE = -1;
+    private static final int[] DISTANCES = {10, 20, 25, 50, 75, 100, 150, 200, 250, 300, 400, 500, 750, 1000, 1500, 2000,
+        2500, 3000, 4000, 5000};
     /** Larger friendly values, only for long sets (weekly quests, server goals). */
     private static final int[] GENERAL_LARGE = {1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128,
         160, 192, 256, 320, 384, 448, 512, 640, 768, 1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000, 6000, 7500,
@@ -45,7 +49,7 @@ public final class NiceNumbers {
     public static int round(double raw, int min, int max, int stackSize, boolean large) {
         int lo = Math.max(1, min);
         int hi = Math.max(lo, max);
-        int[] scale = large
+        int[] scale = stackSize == DISTANCE ? DISTANCES : large
             ? (stackSize == 1 ? UNSTACKABLE_LARGE : stackSize == 16 ? STACK16_LARGE : GENERAL_LARGE)
             : (stackSize == 1 ? UNSTACKABLE : stackSize == 16 ? STACK16 : stackSize >= 64 ? STACK64 : GENERAL);
         double target = Math.max(1.0, raw);

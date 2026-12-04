@@ -293,7 +293,12 @@
     "themeChance": 0.85,
     "maxAttemptsPerSlot": 40,
     "rangeSlack": 0.25,
-    "minTargetFraction": 0.5
+    "minTargetFraction": 0.5,
+    "chainChance": 0.5,
+    "chainMinSet": 4,
+    "chainMaxLength": 3,
+    "chainFinalBonus": 1.5,
+    "chainKeepCycles": 3
   },
   "calibration": {
     "minSamples": 5,

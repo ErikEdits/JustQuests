@@ -1799,7 +1799,7 @@
             "cook"
           ],
           "name": "Steak",
-          "hint": "Cook raw beef."
+          "hint": "Raw beef cooks in a furnace, smoker or on a campfire."
         },
         {
           "type": "consume_item",
@@ -1843,7 +1843,7 @@
           "hints": [
             "cook"
           ],
-          "hint": "Cook raw porkchops."
+          "hint": "Raw porkchops cook in a furnace, smoker or on a campfire."
         },
         {
           "type": "consume_item",
@@ -1894,7 +1894,7 @@
           "hints": [
             "cook"
           ],
-          "hint": "Cook raw chicken."
+          "hint": "Raw chicken cooks in a furnace, smoker or on a campfire."
         }
       ]
     },
@@ -2376,7 +2376,8 @@
           "id": "minecraft:rotten_flesh",
           "effort": 0.5,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Zombies drop rotten flesh."
         }
       ]
     },
@@ -2403,7 +2404,8 @@
           "id": "minecraft:bone",
           "effort": 0.6,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Skeletons drop bones."
         },
         {
           "type": "collect_item",
@@ -2517,14 +2519,16 @@
           "id": "minecraft:string",
           "effort": 0.5,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Spiders drop string."
         },
         {
           "type": "collect_item",
           "id": "minecraft:spider_eye",
           "effort": 1.2,
           "min": 2,
-          "max": 12
+          "max": 12,
+          "hint": "Spiders drop spider eyes."
         }
       ]
     },
@@ -2569,7 +2573,8 @@
           "id": "minecraft:gunpowder",
           "effort": 1.0,
           "min": 3,
-          "max": 16
+          "max": 16,
+          "hint": "Creepers drop gunpowder."
         },
         {
           "type": "craft_item",
@@ -2606,6 +2611,7 @@
           "effort": 3.0,
           "min": 1,
           "max": 6,
+          "hint": "Endermen drop ender pearls.",
           "stack": 16
         }
       ]
@@ -4862,12 +4868,6 @@
       "tier": 1,
       "dimension": "minecraft:overworld",
       "tool": "none",
-      "hints": [
-        "night"
-      ],
-      "exclusions": [
-        "hint: phantoms only spawn after three nights without sleep"
-      ],
       "targets": [
         {
           "type": "kill_mob",
@@ -4875,6 +4875,7 @@
           "effort": 3.0,
           "min": 2,
           "max": 6,
+          "hint": "Phantoms come after three nights without sleep.",
           "minDifficulty": "hard"
         },
         {
@@ -4883,6 +4884,7 @@
           "effort": 3.5,
           "min": 1,
           "max": 4,
+          "hint": "Phantoms come after three nights without sleep.",
           "minDifficulty": "hard"
         }
       ]
@@ -6703,6 +6705,643 @@
           "max": 16,
           "name": "End City",
           "minDifficulty": "hard"
+        }
+      ]
+    },
+    {
+      "key": "exercise",
+      "family": "exercise",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "notes": "Distances are counted in blocks.",
+      "targets": [
+        {
+          "type": "stat",
+          "id": "minecraft:jump",
+          "effort": 0.012,
+          "min": 25,
+          "max": 400,
+          "hints": [
+            "jump"
+          ],
+          "name": "Jump",
+          "plural": "Jumps",
+          "hint": "Every jump counts, anywhere."
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:walk_one_cm",
+          "effort": 0.004,
+          "min": 100,
+          "max": 3000,
+          "hints": [
+            "walk"
+          ],
+          "name": "Walking",
+          "plural": "Walking"
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:sprint_one_cm",
+          "effort": 0.0032,
+          "min": 100,
+          "max": 3000,
+          "hints": [
+            "sprint"
+          ],
+          "name": "Sprinting",
+          "plural": "Sprinting"
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:swim_one_cm",
+          "effort": 0.007,
+          "min": 50,
+          "max": 1000,
+          "hints": [
+            "swim"
+          ],
+          "name": "Swimming",
+          "plural": "Swimming",
+          "hint": "Swim in any water."
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:climb_one_cm",
+          "effort": 0.008,
+          "min": 20,
+          "max": 300,
+          "hints": [
+            "climb"
+          ],
+          "name": "Climbing",
+          "plural": "Climbing",
+          "hint": "Ladders, vines and scaffolding count."
+        }
+      ]
+    },
+    {
+      "key": "journeys",
+      "family": "journeys",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "targets": [
+        {
+          "type": "stat",
+          "id": "minecraft:boat_one_cm",
+          "effort": 0.0025,
+          "min": 100,
+          "max": 3000,
+          "hints": [
+            "boat",
+            "river"
+          ],
+          "name": "Boat Travel",
+          "plural": "Boat Travel",
+          "hint": "Craft a boat from five planks."
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:horse_one_cm",
+          "effort": 0.0022,
+          "min": 100,
+          "max": 2000,
+          "tier": 2,
+          "hints": [
+            "ride",
+            "plains"
+          ],
+          "name": "Horse Riding",
+          "plural": "Horse Riding",
+          "hint": "Tame a horse and saddle it."
+        }
+      ]
+    },
+    {
+      "key": "elytra_flight",
+      "family": "journeys",
+      "tier": 4,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "requires": [
+        "end"
+      ],
+      "targets": [
+        {
+          "type": "stat",
+          "id": "minecraft:aviate_one_cm",
+          "effort": 0.0008,
+          "min": 500,
+          "max": 5000,
+          "hints": [
+            "fly"
+          ],
+          "name": "Elytra Flight",
+          "plural": "Elytra Flight",
+          "hint": "Elytra come from End cities.",
+          "minDifficulty": "hard"
+        }
+      ]
+    },
+    {
+      "key": "home_life",
+      "family": "home_life",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "targets": [
+        {
+          "type": "stat",
+          "id": "minecraft:sleep_in_bed",
+          "effort": 10.0,
+          "min": 1,
+          "max": 3,
+          "hints": [
+            "sleep"
+          ],
+          "name": "Night's Sleep",
+          "plural": "Nights' Sleep",
+          "hint": "Lie down in a bed at night."
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:play_noteblock",
+          "effort": 0.05,
+          "min": 20,
+          "max": 100,
+          "tier": 1,
+          "hints": [
+            "noteblock"
+          ],
+          "name": "Note Block Tune",
+          "plural": "Note Block Tunes",
+          "hint": "Make a note block from planks and redstone."
+        },
+        {
+          "type": "stat",
+          "id": "minecraft:eat_cake_slice",
+          "effort": 1.2,
+          "min": 3,
+          "max": 7,
+          "tier": 1,
+          "hints": [
+            "cake"
+          ],
+          "name": "Cake Slice",
+          "plural": "Cake Slices",
+          "hint": "A cake needs milk, sugar, an egg and wheat."
+        }
+      ]
+    },
+    {
+      "key": "village_life",
+      "family": "villagers",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "hints": [
+        "village"
+      ],
+      "targets": [
+        {
+          "type": "stat",
+          "id": "minecraft:bell_ring",
+          "effort": 0.6,
+          "min": 3,
+          "max": 10,
+          "hints": [
+            "bell"
+          ],
+          "name": "Bell Ring",
+          "plural": "Bell Rings"
+        },
+        {
+          "type": "interact_entity",
+          "id": "minecraft:villager",
+          "effort": 0.4,
+          "min": 3,
+          "max": 12,
+          "hints": [
+            "talk"
+          ],
+          "name": "Villager",
+          "plural": "Villagers",
+          "hint": "Right-click a villager to talk."
+        }
+      ]
+    },
+    {
+      "key": "animal_care",
+      "family": "livestock",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "targets": [
+        {
+          "type": "interact_entity",
+          "id": "minecraft:sheep",
+          "effort": 0.5,
+          "min": 3,
+          "max": 12,
+          "tier": 1,
+          "hints": [
+            "shear",
+            "plains"
+          ],
+          "name": "Sheep",
+          "plural": "Sheep",
+          "hint": "Sheep regrow wool by eating grass.",
+          "item": "minecraft:shears"
+        },
+        {
+          "type": "interact_entity",
+          "id": "minecraft:cow",
+          "effort": 0.6,
+          "min": 2,
+          "max": 8,
+          "tier": 1,
+          "hints": [
+            "milk",
+            "plains"
+          ],
+          "name": "Cow",
+          "plural": "Cows",
+          "hint": "Use an empty bucket on a cow.",
+          "item": "minecraft:bucket"
+        },
+        {
+          "type": "interact_entity",
+          "id": "minecraft:goat",
+          "effort": 1.2,
+          "min": 1,
+          "max": 4,
+          "tier": 1,
+          "hints": [
+            "milk",
+            "mountains"
+          ],
+          "name": "Goat",
+          "plural": "Goats",
+          "hint": "Use an empty bucket on a goat.",
+          "item": "minecraft:bucket"
+        },
+        {
+          "type": "interact_entity",
+          "id": "minecraft:mooshroom",
+          "effort": 2.0,
+          "min": 1,
+          "max": 4,
+          "tier": 2,
+          "hints": [
+            "stew",
+            "mushroom_fields",
+            "rare"
+          ],
+          "name": "Mooshroom",
+          "plural": "Mooshrooms",
+          "hint": "Use a bowl on a mooshroom.",
+          "minDifficulty": "normal",
+          "item": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "key": "armadillos_care",
+      "family": "wild_animals",
+      "tier": 1,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.20.5",
+      "targets": [
+        {
+          "type": "interact_entity",
+          "id": "minecraft:armadillo",
+          "effort": 0.9,
+          "min": 2,
+          "max": 8,
+          "hints": [
+            "brush",
+            "savanna"
+          ],
+          "name": "Armadillo",
+          "plural": "Armadillos",
+          "hint": "Brush armadillos for scutes.",
+          "item": "minecraft:brush"
+        },
+        {
+          "type": "collect_item",
+          "id": "minecraft:armadillo_scute",
+          "effort": 1.5,
+          "min": 2,
+          "max": 8,
+          "hints": [
+            "savanna"
+          ],
+          "name": "Armadillo Scute",
+          "hint": "Brush armadillos for scutes."
+        },
+        {
+          "type": "craft_item",
+          "id": "minecraft:wolf_armor",
+          "effort": 9.0,
+          "min": 1,
+          "max": 2,
+          "tier": 2,
+          "name": "Wolf Armor",
+          "plural": "Wolf Armor",
+          "hint": "Six armadillo scutes."
+        }
+      ]
+    },
+    {
+      "key": "garden_compost",
+      "family": "crops",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "targets": [
+        {
+          "type": "use_block",
+          "id": "minecraft:composter",
+          "effort": 0.1,
+          "min": 8,
+          "max": 48,
+          "hints": [
+            "compost"
+          ],
+          "name": "Composter",
+          "plural": "Composters",
+          "hint": "Seeds, leaves and crops all fill it."
+        }
+      ]
+    },
+    {
+      "key": "honey_harvest",
+      "family": "bees",
+      "tier": 1,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "targets": [
+        {
+          "type": "use_block",
+          "id": "minecraft:beehive",
+          "effort": 2.5,
+          "min": 1,
+          "max": 4,
+          "alt": [
+            "minecraft:bee_nest"
+          ],
+          "hints": [
+            "honey",
+            "bees"
+          ],
+          "name": "Beehive",
+          "plural": "Beehives",
+          "hint": "Use a glass bottle on a full hive.",
+          "item": "minecraft:glass_bottle"
+        }
+      ]
+    },
+    {
+      "key": "anvil_work",
+      "family": "iron_works",
+      "tier": 2,
+      "dimension": "minecraft:overworld",
+      "tool": "stone",
+      "targets": [
+        {
+          "type": "anvil_item",
+          "id": "minecraft:iron_pickaxe",
+          "effort": 4.0,
+          "min": 1,
+          "max": 3,
+          "hints": [
+            "repair"
+          ],
+          "name": "Iron Pickaxe",
+          "plural": "Iron Pickaxes",
+          "hint": "Combine it with iron ingots or a second one."
+        },
+        {
+          "type": "anvil_item",
+          "id": "minecraft:name_tag",
+          "effort": 6.0,
+          "min": 1,
+          "max": 2,
+          "tier": 3,
+          "hints": [
+            "rename"
+          ],
+          "name": "Name Tag",
+          "plural": "Name Tags",
+          "hint": "Name tags come from fishing, chests and librarians.",
+          "minDifficulty": "normal"
+        }
+      ]
+    },
+    {
+      "key": "trial_loot",
+      "family": "trial",
+      "tier": 3,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.21",
+      "targets": [
+        {
+          "type": "collect_item",
+          "id": "minecraft:breeze_rod",
+          "effort": 2.5,
+          "min": 2,
+          "max": 8,
+          "hints": [
+            "trial_chambers"
+          ],
+          "name": "Breeze Rod",
+          "hint": "Breezes drop breeze rods."
+        },
+        {
+          "type": "craft_item",
+          "id": "minecraft:wind_charge",
+          "effort": 0.7,
+          "min": 4,
+          "max": 16,
+          "name": "Wind Charge",
+          "hint": "One breeze rod makes four wind charges."
+        },
+        {
+          "type": "collect_item",
+          "id": "minecraft:trial_key",
+          "effort": 4.0,
+          "min": 1,
+          "max": 3,
+          "hints": [
+            "trial_chambers"
+          ],
+          "name": "Trial Key",
+          "hint": "Trial spawners drop trial keys."
+        }
+      ]
+    },
+    {
+      "key": "automation",
+      "family": "workstations",
+      "tier": 1,
+      "dimension": "minecraft:overworld",
+      "tool": "stone",
+      "since": "1.21",
+      "targets": [
+        {
+          "type": "craft_item",
+          "id": "minecraft:crafter",
+          "effort": 2.5,
+          "min": 1,
+          "max": 4,
+          "name": "Crafter",
+          "hint": "Iron ingots, a crafting table, redstone and a dropper."
+        }
+      ]
+    },
+    {
+      "key": "bundles",
+      "family": "leather_armor",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.21.2",
+      "targets": [
+        {
+          "type": "craft_item",
+          "id": "minecraft:bundle",
+          "effort": 1.5,
+          "min": 1,
+          "max": 4,
+          "name": "Bundle",
+          "hint": "String and leather."
+        }
+      ]
+    },
+    {
+      "key": "pale_garden",
+      "family": "plants",
+      "tier": 1,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.21.4",
+      "targets": [
+        {
+          "type": "mine_block",
+          "id": "minecraft:pale_moss_block",
+          "effort": 0.15,
+          "min": 16,
+          "max": 64,
+          "hints": [
+            "pale_garden"
+          ],
+          "name": "Pale Moss Block"
+        },
+        {
+          "type": "collect_item",
+          "id": "minecraft:resin_clump",
+          "effort": 3.0,
+          "min": 2,
+          "max": 8,
+          "tier": 2,
+          "hints": [
+            "pale_garden"
+          ],
+          "name": "Resin Clump",
+          "hint": "A creaking heart grows resin when its creaking is hit."
+        }
+      ]
+    },
+    {
+      "key": "spring_plants",
+      "family": "flowers",
+      "tier": 0,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.21.5",
+      "targets": [
+        {
+          "type": "collect_item",
+          "id": "minecraft:firefly_bush",
+          "effort": 0.7,
+          "min": 2,
+          "max": 8,
+          "hints": [
+            "swamp"
+          ],
+          "name": "Firefly Bush",
+          "plural": "Firefly Bushes"
+        },
+        {
+          "type": "collect_item",
+          "id": "minecraft:leaf_litter",
+          "effort": 0.1,
+          "min": 8,
+          "max": 32,
+          "name": "Leaf Litter",
+          "plural": "Leaf Litter",
+          "hint": "It covers the ground in forests."
+        },
+        {
+          "type": "collect_item",
+          "id": "minecraft:cactus_flower",
+          "effort": 0.6,
+          "min": 2,
+          "max": 12,
+          "hints": [
+            "desert"
+          ],
+          "name": "Cactus Flower",
+          "hint": "Cactus flowers grow on top of cacti."
+        }
+      ]
+    },
+    {
+      "key": "happy_ghasts",
+      "family": "nether_travel",
+      "tier": 1,
+      "dimension": "minecraft:overworld",
+      "tool": "none",
+      "since": "1.21.6",
+      "targets": [
+        {
+          "type": "craft_item",
+          "id": "minecraft:white_harness",
+          "effort": 2.5,
+          "min": 1,
+          "max": 2,
+          "name": "White Harness",
+          "plural": "White Harnesses",
+          "hint": "Leather, glass and wool."
+        }
+      ]
+    },
+    {
+      "key": "dried_ghasts",
+      "family": "nether_travel",
+      "tier": 3,
+      "dimension": "minecraft:the_nether",
+      "tool": "none",
+      "requires": [
+        "nether"
+      ],
+      "since": "1.21.6",
+      "targets": [
+        {
+          "type": "collect_item",
+          "id": "minecraft:dried_ghast",
+          "effort": 8.0,
+          "min": 1,
+          "max": 2,
+          "hints": [
+            "soul_sand_valley"
+          ],
+          "name": "Dried Ghast",
+          "minDifficulty": "normal"
         }
       ]
     }

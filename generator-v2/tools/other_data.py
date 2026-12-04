@@ -355,7 +355,15 @@ TEMPLATES = {
         "ruined_portal": "Look around ruined portals.",
         "deep_dark": "Found in the deep dark.",
     },
+    # 0.6.5 quest chains: "{Family} Saga I/II/III" and a lead-in per part
+    "chainTitles": ["{Family} Saga", "{Family} Story", "{Family} Chronicle", "{Family} Path"],
+    "chainLeads": {
+        "first": ["The first step: {list}", "It all starts here: {list}"],
+        "next": ["Next step: {list}", "Good work so far. Now: {list}"],
+        "final": ["Final step: {list}", "One last task: {list}"],
+    },
     "sentences": {
+        "chainNext": "Finish it to unlock the next part.",
         "recipe": "Recipe: {hint}",
         "tag": "Any {noun} counts.",
         "dimension": "Found in {dimension}.",
@@ -617,7 +625,9 @@ BALANCE = {
                          "type": "brew_potion", "before": 0.4}]},
     "setRules": {"minDistinctTypes": 3, "maxTypeShare": 0.4, "requireQuick": True, "quickFraction": 0.3333,
                  "minPerActiveModAt": 5, "maxPerModShare": 0.5, "typeRepeatPenalty": 0.45, "themeChance": 0.85,
-                 "maxAttemptsPerSlot": 40, "rangeSlack": 0.25, "minTargetFraction": 0.5},
+                 "maxAttemptsPerSlot": 40, "rangeSlack": 0.25, "minTargetFraction": 0.5,
+                 "chainChance": 0.5, "chainMinSet": 4, "chainMaxLength": 3, "chainFinalBonus": 1.5,
+                 "chainKeepCycles": 3},
     "calibration": {"minSamples": 5, "minMultiplier": 0.5, "maxMultiplier": 2.0, "maxStepPerCycle": 0.10},
 }
 
