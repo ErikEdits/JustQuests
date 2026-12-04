@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.6.5] - unreleased (beta)
+## [0.6.5] - 2026-12-04 (beta)
 
 The beta of 0.6.4: the quest fields were reviewed once more, and the generator writes better quests, knows more
 kinds of goals and makes quest chains.
