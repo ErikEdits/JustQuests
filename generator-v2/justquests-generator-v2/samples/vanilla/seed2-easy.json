@@ -1,4 +1,40 @@
 {
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Leather Stockpile",
+      "de_de": "Vorrat: Leder",
+      "fr_fr": "Réserve de cuir",
+      "es_es": "Reserva de cuero",
+      "ja_jp": "革の備蓄"
+    },
+    "description": {
+      "en_us": "Supplies are running low: pick up 8 leather. Look in plains.",
+      "de_de": "Die Vorräte werden knapp: Hebe 8× Leder auf. Suche in Ebenen.",
+      "fr_fr": "Les réserves s'épuisent : ramassez 8× cuir. Cherchez dans les plaines.",
+      "es_es": "Las provisiones escasean: recolecta 8× cuero. Busca en llanuras.",
+      "ja_jp": "蓄えが足りない：革8個の回収。平原を探そう。"
+    },
+    "category": "generated",
+    "sort": 3,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:leather",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 1
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 11
+      }
+    ]
+  },
   "justquests:gen/1790510400_0": {
     "title": {
       "en_us": "Jungle Log Quarry",
@@ -35,172 +71,110 @@
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Fire Up Bricks",
-      "de_de": "Feuer frei: Ziegel",
-      "fr_fr": "Allumez : brique",
-      "es_es": "A fundir: ladrillo",
-      "ja_jp": "レンガに火を入れよう"
+      "en_us": "Dried Kelp Meal",
+      "de_de": "Mahlzeit: Getrockneter Seetang",
+      "fr_fr": "Repas : algue séchée",
+      "es_es": "Comida: algas secas",
+      "ja_jp": "乾燥した昆布の食事"
     },
     "description": {
-      "en_us": "Smelt 40 bricks. Smelt clay balls. Look along rivers.",
-      "de_de": "Schmelze 40× Ziegel. Brenne Tonklumpen. Suche an Flüssen.",
-      "fr_fr": "Faites fondre 40× brique. Faites cuire des mottes d'argile. Cherchez le long des rivières.",
-      "es_es": "Funde 40× ladrillo. Cuece bolas de arcilla. Busca a lo largo de los ríos.",
-      "ja_jp": "レンガ40個の製錬をこなそう。粘土玉を焼く。川沿いを探そう。"
+      "en_us": "Eat 16 dried kelp. Look in and near oceans.",
+      "de_de": "Iss 16× Getrockneter Seetang. Suche in und an Ozeanen.",
+      "fr_fr": "Mangez 16× algue séchée. Cherchez dans les océans et à proximité.",
+      "es_es": "Come 16× algas secas. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "乾燥した昆布16個の実食をこなそう。海の中や近くを探そう。"
     },
     "category": "generated",
-    "sort": 5,
+    "sort": 4,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:brick",
-        "count": 40
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 16
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Raw Beef Stockpile",
-      "de_de": "Vorrat: Rohes Rindfleisch",
-      "fr_fr": "Réserve de boeuf cru",
-      "es_es": "Reserva de filete crudo",
-      "ja_jp": "生の牛肉の備蓄"
-    },
-    "description": {
-      "en_us": "Supplies are running low: pick up 16 raw beef. Look in plains.",
-      "de_de": "Die Vorräte werden knapp: Hebe 16× Rohes Rindfleisch auf. Suche in Ebenen.",
-      "fr_fr": "Les réserves s'épuisent : ramassez 16× boeuf cru. Cherchez dans les plaines.",
-      "es_es": "Las provisiones escasean: recolecta 16× filete crudo. Busca en llanuras.",
-      "ja_jp": "蓄えが足りない：生の牛肉16個の回収。平原を探そう。"
-    },
-    "category": "generated",
-    "sort": 5,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:beef",
+        "type": "justquests:consume_item",
+        "item": "minecraft:dried_kelp",
         "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:coal_block",
-        "count": 2
+        "item": "minecraft:glow_berries",
+        "count": 13
       },
       {
         "type": "justquests:xp",
-        "amount": 5
+        "amount": 12
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Another job well done.",
+          "de_de": "Wieder ein Auftrag gut erledigt.",
+          "fr_fr": "Encore un travail bien fait.",
+          "es_es": "Otro trabajo bien hecho.",
+          "ja_jp": "今回もいい仕事だった。"
+        }
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Snowball Pitch",
-      "de_de": "Weitwurf: Schneeball",
-      "fr_fr": "Tir : boule de neige",
-      "es_es": "Tiro de bola de nieve",
-      "ja_jp": "雪玉のピッチング"
+      "en_us": "Fire Up Terracotta",
+      "de_de": "Feuer frei: Keramik",
+      "fr_fr": "Allumez : terre cuite",
+      "es_es": "A fundir: terracota",
+      "ja_jp": "テラコッタに火を入れよう"
     },
     "description": {
-      "en_us": "Throw 48 snowballs. Shovel snow and throw the snowballs. Look in snowy biomes.",
-      "de_de": "Wirf 48× Schneeball. Schaufle Schnee und wirf die Schneebälle. Suche in verschneiten Biomen.",
-      "fr_fr": "Lancez 48× boule de neige. Pelletez de la neige et lancez les boules. Cherchez dans les biomes enneigés.",
-      "es_es": "Lanza 48× bola de nieve. Recoge nieve con la pala y lanza las bolas. Busca en biomas nevados.",
-      "ja_jp": "雪玉48個の投てきをこなそう。雪を掘って雪玉を投げる。雪のバイオームを探そう。"
+      "en_us": "Smelt 16 terracotta. Smelt clay blocks. Look along rivers.",
+      "de_de": "Schmelze 16× Keramik. Brenne Tonblöcke. Suche an Flüssen.",
+      "fr_fr": "Faites fondre 16× terre cuite. Faites cuire des blocs d'argile. Cherchez le long des rivières.",
+      "es_es": "Funde 16× terracota. Cuece bloques de arcilla. Busca a lo largo de los ríos.",
+      "ja_jp": "テラコッタ16個の製錬をこなそう。粘土ブロックを焼く。川沿いを探そう。"
     },
     "category": "generated",
-    "sort": 5,
+    "sort": 6,
     "objectives": [
       {
-        "type": "justquests:use_item",
-        "item": "minecraft:snowball",
-        "count": 48
+        "type": "justquests:smelt_item",
+        "item": "minecraft:terracotta",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cookie",
-        "count": 31
+        "item": "minecraft:cooked_porkchop",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 15
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Oak Planks Design",
-      "de_de": "Entwurf: Eichenholzbretter",
-      "fr_fr": "Design : planches de chêne",
-      "es_es": "Diseño de tablones de roble",
-      "ja_jp": "オークの板材デザイン"
-    },
-    "description": {
-      "en_us": "Place 128 oak planks. Build with oak planks.",
-      "de_de": "Platziere 128× Eichenholzbretter. Baue mit Eichenholzbrettern.",
-      "fr_fr": "Posez 128× planches de chêne. Construisez avec des planches de chêne.",
-      "es_es": "Coloca 128× tablones de roble. Construye con tablones de roble.",
-      "ja_jp": "オークの板材128個の設置をこなそう。オークの板材で建てる。"
-    },
-    "category": "generated",
-    "sort": 5,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:oak_planks",
-        "count": 128
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:paper",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 15
+        "amount": 19
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Beetroot Run",
-      "de_de": "Sammeltour: Rote Bete",
-      "fr_fr": "Tournée : betterave",
-      "es_es": "Ronda de remolacha",
-      "ja_jp": "ビートルート集めの旅"
+      "en_us": "Beetroot Soup Snack",
+      "de_de": "Snack: Borschtsch",
+      "fr_fr": "En-cas : soupe de betteraves",
+      "es_es": "Tentempié: estofado de remolacha",
+      "ja_jp": "ビートルートスープでおやつ"
     },
     "description": {
-      "en_us": "Stock up for later: gather 32 beetroots. Villages often have them. Grow them on a farm.",
-      "de_de": "Leg dir einen Vorrat an: Trage 32× Rote Bete zusammen. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
-      "fr_fr": "Faites des provisions : rassemblez 32× betterave. Les villages en ont souvent. Cultivez-les dans une ferme.",
-      "es_es": "Haz acopio: reúne 32× remolacha. Los pueblos suelen tenerlos. Cultívalos en una granja.",
-      "ja_jp": "備えておこう：ビートルート32個の採集。村によくある。畑で育てよう。"
+      "en_us": "Eat 3 bowls of beetroot soup. Six beetroots make a soup. Villages often have them. Grow them on a farm.",
+      "de_de": "Iss 3× Borschtsch. Sechs Rote Bete ergeben eine Suppe. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
+      "fr_fr": "Mangez 3× soupe de betteraves. Six betteraves font une soupe. Les villages en ont souvent. Cultivez-les dans une ferme.",
+      "es_es": "Come 3× estofado de remolacha. Seis remolachas hacen un estofado. Los pueblos suelen tenerlos. Cultívalos en una granja.",
+      "ja_jp": "ビートルートスープ3個の実食をこなそう。ビートルート6個でスープになる。村によくある。畑で育てよう。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 7,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:beetroot",
-        "count": 32
+        "type": "justquests:consume_item",
+        "item": "minecraft:beetroot_soup",
+        "count": 3
       }
     ],
     "rewards": [
@@ -211,7 +185,43 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 27
+        "amount": 22
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Sky Firework Rockets",
+      "de_de": "Am Himmel: Feuerwerksrakete",
+      "fr_fr": "Ciel : fusée de feu d'artifice",
+      "es_es": "Cohete de fuegos artificiales",
+      "ja_jp": "空にロケット花火"
+    },
+    "description": {
+      "en_us": "Put it to good use: launch 16 firework rockets. Craft rockets from paper and gunpowder.",
+      "de_de": "Setz es gut ein: Zünde 16× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
+      "fr_fr": "Faites-en bon usage : tirez 16× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
+      "es_es": "Dale buen uso: dispara 16× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
+      "ja_jp": "役立てよう：ロケット花火16個の打ち上げ。紙と火薬でロケット花火を作る。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:firework_rocket",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 24
       }
     ]
   },
@@ -297,75 +307,75 @@
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Pumpkin Stockpile",
-      "de_de": "Vorrat: Kürbis",
-      "fr_fr": "Réserve de citrouille",
-      "es_es": "Reserva de calabaza",
-      "ja_jp": "カボチャの備蓄"
+      "en_us": "White Wool Works",
+      "de_de": "Bauwerk: Weiße Wolle",
+      "fr_fr": "Ouvrage : laine blanche",
+      "es_es": "Obras de lana blanca",
+      "ja_jp": "白色の羊毛工事"
     },
     "description": {
-      "en_us": "Pick up 24 pumpkins. Look in plains.",
-      "de_de": "Hebe 24× Kürbis auf. Suche in Ebenen.",
-      "fr_fr": "Ramassez 24× citrouille. Cherchez dans les plaines.",
-      "es_es": "Recolecta 24× calabaza. Busca en llanuras.",
-      "ja_jp": "カボチャ24個の回収をこなそう。平原を探そう。"
+      "en_us": "Time to build: place 32 white wool.",
+      "de_de": "Zeit zum Bauen: Platziere 32× Weiße Wolle.",
+      "fr_fr": "À vous de construire : posez 32× laine blanche.",
+      "es_es": "Hora de construir: coloca 32× lana blanca.",
+      "ja_jp": "建築の時間：白色の羊毛32個の設置。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:pumpkin",
-        "count": 24
+        "type": "justquests:place_block",
+        "block": "minecraft:white_wool",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:leather",
-        "count": 16
+        "item": "minecraft:cooked_porkchop",
+        "count": 14
       },
       {
         "type": "justquests:xp",
-        "amount": 38
+        "amount": 31
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "More Armadillos",
-      "de_de": "Nachwuchs: Gürteltier",
-      "fr_fr": "Portée : tatou",
-      "es_es": "Camada de armadillo",
-      "ja_jp": "アルマジロを増やそう"
+      "en_us": "Coal Ore Shift",
+      "de_de": "Schicht: Steinkohle",
+      "fr_fr": "Corvée de minerai de charbon",
+      "es_es": "Turno de mena de carbón",
+      "ja_jp": "石炭鉱石採掘シフト"
     },
     "description": {
-      "en_us": "Grow the farm: breed 3 armadillos. Armadillos breed with spider eyes. Look in savannas.",
-      "de_de": "Lass den Hof wachsen: Züchte 3× Gürteltier. Gürteltiere vermehren sich mit Spinnenaugen. Suche in Savannen.",
-      "fr_fr": "Agrandissez la ferme : élevez 3× tatou. Les tatous se reproduisent avec des yeux d'araignée. Cherchez dans les savanes.",
-      "es_es": "Haz crecer la granja: cría 3× armadillo. Los armadillos se reproducen con ojos de araña. Busca en sabanas.",
-      "ja_jp": "農場を大きくしよう：アルマジロ3匹の繁殖。アルマジロはクモの目で繁殖する。サバンナを探そう。"
+      "en_us": "Break 40 coal ore. Found in caves.",
+      "de_de": "Zerstöre 40× Steinkohle. In Höhlen zu finden.",
+      "fr_fr": "Cassez 40× minerai de charbon. Se trouve dans les grottes.",
+      "es_es": "Rompe 40× mena de carbón. Se encuentra en cuevas.",
+      "ja_jp": "石炭鉱石40個の破壊をこなそう。洞窟で見つかる。"
     },
     "category": "generated",
-    "sort": 11,
+    "sort": 10,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:armadillo",
-        "count": 3
+        "type": "justquests:mine_block",
+        "block": "minecraft:coal_ore",
+        "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:bread",
-        "count": 16
+        "item": "minecraft:cooked_chicken",
+        "count": 15
       },
       {
         "type": "justquests:xp",
-        "amount": 43
+        "amount": 30
       }
     ]
   }

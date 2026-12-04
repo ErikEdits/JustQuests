@@ -1,253 +1,191 @@
 {
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Sky Firework Rockets",
-      "de_de": "Am Himmel: Feuerwerksrakete",
-      "fr_fr": "Ciel : fusée de feu d'artifice",
-      "es_es": "Cohete de fuegos artificiales",
-      "ja_jp": "空にロケット花火"
+      "en_us": "Polished Deepslate Order",
+      "de_de": "Arbeit: Polierter Tiefenschiefer",
+      "fr_fr": "Tâche : ardoise des abîmes polie",
+      "es_es": "Tarea: pizarra profunda pulida",
+      "ja_jp": "磨かれた深層岩の注文"
     },
     "description": {
-      "en_us": "Launch 8 firework rockets. Craft rockets from paper and gunpowder.",
-      "de_de": "Zünde 8× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
-      "fr_fr": "Tirez 8× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
-      "es_es": "Dispara 8× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
-      "ja_jp": "ロケット花火8個の打ち上げをこなそう。紙と火薬でロケット花火を作る。"
+      "en_us": "The workshop needs it: craft 40 polished deepslate. Found deep underground.",
+      "de_de": "Die Werkstatt braucht es: Stelle 40× Polierter Tiefenschiefer her. Tief unter der Erde zu finden.",
+      "fr_fr": "L'atelier en a besoin : fabriquez 40× ardoise des abîmes polie. Se trouve en profondeur.",
+      "es_es": "El taller lo necesita: fabrica 40× pizarra profunda pulida. Se encuentra a gran profundidad.",
+      "ja_jp": "工房が必要としている：磨かれた深層岩40個の作成。地下深くで見つかる。"
     },
     "category": "generated",
     "sort": 4,
     "objectives": [
       {
-        "type": "justquests:use_item",
-        "item": "minecraft:firework_rocket",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:redstone",
-        "count": 15
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 12
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Smooth Stone Slab Duty",
-      "de_de": "Pflicht: Glatte Steinstufe",
-      "fr_fr": "Devoir : dalle de roche lisse",
-      "es_es": "Deber: losa de piedra lisa",
-      "ja_jp": "滑らかな石のハーフブロックの任務"
-    },
-    "description": {
-      "en_us": "The workshop needs it: craft 40 smooth stone slabs. Three smooth stone make six slabs.",
-      "de_de": "Die Werkstatt braucht es: Stelle 40× Glatte Steinstufe her. Drei glatte Steine ergeben sechs Stufen.",
-      "fr_fr": "L'atelier en a besoin : fabriquez 40× dalle de roche lisse. Trois roches lisses font six dalles.",
-      "es_es": "El taller lo necesita: fabrica 40× losa de piedra lisa. Tres de piedra lisa hacen seis losas.",
-      "ja_jp": "工房が必要としている：滑らかな石のハーフブロック40個の作成。滑らかな石3個でハーフブロックが6個できる。"
-    },
-    "category": "generated",
-    "sort": 5,
-    "objectives": [
-      {
         "type": "justquests:craft_item",
-        "item": "minecraft:smooth_stone_slab",
+        "item": "minecraft:polished_deepslate",
         "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:apple",
-        "count": 8
+        "item": "minecraft:arrow",
+        "count": 22
       },
       {
         "type": "justquests:xp",
-        "amount": 19
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Snow Block Builder",
-      "de_de": "Baumeister: Schneeblock",
-      "fr_fr": "Bâtisseur : bloc de neige",
-      "es_es": "Constructor: bloque de nieve",
-      "ja_jp": "雪ブロックの建築家"
-    },
-    "description": {
-      "en_us": "Build with 24 snow blocks. Look in snowy biomes.",
-      "de_de": "Baue mit 24× Schneeblock. Suche in verschneiten Biomen.",
-      "fr_fr": "Construisez avec 24× bloc de neige. Cherchez dans les biomes enneigés.",
-      "es_es": "Construye con 24× bloque de nieve. Busca en biomas nevados.",
-      "ja_jp": "雪ブロック24個での建築をこなそう。雪のバイオームを探そう。"
-    },
-    "category": "generated",
-    "sort": 5,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:snow_block",
-        "count": 24
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
+        "amount": 13
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Jungle Log Shift",
-      "de_de": "Schicht: Tropenbaumstamm",
-      "fr_fr": "Corvée de bûche d'acajou",
-      "es_es": "Turno de tronco de jungla",
-      "ja_jp": "ジャングルの原木採掘シフト"
+      "en_us": "Red Mushroom Supply",
+      "de_de": "Nachschub: Roter Pilz",
+      "fr_fr": "Stock de champignon rouge",
+      "es_es": "Suministro de champiñón rojo",
+      "ja_jp": "赤色のキノコの補給"
     },
     "description": {
-      "en_us": "Time to get digging: mine 40 jungle logs. Look in jungles.",
-      "de_de": "Zeit zum Graben: Baue 40× Tropenbaumstamm ab. Suche in Dschungeln.",
-      "fr_fr": "Au travail : minez 40× bûche d'acajou. Cherchez dans les jungles.",
-      "es_es": "Hora de cavar: mina 40× tronco de jungla. Busca en junglas.",
-      "ja_jp": "掘りに行こう：ジャングルの原木40個の採掘。ジャングルを探そう。"
+      "en_us": "Gather 8 red mushrooms. Dark forests have plenty.",
+      "de_de": "Trage 8× Roter Pilz zusammen. Dunkle Wälder haben jede Menge.",
+      "fr_fr": "Rassemblez 8× champignon rouge. Les forêts sombres en regorgent.",
+      "es_es": "Reúne 8× champiñón rojo. Los bosques oscuros tienen muchos.",
+      "ja_jp": "赤色のキノコ8個の採集をこなそう。暗い森にたくさんある。"
     },
     "category": "generated",
-    "sort": 6,
+    "sort": 4,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:jungle_log",
-        "count": 40
+        "type": "justquests:collect_item",
+        "item": "minecraft:red_mushroom",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:amethyst_shard",
-        "count": 12
+        "item": "minecraft:cookie",
+        "count": 23
       },
       {
         "type": "justquests:xp",
-        "amount": 17
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Dig Calcite",
-      "de_de": "Kalzit ausgraben",
-      "fr_fr": "Creuser : calcite",
-      "es_es": "Cavar calcita",
-      "ja_jp": "方解石を掘り出そう"
-    },
-    "description": {
-      "en_us": "Break 20 calcite. Look inside amethyst geodes.",
-      "de_de": "Zerstöre 20× Kalzit. Suche in Amethystgeoden.",
-      "fr_fr": "Cassez 20× calcite. Cherchez dans les géodes d'améthyste.",
-      "es_es": "Rompe 20× calcita. Busca dentro de geodas de amatista.",
-      "ja_jp": "方解石20個の破壊をこなそう。アメジストジオードの中を探そう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:calcite",
-        "count": 20
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal",
-        "count": 20
+        "amount": 11
       },
       {
-        "type": "justquests:xp",
-        "amount": 18
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Someone will write songs about this.",
+          "de_de": "Darüber wird man noch Lieder singen.",
+          "fr_fr": "On en fera des chansons.",
+          "es_es": "Alguien compondrá canciones sobre esto.",
+          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
+        }
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Red Tulip Gathering",
-      "de_de": "Rote Tulpe einsammeln",
-      "fr_fr": "Récupérer : tulipe rouge",
-      "es_es": "Recolección de tulipán rojo",
-      "ja_jp": "赤色のチューリップ集め"
+      "en_us": "Cookie Meal",
+      "de_de": "Mahlzeit: Keks",
+      "fr_fr": "Repas : cookie",
+      "es_es": "Comida: galleta",
+      "ja_jp": "クッキーの食事"
     },
     "description": {
-      "en_us": "Supplies are running low: collect 16 red tulips. Flower forests have the most.",
-      "de_de": "Die Vorräte werden knapp: Sammle 16× Rote Tulpe. Blumenwälder haben am meisten.",
-      "fr_fr": "Les réserves s'épuisent : récoltez 16× tulipe rouge. Les forêts fleuries en ont le plus.",
-      "es_es": "Las provisiones escasean: recoge 16× tulipán rojo. Los bosques florales tienen más.",
-      "ja_jp": "蓄えが足りない：赤色のチューリップ16個の収集。花の森に一番多い。"
+      "en_us": "Eat 16 cookies.",
+      "de_de": "Iss 16× Keks.",
+      "fr_fr": "Mangez 16× cookie.",
+      "es_es": "Come 16× galleta.",
+      "ja_jp": "クッキー16個の実食をこなそう。"
     },
     "category": "generated",
-    "sort": 7,
+    "sort": 5,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:red_tulip",
+        "type": "justquests:consume_item",
+        "item": "minecraft:cookie",
         "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:saddle",
-        "count": 1
+        "item": "minecraft:baked_potato",
+        "count": 15
       },
       {
         "type": "justquests:xp",
-        "amount": 9
+        "amount": 16
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "More Turtles",
-      "de_de": "Nachwuchs: Schildkröte",
-      "fr_fr": "Portée : tortue",
-      "es_es": "Camada de tortuga",
-      "ja_jp": "カメを増やそう"
+      "en_us": "Smelt White Glazed Terracotta",
+      "de_de": "Aufgabe: Weiße glasierte Keramik",
+      "fr_fr": "Terre cuite émaillée blanche",
+      "es_es": "Fundir azulejo blanco",
+      "ja_jp": "白色の彩釉テラコッタを製錬しよう"
     },
     "description": {
-      "en_us": "Grow the farm: breed 2 turtles. Turtles breed with seagrass. Look along beaches.",
-      "de_de": "Lass den Hof wachsen: Züchte 2× Schildkröte. Schildkröten vermehren sich mit Seegras. Suche an Stränden.",
-      "fr_fr": "Agrandissez la ferme : élevez 2× tortue. Les tortues se reproduisent avec de l'herbe aquatique. Cherchez le long des plages.",
-      "es_es": "Haz crecer la granja: cría 2× tortuga. Las tortugas se reproducen con hierba marina. Busca en las playas.",
-      "ja_jp": "農場を大きくしよう：カメ2匹の繁殖。カメは海草で繁殖する。砂浜を探そう。"
+      "en_us": "Smelt 8 white glazed terracotta. Smelt white terracotta.",
+      "de_de": "Schmelze 8× Weiße glasierte Keramik. Brenne weiße Keramik.",
+      "fr_fr": "Faites fondre 8× terre cuite émaillée blanche. Faites cuire de la terre cuite blanche.",
+      "es_es": "Funde 8× azulejo blanco. Cuece terracota blanca.",
+      "ja_jp": "白色の彩釉テラコッタ8個の製錬をこなそう。白色のテラコッタを焼く。"
     },
     "category": "generated",
-    "sort": 7,
+    "sort": 5,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:turtle",
-        "count": 2
+        "type": "justquests:smelt_item",
+        "item": "minecraft:white_glazed_terracotta",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
-        "count": 4
+        "item": "minecraft:paper",
+        "count": 30
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 14
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Sand Bundle",
+      "de_de": "Bündel: Sand",
+      "fr_fr": "Lot de sable",
+      "es_es": "Lote de arena",
+      "ja_jp": "砂の束"
+    },
+    "description": {
+      "en_us": "Stock up for later: gather 128 sand. Dig sand with a shovel. Look along beaches.",
+      "de_de": "Leg dir einen Vorrat an: Trage 128× Sand zusammen. Grabe Sand mit einer Schaufel. Suche an Stränden.",
+      "fr_fr": "Faites des provisions : rassemblez 128× sable. Creusez du sable avec une pelle. Cherchez le long des plages.",
+      "es_es": "Haz acopio: reúne 128× arena. Excava arena con una pala. Busca en las playas.",
+      "ja_jp": "備えておこう：砂128個の採集。シャベルで砂を掘る。砂浜を探そう。"
+    },
+    "category": "generated",
+    "sort": 6,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:sand",
+        "count": 128
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal",
+        "count": 18
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 20
       }
     ]
   },
@@ -289,25 +227,25 @@
   },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Copper Block Batch",
-      "de_de": "Charge: Kupferblock",
-      "fr_fr": "Fournée de bloc de cuivre",
-      "es_es": "Lote de bloque de cobre",
-      "ja_jp": "銅ブロックの量産"
+      "en_us": "Copper Block Layout",
+      "de_de": "Grundriss: Kupferblock",
+      "fr_fr": "Plan : bloc de cuivre",
+      "es_es": "Plano de bloque de cobre",
+      "ja_jp": "銅ブロックのレイアウト"
     },
     "description": {
-      "en_us": "Make 6 copper blocks. Recipe: nine copper ingots.",
-      "de_de": "Fertige 6× Kupferblock an. Rezept: Neun Kupferbarren.",
-      "fr_fr": "Façonnez 6× bloc de cuivre. Recette : neuf lingots de cuivre.",
-      "es_es": "Haz 6× bloque de cobre. Receta: nueve lingotes de cobre.",
-      "ja_jp": "銅ブロック6個の製作をこなそう。レシピ：銅インゴット9個。"
+      "en_us": "Build something nice: place 6 copper blocks. Watch it oxidize over time.",
+      "de_de": "Bau etwas Schönes: Platziere 6× Kupferblock. Sieh zu, wie es mit der Zeit oxidiert.",
+      "fr_fr": "Construisez quelque chose de beau : posez 6× bloc de cuivre. Regardez-le s'oxyder avec le temps.",
+      "es_es": "Construye algo bonito: coloca 6× bloque de cobre. Mira cómo se oxida con el tiempo.",
+      "ja_jp": "すてきな物を建てよう：銅ブロック6個の設置。時間とともに酸化していく。"
     },
     "category": "generated",
     "sort": 8,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:copper_block",
+        "type": "justquests:place_block",
+        "block": "minecraft:copper_block",
         "count": 6
       }
     ],
@@ -319,53 +257,115 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 34
+        "amount": 37
       }
     ]
   },
   "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Cooked Salmon Feast",
-      "de_de": "Festmahl: Gebratener Lachs",
-      "fr_fr": "Festin : saumon cuit",
-      "es_es": "Festín de salmón ahumado",
-      "ja_jp": "焼き鮭のごちそう"
+      "en_us": "Rabbit Ranch",
+      "de_de": "Ranch: Kaninchen",
+      "fr_fr": "Ranch : lapin",
+      "es_es": "Rancho de conejo",
+      "ja_jp": "ウサギ牧場"
     },
     "description": {
-      "en_us": "Treat yourself: eat 4 cooked salmon.",
-      "de_de": "Gönn dir was: Iss 4× Gebratener Lachs.",
-      "fr_fr": "Faites-vous plaisir : mangez 4× saumon cuit.",
-      "es_es": "Date un capricho: come 4× salmón ahumado.",
-      "ja_jp": "ごほうびの時間：焼き鮭4個の実食。"
+      "en_us": "Breed 4 rabbits. Rabbits breed with carrots or dandelions. Look in deserts.",
+      "de_de": "Züchte 4× Kaninchen. Kaninchen vermehren sich mit Karotten oder Löwenzahn. Suche in Wüsten.",
+      "fr_fr": "Élevez 4× lapin. Les lapins se reproduisent avec des carottes ou des pissenlits. Cherchez dans les déserts.",
+      "es_es": "Cría 4× conejo. Los conejos se reproducen con zanahorias o dientes de león. Busca en desiertos.",
+      "ja_jp": "ウサギ4匹の繁殖をこなそう。ウサギはニンジンかタンポポで繁殖する。砂漠を探そう。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 10,
     "objectives": [
       {
-        "type": "justquests:consume_item",
-        "item": "minecraft:cooked_salmon",
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:rabbit",
         "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 5
+        "item": "minecraft:lapis_block",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 38
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Cooked Porkchop Batch",
+      "de_de": "Gebratenes Schweinefleisch",
+      "fr_fr": "Tâche : côtelette de porc cuite",
+      "es_es": "Tarea: chuleta de cerdo cocinada",
+      "ja_jp": "焼き豚のまとめ作り"
+    },
+    "description": {
+      "en_us": "Fire up the furnace: cook 24 porkchops. Raw porkchops cook in a furnace, smoker or on a campfire.",
+      "de_de": "Heiz den Ofen an: Bereite 24× Gebratenes Schweinefleisch zu. Rohes Schweinefleisch gart im Ofen, Räucherofen oder auf dem Lagerfeuer.",
+      "fr_fr": "Allumez le fourneau : cuisinez 24× côtelette de porc cuite.",
+      "es_es": "Enciende el horno: cocina 24× chuleta de cerdo cocinada. Las chuletas de cerdo crudas se cocinan en un horno, ahumador o fogata.",
+      "ja_jp": "かまどに火を入れよう：焼き豚24個の調理。生の豚肉はかまど・燻製器・焚き火で焼ける。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:cooked_porkchop",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:pumpkin_pie",
+        "count": 7
       },
       {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Another job well done.",
-          "de_de": "Wieder ein Auftrag gut erledigt.",
-          "fr_fr": "Encore un travail bien fait.",
-          "es_es": "Otro trabajo bien hecho.",
-          "ja_jp": "今回もいい仕事だった。"
-        }
+        "type": "justquests:xp",
+        "amount": 31
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Clay Dig",
+      "de_de": "Grabung: Ton",
+      "fr_fr": "Fouille : argile",
+      "es_es": "Excavación de bloque de arcilla",
+      "ja_jp": "粘土掘り"
+    },
+    "description": {
+      "en_us": "Mine 32 clay. Look along rivers.",
+      "de_de": "Baue 32× Ton ab. Suche an Flüssen.",
+      "fr_fr": "Minez 32× argile. Cherchez le long des rivières.",
+      "es_es": "Mina 32× bloque de arcilla. Busca a lo largo de los ríos.",
+      "ja_jp": "粘土32個の採掘をこなそう。川沿いを探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:clay",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:arrow",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 60
       }
     ]
   }

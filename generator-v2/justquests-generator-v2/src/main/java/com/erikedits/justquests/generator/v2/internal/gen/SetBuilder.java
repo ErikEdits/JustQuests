@@ -462,7 +462,9 @@ public final class SetBuilder {
         }
         double per = c.effortPerUnit();
         double raw = Math.max(0.0, minutes) / per;
-        int count = NiceNumbers.round(raw, c.min(), c.max(), c.stack(), balance.countCapScale != 1.0);
+        // 0.6.5: distances of a statistic (blocks walked, swum ...) get a scale of their own up to 5000
+        int stack = c.type() == ObjectiveType.STAT && c.max() > 128 ? NiceNumbers.DISTANCE : c.stack();
+        int count = NiceNumbers.round(raw, c.min(), c.max(), stack, balance.countCapScale != 1.0);
         return new QuestDraft.Objective(c, count, count * per);
     }
 

@@ -107,39 +107,111 @@
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Snowball Pitch",
-      "de_de": "Weitwurf: Schneeball",
-      "fr_fr": "Tir : boule de neige",
-      "es_es": "Tiro de bola de nieve",
-      "ja_jp": "雪玉のピッチング"
+      "en_us": "Wheat Supply",
+      "de_de": "Nachschub: Weizen",
+      "fr_fr": "Stock de blé",
+      "es_es": "Suministro de trigo",
+      "ja_jp": "小麦の補給"
     },
     "description": {
-      "en_us": "Throw 48 snowballs. Shovel snow and throw the snowballs. Look in snowy biomes.",
-      "de_de": "Wirf 48× Schneeball. Schaufle Schnee und wirf die Schneebälle. Suche in verschneiten Biomen.",
-      "fr_fr": "Lancez 48× boule de neige. Pelletez de la neige et lancez les boules. Cherchez dans les biomes enneigés.",
-      "es_es": "Lanza 48× bola de nieve. Recoge nieve con la pala y lanza las bolas. Busca en biomas nevados.",
-      "ja_jp": "雪玉48個の投てきをこなそう。雪を掘って雪玉を投げる。雪のバイオームを探そう。"
+      "en_us": "The storehouse needs more: gather 24 wheat. Harvest fully grown wheat. Grow them on a farm.",
+      "de_de": "Das Lager braucht Nachschub: Trage 24× Weizen zusammen. Ernte ausgewachsenen Weizen. Baue sie auf einem Feld an.",
+      "fr_fr": "L'entrepôt en redemande : rassemblez 24× blé. Récoltez du blé arrivé à maturité. Cultivez-les dans une ferme.",
+      "es_es": "El almacén necesita más: reúne 24× trigo. Cosecha trigo maduro. Cultívalos en una granja.",
+      "ja_jp": "倉庫が補充を待っている：小麦24個の採集。育ちきった小麦を収穫する。畑で育てよう。"
     },
     "category": "generated",
-    "sort": 5,
+    "sort": 4,
     "objectives": [
       {
-        "type": "justquests:use_item",
-        "item": "minecraft:snowball",
-        "count": 48
+        "type": "justquests:collect_item",
+        "item": "minecraft:wheat",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 2
+        "item": "minecraft:leather",
+        "count": 7
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 10
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Oak Planks Design",
+      "de_de": "Entwurf: Eichenholzbretter",
+      "fr_fr": "Design : planches de chêne",
+      "es_es": "Diseño de tablones de roble",
+      "ja_jp": "オークの板材デザイン"
+    },
+    "description": {
+      "en_us": "Build something nice: place 128 oak planks. Build with oak planks.",
+      "de_de": "Bau etwas Schönes: Platziere 128× Eichenholzbretter. Baue mit Eichenholzbrettern.",
+      "fr_fr": "Construisez quelque chose de beau : posez 128× planches de chêne. Construisez avec des planches de chêne.",
+      "es_es": "Construye algo bonito: coloca 128× tablones de roble. Construye con tablones de roble.",
+      "ja_jp": "すてきな物を建てよう：オークの板材128個の設置。オークの板材で建てる。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:place_block",
+        "block": "minecraft:oak_planks",
+        "count": 128
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_beef",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 13
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Raw Porkchop Bundle",
+      "de_de": "Bündel: Rohes Schweinefleisch",
+      "fr_fr": "Lot de côtelette de porc crue",
+      "es_es": "Lote de chuleta de cerdo cruda",
+      "ja_jp": "生の豚肉の束"
+    },
+    "description": {
+      "en_us": "Supplies are running low: pick up 16 raw porkchops.",
+      "de_de": "Die Vorräte werden knapp: Hebe 16× Rohes Schweinefleisch auf.",
+      "fr_fr": "Les réserves s'épuisent : ramassez 16× côtelette de porc crue.",
+      "es_es": "Las provisiones escasean: recolecta 16× chuleta de cerdo cruda.",
+      "ja_jp": "蓄えが足りない：生の豚肉16個の回収。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:porkchop",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "farmersdelight:sweet_berry_cookie",
+        "count": 24
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 14
       }
     ]
   },
@@ -179,34 +251,70 @@
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Craft Mystical Yellow Petals",
-      "de_de": "Mystisches Gelbes Blütenblatt",
-      "fr_fr": "Tâche : pétale mystique jaune",
-      "es_es": "Fabricar pétalo místico amarillo",
-      "ja_jp": "黄色の神秘的な花びらを作ろう"
+      "en_us": "Dig Deepslate Fluorite Ore",
+      "de_de": "Tiefenschiefer Fluoriterz",
+      "fr_fr": "Minerais de fluorite des abîmes",
+      "es_es": "Mena de Fluorita de Pizarra",
+      "ja_jp": "深層蛍石鉱石を掘り出そう"
     },
     "description": {
-      "en_us": "Get crafting: make 32 mystical yellow petals. One mystical flower makes two petals.",
-      "de_de": "Ran an die Werkbank: Fertige 32× Mystisches Gelbes Blütenblatt an. Eine mystische Blume ergibt zwei Blütenblätter.",
-      "fr_fr": "À l'établi : façonnez 32× pétale mystique jaune. Une fleur mystique donne deux pétales.",
-      "es_es": "Manos a la mesa de trabajo: haz 32× pétalo místico amarillo. Una flor mística da dos pétalos.",
-      "ja_jp": "作業台の出番だ：黄色の神秘的な花びら32個の製作。神秘の花1本で花びらが2枚できる。"
+      "en_us": "Mine 5 deepslate fluorite ore. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Baue 5× Tiefenschiefer Fluoriterz ab. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Minez 5× minerais de fluorite des abîmes. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
+      "es_es": "Mina 5× mena de fluorita de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
+      "ja_jp": "深層蛍石鉱石5個の採掘をこなそう。地下深くで見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 6,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "mekanism:deepslate_fluorite_ore",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:experience_nugget",
+        "count": 14
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 16
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Craft Mystical White Petals",
+      "de_de": "Mystisches Weißes Blütenblatt",
+      "fr_fr": "Tâche : pétale mystique blanc",
+      "es_es": "Fabricar pétalo místico blanco",
+      "ja_jp": "白色の神秘的な花びらを作ろう"
+    },
+    "description": {
+      "en_us": "Your crafting table has work: craft 32 mystical white petals. One mystical flower makes two petals.",
+      "de_de": "Deine Werkbank hat zu tun: Stelle 32× Mystisches Weißes Blütenblatt her. Eine mystische Blume ergibt zwei Blütenblätter.",
+      "fr_fr": "Votre établi a du travail : fabriquez 32× pétale mystique blanc. Une fleur mystique donne deux pétales.",
+      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 32× pétalo místico blanco. Una flor mística da dos pétalos.",
+      "ja_jp": "クラフトの時間：白色の神秘的な花びら32個の作成。神秘の花1本で花びらが2枚できる。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "botania:yellow_petal",
+        "item": "botania:white_petal",
         "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:baked_potato",
+        "item": "minecraft:coal",
         "count": 19
       },
       {
@@ -215,85 +323,39 @@
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Glow Berries Supper",
-      "de_de": "Abendbrot: Leuchtbeeren",
-      "fr_fr": "Souper : baies lumineuses",
-      "es_es": "Cena: bayas luminosas",
-      "ja_jp": "グロウベリーの夕食"
-    },
-    "description": {
-      "en_us": "Treat yourself: eat 8 glow berries. Look in lush caves.",
-      "de_de": "Gönn dir was: Iss 8× Leuchtbeeren. Suche in üppigen Höhlen.",
-      "fr_fr": "Faites-vous plaisir : mangez 8× baies lumineuses. Cherchez dans les cavernes luxuriantes.",
-      "es_es": "Date un capricho: come 8× bayas luminosas. Busca en cuevas frondosas.",
-      "ja_jp": "ごほうびの時間：グロウベリー8個の実食。繁茂した洞窟を探そう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:consume_item",
-        "item": "minecraft:glow_berries",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:string",
-        "count": 10
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 19
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Someone will write songs about this.",
-          "de_de": "Darüber wird man noch Lieder singen.",
-          "fr_fr": "On en fera des chansons.",
-          "es_es": "Alguien compondrá canciones sobre esto.",
-          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
-        }
-      }
-    ]
-  },
   "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Rotten Flesh Delivery",
-      "de_de": "Lieferung: Verrottetes Fleisch",
-      "fr_fr": "Livraison de chair putréfiée",
-      "es_es": "Entrega de carne podrida",
-      "ja_jp": "腐った肉の配達"
+      "en_us": "Hunt the Skeletons",
+      "de_de": "Skelett jagen",
+      "fr_fr": "Traquer : squelette",
+      "es_es": "Cazar: esqueleto",
+      "ja_jp": "スケルトンを狩れ"
     },
     "description": {
-      "en_us": "Stock up for later: pick up 16 rotten flesh. Zombies drop rotten flesh. They spawn at night and in dark caves.",
-      "de_de": "Leg dir einen Vorrat an: Hebe 16× Verrottetes Fleisch auf. Zombies lassen verrottetes Fleisch fallen.",
-      "fr_fr": "Faites des provisions : ramassez 16× chair putréfiée. Les zombies donnent de la chair putréfiée.",
-      "es_es": "Haz acopio: recolecta 16× carne podrida. Los zombis sueltan carne podrida. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "備えておこう：腐った肉16個の回収。ゾンビは腐った肉を落とす。夜や暗い洞窟に出現する。"
+      "en_us": "Defeat 10 skeletons. They spawn at night and in dark caves.",
+      "de_de": "Besiege 10× Skelett. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Vainquez 10× squelette. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Derrota 10× esqueleto. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "スケルトン10体の討伐をこなそう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 9,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:rotten_flesh",
-        "count": 16
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:skeleton",
+        "count": 10
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "minecraft:emerald",
-        "count": 2
+        "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 36
+        "amount": 18
       },
       {
         "type": "justquests:message",
@@ -304,78 +366,6 @@
           "es_es": "¡El pueblo te lo agradece!",
           "ja_jp": "村のみんなが感謝しているよ！"
         }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Mine Tin Ore",
-      "de_de": "Zinnerz abbauen",
-      "fr_fr": "Extraction de minerai d'étain",
-      "es_es": "Minar mena de estaño",
-      "ja_jp": "錫鉱石を掘ろう"
-    },
-    "description": {
-      "en_us": "Time to get digging: break 12 tin ore. Found in caves. Needs a stone pickaxe or better.",
-      "de_de": "Zeit zum Graben: Zerstöre 12× Zinnerz. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Au travail : cassez 12× minerai d'étain. Se trouve dans les grottes. Il faut au moins une pioche en pierre.",
-      "es_es": "Hora de cavar: rompe 12× mena de estaño. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
-      "ja_jp": "掘りに行こう：錫鉱石12個の破壊。洞窟で見つかる。石のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "mekanism:tin_ore",
-        "count": 12
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:music_disc_cat",
-        "count": 1
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 29
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Pumpkin Stockpile",
-      "de_de": "Vorrat: Kürbis",
-      "fr_fr": "Réserve de citrouille",
-      "es_es": "Reserva de calabaza",
-      "ja_jp": "カボチャの備蓄"
-    },
-    "description": {
-      "en_us": "Pick up 24 pumpkins. Look in plains.",
-      "de_de": "Hebe 24× Kürbis auf. Suche in Ebenen.",
-      "fr_fr": "Ramassez 24× citrouille. Cherchez dans les plaines.",
-      "es_es": "Recolecta 24× calabaza. Busca en llanuras.",
-      "ja_jp": "カボチャ24個の回収をこなそう。平原を探そう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:pumpkin",
-        "count": 24
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 12
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 29
       }
     ]
   }

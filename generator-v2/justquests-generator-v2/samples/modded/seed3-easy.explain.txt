@@ -2,16 +2,8 @@
 
 Generator v2: enabled, difficulty easy, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_3  "Rotten Flesh Supply"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:rotten_flesh ×8
-  effort 0.50 min/unit → 4.0 min (target 5.4, range 4–10 min)
-  tier 0 (always available), family undead, profile vanilla, hints night
-estimated 4.0 min (quick)
-reward give_item minecraft:string ×8 (value 3.2) + xp 10 (value 0.8) + message  → 4.0 / budget 4.0
-state: AVAILABLE
-
-justquests:gen/1790510400_7  "Cook Mutton Chops"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective smelt_item farmersdelight:cooked_mutton_chops ×8
+justquests:gen/1790510400_7  "Hot Beef Patties"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective smelt_item farmersdelight:beef_patty ×8
   effort 0.50 min/unit → 4.0 min (target 4.1, range 4–10 min)
   tier 0 (always available), family fd_butchery, profile farmersdelight, tool knife, hints cook
 estimated 4.0 min (quick)
@@ -26,12 +18,28 @@ estimated 4.8 min (quick)
 reward give_item minecraft:lapis_block ×2 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
+justquests:gen/1790510400_3  "Cull the Skeletons"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective kill_mob minecraft:skeleton ×6
+  effort 0.90 min/unit → 5.4 min (target 5.4, range 4–10 min)
+  tier 0 (always available), family undead, profile vanilla, hints night
+estimated 5.4 min (quick)
+reward give_item minecraft:string ×10 (value 4.0) + xp 17 (value 1.4) + message  → 5.4 / budget 5.4
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Shaft Layout"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective place_block create:shaft ×64
+  effort 0.08 min/unit → 5.1 min (target 9.8, range 4–10 min)
+  tier 1 (always available), family create_kinetics, profile create
+estimated 5.1 min (quick)
+reward give_item minecraft:cooked_porkchop ×8 (value 4.0) + xp 13 (value 1.1)  → 5.1 / budget 5.1
+state: AVAILABLE
+
 justquests:gen/1790510400_6  "Fire Up Tin Ingots"  (EASY, cycle 1790510400, seed 0xEE71…)
 objective smelt_item mekanism:ingot_tin ×6
   effort 0.75 min/unit → 4.5 min (target 4.5, range 4–10 min)
   tier 1 (always available), family mek_tin, profile mekanism, tool stone, hints caves
 estimated 4.5 min (quick)
-reward give_item farmersdelight:barbecue_stick ×3 (value 3.9) + xp 7 (value 0.6)  → 4.5 / budget 4.5
+reward give_item farmersdelight:rope ×32 (value 2.6) + xp 23 (value 1.9)  → 4.5 / budget 4.5
 state: AVAILABLE
 
 justquests:gen/1790510400_1  "Red Sand Bundle"  (EASY, cycle 1790510400, seed 0xEE71…)
@@ -42,20 +50,20 @@ estimated 6.1 min
 reward give_item mekanism:ingot_tin ×5 (value 4.3) + xp 23 (value 1.9)  → 6.2 / budget 6.1
 state: AVAILABLE
 
+justquests:gen/1790510400_9  "Taste Melon Slice"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective consume_item minecraft:melon_slice ×16
+  effort 0.28 min/unit (×1.40 jungle) → 6.3 min (target 10.0, range 4–10 min)
+  tier 0 (always available), family fruit, profile vanilla, hints jungle
+estimated 6.3 min
+reward give_item minecraft:experience_bottle ×4 (value 4.8) + xp 18 (value 1.5)  → 6.3 / budget 6.3
+state: AVAILABLE
+
 justquests:gen/1790510400_2  "Cactus Run"  (EASY, cycle 1790510400, seed 0xEE71…)
 objective collect_item minecraft:cactus ×48
   effort 0.12 min/unit (×1.30 desert) → 7.5 min (target 8.0, range 4–10 min)
   tier 0 (always available), family plants, profile vanilla, hints desert
 estimated 7.5 min
 reward give_item create:experience_nugget ×19 (value 5.7) + xp 21 (value 1.8)  → 7.5 / budget 7.5
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Cogwheel Layout"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective place_block create:cogwheel ×32
-  effort 0.25 min/unit → 8.0 min (target 9.8, range 4–10 min)
-  tier 1 (always available), family create_kinetics, profile create
-estimated 8.0 min
-reward give_item minecraft:cooked_porkchop ×12 (value 6.0) + xp 24 (value 2.0)  → 8.0 / budget 8.0
 state: AVAILABLE
 
 justquests:gen/1790510400_8  "Firework Rocket Show"  (EASY, cycle 1790510400, seed 0xEE71…)
@@ -67,19 +75,11 @@ reward give_item create:andesite_alloy ×17 (value 5.9) + xp 25 (value 2.1)  →
 rejected alternatives: use_item minecraft:ender_pearl (tier 2 above EASY cap)
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Pumpkin Pie Batch"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:pumpkin_pie ×8
-  effort 1.00 min/unit → 8.0 min (target 10.0, range 4–10 min)
-  tier 0 (always available), family fruit, profile vanilla, hints plains
-estimated 8.0 min
-reward give_item minecraft:experience_bottle ×5 (value 6.0) + xp 24 (value 2.0)  → 8.0 / budget 8.0
-state: AVAILABLE
-
 justquests:gen/1790510400_4  "Oak Log Dig"  (EASY, cycle 1790510400, seed 0xEE71…)
 objective mine_block minecraft:oak_log ×96
   effort 0.09 min/unit → 8.6 min (target 9.5, range 4–10 min)
   tier 0 (always available), family wood, profile vanilla
 estimated 8.6 min
-reward give_item create:shaft ×32 (value 2.6) + give_item minecraft:hay_block ×3 (value 4.2) + xp 23 (value 1.9)  → 8.7 / budget 8.6
+reward give_item create:zinc_ingot ×7 (value 6.3) + xp 28 (value 2.3)  → 8.6 / budget 8.6
 state: AVAILABLE
 

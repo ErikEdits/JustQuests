@@ -21,7 +21,11 @@
     "find_biome": ["Expedition: {Name}", "Ausflug: {Name}", "Späher: {Name}"],
     "find_structure": ["Gesucht: {Name}", "Suche: {Name}", "Expedition: {Name}", "Verborgen: {Name}"],
     "cut_item": ["{Name} schneiden", "Vorbereitung: {Name}", "Scheiben: {Name}"],
-    "cook_item": ["{Name} kochen", "Küche: {Name}", "Bestellung: {Name}"]
+    "cook_item": ["{Name} kochen", "Küche: {Name}", "Bestellung: {Name}"],
+    "stat": ["Übung: {Name}", "Herausforderung: {Name}"],
+    "interact_entity": ["Pflege: {Name}", "{Name} versorgen", "Besuch: {Name}"],
+    "use_block": ["Dienst: {Name}", "Arbeit: {Name}"],
+    "anvil_item": ["Amboss-Arbeit", "Reparatur: {Name}", "Schmiedekunst"]
   },
   "phrases": {
     "collect_item": ["Sammle {count}× {name}", "Trage {count}× {name} zusammen", "Hebe {count}× {name} auf"],
@@ -43,13 +47,38 @@
     "find_biome": ["Besuche das Biom {name}", "Erkunde das Biom {name}"],
     "find_structure": ["Finde diesen Ort: {name}", "Spüre diesen Ort auf: {name}"],
     "cut_item": ["Schneide {count}× {name} auf dem Schneidebrett"],
-    "cook_item": ["Koche {count}× {name}"]
+    "cook_item": ["Koche {count}× {name}"],
+    "stat": ["Schaffe {count}× {name}"],
+    "interact_entity": ["Interagiere mit {count}× {name}"],
+    "use_block": ["Benutze {count}× {name}"],
+    "anvil_item": ["Repariere oder verbessere {count}× {name} am Amboss"]
   },
   "variants": {
     "throw": {"phrases": ["Wirf {count}× {name}"], "titles": ["Wurf: {Name}", "{Name} werfen", "Salve: {Name}", "Weitwurf: {Name}"]},
     "launch": {"phrases": ["Zünde {count}× {name}"], "titles": ["Show: {Name}", "{Name} zünden", "Am Himmel: {Name}"]},
     "drink": {"phrases": ["Trink {count}× {name}"], "titles": ["{Name} probieren", "Runde: {Name}"]},
-    "cook": {"phrases": ["Bereite {count}× {name} zu"], "titles": ["{Name} zubereiten", "Charge: {Name}", "Frisch: {Name}", "Küche: {Name}", "Bestellung: {Name}"]}
+    "cook": {"phrases": ["Bereite {count}× {name} zu"], "titles": ["{Name} zubereiten", "Charge: {Name}", "Frisch: {Name}", "Küche: {Name}", "Bestellung: {Name}"]},
+    "jump": {"phrases": ["Springe {count}-mal"], "titles": ["Hüpf los", "Springinsfeld", "Sprungtraining"]},
+    "walk": {"phrases": ["Laufe {count} Blöcke"], "titles": ["Langer Spaziergang", "Zu Fuß", "Wanderung"]},
+    "sprint": {"phrases": ["Sprinte {count} Blöcke"], "titles": ["Sprinttraining", "Volle Kraft", "Sprintübung"]},
+    "swim": {"phrases": ["Schwimme {count} Blöcke"], "titles": ["Schwimmübung", "Langstrecke", "Ab ins Wasser"]},
+    "boat": {"phrases": ["Fahre {count} Blöcke mit dem Boot"], "titles": ["Bootsausflug", "Rudern", "Flussfahrt"]},
+    "ride": {"phrases": ["Reite {count} Blöcke auf einem Pferd"], "titles": ["Ausritt", "Aufsatteln", "Ponyexpress"]},
+    "climb": {"phrases": ["Klettere {count} Blöcke"], "titles": ["Kletterübung", "Die Leiter hoch", "Rankenkletterer"]},
+    "fly": {"phrases": ["Fliege {count} Blöcke mit Elytren"], "titles": ["Abheben", "Elytrenflug", "Segelflieger"]},
+    "sleep": {"phrases": ["Schlafe {count}-mal in einem Bett"], "titles": ["Gute Nacht", "Süße Träume", "Ausruhen"]},
+    "bell": {"phrases": ["Läute {count}-mal eine Glocke"], "titles": ["Glockenläuten", "Glöckner", "Dorfalarm"]},
+    "noteblock": {"phrases": ["Spiele {count}-mal auf einem Notenblock"], "titles": ["Musik machen", "Notenblock-Melodie", "Kleines Konzert"]},
+    "cake": {"phrases": ["Iss {count} Kuchenstücke"], "titles": ["Kuchenzeit", "Ein Stück Kuchen", "Partykuchen"]},
+    "shear": {"phrases": ["Schere {count}× {name}"], "titles": ["Schertag", "Wollernte", "Schafscherer"]},
+    "milk": {"phrases": ["Melke {count}× {name}"], "titles": ["Melkzeit", "Frische Milch", "Milchdienst"]},
+    "brush": {"phrases": ["Bürste {count}× {name}"], "titles": ["Sanftes Bürsten", "Hornschild-Sammler", "Gürteltierpflege"]},
+    "talk": {"phrases": ["Sprich mit {count}× {name}"], "titles": ["Dorfgespräch", "Nachbarn treffen", "Freundlicher Besuch"]},
+    "stew": {"phrases": ["Hol dir Pilzsuppe von {count}× {name}"], "titles": ["Mooshroom-Mittag", "Suppe auf Hufen"]},
+    "compost": {"phrases": ["Fülle {count}-mal einen Komposter"], "titles": ["Kompostdienst", "Gartenkompost", "Komposter füttern"]},
+    "honey": {"phrases": ["Fülle {count}-mal Honig aus einem Bienenstock ab"], "titles": ["Honigernte", "Süßer Honig", "Imkertag"]},
+    "rename": {"phrases": ["Benenne {count}× {name} am Amboss"], "titles": ["Namenstag", "Gib ihm einen Namen", "Namensschmied"]},
+    "repair": {"phrases": ["Repariere oder verbessere {count}× {name} am Amboss"], "titles": ["Amboss-Arbeit", "Spitzhacken-Reparatur", "Schmiedekunst"]}
   },
   "fallbackTitles": ["Aufgabe: {Name}", "Besorgung: {Name}", "Pflicht: {Name}", "Mission: {Name}", "Arbeit: {Name}"],
   "comboTitles": ["Auftrag: {Family}", "Besorgung: {Family}", "Vorräte: {Family}", "Dienst: {Family}", "Arbeiten: {Family}"],
@@ -73,6 +102,10 @@
     "find_biome": ["Auf Entdeckungstour: {list}"],
     "find_structure": ["Gerüchte weisen den Weg: {list}"],
     "cut_item": ["Bereite die Küche vor: {list}"],
-    "cook_item": ["Heute kochst du: {list}"]
+    "cook_item": ["Heute kochst du: {list}"],
+    "stat": ["Eine kleine Herausforderung: {list}", "Probier das heute: {list}"],
+    "interact_entity": ["Pack mit an: {list}"],
+    "use_block": ["Ran an die Arbeit: {list}"],
+    "anvil_item": ["Der Amboss wartet: {list}"]
   }
 }

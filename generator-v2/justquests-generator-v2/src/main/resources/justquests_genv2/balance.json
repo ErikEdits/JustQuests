@@ -118,7 +118,11 @@
     "find_biome": 0.3,
     "find_structure": 0.3,
     "cut_item": 0.8,
-    "cook_item": 0.8
+    "cook_item": 0.8,
+    "stat": 0.7,
+    "interact_entity": 0.6,
+    "use_block": 0.4,
+    "anvil_item": 0.3
   },
   "hintMultipliers": {
     "desert": 1.3,

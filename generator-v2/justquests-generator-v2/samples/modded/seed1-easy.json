@@ -1,33 +1,141 @@
 {
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Smooth Stone Slab Duty",
-      "de_de": "Pflicht: Glatte Steinstufe",
-      "fr_fr": "Devoir : dalle de roche lisse",
-      "es_es": "Deber: losa de piedra lisa",
-      "ja_jp": "滑らかな石のハーフブロックの任務"
+      "en_us": "Polished Deepslate Order",
+      "de_de": "Arbeit: Polierter Tiefenschiefer",
+      "fr_fr": "Tâche : ardoise des abîmes polie",
+      "es_es": "Tarea: pizarra profunda pulida",
+      "ja_jp": "磨かれた深層岩の注文"
     },
     "description": {
-      "en_us": "The workshop needs it: craft 40 smooth stone slabs. Three smooth stone make six slabs.",
-      "de_de": "Die Werkstatt braucht es: Stelle 40× Glatte Steinstufe her. Drei glatte Steine ergeben sechs Stufen.",
-      "fr_fr": "L'atelier en a besoin : fabriquez 40× dalle de roche lisse. Trois roches lisses font six dalles.",
-      "es_es": "El taller lo necesita: fabrica 40× losa de piedra lisa. Tres de piedra lisa hacen seis losas.",
-      "ja_jp": "工房が必要としている：滑らかな石のハーフブロック40個の作成。滑らかな石3個でハーフブロックが6個できる。"
+      "en_us": "The workshop needs it: craft 40 polished deepslate. Found deep underground.",
+      "de_de": "Die Werkstatt braucht es: Stelle 40× Polierter Tiefenschiefer her. Tief unter der Erde zu finden.",
+      "fr_fr": "L'atelier en a besoin : fabriquez 40× ardoise des abîmes polie. Se trouve en profondeur.",
+      "es_es": "El taller lo necesita: fabrica 40× pizarra profunda pulida. Se encuentra a gran profundidad.",
+      "ja_jp": "工房が必要としている：磨かれた深層岩40個の作成。地下深くで見つかる。"
     },
     "category": "generated",
-    "sort": 5,
+    "sort": 4,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:smooth_stone_slab",
+        "item": "minecraft:polished_deepslate",
         "count": 40
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:string",
-        "count": 9
+        "item": "minecraft:paper",
+        "count": 28
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 12
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Lectern Workshop",
+      "de_de": "Werkstatt: Lesepult",
+      "fr_fr": "Atelier : pupitre",
+      "es_es": "Taller de atril",
+      "ja_jp": "書見台工房"
+    },
+    "description": {
+      "en_us": "The workshop needs it: craft a lectern.",
+      "de_de": "Die Werkstatt braucht es: Stelle 1× Lesepult her.",
+      "fr_fr": "L'atelier en a besoin : fabriquez 1× pupitre.",
+      "es_es": "El taller lo necesita: fabrica 1× atril.",
+      "ja_jp": "工房が必要としている：書見台1個の作成。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:lectern",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glow_berries",
+        "count": 15
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 15
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Crimsite Miner",
+      "de_de": "Abbau: Karmesit",
+      "fr_fr": "Mineur de crimsite",
+      "es_es": "Minero de carmesita",
+      "ja_jp": "真紅岩採掘者"
+    },
+    "description": {
+      "en_us": "Break 40 crimsite. Found in thick stone layers underground.",
+      "de_de": "Zerstöre 40× Karmesit. In dicken Gesteinsschichten unter der Erde zu finden.",
+      "fr_fr": "Cassez 40× crimsite. Se trouve dans les épaisses couches de roche souterraines.",
+      "es_es": "Rompe 40× carmesita. Se encuentra en gruesas capas de roca subterráneas.",
+      "ja_jp": "真紅岩40個の破壊をこなそう。地下の厚い岩の層で見つかる。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "create:crimsite",
+        "count": 40
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:linear_chassis",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 13
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Dig Mud",
+      "de_de": "Schlamm ausgraben",
+      "fr_fr": "Creuser : boue",
+      "es_es": "Cavar barro",
+      "ja_jp": "泥を掘り出そう"
+    },
+    "description": {
+      "en_us": "Grab your tools: break 64 mud. Look in mangrove swamps.",
+      "de_de": "Pack dein Werkzeug ein: Zerstöre 64× Schlamm. Suche in Mangrovensümpfen.",
+      "fr_fr": "Prenez vos outils : cassez 64× boue. Cherchez dans les marais à mangroves.",
+      "es_es": "Coge tus herramientas: rompe 64× barro. Busca en manglares.",
+      "ja_jp": "道具を持って出かけよう：泥64個の破壊。マングローブの沼地を探そう。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:mud",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:copper_ingot",
+        "count": 24
       },
       {
         "type": "justquests:xp",
@@ -62,12 +170,12 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:glow_ink_sac",
-        "count": 5
+        "item": "minecraft:lapis_block",
+        "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 17
+        "amount": 12
       }
     ]
   },
@@ -145,105 +253,33 @@
   },
   "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Bring Mystical Blue Flowers",
-      "de_de": "Mystische Blaue Blume bringen",
-      "fr_fr": "Apporter : fleur mystique bleue",
-      "es_es": "Traer flor mística azul",
-      "ja_jp": "青色の神秘の花を届けよう"
+      "en_us": "Mystical Yellow Petal Request",
+      "de_de": "Mystisches Gelbes Blütenblatt",
+      "fr_fr": "Demande : pétale mystique jaune",
+      "es_es": "Tarea: pétalo místico amarillo",
+      "ja_jp": "黄色の神秘的な花びらのリクエスト"
     },
     "description": {
-      "en_us": "Collect 16 mystical blue flowers. Mystical flowers grow in forests, plains and meadows.",
-      "de_de": "Sammle 16× Mystische Blaue Blume. Mystische Blumen wachsen in Wäldern, Ebenen und auf Wiesen.",
-      "fr_fr": "Récoltez 16× fleur mystique bleue. Les fleurs mystiques poussent dans les forêts, les plaines et les prairies.",
-      "es_es": "Recoge 16× flor mística azul. Las flores místicas crecen en bosques, llanuras y praderas.",
-      "ja_jp": "青色の神秘の花16個の収集をこなそう。神秘の花は森、平原、草地に咲く。"
+      "en_us": "Craft 32 mystical yellow petals. One mystical flower makes two petals.",
+      "de_de": "Stelle 32× Mystisches Gelbes Blütenblatt her. Eine mystische Blume ergibt zwei Blütenblätter.",
+      "fr_fr": "Fabriquez 32× pétale mystique jaune. Une fleur mystique donne deux pétales.",
+      "es_es": "Fabrica 32× pétalo místico amarillo. Una flor mística da dos pétalos.",
+      "ja_jp": "黄色の神秘的な花びら32個の作成をこなそう。神秘の花1本で花びらが2枚できる。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "botania:blue_mystical_flower",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_block",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Cook Cod",
-      "de_de": "Gebratener Kabeljau zubereiten",
-      "fr_fr": "Cuisiner : morue cuite",
-      "es_es": "Cocinar bacalao cocinado",
-      "ja_jp": "焼き鱈を料理しよう"
-    },
-    "description": {
-      "en_us": "Keep the furnace busy: cook 8 cod. Use a fishing rod.",
-      "de_de": "Halt den Ofen am Laufen: Bereite 8× Gebratener Kabeljau zu. Benutze eine Angel.",
-      "fr_fr": "Gardez le fourneau en marche : cuisinez 8× morue cuite. Utilisez une canne à pêche.",
-      "es_es": "Mantén el horno encendido: cocina 8× bacalao cocinado. Usa una caña de pescar.",
-      "ja_jp": "かまどを休ませるな：焼き鱈8個の調理。釣竿を使う。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_cod",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:andesite_alloy_block",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 10
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Coal Block Workshop",
-      "de_de": "Werkstatt: Kohleblock",
-      "fr_fr": "Atelier : bloc de charbon",
-      "es_es": "Taller de bloque de carbón",
-      "ja_jp": "石炭ブロック工房"
-    },
-    "description": {
-      "en_us": "Get crafting: craft 3 coal blocks.",
-      "de_de": "Ran an die Werkbank: Stelle 3× Kohleblock her.",
-      "fr_fr": "À l'établi : fabriquez 3× bloc de charbon.",
-      "es_es": "Manos a la mesa de trabajo: fabrica 3× bloque de carbón.",
-      "ja_jp": "作業台の出番だ：石炭ブロック3個の作成。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
         "type": "justquests:craft_item",
-        "item": "minecraft:coal_block",
-        "count": 3
+        "item": "botania:yellow_petal",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "botania:fertilizer",
-        "count": 9
+        "item": "minecraft:amethyst_shard",
+        "count": 14
       },
       {
         "type": "justquests:xp",
@@ -287,75 +323,39 @@
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Place Cut Limestone",
-      "de_de": "Aufgabe: Geschnittener Kalkstein",
-      "fr_fr": "Poser : calcaire coupé",
-      "es_es": "Colocar piedra caliza cortada",
-      "ja_jp": "研がれた石灰岩を置こう"
+      "en_us": "Cook Salmon",
+      "de_de": "Gebratener Lachs zubereiten",
+      "fr_fr": "Cuisiner : saumon cuit",
+      "es_es": "Cocinar salmón ahumado",
+      "ja_jp": "焼き鮭を料理しよう"
     },
     "description": {
-      "en_us": "Place 48 cut limestone. Cut limestone on a stonecutter, then build. Found in thick stone layers underground.",
-      "de_de": "Platziere 48× Geschnittener Kalkstein. Schneide Kalkstein auf der Steinsäge und baue dann.",
-      "fr_fr": "Posez 48× calcaire coupé. Taillez du calcaire au tailleur de pierre, puis construisez.",
-      "es_es": "Coloca 48× piedra caliza cortada. Corta piedra caliza en un cortapiedras y luego construye.",
-      "ja_jp": "研がれた石灰岩48個の設置をこなそう。石切台で石灰岩を加工してから建てる。地下の厚い岩の層で見つかる。"
+      "en_us": "Keep the furnace busy: cook 6 salmon. Use a fishing rod.",
+      "de_de": "Halt den Ofen am Laufen: Bereite 6× Gebratener Lachs zu. Benutze eine Angel.",
+      "fr_fr": "Gardez le fourneau en marche : cuisinez 6× saumon cuit. Utilisez une canne à pêche.",
+      "es_es": "Mantén el horno encendido: cocina 6× salmón ahumado. Usa una caña de pescar.",
+      "ja_jp": "かまどを休ませるな：焼き鮭6個の調理。釣竿を使う。"
     },
     "category": "generated",
     "sort": 9,
     "objectives": [
       {
-        "type": "justquests:place_block",
-        "block": "create:cut_limestone",
-        "count": 48
+        "type": "justquests:smelt_item",
+        "item": "minecraft:cooked_salmon",
+        "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "create:zinc_ingot",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 29
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Beehive Crafter",
-      "de_de": "Handwerk: Bienenstock",
-      "fr_fr": "Artisan : ruche",
-      "es_es": "Artesano de apiario",
-      "ja_jp": "養蜂箱職人"
-    },
-    "description": {
-      "en_us": "Make 2 beehives. Needs bees and flowers.",
-      "de_de": "Fertige 2× Bienenstock an. Braucht Bienen und Blumen.",
-      "fr_fr": "Façonnez 2× ruche. Il faut des abeilles et des fleurs.",
-      "es_es": "Haz 2× apiario. Necesita abejas y flores.",
-      "ja_jp": "養蜂箱2個の製作をこなそう。ミツバチと花が必要。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:beehive",
+        "item": "create:andesite_alloy_block",
         "count": 2
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "farmersdelight:beef_stew",
-        "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 31
       }
     ]
   }

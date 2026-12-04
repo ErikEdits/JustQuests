@@ -21,7 +21,11 @@
     "find_biome": ["{Name}探検", "{Name}への旅", "{Name}の偵察"],
     "find_structure": ["{Name}を探せ", "{Name}捜索", "{Name}遠征", "隠された{Name}"],
     "cut_item": ["{Name}を刻もう", "{Name}の下ごしらえ", "{Name}の薄切り"],
-    "cook_item": ["{Name}を作ろう", "{Name}の厨房", "{Name}の注文"]
+    "cook_item": ["{Name}を作ろう", "{Name}の厨房", "{Name}の注文"],
+    "stat": ["{Name}の練習", "{Name}チャレンジ"],
+    "interact_entity": ["{Name}のお世話", "{Name}の面倒を見よう", "{Name}を訪ねて"],
+    "use_block": ["{Name}の当番", "{Name}の仕事"],
+    "anvil_item": ["金床仕事", "{Name}の修理", "鍛冶の腕前"]
   },
   "phrases": {
     "collect_item": ["{name}{count}個の収集", "{name}{count}個の採集", "{name}{count}個の回収"],
@@ -43,13 +47,38 @@
     "find_biome": ["{name}バイオームの探索", "{name}バイオームへの訪問"],
     "find_structure": ["{name}の発見", "{name}の捜索"],
     "cut_item": ["まな板で{name}{count}個のカット"],
-    "cook_item": ["{name}{count}個の調理"]
+    "cook_item": ["{name}{count}個の調理"],
+    "stat": ["{name}{count}回"],
+    "interact_entity": ["{name}{count}匹とのふれあい"],
+    "use_block": ["{name}{count}回の使用"],
+    "anvil_item": ["金床で{name}{count}個の修理"]
   },
   "variants": {
     "throw": {"phrases": ["{name}{count}個の投てき"], "titles": ["{Name}投げ", "{Name}を投げよう", "{Name}の連投", "{Name}のピッチング"]},
     "launch": {"phrases": ["{name}{count}個の打ち上げ"], "titles": ["{Name}ショー", "{Name}を打ち上げよう", "空に{Name}"]},
     "drink": {"phrases": ["{name}{count}個の飲用"], "titles": ["{Name}を味わおう", "{Name}で乾杯"]},
-    "cook": {"phrases": ["{name}{count}個の調理"], "titles": ["{Name}を料理しよう", "{Name}のまとめ作り", "アツアツの{Name}", "{Name}キッチン", "{Name}の注文"]}
+    "cook": {"phrases": ["{name}{count}個の調理"], "titles": ["{Name}を料理しよう", "{Name}のまとめ作り", "アツアツの{Name}", "{Name}キッチン", "{Name}の注文"]},
+    "jump": {"phrases": ["ジャンプ{count}回"], "titles": ["跳んでみよう", "ジャンプ三昧", "ジャンプ特訓"]},
+    "walk": {"phrases": ["{count}ブロックの歩行"], "titles": ["長い散歩", "徒歩の旅", "ウォーキング"]},
+    "sprint": {"phrases": ["{count}ブロックのダッシュ"], "titles": ["ダッシュ特訓", "全速力", "短距離走"]},
+    "swim": {"phrases": ["{count}ブロックの水泳"], "titles": ["水泳の練習", "遠泳", "水の中へ"]},
+    "boat": {"phrases": ["ボートで{count}ブロックの移動"], "titles": ["ボートの旅", "ボートをこごう", "川下り"]},
+    "ride": {"phrases": ["ウマで{count}ブロックの移動"], "titles": ["乗馬", "鞍をつけて", "ポニー急便"]},
+    "climb": {"phrases": ["{count}ブロックの登はん"], "titles": ["登はんの練習", "はしごを上れ", "ツタ登り"]},
+    "fly": {"phrases": ["エリトラで{count}ブロックの飛行"], "titles": ["空へ", "エリトラ飛行", "空のグライダー"]},
+    "sleep": {"phrases": ["ベッドで{count}回の睡眠"], "titles": ["おやすみ", "いい夢を", "ひと休み"]},
+    "bell": {"phrases": ["鐘を{count}回鳴らすこと"], "titles": ["鐘を鳴らそう", "鐘つき係", "村の警報"]},
+    "noteblock": {"phrases": ["音符ブロック{count}回の演奏"], "titles": ["音楽を奏でよう", "音符ブロックの調べ", "小さな演奏会"]},
+    "cake": {"phrases": ["ケーキ{count}切れ"], "titles": ["ケーキの時間", "ケーキひと切れ", "パーティーケーキ"]},
+    "shear": {"phrases": ["{name}{count}匹の毛刈り"], "titles": ["毛刈りの日", "羊毛の収穫", "羊の毛刈り職人"]},
+    "milk": {"phrases": ["{name}{count}匹の乳しぼり"], "titles": ["乳しぼりの時間", "しぼりたてミルク", "酪農当番"]},
+    "brush": {"phrases": ["{name}{count}匹のブラッシング"], "titles": ["やさしくブラッシング", "ウロコ集め", "アルマジロのお世話"]},
+    "talk": {"phrases": ["{name}{count}人との会話"], "titles": ["村でおしゃべり", "ご近所さんに会おう", "親しい訪問"]},
+    "stew": {"phrases": ["{name}{count}匹からキノコシチュー"], "titles": ["ムーシュルームのランチ", "ひづめのシチュー"]},
+    "compost": {"phrases": ["コンポスターへの{count}回の投入"], "titles": ["堆肥づくり", "庭の堆肥", "コンポスターに餌を"]},
+    "honey": {"phrases": ["巣箱からのハチミツ{count}回の採取"], "titles": ["ハチミツの収穫", "甘いハチミツ", "養蜂家の一日"]},
+    "rename": {"phrases": ["金床で{name}{count}個の命名"], "titles": ["命名の日", "名前をつけよう", "名札職人"]},
+    "repair": {"phrases": ["金床で{name}{count}個の修理"], "titles": ["金床仕事", "ツルハシの修理", "鍛冶の腕前"]}
   },
   "fallbackTitles": ["{Name}のタスク", "{Name}のおつかい", "{Name}の任務", "{Name}ミッション", "{Name}の作業"],
   "comboTitles": ["{Family}の注文", "{Family}のおつかい", "{Family}の物資", "{Family}の任務", "{Family}の雑用"],
@@ -73,6 +102,10 @@
     "find_biome": ["探検に出かけよう：{list}"],
     "find_structure": ["うわさが道を示す：{list}"],
     "cut_item": ["キッチンの下ごしらえ：{list}"],
-    "cook_item": ["今日の料理当番：{list}"]
+    "cook_item": ["今日の料理当番：{list}"],
+    "stat": ["ちょっとした挑戦：{list}", "今日はこれをやってみよう：{list}"],
+    "interact_entity": ["手を貸そう：{list}"],
+    "use_block": ["使ってみよう：{list}"],
+    "anvil_item": ["金床が待っている：{list}"]
   }
 }

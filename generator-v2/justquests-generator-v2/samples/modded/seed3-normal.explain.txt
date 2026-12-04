@@ -2,20 +2,12 @@
 
 Generator v2: enabled, difficulty normal, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_9  "Mystical Yellow Petal Commission"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective craft_item botania:yellow_petal ×32
+justquests:gen/1790510400_9  "Mystical Blue Petal Crafting"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective craft_item botania:blue_petal ×32
   effort 0.20 min/unit → 6.4 min (target 10.6, range 8–20 min)
   tier 1 (always available), family bot_petals, profile botania
 estimated 6.4 min (quick)
-reward give_item mekanism:fluorite_gem ×17 (value 5.9) + xp 25 (value 2.1) + message  → 8.0 / budget 8.0
-state: AVAILABLE
-
-justquests:gen/1790510400_7  "Bacon Sandwich Lunch"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective consume_item farmersdelight:bacon_sandwich ×4
-  effort 1.80 min/unit → 7.2 min (target 10.2, range 8–20 min)
-  tier 1 (always available), family fd_meals, profile farmersdelight
-estimated 7.2 min (quick)
-reward give_item create:large_cogwheel ×16 (value 5.6) + xp 36 (value 3.0)  → 8.6 / budget 8.6
+reward give_item mekanism:basic_control_circuit ×2 (value 8.0) + xp 5 (value 0.4)  → 8.4 / budget 8.0
 state: AVAILABLE
 
 justquests:gen/1790510400_0  "More Bighorn Sheep"  (NORMAL, cycle 1790510400, seed 0xEE71…)
@@ -39,56 +31,65 @@ estimated 8.8 min (quick)
 reward give_item farmersdelight:barbecue_stick ×5 (value 6.5) + effect minecraft:speed 300s (value 3.0) + xp 25 (value 2.1)  → 11.6 / budget 11.6
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Gather Ink Sacs"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:ink_sac ×16
-  effort 0.50 min/unit (×1.20 ocean) → 9.6 min (target 11.3, range 8–20 min)
-  tier 0 (always available), family ocean, profile vanilla, hints ocean
+justquests:gen/1790510400_7  "Make Organic Compost"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective craft_item farmersdelight:organic_compost ×4
+  effort 2.40 min/unit → 9.6 min (target 16.9, range 8–20 min)
+  tier 0 (always available), family fd_soil, profile farmersdelight
 estimated 9.6 min (quick)
-reward give_item botania:fertilizer ×14 (value 8.4) + xp 37 (value 3.1)  → 11.5 / budget 11.5
+reward give_item minecraft:cooked_porkchop ×16 (value 8.0) + xp 42 (value 3.5)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "Fire Up Smooth Stone"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective smelt_item minecraft:smooth_stone ×64
-  effort 0.15 min/unit → 9.6 min (target 10.2, range 8–20 min)
-  tier 0 (always available), family stone, profile vanilla
-estimated 9.6 min (quick)
-reward give_item minecraft:saddle ×1 (value 6.0) + xp 65 (value 5.4)  → 11.4 / budget 11.5
+justquests:gen/1790510400_4  "Stray Hunt"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective kill_mob minecraft:stray ×8
+  effort 1.20 min/unit (×1.30 snowy) → 12.5 min (target 11.3, range 8–20 min)
+  tier 1 (always available), family undead, profile vanilla, hints snowy/night
+estimated 12.5 min
+reward give_item botania:fertilizer ×16 (value 9.6) + xp 65 (value 5.4)  → 15.0 / budget 15.0
 state: AVAILABLE
 
-justquests:gen/1790510400_1  "Ender Pearl Pickup"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:ender_pearl ×4
-  effort 3.00 min/unit → 12.0 min (target 15.9, range 8–20 min)
-  tier 2 (always available), family monsters, profile vanilla, hints night
-estimated 12.0 min
-reward give_item minecraft:glow_berries ×16 (value 4.0) + effect minecraft:haste 270s (value 3.6) + xp 80 (value 6.7)  → 14.3 / budget 14.4
+justquests:gen/1790510400_8  "Cook Porkchops"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective smelt_item minecraft:cooked_porkchop ×32
+  effort 0.40 min/unit → 12.8 min (target 13.7, range 8–20 min)
+  tier 0 (always available), family livestock, profile vanilla, hints cook
+estimated 12.8 min
+reward give_item minecraft:white_wool ×32 (value 8.0) + xp 90 (value 7.5)  → 15.5 / budget 15.4
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Sweet Tooth"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:beetroot_soup ×3
-  effort 1.80 min/unit → 5.4 min (target 10.5, range 8–20 min)
-  tier 0 (always available), family baking, profile vanilla
-objective collect_item minecraft:pumpkin ×16
-  effort 0.40 min/unit → 6.4 min (target 10.5, range 8–20 min)
-  tier 0 (always available), family fruit, profile vanilla, hints plains
-theme bake_sale
-estimated 11.8 min (quick)
-reward give_item create:zinc_ingot ×13 (value 11.7) + xp 47 (value 3.9) + message  → 15.6 / budget 15.6
+justquests:gen/1790510400_6  "Mine Fluorite Ore"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective mine_block mekanism:fluorite_ore ×16
+  effort 0.90 min/unit → 14.4 min (target 15.6, range 8–20 min)
+  tier 1 (always available), family mek_fluorite, profile mekanism, tool stone, hints caves
+estimated 14.4 min
+reward give_item mekanism:ingot_tin ×15 (value 12.8) + xp 55 (value 4.6)  → 17.3 / budget 17.3
+rejected alternatives: craft_item mekanism:block_fluorite (tier 1 above NORMAL cap)
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Build with Polished Cut Veridium"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective place_block create:polished_cut_veridium ×64
-  effort 0.16 min/unit (×1.30 layers) → 13.3 min (target 16.4, range 8–20 min)
-  tier 1 (always available), family create_masonry, profile create, hints layers
-estimated 13.3 min
-reward give_item minecraft:cooked_porkchop ×16 (value 8.0) + xp 95 (value 7.9)  → 15.9 / budget 16.0
+justquests:gen/1790510400_1  "Slime Watch"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective kill_mob minecraft:slime ×8
+  effort 1.50 min/unit (×1.30 swamp) → 15.6 min (target 15.9, range 8–20 min)
+  tier 1 (always available), family monsters, profile vanilla, hints swamp
+estimated 15.6 min
+reward give_item minecraft:lantern ×8 (value 6.4) + effect minecraft:haste 360s (value 4.8) + xp 90 (value 7.5)  → 18.7 / budget 18.7
 state: AVAILABLE
 
-justquests:gen/1790510400_6  "Fire Up Osmium Ingots"  (NORMAL, cycle 1790510400, seed 0xEE71…)
-objective smelt_item mekanism:ingot_osmium ×24
-  effort 0.75 min/unit → 18.0 min (target 15.7, range 8–20 min)
-  tier 1 (always available), family mek_osmium, profile mekanism, tool stone, hints caves
-estimated 18.0 min
-reward give_item create:zinc_block ×2 (value 15.2) + xp 75 (value 6.3)  → 21.5 / budget 21.6
-rejected alternatives: collect_item mekanism:osmium_ore (drops raw osmium, needs Silk Touch); craft_item mekanism:block_osmium (tier 1 above NORMAL cap)
+justquests:gen/1790510400_2  "Catch of the Day"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:salmon ×6
+  effort 1.40 min/unit → 8.4 min (target 18.6, range 8–20 min)
+  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod
+objective smelt_item minecraft:cooked_salmon ×6
+  effort 1.50 min/unit → 9.0 min (target 18.6, range 8–20 min)
+  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod, hints cook
+theme fishermans_day
+estimated 17.4 min
+reward give_item farmersdelight:barbecue_stick ×8 (value 10.4) + xp 150 (value 12.5)  → 22.9 / budget 23.0
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Zinc Ore Miner"  (NORMAL, cycle 1790510400, seed 0xEE71…)
+objective mine_block create:zinc_ore ×24
+  effort 0.80 min/unit → 19.2 min (target 19.9, range 8–20 min)
+  tier 1 (always available), family create_zinc, profile create, tool iron, hints caves
+estimated 19.2 min
+reward give_item minecraft:sea_lantern ×2 (value 11.0) + xp 145 (value 12.1)  → 23.1 / budget 23.0
+rejected alternatives: collect_item create:zinc_ore (drops raw zinc, needs Silk Touch); craft_item create:zinc_block (tier 1 above NORMAL cap)
 state: AVAILABLE
 

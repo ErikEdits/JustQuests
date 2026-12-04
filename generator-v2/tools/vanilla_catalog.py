@@ -509,7 +509,8 @@ ENTRIES = [
 
 from vanilla_more import MORE  # noqa: E402  (second batch, extension phase)
 from vanilla_060 import V060  # noqa: E402  (0.6.0: fishing, trading, brewing, deliveries, biomes, structures)
-ENTRIES = ENTRIES + MORE + V060
+from vanilla_065 import V065  # noqa: E402  (0.6.5: statistics, mobs and blocks to right-click, the anvil, 1.21 content)
+ENTRIES = ENTRIES + MORE + V060 + V065
 
 VANILLA = {
     "format": 1,

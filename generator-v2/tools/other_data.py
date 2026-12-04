@@ -645,3 +645,12 @@ TAGS = {
                      "name": "tomato", "plural": "tomatoes"},
     },
 }
+
+# 0.6.5: the new goal types of the generator (statistics, mobs and blocks to right-click, the anvil)
+from vanilla_065 import TITLES as _T065, PHRASES as _P065, LEADS as _L065, VARIANTS as _V065, FAMILY_NAMES as _F065, TYPE_WEIGHTS as _W065  # noqa: E402
+TEMPLATES["titles"].update(_T065)
+TEMPLATES["phrases"].update(_P065)
+TEMPLATES["leads"].update(_L065)
+TEMPLATES["variants"].update(_V065)
+TEMPLATES["familyNames"].update(_F065)
+BALANCE["typeWeights"].update(_W065)

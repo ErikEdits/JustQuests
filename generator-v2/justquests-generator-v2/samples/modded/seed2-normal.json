@@ -1,86 +1,4 @@
 {
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Cobblestone Project",
-      "de_de": "Projekt: Bruchstein",
-      "fr_fr": "Projet : pierres",
-      "es_es": "Proyecto de roca",
-      "ja_jp": "丸石プロジェクト"
-    },
-    "description": {
-      "en_us": "Time to build: place 128 cobblestone. Build something with it.",
-      "de_de": "Zeit zum Bauen: Platziere 128× Bruchstein. Bau etwas daraus.",
-      "fr_fr": "À vous de construire : posez 128× pierres. Construisez quelque chose avec.",
-      "es_es": "Hora de construir: coloca 128× roca. Construye algo con ello.",
-      "ja_jp": "建築の時間：丸石128個の設置。それを使って何か建てよう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:cobblestone",
-        "count": 128
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:raw_osmium",
-        "count": 9
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Mine Crimsite",
-      "de_de": "Karmesit abbauen",
-      "fr_fr": "Extraction de crimsite",
-      "es_es": "Minar carmesita",
-      "ja_jp": "真紅岩を掘ろう"
-    },
-    "description": {
-      "en_us": "Time to get digging: mine 64 crimsite. Found in thick stone layers underground.",
-      "de_de": "Zeit zum Graben: Baue 64× Karmesit ab. In dicken Gesteinsschichten unter der Erde zu finden.",
-      "fr_fr": "Au travail : minez 64× crimsite. Se trouve dans les épaisses couches de roche souterraines.",
-      "es_es": "Hora de cavar: mina 64× carmesita. Se encuentra en gruesas capas de roca subterráneas.",
-      "ja_jp": "掘りに行こう：真紅岩64個の採掘。地下の厚い岩の層で見つかる。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "create:crimsite",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_osmium",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 32
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Someone will write songs about this.",
-          "de_de": "Darüber wird man noch Lieder singen.",
-          "fr_fr": "On en fera des chansons.",
-          "es_es": "Alguien compondrá canciones sobre esto.",
-          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
-        }
-      }
-    ]
-  },
   "justquests:gen/1790510400_0": {
     "title": {
       "en_us": "Bring Dark Oak Logs",
@@ -117,6 +35,48 @@
       }
     ]
   },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Firework Rocket Show",
+      "de_de": "Show: Feuerwerksrakete",
+      "fr_fr": "Tâche : fusée de feu d'artifice",
+      "es_es": "Cohete de fuegos artificiales",
+      "ja_jp": "ロケット花火ショー"
+    },
+    "description": {
+      "en_us": "Launch 16 firework rockets. Craft rockets from paper and gunpowder.",
+      "de_de": "Zünde 16× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
+      "fr_fr": "Tirez 16× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
+      "es_es": "Dispara 16× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
+      "ja_jp": "ロケット花火16個の打ち上げをこなそう。紙と火薬でロケット花火を作る。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:firework_rocket",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:white_wool",
+        "count": 22
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:conduit_power",
+        "seconds": 240,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 20
+      }
+    ]
+  },
   "justquests:gen/1790510400_7": {
     "title": {
       "en_us": "White Petal Block Work",
@@ -144,98 +104,44 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:onion",
-        "count": 32
+        "item": "create:large_cogwheel",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 60
+        "amount": 48
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Masonry Chores",
-      "de_de": "Arbeiten: Mauerwerk",
-      "fr_fr": "Corvées : Maçonnerie",
-      "es_es": "Tareas: Albañilería",
-      "ja_jp": "石工の雑用"
+      "en_us": "Dig Zinc Ore",
+      "de_de": "Zinkerz ausgraben",
+      "fr_fr": "Creuser : minerai de zinc",
+      "es_es": "Cavar mena de cinc",
+      "ja_jp": "亜鉛鉱石を掘り出そう"
     },
     "description": {
-      "en_us": "Make 48 deepslate bricks and make 64 polished diorite. Found deep underground.",
-      "de_de": "Fertige 48× Tiefenschieferziegel an und fertige 64× Polierter Diorit an. Tief unter der Erde zu finden.",
-      "fr_fr": "Façonnez 48× ardoise des abîmes taillée et façonnez 64× diorite polie. Se trouve en profondeur.",
-      "es_es": "Haz 48× ladrillos de pizarra profunda y haz 64× diorita pulida. Se encuentra a gran profundidad.",
-      "ja_jp": "深層岩レンガ48個の製作と磨かれた閃緑岩64個の製作をこなそう。地下深くで見つかる。"
+      "en_us": "Grab your tools: mine 12 zinc ore. Found in caves. Needs an iron pickaxe or better.",
+      "de_de": "Pack dein Werkzeug ein: Baue 12× Zinkerz ab. In Höhlen zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Prenez vos outils : minez 12× minerai de zinc. Se trouve dans les grottes. Il faut au moins une pioche en fer.",
+      "es_es": "Coge tus herramientas: mina 12× mena de cinc. Se encuentra en cuevas. Necesita un pico de hierro o mejor.",
+      "ja_jp": "道具を持って出かけよう：亜鉛鉱石12個の採掘。洞窟で見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 11,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:deepslate_bricks",
-        "count": 48
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:polished_diorite",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:haste",
-        "seconds": 270,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 32
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Uranium Ore Excavation",
-      "de_de": "Ausgrabung: Uranerz",
-      "fr_fr": "Excavation : minerai d'uranium",
-      "es_es": "Extracción de mena de uranio",
-      "ja_jp": "ウラン鉱石の発掘"
-    },
-    "description": {
-      "en_us": "Mine 12 uranium ore. Found in caves. Needs a stone pickaxe or better.",
-      "de_de": "Baue 12× Uranerz ab. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
-      "fr_fr": "Minez 12× minerai d'uranium. Se trouve dans les grottes. Il faut au moins une pioche en pierre.",
-      "es_es": "Mina 12× mena de uranio. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
-      "ja_jp": "ウラン鉱石12個の採掘をこなそう。洞窟で見つかる。石のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 13,
+    "sort": 10,
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "mekanism:uranium_ore",
+        "block": "create:zinc_ore",
         "count": 12
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 12
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:dolphins_grace",
-        "seconds": 300,
-        "amplifier": 0
+        "item": "mekanism:ingot_tin",
+        "count": 10
       },
       {
         "type": "justquests:xp",
@@ -243,111 +149,116 @@
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Smelt Venison Steaks",
-      "de_de": "Hirschsteak schmelzen",
-      "fr_fr": "Tâche : steak de chevreuil",
-      "es_es": "Fundir filete de venado",
-      "ja_jp": "鹿肉ステーキを製錬しよう"
-    },
-    "description": {
-      "en_us": "Smelt 8 venison steaks. Cook raw venison in a furnace, smoker or campfire. Found in the Twilight Forest.",
-      "de_de": "Schmelze 8× Hirschsteak. Brate rohes Hirschfleisch im Ofen, Räucherofen oder Lagerfeuer. Zu finden im Dämmerwald.",
-      "fr_fr": "Faites fondre 8× steak de chevreuil. Faites cuire du chevreuil cru au fourneau, au fumoir ou au feu de camp.",
-      "es_es": "Funde 8× filete de venado. Cocina venado crudo en un horno, ahumador o fogata. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "鹿肉ステーキ8個の製錬をこなそう。生の鹿肉をかまど、燻製器、焚き火で焼く。黄昏の森で見つかる。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "twilightforest:cooked_venison",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_tin",
-        "count": 14
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 44
-      }
-    ]
-  },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Spider Trouble",
-      "de_de": "Ärger: Spinne",
-      "fr_fr": "Ennuis : araignée",
-      "es_es": "Problema: araña",
-      "ja_jp": "クモ騒動"
+      "en_us": "Honey Block Crafter",
+      "de_de": "Handwerk: Honigblock",
+      "fr_fr": "Artisan : bloc de miel",
+      "es_es": "Artesano de bloque de miel",
+      "ja_jp": "ハチミツブロック職人"
     },
     "description": {
-      "en_us": "Keep the area safe: slay 20 spiders. They spawn at night and in dark caves.",
-      "de_de": "Sorg für Sicherheit: Erlege 20× Spinne. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Sécurisez les environs : terrassez 20× araignée. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Mantén la zona segura: abate 20× araña. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "辺りの安全を守ろう：クモ20体の撃破。夜や暗い洞窟に出現する。"
+      "en_us": "The workshop needs it: make 2 honey blocks. Needs bees and flowers.",
+      "de_de": "Die Werkstatt braucht es: Fertige 2× Honigblock an. Braucht Bienen und Blumen.",
+      "fr_fr": "L'atelier en a besoin : façonnez 2× bloc de miel. Il faut des abeilles et des fleurs.",
+      "es_es": "El taller lo necesita: haz 2× bloque de miel. Necesita abejas y flores.",
+      "ja_jp": "工房が必要としている：ハチミツブロック2個の製作。ミツバチと花が必要。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 11,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:spider",
-        "count": 20
+        "type": "justquests:craft_item",
+        "item": "minecraft:honey_block",
+        "count": 2
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 8
+        "item": "minecraft:lead",
+        "count": 2
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:honeycomb",
+        "count": 6
       },
       {
         "type": "justquests:xp",
-        "amount": 60
+        "amount": 40
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Armadillo Nursery",
-      "de_de": "Kinderstube: Gürteltier",
-      "fr_fr": "Nurserie : tatou",
-      "es_es": "Guardería: armadillo",
-      "ja_jp": "アルマジロの育児室"
+      "en_us": "Place Copper Blocks",
+      "de_de": "Kupferblock platzieren",
+      "fr_fr": "Poser : bloc de cuivre",
+      "es_es": "Colocar bloque de cobre",
+      "ja_jp": "銅ブロックを置こう"
     },
     "description": {
-      "en_us": "Breed 5 armadillos. Armadillos breed with spider eyes. Look in savannas.",
-      "de_de": "Züchte 5× Gürteltier. Gürteltiere vermehren sich mit Spinnenaugen. Suche in Savannen.",
-      "fr_fr": "Élevez 5× tatou. Les tatous se reproduisent avec des yeux d'araignée. Cherchez dans les savanes.",
-      "es_es": "Cría 5× armadillo. Los armadillos se reproducen con ojos de araña. Busca en sabanas.",
-      "ja_jp": "アルマジロ5匹の繁殖をこなそう。アルマジロはクモの目で繁殖する。サバンナを探そう。"
+      "en_us": "Time to build: place 8 copper blocks. Watch it oxidize over time.",
+      "de_de": "Zeit zum Bauen: Platziere 8× Kupferblock. Sieh zu, wie es mit der Zeit oxidiert.",
+      "fr_fr": "À vous de construire : posez 8× bloc de cuivre. Regardez-le s'oxyder avec le temps.",
+      "es_es": "Hora de construir: coloca 8× bloque de cobre. Mira cómo se oxida con el tiempo.",
+      "ja_jp": "建築の時間：銅ブロック8個の設置。時間とともに酸化していく。"
     },
     "category": "generated",
-    "sort": 18,
+    "sort": 11,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:armadillo",
-        "count": 5
+        "type": "justquests:place_block",
+        "block": "minecraft:copper_block",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "create:zinc_block",
-        "count": 2
+        "item": "farmersdelight:barbecue_stick",
+        "count": 7
       },
       {
         "type": "justquests:xp",
-        "amount": 75
+        "amount": 46
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Raven Feather Bundle",
+      "de_de": "Bündel: Rabenfeder",
+      "fr_fr": "Lot de plume de corbeau",
+      "es_es": "Lote de pluma de cuervo",
+      "ja_jp": "カラスの羽根の束"
+    },
+    "description": {
+      "en_us": "Pick up 8 raven feathers. Forest ravens drop feathers. Found in the Twilight Forest.",
+      "de_de": "Hebe 8× Rabenfeder auf. Waldraben lassen Federn fallen. Zu finden im Dämmerwald.",
+      "fr_fr": "Ramassez 8× plume de corbeau. Les corbeaux de la forêt donnent des plumes. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Recolecta 8× pluma de cuervo. Los cuervos del bosque sueltan plumas. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "カラスの羽根8個の回収をこなそう。森のカラスは羽根を落とす。黄昏の森で見つかる。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "twilightforest:raven_feather",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 9
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 46
       }
     ]
   },
@@ -390,6 +301,89 @@
       {
         "type": "justquests:xp",
         "amount": 65
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Undead Errand",
+      "de_de": "Besorgung: Untote",
+      "fr_fr": "Course : Morts-vivants",
+      "es_es": "Recado: No muertos",
+      "ja_jp": "アンデッドのおつかい"
+    },
+    "description": {
+      "en_us": "Defeat 4 bogged and slay 10 skeletons. Look in swamps. They spawn at night and in dark caves.",
+      "de_de": "Besiege 4× Sumpfskelett und erlege 10× Skelett. Suche in Sümpfen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Vainquez 4× embourbé et terrassez 10× squelette. Cherchez dans les marais. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Derrota 4× ciénago y abate 10× esqueleto. Busca en pantanos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ボグド4体の討伐とスケルトン10体の撃破をこなそう。沼地を探そう。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 19,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:bogged",
+        "count": 4
+      },
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:skeleton",
+        "count": 10
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "farmersdelight:hamburger",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 120
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Mine Lead Ore",
+      "de_de": "Bleierz abbauen",
+      "fr_fr": "Extraction de minerai de plomb",
+      "es_es": "Minar mena de plomo",
+      "ja_jp": "鉛鉱石を掘ろう"
+    },
+    "description": {
+      "en_us": "Mine 24 lead ore. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Baue 24× Bleierz ab. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Minez 24× minerai de plomb. Se trouve dans les grottes. Il faut au moins une pioche en pierre.",
+      "es_es": "Mina 24× mena de plomo. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "鉛鉱石24個の採掘をこなそう。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 19,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "mekanism:lead_ore",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:arrow",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 110
       }
     ]
   }

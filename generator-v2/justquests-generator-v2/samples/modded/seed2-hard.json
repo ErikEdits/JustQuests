@@ -1,33 +1,33 @@
 {
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Ice Excavation",
-      "de_de": "Ausgrabung: Eis",
-      "fr_fr": "Excavation : glace",
-      "es_es": "Extracción de hielo",
-      "ja_jp": "氷の発掘"
+      "en_us": "Packed Ice Excavation",
+      "de_de": "Ausgrabung: Packeis",
+      "fr_fr": "Excavation : glace compactée",
+      "es_es": "Extracción de hielo compacto",
+      "ja_jp": "氷塊の発掘"
     },
     "description": {
-      "en_us": "Grab your tools: mine 48 ice. Look in snowy biomes.",
-      "de_de": "Pack dein Werkzeug ein: Baue 48× Eis ab. Suche in verschneiten Biomen.",
-      "fr_fr": "Prenez vos outils : minez 48× glace. Cherchez dans les biomes enneigés.",
-      "es_es": "Coge tus herramientas: mina 48× hielo. Busca en biomas nevados.",
-      "ja_jp": "道具を持って出かけよう：氷48個の採掘。雪のバイオームを探そう。"
+      "en_us": "Grab your tools: mine 32 packed ice. Look in snowy biomes. Rare, so take your time.",
+      "de_de": "Pack dein Werkzeug ein: Baue 32× Packeis ab. Suche in verschneiten Biomen. Selten, also lass dir Zeit.",
+      "fr_fr": "Prenez vos outils : minez 32× glace compactée. Cherchez dans les biomes enneigés. Rare, alors prenez votre temps.",
+      "es_es": "Coge tus herramientas: mina 32× hielo compacto. Busca en biomas nevados. Es raro, tómatelo con calma.",
+      "ja_jp": "道具を持って出かけよう：氷塊32個の採掘。雪のバイオームを探そう。珍しいので気長に探そう。"
     },
     "category": "generated",
-    "sort": 7,
+    "sort": 13,
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:ice",
-        "count": 48
+        "block": "minecraft:packed_ice",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "create:zinc_ingot",
-        "count": 15
+        "count": 17
       },
       {
         "type": "justquests:xp",
@@ -37,26 +37,32 @@
   },
   "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Taste Sweet Roll",
-      "de_de": "Rosinenschnecke probieren",
-      "fr_fr": "Goûter : pain sucré",
-      "es_es": "Probar ensaimada",
-      "ja_jp": "スイートロールを味わおう"
+      "en_us": "Rock Survey",
+      "de_de": "Gesteinserkundung",
+      "fr_fr": "Étude des roches",
+      "es_es": "Estudio de rocas",
+      "ja_jp": "岩石調査"
     },
     "description": {
-      "en_us": "Eat 4 sweet rolls. Fill bread with milk using a spout.",
-      "de_de": "Iss 4× Rosinenschnecke. Fülle Brot mit einem Ausguss mit Milch.",
-      "fr_fr": "Mangez 4× pain sucré. Remplissez du pain de lait avec un bec verseur.",
-      "es_es": "Come 4× ensaimada. Rellena pan con leche usando un surtidor.",
-      "ja_jp": "スイートロール4個の実食をこなそう。注液口でパンにミルクを注ぐ。"
+      "en_us": "Survey the stone layers underground: break 64 scoria and mine 64 limestone. Found in thick stone layers underground.",
+      "de_de": "Erkunde die Gesteinsschichten unter der Erde: Zerstöre 64× Schlacke und baue 64× Kalkstein ab.",
+      "fr_fr": "Étudiez les strates rocheuses souterraines : cassez 64× scorie et minez 64× calcaire.",
+      "es_es": "Estudia los estratos de piedra bajo tierra: rompe 64× escoria y mina 64× piedra caliza. Se encuentra en gruesas capas de roca subterráneas.",
+      "ja_jp": "地下の岩石層を調べよう：スコリア64個の破壊と石灰岩64個の採掘。地下の厚い岩の層で見つかる。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 15,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:consume_item",
-        "item": "create:sweet_roll",
-        "count": 4
+        "type": "justquests:mine_block",
+        "block": "create:scoria",
+        "count": 64
+      },
+      {
+        "type": "justquests:mine_block",
+        "block": "create:limestone",
+        "count": 64
       }
     ],
     "rewards": [
@@ -67,7 +73,59 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 70
+        "amount": 80
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Nether Garden Chores",
+      "de_de": "Arbeiten: Nethergarten",
+      "fr_fr": "Corvées : Jardin du Nether",
+      "es_es": "Tareas: Jardín del Nether",
+      "ja_jp": "ネザーの庭の雑用"
+    },
+    "description": {
+      "en_us": "Pick up 16 crimson fungi and mine 64 crimson nylium. Found in crimson forests.",
+      "de_de": "Hebe 16× Karmesinpilz auf und baue 64× Karmesin-Nezel ab. In Karmesinwäldern zu finden.",
+      "fr_fr": "Ramassez 16× champignon carmin et minez 64× nylium carmin. Se trouve dans les forêts carmin.",
+      "es_es": "Recolecta 16× hongo carmesí y mina 64× necelio carmesí. Se encuentra en bosques carmesí.",
+      "ja_jp": "真紅のキノコ16個の回収と真紅のナイリウム64個の採掘をこなそう。真紅の森で見つかる。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:crimson_fungus",
+        "count": 16
+      },
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:crimson_nylium",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:honeyed_apple",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 80
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Another job well done.",
+          "de_de": "Wieder ein Auftrag gut erledigt.",
+          "fr_fr": "Encore un travail bien fait.",
+          "es_es": "Otro trabajo bien hecho.",
+          "ja_jp": "今回もいい仕事だった。"
+        }
       }
     ]
   },
@@ -98,12 +156,16 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 8
+        "item": "minecraft:netherite_scrap",
+        "count": 1
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/village/village_weaponsmith"
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 60
       }
     ]
   },
@@ -155,26 +217,26 @@
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Fox Farm",
-      "de_de": "Hof: Fuchs",
-      "fr_fr": "Ferme : renard",
-      "es_es": "Granja de zorro",
-      "ja_jp": "キツネファーム"
+      "en_us": "Drowned Cleanup",
+      "de_de": "Säuberung: Ertrunkener",
+      "fr_fr": "Nettoyage : noyé",
+      "es_es": "Limpieza de ahogado",
+      "ja_jp": "ドラウンドの掃討"
     },
     "description": {
-      "en_us": "Breed 4 foxes. Sneak up on foxes with sweet berries. Look in taigas.",
-      "de_de": "Züchte 4× Fuchs. Schleiche dich mit Süßbeeren an Füchse heran. Suche in Taigas.",
-      "fr_fr": "Élevez 4× renard. Approchez les renards accroupi avec des baies sucrées. Cherchez dans les taïgas.",
-      "es_es": "Cría 4× zorro. Acércate agachado a los zorros con bayas dulces. Busca en taigas.",
-      "ja_jp": "キツネ4匹の繁殖をこなそう。スイートベリーを持ってキツネに忍び寄る。タイガを探そう。"
+      "en_us": "Slay 12 drowned. Look in and near oceans. They spawn at night and in dark caves.",
+      "de_de": "Erlege 12× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Terrassez 12× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Abate 12× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "ドラウンド12体の撃破をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 17,
     "objectives": [
       {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:fox",
-        "count": 4
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:drowned",
+        "count": 12
       }
     ],
     "rewards": [
@@ -185,7 +247,47 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 80
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Rabbit Breeder",
+      "de_de": "Züchter: Kaninchen",
+      "fr_fr": "Éleveur : lapin",
+      "es_es": "Criador de conejo",
+      "ja_jp": "ウサギブリーダー"
+    },
+    "description": {
+      "en_us": "Breed 8 rabbits. Rabbits breed with carrots or dandelions. Look in deserts.",
+      "de_de": "Züchte 8× Kaninchen. Kaninchen vermehren sich mit Karotten oder Löwenzahn. Suche in Wüsten.",
+      "fr_fr": "Élevez 8× lapin. Les lapins se reproduisent avec des carottes ou des pissenlits. Cherchez dans les déserts.",
+      "es_es": "Cría 8× conejo. Los conejos se reproducen con zanahorias o dientes de león. Busca en desiertos.",
+      "ja_jp": "ウサギ8匹の繁殖をこなそう。ウサギはニンジンかタンポポで繁殖する。砂漠を探そう。"
+    },
+    "category": "generated",
+    "sort": 21,
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:rabbit",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:ingot_lead",
+        "count": 18
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/jungle_temple"
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 60
       }
     ]
   },
@@ -231,75 +333,34 @@
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Naga Trouble",
-      "de_de": "Ärger: Naga",
-      "fr_fr": "Ennuis : nâga",
-      "es_es": "Problema: naga",
-      "ja_jp": "ナーガ騒動"
-    },
-    "description": {
-      "en_us": "The locals ask for help: hunt a naga. The Naga coils in a stone courtyard in the forest. Found in the Twilight Forest.",
-      "de_de": "Die Leute bitten um Hilfe: Jage 1× Naga. Die Naga ringelt sich in einem steinernen Hof im Wald. Zu finden im Dämmerwald.",
-      "fr_fr": "Les habitants demandent de l'aide : chassez 1× nâga. Le Nâga se love dans une cour de pierre en forêt.",
-      "es_es": "Los vecinos piden ayuda: caza 1× naga. La Naga se enrosca en un patio de piedra del bosque. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "住民が助けを求めている：ナーガ1体の狩猟。ナーガは森の石の中庭でとぐろを巻いている。黄昏の森で見つかる。"
-    },
-    "category": "generated",
-    "sort": 23,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "twilightforest:naga",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:belt_connector",
-        "count": 16
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_tin",
-        "count": 17
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 105
-      }
-    ]
-  },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Earthworks Errand",
-      "de_de": "Besorgung: Erdarbeiten",
-      "fr_fr": "Course : Terrassement",
-      "es_es": "Recado: Excavación",
-      "ja_jp": "土木のおつかい"
+      "en_us": "Masonry Errand",
+      "de_de": "Besorgung: Mauerwerk",
+      "fr_fr": "Course : Maçonnerie",
+      "es_es": "Recado: Albañilería",
+      "ja_jp": "石工のおつかい"
     },
     "description": {
-      "en_us": "Smelt 32 terracotta and pick up 32 flint. Smelt clay blocks. Look along rivers. Gravel sometimes drops flint.",
-      "de_de": "Schmelze 32× Keramik und hebe 32× Feuerstein auf. Brenne Tonblöcke. Suche an Flüssen. Kies lässt manchmal Feuerstein fallen.",
-      "fr_fr": "Faites fondre 32× terre cuite et ramassez 32× silex. Faites cuire des blocs d'argile. Cherchez le long des rivières.",
-      "es_es": "Funde 32× terracota y recolecta 32× pedernal. Cuece bloques de arcilla. Busca a lo largo de los ríos. La grava a veces suelta pedernal.",
-      "ja_jp": "テラコッタ32個の製錬と火打石32個の回収をこなそう。粘土ブロックを焼く。川沿いを探そう。砂利からときどき火打石が出る。"
+      "en_us": "Make 16 bricks and smelt 48 cracked stone bricks. Four bricks make a brick block. Smelt stone bricks.",
+      "de_de": "Fertige 16× Ziegelsteine an und schmelze 48× Rissige Steinziegel. Vier Ziegel ergeben einen Ziegelsteinblock. Brenne Steinziegel.",
+      "fr_fr": "Façonnez 16× briques et faites fondre 48× pierre taillée craquelée. Quatre briques font un bloc de briques.",
+      "es_es": "Haz 16× ladrillos y funde 48× ladrillos de piedra agrietados. Cuatro ladrillos forman un bloque de ladrillos. Funde ladrillos de piedra.",
+      "ja_jp": "レンガ16個の製作とひび割れた石レンガ48個の製錬をこなそう。レンガ4個でレンガブロックになる。石レンガを焼く。"
     },
     "category": "generated",
     "sort": 24,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:terracotta",
-        "count": 32
+        "type": "justquests:craft_item",
+        "item": "minecraft:bricks",
+        "count": 16
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:flint",
-        "count": 32
+        "type": "justquests:smelt_item",
+        "item": "minecraft:cracked_stone_bricks",
+        "count": 48
       }
     ],
     "rewards": [
@@ -319,90 +380,44 @@
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Nether Hunt Chores",
-      "de_de": "Arbeiten: Netherjagd",
-      "fr_fr": "Corvées : Chasse du Nether",
-      "es_es": "Tareas: Caza del Nether",
-      "ja_jp": "ネザーの狩りの雑用"
+      "en_us": "Naga Scale Stockpile",
+      "de_de": "Vorrat: Nagaschuppe",
+      "fr_fr": "Réserve d'écailles de nâga",
+      "es_es": "Reserva de escama de naga",
+      "ja_jp": "ナーガの鱗の備蓄"
     },
     "description": {
-      "en_us": "Slay 3 ghasts and slay 3 wither skeletons. Found in soul sand valleys. Found in Nether fortresses.",
-      "de_de": "Erlege 3× Ghast und erlege 3× Wither-Skelett. In Seelensandtälern zu finden. In Netherfestungen zu finden.",
-      "fr_fr": "Terrassez 3× ghast et terrassez 3× wither squelette. Se trouve dans les vallées des âmes. Se trouve dans les forteresses du Nether.",
-      "es_es": "Abate 3× ghast y abate 3× esqueleto del wither. Se encuentra en valles de almas. Se encuentra en fortalezas del Nether.",
-      "ja_jp": "ガスト3体の撃破とウィザースケルトン3体の撃破をこなそう。ソウルサンドの谷で見つかる。ネザー要塞で見つかる。"
+      "en_us": "Collect 8 naga scales. Dropped by the Naga. Found in the Twilight Forest.",
+      "de_de": "Sammle 8× Nagaschuppe. Wird von der Naga fallen gelassen. Zu finden im Dämmerwald.",
+      "fr_fr": "Récoltez 8× écailles de nâga. Lâché par le Nâga. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Recoge 8× escama de naga. Lo suelta la Naga. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "ナーガの鱗8個の収集をこなそう。ナーガが落とす。黄昏の森で見つかる。"
     },
     "category": "generated",
     "sort": 26,
-    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:ghast",
-        "count": 3
-      },
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:wither_skeleton",
-        "count": 3
+        "type": "justquests:collect_item",
+        "item": "twilightforest:naga_scale",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 16
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/abandoned_mineshaft"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 190
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Gold Ingot Batch",
-      "de_de": "Charge: Goldbarren",
-      "fr_fr": "Fournée de lingot d'or",
-      "es_es": "Hornada de lingote de oro",
-      "ja_jp": "金インゴットのまとめ焼き"
-    },
-    "description": {
-      "en_us": "Smelt 24 gold ingots. Smelt raw gold in a furnace. Found deep underground. Needs an iron pickaxe or better.",
-      "de_de": "Schmelze 24× Goldbarren. Schmelze Rohgold im Ofen. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Faites fondre 24× lingot d'or. Faites fondre de l'or brut dans un fourneau. Se trouve en profondeur. Il faut au moins une pioche en fer.",
-      "es_es": "Funde 24× lingote de oro. Funde oro en bruto en un horno. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
-      "ja_jp": "金インゴット24個の製錬をこなそう。金の原石をかまどで製錬する。地下深くで見つかる。鉄のツルハシ以上が必要。"
-    },
-    "category": "generated",
-    "sort": 34,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:gold_ingot",
-        "count": 24
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:emerald_block",
-        "count": 1
+        "item": "create:andesite_alloy_block",
+        "count": 4
       },
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:hamburger",
-        "count": 6
+        "item": "create:bar_of_chocolate",
+        "count": 5
       },
       {
         "type": "justquests:xp",
-        "amount": 160
+        "amount": 130
       }
     ]
   }

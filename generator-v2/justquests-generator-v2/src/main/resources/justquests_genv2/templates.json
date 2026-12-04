@@ -163,6 +163,24 @@
       "Cook {Names}",
       "{Name} Kitchen",
       "{Name} Order"
+    ],
+    "stat": [
+      "{Name} Practice",
+      "{Name} Challenge"
+    ],
+    "interact_entity": [
+      "{Name} Care",
+      "Tend the {Names}",
+      "{Name} Visit"
+    ],
+    "use_block": [
+      "{Name} Duty",
+      "{Name} Work"
+    ],
+    "anvil_item": [
+      "Anvil Work",
+      "{Name} Repair",
+      "Smith's Touch"
     ]
   },
   "phrases": {
@@ -238,6 +256,18 @@
     ],
     "cook_item": [
       "Cook {count} {names}"
+    ],
+    "stat": [
+      "Do {count} {names}"
+    ],
+    "interact_entity": [
+      "Interact with {count} {names}"
+    ],
+    "use_block": [
+      "Use {a_name} {count} times"
+    ],
+    "anvil_item": [
+      "Repair or improve {count} {names} on an anvil"
     ]
   },
   "variants": {
@@ -281,6 +311,215 @@
         "Hot {Names}",
         "{Name} Kitchen",
         "{Name} Order"
+      ]
+    },
+    "jump": {
+      "phrases": [
+        "Jump {count} times"
+      ],
+      "titles": [
+        "Hop to It",
+        "Jump Around",
+        "Spring Training"
+      ]
+    },
+    "walk": {
+      "phrases": [
+        "Walk {count} blocks"
+      ],
+      "titles": [
+        "Long Walk",
+        "On Foot",
+        "Walking Tour"
+      ]
+    },
+    "sprint": {
+      "phrases": [
+        "Sprint {count} blocks"
+      ],
+      "titles": [
+        "Sprint Training",
+        "Full Speed",
+        "Dash Practice"
+      ]
+    },
+    "swim": {
+      "phrases": [
+        "Swim {count} blocks"
+      ],
+      "titles": [
+        "Swim Practice",
+        "Long Swim",
+        "Into the Water"
+      ]
+    },
+    "boat": {
+      "phrases": [
+        "Travel {count} blocks by boat"
+      ],
+      "titles": [
+        "Boat Trip",
+        "Row Your Boat",
+        "River Cruise"
+      ]
+    },
+    "ride": {
+      "phrases": [
+        "Ride {count} blocks on a horse"
+      ],
+      "titles": [
+        "Horse Ride",
+        "Saddle Up",
+        "Pony Express"
+      ]
+    },
+    "climb": {
+      "phrases": [
+        "Climb {count} blocks"
+      ],
+      "titles": [
+        "Climbing Practice",
+        "Up the Ladder",
+        "Vine Climber"
+      ]
+    },
+    "fly": {
+      "phrases": [
+        "Fly {count} blocks with an elytra"
+      ],
+      "titles": [
+        "Take Flight",
+        "Elytra Flight",
+        "Sky Glider"
+      ]
+    },
+    "sleep": {
+      "phrases": [
+        "Sleep in a bed {count} times"
+      ],
+      "titles": [
+        "Good Night",
+        "Sweet Dreams",
+        "Rest Up"
+      ]
+    },
+    "bell": {
+      "phrases": [
+        "Ring a bell {count} times"
+      ],
+      "titles": [
+        "Ring the Bell",
+        "Bell Ringer",
+        "Village Alarm"
+      ]
+    },
+    "noteblock": {
+      "phrases": [
+        "Play a note block {count} times"
+      ],
+      "titles": [
+        "Make Some Music",
+        "Note Block Tune",
+        "Little Concert"
+      ]
+    },
+    "cake": {
+      "phrases": [
+        "Eat {count} slices of cake"
+      ],
+      "titles": [
+        "Cake Time",
+        "Piece of Cake",
+        "Party Cake"
+      ]
+    },
+    "shear": {
+      "phrases": [
+        "Shear {count} {names}"
+      ],
+      "titles": [
+        "Shearing Day",
+        "Wool Harvest",
+        "Sheep Shearer"
+      ]
+    },
+    "milk": {
+      "phrases": [
+        "Milk {count} {names}"
+      ],
+      "titles": [
+        "Milking Time",
+        "Fresh Milk",
+        "Dairy Duty"
+      ]
+    },
+    "brush": {
+      "phrases": [
+        "Brush {count} {names}"
+      ],
+      "titles": [
+        "Gentle Brushing",
+        "Scute Collector",
+        "Armadillo Care"
+      ]
+    },
+    "talk": {
+      "phrases": [
+        "Talk to {count} {names}"
+      ],
+      "titles": [
+        "Village Chat",
+        "Meet the Neighbors",
+        "Friendly Visit"
+      ]
+    },
+    "stew": {
+      "phrases": [
+        "Get mushroom stew from {count} {names}"
+      ],
+      "titles": [
+        "Mooshroom Lunch",
+        "Stew on Hooves"
+      ]
+    },
+    "compost": {
+      "phrases": [
+        "Fill a composter {count} times"
+      ],
+      "titles": [
+        "Compost Duty",
+        "Garden Compost",
+        "Feed the Composter"
+      ]
+    },
+    "honey": {
+      "phrases": [
+        "Bottle honey from a hive {count} times"
+      ],
+      "titles": [
+        "Honey Harvest",
+        "Sweet Honey",
+        "Beekeeper's Day"
+      ]
+    },
+    "rename": {
+      "phrases": [
+        "Name {count} {names} on an anvil"
+      ],
+      "titles": [
+        "Name Day",
+        "Give It a Name",
+        "Name Tag Smith"
+      ]
+    },
+    "repair": {
+      "phrases": [
+        "Repair or improve {count} {names} on an anvil"
+      ],
+      "titles": [
+        "Anvil Work",
+        "Pickaxe Repair",
+        "Smith's Touch"
       ]
     }
   },
@@ -352,6 +591,19 @@
     ],
     "cook_item": [
       "Dinner is on you: {list}"
+    ],
+    "stat": [
+      "Here's a challenge: {list}",
+      "Try this today: {list}"
+    ],
+    "interact_entity": [
+      "Lend a hand: {list}"
+    ],
+    "use_block": [
+      "Put it to work: {list}"
+    ],
+    "anvil_item": [
+      "The anvil is waiting: {list}"
     ]
   },
   "fallbackTitles": [
@@ -472,6 +724,9 @@
     "storage_blocks": "Treasury",
     "deliveries": "Delivery",
     "landmarks": "Landmark",
+    "exercise": "Exercise",
+    "journeys": "Journey",
+    "home_life": "Home",
     "mek_osmium": "Osmium",
     "mek_tin": "Tin",
     "mek_lead": "Lead",
@@ -683,6 +938,7 @@
     "Hemp fiber around a stick.",
     "Iron and copper ingots.",
     "Iron ingots in a column.",
+    "Iron ingots, a crafting table, redstone and a dropper.",
     "Iron ingots, pistons and a copper ingot.",
     "Iron ingots, string and sticks.",
     "Iron plates and a copper ingot.",
@@ -690,6 +946,7 @@
     "Iron, an osmium ingot and a steel ingot.",
     "Iron, osmium, redstone and two furnaces: the first Mekanism machine.",
     "Iron, quartz glass and copper.",
+    "Leather, glass and wool.",
     "Leather, iron and redstone.",
     "Liveroot, raw iron and a gold nugget.",
     "Livingwood and glowstone dust.",
@@ -721,6 +978,7 @@
     "Seared bricks around a seared tank.",
     "Seven crocodile scutes.",
     "Seven seared bricks.",
+    "Six armadillo scutes.",
     "Six canopy planks and three books.",
     "Six dried kelp.",
     "Six wool and a mystical petal.",
@@ -729,6 +987,7 @@
     "Steak, a baked potato, onion and cooked rice.",
     "Stone bricks with vines or moss.",
     "String and a slimeball.",
+    "String and leather.",
     "Terracotta around white dye.",
     "Three certus quartz crystals and two sticks.",
     "Three patterns on top of planks.",

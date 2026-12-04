@@ -270,6 +270,13 @@ public final class TextBuilder {
             namePlural = namePlural.replaceFirst("^cooked ", "");
         }
         String names = o.count() == 1 ? nameSingular : namePlural;
+        // 0.6.5: "Ring a bell once", "Fill a composter twice", "Eat a slice of cake"
+        if (tpl.contains("{count} times")) {
+            tpl = tpl.replace("{count} times", o.count() == 1 ? "once" : o.count() == 2 ? "twice" : o.count() + " times");
+        }
+        if (o.count() == 1 && tpl.contains("{count} slices of")) {
+            tpl = tpl.replace("{count} slices of", "a slice of");
+        }
         if (tpl.contains("{count} {names}")) {
             // 0.6.5: "a pair of diamond boots", "3 bowls of rabbit stew", "1 gunpowder"
             tpl = tpl.replace("{count} {names}", English.counted(nameSingular, namePlural, o.count()));

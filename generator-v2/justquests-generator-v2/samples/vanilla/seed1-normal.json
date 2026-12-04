@@ -1,33 +1,116 @@
 {
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Stone Brick Stairs Crafting",
-      "de_de": "Steinziegeltreppe fertigen",
-      "fr_fr": "Escalier en pierre taillée",
-      "es_es": "Escaleras de ladrillos de piedra",
-      "ja_jp": "石レンガの階段のクラフト"
+      "en_us": "Make Deepslate Bricks",
+      "de_de": "Tiefenschieferziegel anfertigen",
+      "fr_fr": "Ardoise des abîmes taillée",
+      "es_es": "Ladrillos de pizarra profunda",
+      "ja_jp": "深層岩レンガ作り"
     },
     "description": {
-      "en_us": "Craft 48 stone brick stairs.",
-      "de_de": "Stelle 48× Steinziegeltreppe her.",
-      "fr_fr": "Fabriquez 48× escalier en pierre taillée.",
-      "es_es": "Fabrica 48× escaleras de ladrillos de piedra.",
-      "ja_jp": "石レンガの階段48個の作成をこなそう。"
+      "en_us": "Craft 64 deepslate bricks. Found deep underground.",
+      "de_de": "Stelle 64× Tiefenschieferziegel her. Tief unter der Erde zu finden.",
+      "fr_fr": "Fabriquez 64× ardoise des abîmes taillée. Se trouve en profondeur.",
+      "es_es": "Fabrica 64× ladrillos de pizarra profunda. Se encuentra a gran profundidad.",
+      "ja_jp": "深層岩レンガ64個の作成をこなそう。地下深くで見つかる。"
     },
     "category": "generated",
-    "sort": 10,
+    "sort": 8,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:stone_brick_stairs",
-        "count": 48
+        "item": "minecraft:deepslate_bricks",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 7
+        "item": "minecraft:obsidian",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 26
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Gold Ingot Supply",
+      "de_de": "Nachschub: Goldbarren",
+      "fr_fr": "Stock de lingot d'or",
+      "es_es": "Suministro de lingote de oro",
+      "ja_jp": "金インゴットの補給"
+    },
+    "description": {
+      "en_us": "Fire up the furnace: smelt 6 gold ingots. Smelt raw gold in a furnace. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Heiz den Ofen an: Schmelze 6× Goldbarren. Schmelze Rohgold im Ofen. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Allumez le fourneau : faites fondre 6× lingot d'or. Faites fondre de l'or brut dans un fourneau. Se trouve en profondeur.",
+      "es_es": "Enciende el horno: funde 6× lingote de oro. Funde oro en bruto en un horno. Se encuentra a gran profundidad.",
+      "ja_jp": "かまどに火を入れよう：金インゴット6個の製錬。金の原石をかまどで製錬する。地下深くで見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:gold_ingot",
+        "count": 6
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glow_ink_sac",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 28
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Carpentry Order",
+      "de_de": "Auftrag: Tischlerei",
+      "fr_fr": "Commande : Menuiserie",
+      "es_es": "Pedido: Carpintería",
+      "ja_jp": "木工の注文"
+    },
+    "description": {
+      "en_us": "Place 12 barrels and craft 64 ladders.",
+      "de_de": "Platziere 12× Fass und stelle 64× Leiter her.",
+      "fr_fr": "Posez 12× tonneau et fabriquez 64× échelle.",
+      "es_es": "Coloca 12× barril y fabrica 64× escalera de mano.",
+      "ja_jp": "樽12個の設置とはしご64個の作成をこなそう。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:place_block",
+        "block": "minecraft:barrel",
+        "count": 12
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:ladder",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cookie",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_porkchop",
+        "count": 9
       },
       {
         "type": "justquests:xp",
@@ -37,37 +120,37 @@
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Bone Meal Workshop",
-      "de_de": "Werkstatt: Knochenmehl",
-      "fr_fr": "Atelier : poudre d'os",
-      "es_es": "Taller de polvo de hueso",
-      "ja_jp": "骨粉工房"
+      "en_us": "Calcite Dig",
+      "de_de": "Grabung: Kalzit",
+      "fr_fr": "Fouille : calcite",
+      "es_es": "Excavación de calcita",
+      "ja_jp": "方解石掘り"
     },
     "description": {
-      "en_us": "Get crafting: craft 64 bone meal. One bone makes three bone meal.",
-      "de_de": "Ran an die Werkbank: Stelle 64× Knochenmehl her. Ein Knochen ergibt drei Knochenmehl.",
-      "fr_fr": "À l'établi : fabriquez 64× poudre d'os. Un os donne trois poudres d'os.",
-      "es_es": "Manos a la mesa de trabajo: fabrica 64× polvo de hueso. Un hueso da tres de polvo de hueso.",
-      "ja_jp": "作業台の出番だ：骨粉64個の作成。骨1本で骨粉が3個できる。"
+      "en_us": "Time to get digging: mine 32 calcite. Look inside amethyst geodes.",
+      "de_de": "Zeit zum Graben: Baue 32× Kalzit ab. Suche in Amethystgeoden.",
+      "fr_fr": "Au travail : minez 32× calcite. Cherchez dans les géodes d'améthyste.",
+      "es_es": "Hora de cavar: mina 32× calcita. Busca dentro de geodas de amatista.",
+      "ja_jp": "掘りに行こう：方解石32個の採掘。アメジストジオードの中を探そう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:bone_meal",
-        "count": 64
+        "type": "justquests:mine_block",
+        "block": "minecraft:calcite",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:white_wool",
-        "count": 32
+        "item": "minecraft:experience_bottle",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 42
+        "amount": 35
       }
     ]
   },
@@ -107,74 +190,28 @@
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Spider Duty",
-      "de_de": "Dienst: Spinnen",
-      "fr_fr": "Service : Araignées",
-      "es_es": "Deber: Arañas",
-      "ja_jp": "クモの任務"
-    },
-    "description": {
-      "en_us": "Hunt 4 silverfish and slay 6 spiders. They hide in infested stone in mountains and strongholds. Look in the mountains.",
-      "de_de": "Jage 4× Silberfischchen und erlege 6× Spinne. Sie verstecken sich in befallenem Stein in Bergen und Festungen. Suche in den Bergen.",
-      "fr_fr": "Chassez 4× poisson d'argent et terrassez 6× araignée. Ils se cachent dans la roche infestée des montagnes et des forts.",
-      "es_es": "Caza 4× lepisma y abate 6× araña. Se esconden en piedra infestada en montañas y fortalezas. Busca en las montañas.",
-      "ja_jp": "シルバーフィッシュ4体の狩猟とクモ6体の撃破をこなそう。山や要塞の虫食い石に隠れている。山を探そう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:silverfish",
-        "count": 4
-      },
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:spider",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:copper_ingot",
-        "count": 32
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/abandoned_mineshaft"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 60
-      }
-    ]
-  },
   "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Fox Farm",
-      "de_de": "Hof: Fuchs",
-      "fr_fr": "Ferme : renard",
-      "es_es": "Granja de zorro",
-      "ja_jp": "キツネファーム"
+      "en_us": "Armadillo Farm",
+      "de_de": "Hof: Gürteltier",
+      "fr_fr": "Ferme : tatou",
+      "es_es": "Granja de armadillo",
+      "ja_jp": "アルマジロファーム"
     },
     "description": {
-      "en_us": "The farm needs more animals: breed 3 foxes. Sneak up on foxes with sweet berries. Look in taigas.",
-      "de_de": "Der Hof braucht mehr Tiere: Züchte 3× Fuchs. Schleiche dich mit Süßbeeren an Füchse heran. Suche in Taigas.",
-      "fr_fr": "La ferme a besoin de plus d'animaux : élevez 3× renard. Approchez les renards accroupi avec des baies sucrées. Cherchez dans les taïgas.",
-      "es_es": "La granja necesita más animales: cría 3× zorro. Acércate agachado a los zorros con bayas dulces. Busca en taigas.",
-      "ja_jp": "農場に動物が足りない：キツネ3匹の繁殖。スイートベリーを持ってキツネに忍び寄る。タイガを探そう。"
+      "en_us": "The farm needs more animals: breed 4 armadillos. Armadillos breed with spider eyes. Look in savannas.",
+      "de_de": "Der Hof braucht mehr Tiere: Züchte 4× Gürteltier. Gürteltiere vermehren sich mit Spinnenaugen. Suche in Savannen.",
+      "fr_fr": "La ferme a besoin de plus d'animaux : élevez 4× tatou. Les tatous se reproduisent avec des yeux d'araignée. Cherchez dans les savanes.",
+      "es_es": "La granja necesita más animales: cría 4× armadillo. Los armadillos se reproducen con ojos de araña. Busca en sabanas.",
+      "ja_jp": "農場に動物が足りない：アルマジロ4匹の繁殖。アルマジロはクモの目で繁殖する。サバンナを探そう。"
     },
     "category": "generated",
     "sort": 14,
     "objectives": [
       {
         "type": "justquests:breed_animal",
-        "entity": "minecraft:fox",
-        "count": 3
+        "entity": "minecraft:armadillo",
+        "count": 4
       }
     ],
     "rewards": [
@@ -196,48 +233,6 @@
           "es_es": "Bien hecho, aventurero.",
           "ja_jp": "よくやった、冒険者よ。"
         }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Lighting Chores",
-      "de_de": "Arbeiten: Beleuchtung",
-      "fr_fr": "Corvées : Éclairage",
-      "es_es": "Tareas: Iluminación",
-      "ja_jp": "照明の雑用"
-    },
-    "description": {
-      "en_us": "Craft 96 torches and build with 8 lanterns. Recipe: coal or charcoal on a stick.",
-      "de_de": "Stelle 96× Fackel her und baue mit 8× Laterne. Rezept: Kohle oder Holzkohle auf einem Stock.",
-      "fr_fr": "Fabriquez 96× torche et construisez avec 8× lanterne. Recette : du charbon ou du charbon de bois sur un bâton.",
-      "es_es": "Fabrica 96× antorcha y construye con 8× farol. Receta: carbón o carbón vegetal sobre un palo.",
-      "ja_jp": "松明96個の作成とランタン8個での建築をこなそう。レシピ：棒の上に石炭か木炭。"
-    },
-    "category": "generated",
-    "sort": 14,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:torch",
-        "count": 96
-      },
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:lantern",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:glistering_melon_slice",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 70
       }
     ]
   },
@@ -326,26 +321,26 @@
   },
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Bogged Menace",
-      "de_de": "Bedrohung: Sumpfskelett",
-      "fr_fr": "Menace : embourbé",
-      "es_es": "Amenaza: ciénago",
-      "ja_jp": "ボグドの脅威"
+      "en_us": "Pillager Menace",
+      "de_de": "Bedrohung: Plünderer",
+      "fr_fr": "Menace : pillard",
+      "es_es": "Amenaza: saqueador",
+      "ja_jp": "ピリジャーの脅威"
     },
     "description": {
-      "en_us": "Defeat 6 bogged. Look in swamps.",
-      "de_de": "Besiege 6× Sumpfskelett. Suche in Sümpfen.",
-      "fr_fr": "Vainquez 6× embourbé. Cherchez dans les marais.",
-      "es_es": "Derrota 6× ciénago. Busca en pantanos.",
-      "ja_jp": "ボグド6体の討伐をこなそう。沼地を探そう。"
+      "en_us": "Defeat 5 pillagers. Found at pillager outposts.",
+      "de_de": "Besiege 5× Plünderer. An Plündererposten zu finden.",
+      "fr_fr": "Vainquez 5× pillard. Se trouve aux avant-postes de pillards.",
+      "es_es": "Derrota 5× saqueador. Se encuentra en puestos de saqueadores.",
+      "ja_jp": "ピリジャー5体の討伐をこなそう。ピリジャーの前哨基地で見つかる。"
     },
     "category": "generated",
     "sort": 16,
     "objectives": [
       {
         "type": "justquests:kill_mob",
-        "entity": "minecraft:bogged",
-        "count": 6
+        "entity": "minecraft:pillager",
+        "count": 5
       }
     ],
     "rewards": [
@@ -356,43 +351,48 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 45
+        "amount": 55
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Cook Porkchops",
-      "de_de": "Gebratenes Schweinefleisch",
-      "fr_fr": "Tâche : côtelette de porc cuite",
-      "es_es": "Tarea: chuleta de cerdo cocinada",
-      "ja_jp": "焼き豚を料理しよう"
+      "en_us": "Make Bookshelves",
+      "de_de": "Bücherregal anfertigen",
+      "fr_fr": "Façonner : bibliothèque",
+      "es_es": "Hacer librería",
+      "ja_jp": "本棚作り"
     },
     "description": {
-      "en_us": "Fire up the furnace: cook 48 porkchops. Raw porkchops cook in a furnace, smoker or on a campfire.",
-      "de_de": "Heiz den Ofen an: Bereite 48× Gebratenes Schweinefleisch zu. Rohes Schweinefleisch gart im Ofen, Räucherofen oder auf dem Lagerfeuer.",
-      "fr_fr": "Allumez le fourneau : cuisinez 48× côtelette de porc cuite.",
-      "es_es": "Enciende el horno: cocina 48× chuleta de cerdo cocinada. Las chuletas de cerdo crudas se cocinan en un horno, ahumador o fogata.",
-      "ja_jp": "かまどに火を入れよう：焼き豚48個の調理。生の豚肉はかまど・燻製器・焚き火で焼ける。"
+      "en_us": "Craft 4 bookshelves. Each shelf needs three books.",
+      "de_de": "Stelle 4× Bücherregal her. Jedes Regal braucht drei Bücher.",
+      "fr_fr": "Fabriquez 4× bibliothèque. Chaque bibliothèque demande trois livres.",
+      "es_es": "Fabrica 4× librería. Cada librería necesita tres libros.",
+      "ja_jp": "本棚4個の作成をこなそう。本棚1つに本が3冊必要。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 18,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 48
+        "type": "justquests:craft_item",
+        "item": "minecraft:bookshelf",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 14
+        "item": "minecraft:cake",
+        "count": 1
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:name_tag",
+        "count": 1
       },
       {
         "type": "justquests:xp",
-        "amount": 75
+        "amount": 125
       }
     ]
   }

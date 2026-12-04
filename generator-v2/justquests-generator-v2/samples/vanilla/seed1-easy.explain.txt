@@ -2,61 +2,45 @@
 
 Generator v2: enabled, difficulty easy, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_9  "Sky Firework Rockets"  (EASY, cycle 1790510400, seed 0x2897…)
-objective use_item minecraft:firework_rocket ×8
-  effort 0.50 min/unit → 4.0 min (target 5.4, range 4–10 min)
-  tier 1 (always available), family use_items, profile vanilla, hints launch
-estimated 4.0 min (quick)
-reward give_item minecraft:redstone ×15 (value 3.0) + xp 12 (value 1.0)  → 4.0 / budget 4.0
-rejected alternatives: use_item minecraft:ender_pearl (tier 2 above EASY cap)
+justquests:gen/1790510400_0  "Polished Deepslate Order"  (EASY, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:polished_deepslate ×40
+  effort 0.10 min/unit (×1.10 deep) → 4.4 min (target 4.7, range 4–10 min)
+  tier 1 (always available), family stonework, profile vanilla, hints deep
+estimated 4.4 min (quick)
+reward give_item minecraft:arrow ×22 (value 3.3) + xp 13 (value 1.1)  → 4.4 / budget 4.4
 state: AVAILABLE
 
-justquests:gen/1790510400_0  "Smooth Stone Slab Duty"  (EASY, cycle 1790510400, seed 0x2897…)
-objective craft_item minecraft:smooth_stone_slab ×40
-  effort 0.12 min/unit → 4.8 min (target 4.7, range 4–10 min)
-  tier 0 (always available), family stonework, profile vanilla
+justquests:gen/1790510400_5  "Red Mushroom Supply"  (EASY, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:red_mushroom ×8
+  effort 0.35 min/unit (×1.30 dark_forest) → 3.6 min (target 4.8, range 4–10 min)
+  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
+estimated 3.6 min (quick)
+reward give_item minecraft:cookie ×23 (value 2.8) + xp 11 (value 0.9) + message  → 3.7 / budget 3.6
+state: AVAILABLE
+
+justquests:gen/1790510400_6  "Cookie Meal"  (EASY, cycle 1790510400, seed 0x2897…)
+objective consume_item minecraft:cookie ×16
+  effort 0.32 min/unit → 5.1 min (target 8.3, range 4–10 min)
+  tier 0 (always available), family baking, profile vanilla
+estimated 5.1 min (quick)
+reward give_item minecraft:baked_potato ×15 (value 3.8) + xp 16 (value 1.3)  → 5.1 / budget 5.1
+rejected alternatives: consume_item minecraft:cake (cake is eaten as a placed block, not a use action)
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Smelt White Glazed Terracotta"  (EASY, cycle 1790510400, seed 0x2897…)
+objective smelt_item minecraft:white_glazed_terracotta ×8
+  effort 0.60 min/unit → 4.8 min (target 5.8, range 4–10 min)
+  tier 0 (always available), family badlands, profile vanilla
 estimated 4.8 min (quick)
-reward give_item minecraft:apple ×8 (value 3.2) + xp 19 (value 1.6)  → 4.8 / budget 4.8
+reward give_item minecraft:paper ×30 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Snow Block Builder"  (EASY, cycle 1790510400, seed 0x2897…)
-objective place_block minecraft:snow_block ×24
-  effort 0.17 min/unit (×1.30 snowy) → 5.3 min (target 5.8, range 4–10 min)
-  tier 0 (always available), family snow, profile vanilla, hints snowy
-estimated 5.3 min (quick)
-reward give_item minecraft:book ×3 (value 3.6) + xp 20 (value 1.7)  → 5.3 / budget 5.3
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Jungle Log Shift"  (EASY, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:jungle_log ×40
-  effort 0.10 min/unit (×1.40 jungle) → 5.6 min (target 5.6, range 4–10 min)
-  tier 0 (always available), family wood, profile vanilla, hints jungle
-estimated 5.6 min (quick)
-reward give_item minecraft:amethyst_shard ×12 (value 4.2) + xp 17 (value 1.4)  → 5.6 / budget 5.6
-state: AVAILABLE
-
-justquests:gen/1790510400_3  "Dig Calcite"  (EASY, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:calcite ×20
-  effort 0.25 min/unit (×1.30 geode) → 6.5 min (target 6.2, range 4–10 min)
-  tier 1 (always available), family stone, profile vanilla, tool wood, hints geode
-estimated 6.5 min
-reward give_item minecraft:coal ×20 (value 5.0) + xp 18 (value 1.5)  → 6.5 / budget 6.5
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Red Tulip Gathering"  (EASY, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:red_tulip ×16
-  effort 0.30 min/unit (×1.40 flower_forest) → 6.7 min (target 9.2, range 4–10 min)
-  tier 0 (always available), family flowers, profile vanilla, hints flower_forest
-estimated 6.7 min
-reward give_item minecraft:saddle ×1 (value 6.0) + xp 9 (value 0.8)  → 6.8 / budget 6.7
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "More Turtles"  (EASY, cycle 1790510400, seed 0x2897…)
-objective breed_animal minecraft:turtle ×2
-  effort 3.00 min/unit (×1.20 beach) → 7.2 min (target 5.4, range 4–10 min)
-  tier 0 (always available), family wild_animals, profile vanilla, hints beach
-estimated 7.2 min
-reward give_item minecraft:gold_ingot ×4 (value 5.2) + xp 24 (value 2.0)  → 7.2 / budget 7.2
+justquests:gen/1790510400_3  "Sand Bundle"  (EASY, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:sand ×128
+  effort 0.04 min/unit (×1.20 beach) → 6.1 min (target 6.2, range 4–10 min)
+  tier 0 (always available), family sand, profile vanilla, hints beach
+estimated 6.1 min
+reward give_item minecraft:coal ×18 (value 4.5) + xp 20 (value 1.7)  → 6.2 / budget 6.1
 state: AVAILABLE
 
 justquests:gen/1790510400_1  "Hunt the Strays"  (EASY, cycle 1790510400, seed 0x2897…)
@@ -67,20 +51,35 @@ estimated 7.8 min
 reward give_item minecraft:experience_bottle ×5 (value 6.0) + xp 22 (value 1.8)  → 7.8 / budget 7.8
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Copper Block Batch"  (EASY, cycle 1790510400, seed 0x2897…)
-objective craft_item minecraft:copper_block ×6
-  effort 1.30 min/unit → 7.8 min (target 8.0, range 4–10 min)
+justquests:gen/1790510400_2  "Copper Block Layout"  (EASY, cycle 1790510400, seed 0x2897…)
+objective place_block minecraft:copper_block ×6
+  effort 1.35 min/unit → 8.1 min (target 8.0, range 4–10 min)
   tier 1 (always available), family copper_works, profile vanilla
-estimated 7.8 min
-reward give_item minecraft:clock ×1 (value 5.0) + xp 34 (value 2.8)  → 7.8 / budget 7.8
+estimated 8.1 min
+reward give_item minecraft:clock ×1 (value 5.0) + xp 37 (value 3.1)  → 8.1 / budget 8.1
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Cooked Salmon Feast"  (EASY, cycle 1790510400, seed 0x2897…)
-objective consume_item minecraft:cooked_salmon ×4
-  effort 2.00 min/unit → 8.0 min (target 9.0, range 4–10 min)
-  tier 0 (always available), family cooking, profile vanilla
-estimated 8.0 min
-reward give_item minecraft:book ×5 (value 6.0) + xp 24 (value 2.0) + message  → 8.0 / budget 8.0
-rejected alternatives: consume_item minecraft:golden_apple (tier 2 above EASY cap)
+justquests:gen/1790510400_4  "Rabbit Ranch"  (EASY, cycle 1790510400, seed 0x2897…)
+objective breed_animal minecraft:rabbit ×4
+  effort 2.00 min/unit (×1.30 desert) → 10.4 min (target 9.9, range 4–10 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints desert
+estimated 10.4 min
+reward give_item minecraft:lapis_block ×4 (value 7.2) + xp 38 (value 3.2)  → 10.4 / budget 10.4
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Cooked Porkchop Batch"  (EASY, cycle 1790510400, seed 0x2897…)
+objective smelt_item minecraft:cooked_porkchop ×24
+  effort 0.40 min/unit → 9.6 min (target 8.7, range 4–10 min)
+  tier 0 (always available), family livestock, profile vanilla, hints cook
+estimated 9.6 min
+reward give_item minecraft:pumpkin_pie ×7 (value 7.0) + xp 31 (value 2.6)  → 9.6 / budget 9.6
+state: AVAILABLE
+
+justquests:gen/1790510400_9  "Clay Dig"  (EASY, cycle 1790510400, seed 0x2897…)
+objective mine_block minecraft:clay ×32
+  effort 0.30 min/unit → 9.6 min (target 8.3, range 4–10 min)
+  tier 0 (always available), family soil, profile vanilla, hints river
+estimated 9.6 min
+reward give_item minecraft:arrow ×32 (value 4.8) + xp 60 (value 5.0)  → 9.8 / budget 9.6
 state: AVAILABLE
 

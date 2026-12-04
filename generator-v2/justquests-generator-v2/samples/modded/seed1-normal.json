@@ -35,6 +35,42 @@
       }
     ]
   },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Make Deepslate Bricks",
+      "de_de": "Tiefenschieferziegel anfertigen",
+      "fr_fr": "Ardoise des abîmes taillée",
+      "es_es": "Ladrillos de pizarra profunda",
+      "ja_jp": "深層岩レンガ作り"
+    },
+    "description": {
+      "en_us": "Craft 64 deepslate bricks. Found deep underground.",
+      "de_de": "Stelle 64× Tiefenschieferziegel her. Tief unter der Erde zu finden.",
+      "fr_fr": "Fabriquez 64× ardoise des abîmes taillée. Se trouve en profondeur.",
+      "es_es": "Fabrica 64× ladrillos de pizarra profunda. Se encuentra a gran profundidad.",
+      "ja_jp": "深層岩レンガ64個の作成をこなそう。地下深くで見つかる。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:deepslate_bricks",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:prismarine_crystals",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 32
+      }
+    ]
+  },
   "justquests:gen/1790510400_4": {
     "title": {
       "en_us": "Craft Red Petal Blocks",
@@ -117,39 +153,45 @@
       }
     ]
   },
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Stone Brick Stairs Crafting",
-      "de_de": "Steinziegeltreppe fertigen",
-      "fr_fr": "Escalier en pierre taillée",
-      "es_es": "Escaleras de ladrillos de piedra",
-      "ja_jp": "石レンガの階段のクラフト"
+      "en_us": "Wildlife Errand",
+      "de_de": "Besorgung: Wildtiere",
+      "fr_fr": "Course : Faune",
+      "es_es": "Recado: Fauna",
+      "ja_jp": "野生動物のおつかい"
     },
     "description": {
-      "en_us": "Craft 48 stone brick stairs.",
-      "de_de": "Stelle 48× Steinziegeltreppe her.",
-      "fr_fr": "Fabriquez 48× escalier en pierre taillée.",
-      "es_es": "Fabrica 48× escaleras de ladrillos de piedra.",
-      "ja_jp": "石レンガの階段48個の作成をこなそう。"
+      "en_us": "Breed 2 goats and eat 3 cooked rabbit. Goats breed with wheat. Look in the mountains. Look in deserts.",
+      "de_de": "Züchte 2× Ziege und iss 3× Gebratenes Kaninchen. Ziegen vermehren sich mit Weizen. Suche in den Bergen. Suche in Wüsten.",
+      "fr_fr": "Élevez 2× chèvre et mangez 3× lapin cuit. Les chèvres se reproduisent avec du blé. Cherchez dans les montagnes. Cherchez dans les déserts.",
+      "es_es": "Cría 2× cabra y come 3× conejo asado. Las cabras se reproducen con trigo. Busca en las montañas. Busca en desiertos.",
+      "ja_jp": "ヤギ2匹の繁殖と焼き兎肉3個の実食をこなそう。ヤギは小麦で繁殖する。山を探そう。砂漠を探そう。"
     },
     "category": "generated",
-    "sort": 10,
+    "sort": 11,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:stone_brick_stairs",
-        "count": 48
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:goat",
+        "count": 2
+      },
+      {
+        "type": "justquests:consume_item",
+        "item": "minecraft:cooked_rabbit",
+        "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:coal_block",
-        "count": 4
+        "item": "minecraft:bread",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 28
+        "amount": 95
       }
     ]
   },
@@ -202,48 +244,6 @@
           "es_es": "Los comerciantes están impresionados.",
           "ja_jp": "商人たちも感心している。"
         }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Wildlife Errand",
-      "de_de": "Besorgung: Wildtiere",
-      "fr_fr": "Course : Faune",
-      "es_es": "Recado: Fauna",
-      "ja_jp": "野生動物のおつかい"
-    },
-    "description": {
-      "en_us": "Breed 2 goats and gather 5 raw rabbit. Goats breed with wheat. Look in the mountains. Look in deserts.",
-      "de_de": "Züchte 2× Ziege und trage 5× Kaninchen zusammen. Ziegen vermehren sich mit Weizen. Suche in den Bergen. Suche in Wüsten.",
-      "fr_fr": "Élevez 2× chèvre et rassemblez 5× lapin. Les chèvres se reproduisent avec du blé. Cherchez dans les montagnes. Cherchez dans les déserts.",
-      "es_es": "Cría 2× cabra y reúne 5× conejo. Las cabras se reproducen con trigo. Busca en las montañas. Busca en desiertos.",
-      "ja_jp": "ヤギ2匹の繁殖とウサギ5個の採集をこなそう。ヤギは小麦で繁殖する。山を探そう。砂漠を探そう。"
-    },
-    "category": "generated",
-    "sort": 12,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:goat",
-        "count": 2
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:rabbit",
-        "count": 5
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bread",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 100
       }
     ]
   },

@@ -1,40 +1,4 @@
 {
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Bone Meal Practice",
-      "de_de": "Übung: Knochenmehl",
-      "fr_fr": "Pratique : poudre d'os",
-      "es_es": "Práctica: polvo de hueso",
-      "ja_jp": "骨粉の練習"
-    },
-    "description": {
-      "en_us": "Use 48 bone meal. Use bone meal on crops or grass.",
-      "de_de": "Benutze 48× Knochenmehl. Benutze Knochenmehl an Pflanzen oder Gras.",
-      "fr_fr": "Utilisez 48× poudre d'os. Utilisez de la poudre d'os sur des cultures ou de l'herbe.",
-      "es_es": "Usa 48× polvo de hueso. Usa polvo de hueso en cultivos o hierba.",
-      "ja_jp": "骨粉48個の使用をこなそう。作物や草に骨粉を使う。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:bone_meal",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:phantom_membrane",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 32
-      }
-    ]
-  },
   "justquests:gen/1790510400_0": {
     "title": {
       "en_us": "Bring Dark Oak Logs",
@@ -71,63 +35,99 @@
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Stone Bricks Crafter",
-      "de_de": "Handwerk: Steinziegel",
-      "fr_fr": "Artisan : pierre taillée",
-      "es_es": "Artesano de ladrillos de piedra",
-      "ja_jp": "石レンガ職人"
+      "en_us": "Sky Firework Rockets",
+      "de_de": "Am Himmel: Feuerwerksrakete",
+      "fr_fr": "Ciel : fusée de feu d'artifice",
+      "es_es": "Cohete de fuegos artificiales",
+      "ja_jp": "空にロケット花火"
     },
     "description": {
-      "en_us": "Get crafting: make 64 stone bricks. Craft from smelted stone.",
-      "de_de": "Ran an die Werkbank: Fertige 64× Steinziegel an. Wird aus gebranntem Stein hergestellt.",
-      "fr_fr": "À l'établi : façonnez 64× pierre taillée. Se fabrique à partir de roche cuite.",
-      "es_es": "Manos a la mesa de trabajo: haz 64× ladrillos de piedra. Se fabrica con piedra fundida.",
-      "ja_jp": "作業台の出番だ：石レンガ64個の製作。焼いた石から作る。"
+      "en_us": "Launch 16 firework rockets. Craft rockets from paper and gunpowder.",
+      "de_de": "Zünde 16× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
+      "fr_fr": "Tirez 16× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
+      "es_es": "Dispara 16× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
+      "ja_jp": "ロケット花火16個の打ち上げをこなそう。紙と火薬でロケット花火を作る。"
     },
     "category": "generated",
     "sort": 8,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:stone_bricks",
-        "count": 64
+        "type": "justquests:use_item",
+        "item": "minecraft:firework_rocket",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:music_disc_13",
-        "count": 1
+        "item": "minecraft:glistering_melon_slice",
+        "count": 5
       },
       {
         "type": "justquests:xp",
-        "amount": 48
+        "amount": 25
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Enchanted Iron Swords",
+      "de_de": "Verzaubert: Eisenschwert",
+      "fr_fr": "Enchanté : épée en fer",
+      "es_es": "Encantar: espada de hierro",
+      "ja_jp": "エンチャントされた鉄の剣"
+    },
+    "description": {
+      "en_us": "Enchant 3 iron swords. Any enchantment counts.",
+      "de_de": "Verzaubere 3× Eisenschwert. Jede Verzauberung zählt.",
+      "fr_fr": "Enchantez 3× épée en fer. Tout enchantement compte.",
+      "es_es": "Encanta 3× espada de hierro. Vale cualquier encantamiento.",
+      "ja_jp": "鉄の剣3個へのエンチャントをこなそう。エンチャントの種類は問わない。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "objectives": [
+      {
+        "type": "justquests:enchant_item",
+        "item": "minecraft:iron_sword",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 43
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Hot Smooth Sandstone",
-      "de_de": "Glühend: Glatter Sandstein",
-      "fr_fr": "Brûlant : grès lisse",
-      "es_es": "Al rojo: arenisca lisa",
-      "ja_jp": "アツアツの滑らかな砂岩"
+      "en_us": "Stone Bricks Works",
+      "de_de": "Bauwerk: Steinziegel",
+      "fr_fr": "Ouvrage : pierre taillée",
+      "es_es": "Obras de ladrillos de piedra",
+      "ja_jp": "石レンガ工事"
     },
     "description": {
-      "en_us": "Smelt 64 smooth sandstone. Smelt sandstone. Look in deserts.",
-      "de_de": "Schmelze 64× Glatter Sandstein. Brenne Sandstein. Suche in Wüsten.",
-      "fr_fr": "Faites fondre 64× grès lisse. Faites cuire du grès. Cherchez dans les déserts.",
-      "es_es": "Funde 64× arenisca lisa. Funde arenisca. Busca en desiertos.",
-      "ja_jp": "滑らかな砂岩64個の製錬をこなそう。砂岩を焼く。砂漠を探そう。"
+      "en_us": "Build with 64 stone bricks.",
+      "de_de": "Baue mit 64× Steinziegel.",
+      "fr_fr": "Construisez avec 64× pierre taillée.",
+      "es_es": "Construye con 64× ladrillos de piedra.",
+      "ja_jp": "石レンガ64個での建築をこなそう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:smooth_sandstone",
+        "type": "justquests:place_block",
+        "block": "minecraft:stone_bricks",
         "count": 64
       }
     ],
@@ -139,91 +139,79 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 14
+        "amount": 9
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Hunt the Witch",
-      "de_de": "Hexe jagen",
-      "fr_fr": "Traquer : sorcière",
-      "es_es": "Cazar: bruja",
-      "ja_jp": "ウィッチを狩れ"
+      "en_us": "Break Calcite",
+      "de_de": "Kalzit abtragen",
+      "fr_fr": "Casser : calcite",
+      "es_es": "Romper calcita",
+      "ja_jp": "方解石を壊そう"
     },
     "description": {
-      "en_us": "Time to clear the area: defeat a witch. Look in swamps. Rare, so take your time.",
-      "de_de": "Zeit, aufzuräumen: Besiege 1× Hexe. Suche in Sümpfen. Selten, also lass dir Zeit.",
-      "fr_fr": "Il est temps de faire le ménage : vainquez 1× sorcière. Cherchez dans les marais. Rare, alors prenez votre temps.",
-      "es_es": "Hora de limpiar la zona: derrota 1× bruja. Busca en pantanos. Es raro, tómatelo con calma.",
-      "ja_jp": "一掃する時だ：ウィッチ1体の討伐。沼地を探そう。珍しいので気長に探そう。"
+      "en_us": "Grab your tools: break 32 calcite. Look inside amethyst geodes.",
+      "de_de": "Pack dein Werkzeug ein: Zerstöre 32× Kalzit. Suche in Amethystgeoden.",
+      "fr_fr": "Prenez vos outils : cassez 32× calcite. Cherchez dans les géodes d'améthyste.",
+      "es_es": "Coge tus herramientas: rompe 32× calcita. Busca dentro de geodas de amatista.",
+      "ja_jp": "道具を持って出かけよう：方解石32個の破壊。アメジストジオードの中を探そう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:witch",
-        "count": 1
+        "type": "justquests:mine_block",
+        "block": "minecraft:calcite",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:obsidian",
-        "count": 7
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:night_vision",
-        "seconds": 480,
-        "amplifier": 0
+        "item": "minecraft:honeycomb",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 27
+        "amount": 55
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Cave Survey",
-      "de_de": "Höhlenerkundung",
-      "fr_fr": "Relevé des grottes",
-      "es_es": "Estudio de cuevas",
-      "ja_jp": "洞窟調査"
+      "en_us": "Powered Rail Order",
+      "de_de": "Bestellung: Antriebsschiene",
+      "fr_fr": "Commande de rails de propulsion",
+      "es_es": "Pedido de raíl propulsor",
+      "ja_jp": "パワードレールの注文"
     },
     "description": {
-      "en_us": "Head underground: mine 4 deepslate lapis ore and mine 128 stone. Found deep underground. Needs a stone pickaxe or better.",
-      "de_de": "Ab unter die Erde: Baue 4× Tiefenschiefer-Lapislazulierz ab und baue 128× Stein ab. Tief unter der Erde zu finden.",
-      "fr_fr": "Descendez sous terre : minez 4× minerai de lapis-lazuli des abîmes et minez 128× roche. Se trouve en profondeur.",
-      "es_es": "Baja bajo tierra: mina 4× mena de lapislázuli de pizarra profunda y mina 128× piedra. Se encuentra a gran profundidad.",
-      "ja_jp": "地下へ向かおう：深層ラピスラズリ鉱石4個の採掘と石128個の採掘。地下深くで見つかる。石のツルハシ以上が必要。"
+      "en_us": "Craft 8 powered rails. Recipe: gold ingots, a stick and redstone.",
+      "de_de": "Stelle 8× Antriebsschiene her. Rezept: Goldbarren, ein Stock und Redstone.",
+      "fr_fr": "Fabriquez 8× rails de propulsion. Recette : des lingots d'or, un bâton et de la redstone.",
+      "es_es": "Fabrica 8× raíl propulsor. Receta: lingotes de oro, un palo y redstone.",
+      "ja_jp": "パワードレール8個の作成をこなそう。レシピ：金インゴット、棒、レッドストーン。"
     },
     "category": "generated",
-    "sort": 11,
-    "mode": "all",
+    "sort": 13,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_lapis_ore",
-        "count": 4
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:stone",
-        "count": 128
+        "type": "justquests:craft_item",
+        "item": "minecraft:powered_rail",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 12
+        "item": "minecraft:blaze_powder",
+        "count": 13
       },
       {
         "type": "justquests:xp",
-        "amount": 45
+        "amount": 44
       }
     ]
   },
@@ -310,80 +298,87 @@
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Prismarine Miner",
-      "de_de": "Abbau: Prismarin",
-      "fr_fr": "Mineur de prismarine",
-      "es_es": "Minero de prismarina",
-      "ja_jp": "プリズマリン採掘者"
+      "en_us": "Badlands Errand",
+      "de_de": "Besorgung: Tafelberge",
+      "fr_fr": "Course : Badlands",
+      "es_es": "Recado: Tierras baldías",
+      "ja_jp": "荒野のおつかい"
     },
     "description": {
-      "en_us": "Mine 32 prismarine. Found at ocean monuments. Needs an iron pickaxe or better.",
-      "de_de": "Baue 32× Prismarin ab. An Ozeanmonumenten zu finden. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Minez 32× prismarine. Se trouve dans les monuments sous-marins. Il faut au moins une pioche en fer.",
-      "es_es": "Mina 32× prismarina. Se encuentra en monumentos oceánicos. Necesita un pico de hierro o mejor.",
-      "ja_jp": "プリズマリン32個の採掘をこなそう。海底神殿で見つかる。鉄のツルハシ以上が必要。"
+      "en_us": "Mine 64 terracotta and smelt 16 white glazed terracotta. Look in badlands. Smelt white terracotta.",
+      "de_de": "Baue 64× Keramik ab und schmelze 16× Weiße glasierte Keramik. Suche in Tafelbergen. Brenne weiße Keramik.",
+      "fr_fr": "Minez 64× terre cuite et faites fondre 16× terre cuite émaillée blanche. Cherchez dans les badlands. Faites cuire de la terre cuite blanche.",
+      "es_es": "Mina 64× terracota y funde 16× azulejo blanco. Busca en tierras baldías. Cuece terracota blanca.",
+      "ja_jp": "テラコッタ64個の採掘と白色の彩釉テラコッタ16個の製錬をこなそう。荒野を探そう。白色のテラコッタを焼く。"
     },
     "category": "generated",
-    "sort": 18,
+    "sort": 17,
+    "mode": "all",
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:prismarine",
-        "count": 32
+        "block": "minecraft:terracotta",
+        "count": 64
+      },
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:white_glazed_terracotta",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:rabbit_foot",
-        "count": 2
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lead",
-        "count": 2
+        "item": "minecraft:emerald",
+        "count": 7
       },
       {
         "type": "justquests:xp",
-        "amount": 120
+        "amount": 55
       }
     ]
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Cave Spider Patrol",
-      "de_de": "Patrouille: Höhlenspinne",
-      "fr_fr": "Patrouille : araignée venimeuse",
-      "es_es": "Patrulla: araña de cueva",
-      "ja_jp": "洞窟グモパトロール"
+      "en_us": "Slime Bounty",
+      "de_de": "Kopfgeld: Schleim",
+      "fr_fr": "Prime : slime",
+      "es_es": "Recompensa: slime",
+      "ja_jp": "スライムの懸賞金"
     },
     "description": {
-      "en_us": "Defeat 10 cave spiders. Found in abandoned mineshafts.",
-      "de_de": "Besiege 10× Höhlenspinne. In verlassenen Minen zu finden.",
-      "fr_fr": "Vainquez 10× araignée venimeuse. Se trouve dans les puits de mine abandonnés.",
-      "es_es": "Derrota 10× araña de cueva. Se encuentra en minas abandonadas.",
-      "ja_jp": "洞窟グモ10体の討伐をこなそう。廃坑で見つかる。"
+      "en_us": "The locals ask for help: defeat 10 slimes. Look in swamps.",
+      "de_de": "Die Leute bitten um Hilfe: Besiege 10× Schleim. Suche in Sümpfen.",
+      "fr_fr": "Les habitants demandent de l'aide : vainquez 10× slime. Cherchez dans les marais.",
+      "es_es": "Los vecinos piden ayuda: derrota 10× slime. Busca en pantanos.",
+      "ja_jp": "住民が助けを求めている：スライム10体の討伐。沼地を探そう。"
     },
     "category": "generated",
     "sort": 20,
     "objectives": [
       {
         "type": "justquests:kill_mob",
-        "entity": "minecraft:cave_spider",
+        "entity": "minecraft:slime",
         "count": 10
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:glistering_melon_slice",
-        "count": 8
+        "item": "minecraft:cooked_salmon",
+        "count": 16
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:jump_boost",
+        "seconds": 300,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 135
+        "amount": 90
       }
     ]
   }
