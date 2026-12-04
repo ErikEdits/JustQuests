@@ -86,6 +86,7 @@ public final class Generation {
             host.validator().validate(Ids.GEN_PREFIX + cycleId + "_" + (firstIndex + ordinal), json.deepCopy());
         SetBuilder builder = new SetBuilder(catalog, config.difficulty(), pool, new Rng(seed), history, rewards, text,
             validator, host.log(), host.capabilities(), progression);
+        builder.chains(config.questChains());
         List<QuestDraft> drafts = builder.build(n, kept, kept.size() + n, config.moddedShare());
         Map<String, Long> rejections = new LinkedHashMap<>(resolver.rejections());
         builder.rejections().forEach((k, v) -> rejections.merge(k, v, Long::sum));

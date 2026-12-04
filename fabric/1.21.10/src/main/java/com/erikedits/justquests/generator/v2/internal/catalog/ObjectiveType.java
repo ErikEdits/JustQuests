@@ -39,7 +39,15 @@ public enum ObjectiveType {
     /** Farmer's Delight: cut on a cutting board; the target is what is cut (0.6.0). */
     CUT_ITEM("cut_item", "item", ContentKind.ITEM, true),
     /** Farmer's Delight: cook a meal; "via" can name how (cooking_pot, skillet, stove, feast) (0.6.0). */
-    COOK_ITEM("cook_item", "item", ContentKind.ITEM, true, "via");
+    COOK_ITEM("cook_item", "item", ContentKind.ITEM, true, "via"),
+    /** A statistic of the statistics screen: jumps, blocks walked or swum, nights slept (0.6.5). */
+    STAT("stat", "stat", ContentKind.STAT, true),
+    /** Right-click a mob, "item" what the player holds: shear a sheep, milk a cow (0.6.5). */
+    INTERACT_ENTITY("interact_entity", "entity", ContentKind.ENTITY, true, "item"),
+    /** Right-click a block, "item" what the player holds: fill a composter, charge a respawn anchor (0.6.5). */
+    USE_BLOCK("use_block", "block", ContentKind.BLOCK, true, "item"),
+    /** Results taken out of an anvil (repaired, combined or renamed); "with" is the item in the right slot (0.6.5). */
+    ANVIL_ITEM("anvil_item", "item", ContentKind.ITEM, true, "with");
 
     /** Types that must never be emitted. */
     public static final Set<String> FORBIDDEN = Set.of("gain_advancement", "reach_level", "reach_location");

@@ -90,6 +90,12 @@ public final class Balance {
     public double maxPerModShare = 0.5;
     public double typeRepeatPenalty = 0.45;
     public double themeChance = 0.85;
+    /** 0.6.5 quest chains: chance that a set gets one, the smallest set that may, parts, final reward and lifetime. */
+    public double chainChance = 0.5;
+    public int chainMinSet = 4;
+    public int chainMaxLength = 3;
+    public double chainFinalBonus = 1.5;
+    public int chainKeepCycles = 3;
     public int calibrationMinSamples = 5;
     public double calibrationMin = 0.5;
     public double calibrationMax = 2.0;
@@ -192,6 +198,11 @@ public final class Balance {
             b.maxPerModShare = Math.max(0.0, Math.min(1.0, Json.dbl(rules, "maxPerModShare", b.maxPerModShare)));
             b.typeRepeatPenalty = Json.dbl(rules, "typeRepeatPenalty", b.typeRepeatPenalty);
             b.themeChance = Json.dbl(rules, "themeChance", b.themeChance);
+            b.chainChance = Math.max(0.0, Math.min(1.0, Json.dbl(rules, "chainChance", b.chainChance)));
+            b.chainMinSet = Math.max(2, Json.integer(rules, "chainMinSet", b.chainMinSet));
+            b.chainMaxLength = Math.max(2, Math.min(5, Json.integer(rules, "chainMaxLength", b.chainMaxLength)));
+            b.chainFinalBonus = Math.max(1.0, Json.dbl(rules, "chainFinalBonus", b.chainFinalBonus));
+            b.chainKeepCycles = Math.max(1, Json.integer(rules, "chainKeepCycles", b.chainKeepCycles));
             b.maxAttemptsPerSlot = Json.integer(rules, "maxAttemptsPerSlot", b.maxAttemptsPerSlot);
             b.rangeSlack = Json.dbl(rules, "rangeSlack", b.rangeSlack);
             b.minTargetFraction = Json.dbl(rules, "minTargetFraction", b.minTargetFraction);
@@ -332,6 +343,7 @@ public final class Balance {
             b.netherUnlockDay = 0;
             b.endUnlockDay = 0;
         }
+        b.chainChance = 0.0;   // a stand-alone set has no board ids, so no chains
         b.countCapScale = Math.max(1.0, minutesScale);
         b.rewardCapScale = Math.max(1.0, minutesScale * budgetScale);
         return b;

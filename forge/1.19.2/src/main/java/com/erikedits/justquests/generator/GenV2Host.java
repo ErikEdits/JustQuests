@@ -377,7 +377,9 @@ public final class GenV2Host implements GeneratorHost {
             "justquests:use_item",
             // 0.6.0
             "justquests:fish_item", "justquests:trade_villager", "justquests:brew_potion", "justquests:submit_item",
-            "justquests:find_biome", "justquests:find_structure", "justquests:cut_item", "justquests:cook_item");
+            "justquests:find_biome", "justquests:find_structure", "justquests:cut_item", "justquests:cook_item",
+            // 0.6.5
+            "justquests:stat", "justquests:interact_entity", "justquests:use_block", "justquests:anvil_item");
         private static final Set<String> REWARDS = Set.of("justquests:give_item", "justquests:xp", "justquests:effect",
             "justquests:loot_table", "justquests:message", "justquests:command");
 

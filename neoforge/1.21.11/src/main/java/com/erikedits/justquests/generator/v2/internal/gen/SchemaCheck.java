@@ -20,8 +20,9 @@ import java.util.regex.Pattern;
 public final class SchemaCheck {
     public static final int TITLE_MAX = 32;
     public static final int DESCRIPTION_MAX = 140;
+    // "requires" and "auto_accept" (0.6.5): the later parts of a quest chain need the part before them
     private static final Set<String> QUEST_KEYS = Set.of("title", "description", "category", "mode", "sort",
-        "objectives", "rewards");
+        "objectives", "rewards", "requires", "auto_accept");
     private static final Pattern LANGUAGE = Pattern.compile("[a-z]{2,3}_[a-z]{2,4}");
     private static final Set<String> REWARD_TYPES = Set.of("justquests:give_item", "justquests:xp",
         "justquests:effect", "justquests:loot_table", "justquests:message", "justquests:choice");
@@ -40,6 +41,24 @@ public final class SchemaCheck {
             if (!QUEST_KEYS.contains(k)) {
                 p.add("unknown key " + k);
             }
+        }
+        if (q.has("requires")) {
+            // a later part of a quest chain: exactly the part before it, and taken by the player
+            if (!q.get("requires").isJsonArray() || q.getAsJsonArray("requires").size() != 1) {
+                p.add("requires must hold the one quest before it");
+            } else {
+                for (com.google.gson.JsonElement e : q.getAsJsonArray("requires")) {
+                    if (!e.isJsonPrimitive() || !e.getAsJsonPrimitive().isString()
+                        || !e.getAsString().startsWith(com.erikedits.justquests.generator.v2.internal.util.Ids.GEN_PREFIX)) {
+                        p.add("requires holds something other than a generated quest id: " + e);
+                    }
+                }
+            }
+        }
+        if (q.has("requires") != q.has("auto_accept") || q.has("auto_accept")
+            && !(q.get("auto_accept").isJsonPrimitive() && q.getAsJsonPrimitive("auto_accept").isBoolean()
+            && !q.get("auto_accept").getAsBoolean())) {
+            p.add("a chain part has \"requires\" with \"auto_accept\": false, other quests neither");
         }
         Map<String, String> titles = texts(q.get("title"));
         if (titles == null || titles.get("en_us").isBlank()) {

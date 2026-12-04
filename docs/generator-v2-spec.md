@@ -970,6 +970,7 @@ grindy or impossible.
 | `disabledProfiles` | Set<String> | empty | `generatorDisabledProfiles` (list) |
 | `adaptiveBalancing` | boolean | false | `generatorAdaptiveBalancing` |
 | `statsEnabled` | boolean | true | `generatorStats` |
+| `questChains` | boolean | true | `generatorQuestChains` (0.6.5: a set may hold a chain of 2-3 quests linked by `requires`; it takes one slot, the later parts come on top) |
 
 Validate and clamp every value; log adjustments.
 

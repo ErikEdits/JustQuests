@@ -3,6 +3,45 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.6.5] - 2026-12-04 (beta)
+
+The beta of 0.6.4: the quest fields were reviewed once more, and the generator writes better quests, knows more
+kinds of goals and makes quest chains.
+
+### Added
+- **Quest chains on the generated board.** Now and then the board holds a chain of 2 or 3 quests of one theme,
+  such as *Lumber Saga I*, *II* and *III*: each part is unlocked by the one before, the parts get longer, and the
+  last one pays half as much again. The steps go forward where they can (gather, then smelt, then craft, then
+  use) and never back (red sandstone comes before smooth red sandstone, not after it); the next step of the same
+  thing, such as iron ore and then iron ingots, is picked more often. The chain takes one place on the board - its later parts are locked follow-ups on top, so players still
+  see as many open quests as before.
+  - A chain somebody started stays on the board through up to 3 new boards and through `/quest reroll`, so it can
+    be finished; a chain nobody touched leaves with its board, and so does a finished one.
+  - With first come, first served (`generatorExclusiveClaims`) the next part belongs to the player who finished the
+    part before it.
+  - The next part is never taken by auto-accept: the chat says it is unlocked with an Accept button, and taking it
+    goes through the board like any generated quest.
+  - `generatorQuestChains` (default `true`; the plugin: `generator.questChains` in `config.yml`) turns them off.
+- **New kinds of generated goals** (on every version, mod and plugin): statistics (jump, walk, sprint, swim,
+  climb, go by boat, ride a horse, glide with elytra - distances in blocks -, sleep in a bed, play note blocks,
+  eat cake, ring bells), right-clicking mobs (shear sheep, milk cows and goats, get stew from mooshrooms, brush
+  armadillos, talk to villagers), using blocks (fill a composter, bottle honey) and the anvil (repair, rename).
+- Generated quests for newer content where the game has it: trial chambers (breeze rods, wind charges, trial
+  keys), the crafter, bundles, armadillo scutes and wolf armor, the pale garden (pale moss, resin), the spring
+  drop (firefly bushes, leaf litter, cactus flowers) and happy ghasts (dried ghasts, harnesses).
+
+### Changed
+- **Generated quests read better**, in all 5 languages: "a pair of iron boots", "3 bowls of mushroom stew", "a
+  slice of cake", "once" and "twice", one thing named in the singular ("Cull the Witch"); a hint only where it
+  fits (which pickaxe only for goals that need one, "at night" only for drops, no place named twice); what a
+  crafted thing is made of as "Recipe: ..."; short lead-ins for quests with one goal ("Supplies are running low:
+  ..."); a few awkward titles are gone.
+
+### Fixed
+- Quest fields (0.6.4), found in a second review: only changed files are kept in memory while writing; a quest
+  file saved by someone else while JustQuests worked on it is left alone; an empty `backup` folder that was there
+  before stays; only files ending in `.json` (as the quest loaders read them) are touched.
+
 ## [0.6.4] - 2026-12-02 (alpha)
 
 ### Added

@@ -1,188 +1,38 @@
 {
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Snowball Pitch",
-      "de_de": "Weitwurf: Schneeball",
-      "fr_fr": "Tir : boule de neige",
-      "es_es": "Tiro de bola de nieve",
-      "ja_jp": "雪玉のピッチング"
-    },
-    "description": {
-      "en_us": "Throw 64 snowballs. Shovel snow and throw the snowballs. Look in snowy biomes.",
-      "de_de": "Wirf 64× Schneeball. Schaufle Schnee und wirf die Schneebälle. Suche in verschneiten Biomen.",
-      "fr_fr": "Lancez 64× boule de neige. Pelletez de la neige et lancez les boules. Cherchez dans les biomes enneigés.",
-      "es_es": "Lanza 64× bola de nieve. Recoge nieve con la pala y lanza las bolas. Busca en biomas nevados.",
-      "ja_jp": "雪玉64個の投てきをこなそう。雪を掘って雪玉を投げる。雪のバイオームを探そう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:snowball",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:apple",
-        "count": 8
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:redstone",
-        "count": 14
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Mine Dark Oak Logs",
-      "de_de": "Schwarzeichenstamm abbauen",
-      "fr_fr": "Tâche : bûche de chêne noir",
-      "es_es": "Minar tronco de roble oscuro",
-      "ja_jp": "ダークオークの原木を掘ろう"
+      "en_us": "Baby Rabbits",
+      "de_de": "Jungtiere: Kaninchen",
+      "fr_fr": "Petits : lapin",
+      "es_es": "Crías de conejo",
+      "ja_jp": "ウサギの赤ちゃん"
     },
     "description": {
-      "en_us": "Mine 64 dark oak logs. Dark forests have plenty.",
-      "de_de": "Baue 64× Schwarzeichenstamm ab. Dunkle Wälder haben jede Menge.",
-      "fr_fr": "Minez 64× bûche de chêne noir. Les forêts sombres en regorgent.",
-      "es_es": "Mina 64× tronco de roble oscuro. Los bosques oscuros tienen muchos.",
-      "ja_jp": "ダークオークの原木64個の採掘をこなそう。暗い森にたくさんある。"
+      "en_us": "Breed 4 rabbits. Rabbits breed with carrots or dandelions. Look in deserts.",
+      "de_de": "Züchte 4× Kaninchen. Kaninchen vermehren sich mit Karotten oder Löwenzahn. Suche in Wüsten.",
+      "fr_fr": "Élevez 4× lapin. Les lapins se reproduisent avec des carottes ou des pissenlits. Cherchez dans les déserts.",
+      "es_es": "Cría 4× conejo. Los conejos se reproducen con zanahorias o dientes de león. Busca en desiertos.",
+      "ja_jp": "ウサギ4匹の繁殖をこなそう。ウサギはニンジンかタンポポで繁殖する。砂漠を探そう。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 10,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:dark_oak_log",
-        "count": 64
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:rabbit",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:honeycomb",
-        "count": 7
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 36
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Black Dye Order",
-      "de_de": "Bestellung: Schwarzer Farbstoff",
-      "fr_fr": "Commande de teinture noire",
-      "es_es": "Pedido de tinte negro",
-      "ja_jp": "黒色の染料の注文"
-    },
-    "description": {
-      "en_us": "Make 16 black dyes. From ink sacs or wither roses.",
-      "de_de": "Fertige 16× Schwarzer Farbstoff an. Aus Tintenbeuteln oder Wither-Rosen.",
-      "fr_fr": "Façonnez 16× teinture noire. À partir de poches d'encre ou de roses de Wither.",
-      "es_es": "Haz 16× tinte negro. De sacos de tinta o rosas del Wither.",
-      "ja_jp": "黒色の染料16個の製作をこなそう。イカスミかウィザーローズから。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:black_dye",
+        "item": "minecraft:amethyst_shard",
         "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:glow_ink_sac",
-        "count": 7
       },
       {
-        "type": "justquests:xp",
-        "amount": 31
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Hot Bricks",
-      "de_de": "Glühend: Ziegel",
-      "fr_fr": "Brûlant : brique",
-      "es_es": "Al rojo: ladrillo",
-      "ja_jp": "アツアツのレンガ"
-    },
-    "description": {
-      "en_us": "Smelt 64 bricks. Smelt clay balls. Look along rivers.",
-      "de_de": "Schmelze 64× Ziegel. Brenne Tonklumpen. Suche an Flüssen.",
-      "fr_fr": "Faites fondre 64× brique. Faites cuire des mottes d'argile. Cherchez le long des rivières.",
-      "es_es": "Funde 64× ladrillo. Cuece bolas de arcilla. Busca a lo largo de los ríos.",
-      "ja_jp": "レンガ64個の製錬をこなそう。粘土玉を焼く。川沿いを探そう。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:brick",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Blast Furnace Batch",
-      "de_de": "Charge: Schmelzofen",
-      "fr_fr": "Fournée de haut fourneau",
-      "es_es": "Lote de alto horno",
-      "ja_jp": "溶鉱炉の量産"
-    },
-    "description": {
-      "en_us": "Craft 3 blast furnaces.",
-      "de_de": "Stelle 3× Schmelzofen her.",
-      "fr_fr": "Fabriquez 3× haut fourneau.",
-      "es_es": "Fabrica 3× alto horno.",
-      "ja_jp": "溶鉱炉3個の作成をこなそう。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:blast_furnace",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:sugar",
-        "count": 32
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:speed",
-        "seconds": 270,
-        "amplifier": 0
+        "item": "minecraft:mushroom_stew",
+        "count": 1
       },
       {
         "type": "justquests:xp",
@@ -190,62 +40,181 @@
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Baked Potato Order",
-      "de_de": "Bestellung: Ofenkartoffel",
-      "fr_fr": "Commande de pomme de terre cuite",
-      "es_es": "Pedido de patata cocida",
-      "ja_jp": "ベイクドポテトの注文"
+      "en_us": "Flint Gathering",
+      "de_de": "Feuerstein einsammeln",
+      "fr_fr": "Récupérer : silex",
+      "es_es": "Recolección de pedernal",
+      "ja_jp": "火打石集め"
     },
     "description": {
-      "en_us": "Cook 48 baked potatoes. Bake potatoes in a furnace or smoker. Villages often have them. Grow them on a farm.",
-      "de_de": "Bereite 48× Ofenkartoffel zu. Backe Kartoffeln im Ofen oder Räucherofen. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
-      "fr_fr": "Cuisinez 48× pomme de terre cuite. Faites cuire des pommes de terre au fourneau ou au fumoir. Les villages en ont souvent.",
-      "es_es": "Cocina 48× patata cocida. Asa patatas en un horno o ahumador. Los pueblos suelen tenerlos. Cultívalos en una granja.",
-      "ja_jp": "ベイクドポテト48個の調理をこなそう。ジャガイモをかまどか燻製器で焼く。村によくある。畑で育てよう。"
+      "en_us": "Supplies are running low: pick up 24 flint. Gravel sometimes drops flint.",
+      "de_de": "Die Vorräte werden knapp: Hebe 24× Feuerstein auf. Kies lässt manchmal Feuerstein fallen.",
+      "fr_fr": "Les réserves s'épuisent : ramassez 24× silex. Le gravier donne parfois du silex.",
+      "es_es": "Las provisiones escasean: recolecta 24× pedernal. La grava a veces suelta pedernal.",
+      "ja_jp": "蓄えが足りない：火打石24個の回収。砂利からときどき火打石が出る。"
     },
     "category": "generated",
-    "sort": 12,
+    "sort": 10,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:baked_potato",
-        "count": 48
+        "type": "justquests:collect_item",
+        "item": "minecraft:flint",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 15
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:haste",
-        "seconds": 270,
-        "amplifier": 0
+        "item": "minecraft:tnt",
+        "count": 3
       },
       {
         "type": "justquests:xp",
-        "amount": 33
+        "amount": 48
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Glow Ink Sac Gathering",
+      "de_de": "Leuchttintenbeutel einsammeln",
+      "fr_fr": "Tâche : poche d'encre luisante",
+      "es_es": "Tarea: saco de tinta luminosa",
+      "ja_jp": "輝くイカスミ集め"
+    },
+    "description": {
+      "en_us": "Pick up 8 glow ink sacs. Glow squid live in dark water. Look in and near oceans.",
+      "de_de": "Hebe 8× Leuchttintenbeutel auf. Leuchttintenfische leben in dunklem Wasser. Suche in und an Ozeanen.",
+      "fr_fr": "Ramassez 8× poche d'encre luisante. Les poulpes luisants vivent dans les eaux sombres. Cherchez dans les océans et à proximité.",
+      "es_es": "Recolecta 8× saco de tinta luminosa. Los calamares luminosos viven en aguas oscuras. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "輝くイカスミ8個の回収をこなそう。ヒカリイカは暗い水中にいる。海の中や近くを探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:glow_ink_sac",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:pumpkin_pie",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 42
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Dig Redstone Ore",
-      "de_de": "Redstone-Erz ausgraben",
-      "fr_fr": "Creuser : minerai de redstone",
-      "es_es": "Cavar mena de redstone",
-      "ja_jp": "レッドストーン鉱石を掘り出そう"
+      "en_us": "Throw Eggs",
+      "de_de": "Ei werfen",
+      "fr_fr": "Jeter : oeuf",
+      "es_es": "Lanzar huevo",
+      "ja_jp": "卵を投げよう"
     },
     "description": {
-      "en_us": "Break 12 redstone ore. Needs an iron pickaxe or better. Found deep underground.",
-      "de_de": "Zerstöre 12× Redstone-Erz. Braucht mindestens eine Eisenspitzhacke. Tief unter der Erde zu finden.",
-      "fr_fr": "Cassez 12× minerai de redstone. Il faut au moins une pioche en fer. Se trouve en profondeur.",
-      "es_es": "Rompe 12× mena de redstone. Necesita un pico de hierro o mejor. Se encuentra a gran profundidad.",
-      "ja_jp": "レッドストーン鉱石12個の破壊をこなそう。鉄のツルハシ以上が必要。地下深くで見つかる。"
+      "en_us": "Put it to good use: throw 16 eggs. Chickens lay eggs.",
+      "de_de": "Setz es gut ein: Wirf 16× Ei. Hühner legen Eier.",
+      "fr_fr": "Faites-en bon usage : lancez 16× oeuf. Les poules pondent des œufs.",
+      "es_es": "Dale buen uso: lanza 16× huevo. Los pollos ponen huevos.",
+      "ja_jp": "役立てよう：卵16個の投てき。ニワトリが卵を産む。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:egg",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:leather",
+        "count": 16
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:fire_resistance",
+        "seconds": 240,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 28
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Orchard Order",
+      "de_de": "Auftrag: Obstgarten",
+      "fr_fr": "Commande : Verger",
+      "es_es": "Pedido: Huerto",
+      "ja_jp": "果樹園の注文"
+    },
+    "description": {
+      "en_us": "Eat 16 melon slices and collect 32 sweet berries. Look in jungles. Look in taigas.",
+      "de_de": "Iss 16× Melonenscheibe und sammle 32× Süßbeeren. Suche in Dschungeln. Suche in Taigas.",
+      "fr_fr": "Mangez 16× tranche de pastèque et récoltez 32× baies sucrées. Cherchez dans les jungles. Cherchez dans les taïgas.",
+      "es_es": "Come 16× rodaja de sandía y recoge 32× bayas dulces. Busca en junglas. Busca en taigas.",
+      "ja_jp": "スイカの薄切り16個の実食とスイートベリー32個の収集をこなそう。ジャングルを探そう。タイガを探そう。"
+    },
+    "category": "generated",
+    "sort": 11,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:consume_item",
+        "item": "minecraft:melon_slice",
+        "count": 16
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:sweet_berries",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 38
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Redstone Ore Dig",
+      "de_de": "Grabung: Redstone-Erz",
+      "fr_fr": "Fouille : minerai de redstone",
+      "es_es": "Excavación de mena de redstone",
+      "ja_jp": "レッドストーン鉱石掘り"
+    },
+    "description": {
+      "en_us": "Grab your tools: mine 12 redstone ore. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Pack dein Werkzeug ein: Baue 12× Redstone-Erz ab. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Prenez vos outils : minez 12× minerai de redstone. Se trouve en profondeur. Il faut au moins une pioche en fer.",
+      "es_es": "Coge tus herramientas: mina 12× mena de redstone. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
+      "ja_jp": "道具を持って出かけよう：レッドストーン鉱石12個の採掘。地下深くで見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
     "sort": 12,
@@ -259,122 +228,85 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:gold_ingot",
-        "count": 8
+        "item": "minecraft:obsidian",
+        "count": 11
       },
       {
         "type": "justquests:xp",
-        "amount": 46
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Winter Prep",
-      "de_de": "Wintervorbereitung",
-      "fr_fr": "Préparatifs d'hiver",
-      "es_es": "Preparativos de invierno",
-      "ja_jp": "冬支度"
-    },
-    "description": {
-      "en_us": "Get ready for the cold: break 48 ice and breed 8 sheep. Look in snowy biomes. Sheep breed with wheat.",
-      "de_de": "Mach dich bereit für die Kälte: Zerstöre 48× Eis und züchte 8× Schaf. Suche in verschneiten Biomen. Schafe vermehren sich mit Weizen.",
-      "fr_fr": "Préparez-vous au froid : cassez 48× glace et élevez 8× mouton. Cherchez dans les biomes enneigés. Les moutons se reproduisent avec du blé.",
-      "es_es": "Prepárate para el frío: rompe 48× hielo y cría 8× oveja. Busca en biomas nevados. Las ovejas se reproducen con trigo.",
-      "ja_jp": "寒さに備えよう：氷48個の破壊とヒツジ8匹の繁殖。雪のバイオームを探そう。ヒツジは小麦で繁殖する。"
-    },
-    "category": "generated",
-    "sort": 15,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:ice",
-        "count": 48
-      },
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:sheep",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 24
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 75
+        "amount": 39
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Drowned Trouble",
-      "de_de": "Ärger: Ertrunkener",
-      "fr_fr": "Ennuis : noyé",
-      "es_es": "Problema: ahogado",
-      "ja_jp": "ドラウンド騒動"
+      "en_us": "Break Cobwebs",
+      "de_de": "Spinnennetz abtragen",
+      "fr_fr": "Casser : toile d'araignée",
+      "es_es": "Romper telaraña",
+      "ja_jp": "クモの巣を壊そう"
     },
     "description": {
-      "en_us": "Defeat 12 drowned. Look in and near oceans. They spawn at night and in dark caves.",
-      "de_de": "Besiege 12× Ertrunkener. Suche in und an Ozeanen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Vainquez 12× noyé. Cherchez dans les océans et à proximité. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Derrota 12× ahogado. Busca en los océanos y cerca de ellos. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "ドラウンド12体の討伐をこなそう。海の中や近くを探そう。夜や暗い洞窟に出現する。"
+      "en_us": "Break 20 cobwebs. Cut them with a sword or shears. Found in abandoned mineshafts.",
+      "de_de": "Zerstöre 20× Spinnennetz. Schneide sie mit einem Schwert oder einer Schere. In verlassenen Minen zu finden.",
+      "fr_fr": "Cassez 20× toile d'araignée. Coupez-les avec une épée ou des cisailles. Se trouve dans les puits de mine abandonnés.",
+      "es_es": "Rompe 20× telaraña. Córtalas con una espada o tijeras. Se encuentra en minas abandonadas.",
+      "ja_jp": "クモの巣20個の破壊をこなそう。剣かハサミで切る。廃坑で見つかる。"
     },
     "category": "generated",
-    "sort": 17,
+    "sort": 13,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:drowned",
-        "count": 12
+        "type": "justquests:mine_block",
+        "block": "minecraft:cobweb",
+        "count": 20
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 6
+        "item": "minecraft:sugar",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:golden_apple",
+        "count": 1
       },
       {
         "type": "justquests:xp",
-        "amount": 70
+        "amount": 41
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Raw Salmon Pickup",
-      "de_de": "Abholung: Roher Lachs",
-      "fr_fr": "Ramassage : saumon cru",
-      "es_es": "Recogida de salmón crudo",
-      "ja_jp": "生鮭の回収"
+      "en_us": "Enderman Trouble",
+      "de_de": "Ärger: Enderman",
+      "fr_fr": "Ennuis : enderman",
+      "es_es": "Problema: enderman",
+      "ja_jp": "エンダーマン騒動"
     },
     "description": {
-      "en_us": "Pick up 16 raw salmon. Use a fishing rod.",
-      "de_de": "Hebe 16× Roher Lachs auf. Benutze eine Angel.",
-      "fr_fr": "Ramassez 16× saumon cru. Utilisez une canne à pêche.",
-      "es_es": "Recolecta 16× salmón crudo. Usa una caña de pescar.",
-      "ja_jp": "生鮭16個の回収をこなそう。釣竿を使う。"
+      "en_us": "Hunt 6 endermen. They spawn at night and in dark caves.",
+      "de_de": "Jage 6× Enderman. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Chassez 6× enderman. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Caza 6× enderman. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "エンダーマン6体の狩猟をこなそう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 22,
+    "sort": 15,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:salmon",
-        "count": 16
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:enderman",
+        "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 16
+        "item": "minecraft:baked_potato",
+        "count": 32
       },
       {
         "type": "justquests:give_item",
@@ -383,7 +315,85 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 190
+        "amount": 80
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Market Fair",
+      "de_de": "Jahrmarkt",
+      "fr_fr": "Foire du marché",
+      "es_es": "Feria del mercado",
+      "ja_jp": "市場の縁日"
+    },
+    "description": {
+      "en_us": "The fair opens soon: make 6 dried kelp blocks and breed 8 pigs. Look in and near oceans. Pigs breed with carrots, potatoes or beetroots.",
+      "de_de": "Der Markt öffnet bald: Fertige 6× Getrockneter Seetangblock an und züchte 8× Schwein. Suche in und an Ozeanen.",
+      "fr_fr": "La foire ouvre bientôt : façonnez 6× bloc d'algues séchées et élevez 8× cochon. Cherchez dans les océans et à proximité.",
+      "es_es": "La feria abre pronto: haz 6× bloque de algas secas y cría 8× cerdo. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "もうすぐお祭りが始まる：乾燥した昆布ブロック6個の製作とブタ8匹の繁殖。海の中や近くを探そう。ブタはニンジン、ジャガイモ、ビートルートで繁殖する。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:dried_kelp_block",
+        "count": 6
+      },
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:pig",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 13
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 55
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Red Sandstone Workshop",
+      "de_de": "Werkstatt: Roter Sandstein",
+      "fr_fr": "Atelier : grès rouge",
+      "es_es": "Taller de arenisca roja",
+      "ja_jp": "赤い砂岩工房"
+    },
+    "description": {
+      "en_us": "Craft 32 red sandstone. Recipe: four red sand. Look in badlands.",
+      "de_de": "Stelle 32× Roter Sandstein her. Rezept: Vier roter Sand. Suche in Tafelbergen.",
+      "fr_fr": "Fabriquez 32× grès rouge. Recette : quatre sables rouges. Cherchez dans les badlands.",
+      "es_es": "Fabrica 32× arenisca roja. Receta: cuatro de arena roja. Busca en tierras baldías.",
+      "ja_jp": "赤い砂岩32個の作成をこなそう。レシピ：赤い砂4個。荒野を探そう。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:red_sandstone",
+        "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 110
       }
     ]
   }

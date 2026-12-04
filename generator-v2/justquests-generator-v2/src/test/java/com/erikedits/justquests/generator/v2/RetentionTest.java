@@ -41,7 +41,7 @@ class RetentionTest {
             assertTrue(r.retained().contains(q), "claimed quest must be retained");
             assertFalse(r.removed().contains(q));
             assertEquals(def, g.servedQuests().get(q), "definition must stay identical so progress keeps counting");
-            assertEquals(5 + 1, g.servedQuests().size(), "retained quests do not reduce the new set");
+            assertEquals(5 + 1, TestSupport.boardSlots(g.servedQuests()), "retained quests do not reduce the new set");
             assertEquals(ClaimResult.ALREADY_YOURS, g.tryClaim(q, P));
         }
         g.onComplete(q, P);
@@ -162,7 +162,7 @@ class RetentionTest {
         host.store.files.put("generator_v2.json", state.toString());
         QuestGeneratorV2 g2 = new QuestGeneratorV2(host, TestSupport.config(Difficulty.NORMAL, 5));
         g2.start(Map.of());
-        assertEquals(5, g2.servedQuests().size());
+        assertEquals(5, TestSupport.boardSlots(g2.servedQuests()));
     }
 
     @Test

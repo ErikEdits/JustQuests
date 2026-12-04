@@ -31,12 +31,17 @@ class OldVersionTest {
     private static final List<String> V1205 = List.of("minecraft:armadillo");
     private static final List<String> V121 = List.of("minecraft:bogged", "minecraft:breeze", "minecraft:copper_grate",
         "minecraft:copper_door");
-    private static final List<String> V1214 = List.of("minecraft:pale_oak_log");
+    private static final List<String> V1214 = List.of("minecraft:pale_oak_log", "minecraft:pale_moss_block",
+        "minecraft:resin_clump");
+    /** 0.6.5: the spring drop (1.21.5) and happy ghasts (1.21.6). */
+    private static final List<String> V1215 = List.of("minecraft:firefly_bush", "minecraft:leaf_litter",
+        "minecraft:cactus_flower", "minecraft:white_harness", "minecraft:dried_ghast");
     private static final List<String> V119 = List.of("minecraft:mangrove_log", "minecraft:mud", "minecraft:frog",
         "minecraft:packed_mud", "minecraft:mud_bricks", "minecraft:sculk", "minecraft:sculk_sensor",
         "minecraft:mangrove_roots");
 
-    private static final List<String> AFTER_1_21_3 = V1214;
+    private static final List<String> AFTER_1_21_4 = V1215;
+    private static final List<String> AFTER_1_21_3 = concat(V1214, AFTER_1_21_4);
     private static final List<String> AFTER_1_20_6 = concat(V121, AFTER_1_21_3);
     private static final List<String> AFTER_1_20_4 = concat(V1205, AFTER_1_20_6);
     private static final List<String> AFTER_1_19_4 = concat(V120, AFTER_1_20_4);
@@ -53,7 +58,7 @@ class OldVersionTest {
             new Object[]{"1.20.6", AFTER_1_20_6},
             new Object[]{"1.21.1", AFTER_1_21_3},
             new Object[]{"1.21.3", AFTER_1_21_3},
-            new Object[]{"1.21.4", List.of()},
+            new Object[]{"1.21.4", AFTER_1_21_4},
             new Object[]{"1.21.10", List.of()},
             new Object[]{"26.1", List.of()});
     }
@@ -85,7 +90,7 @@ class OldVersionTest {
             for (long seed = 1; seed <= 40; seed++) {
                 Generation.Result r = TestSupport.generate(h, TestSupport.config(d, 20), TestSupport.unlockedProgression(h),
                     seed * 7919L, 20);
-                assertEquals(20, r.drafts().size(), version + " " + d + " seed " + seed + " did not fill the set");
+                assertEquals(20, TestSupport.slots(r.drafts()), version + " " + d + " seed " + seed + " did not fill the set");
                 for (QuestDraft q : r.drafts()) {
                     for (QuestDraft.Objective o : q.objectives) {
                         used.add(o.c().target());
@@ -106,7 +111,7 @@ class OldVersionTest {
 
     @Test
     void newestContentIsAvailableOnNewVersions() {
-        for (String v : new String[]{"1.21.4", "1.21.10", "26.1"}) {
+        for (String v : new String[]{"1.21.10", "26.1"}) {
             FakeHost h = host(v);
             Generation.Result r = TestSupport.generate(h, TestSupport.config(Difficulty.NORMAL, 20),
                 TestSupport.unlockedProgression(h), 1L, 20);
@@ -127,7 +132,7 @@ class OldVersionTest {
             FakeHost h = host(v);
             Generation.Result r = TestSupport.generate(h, TestSupport.config(Difficulty.NORMAL, 20),
                 TestSupport.unlockedProgression(h), 3L, 20);
-            assertEquals(20, r.drafts().size(), "version " + v);
+            assertEquals(20, TestSupport.slots(r.drafts()), "version " + v);
             assertTrue(poolTargets(r).contains("minecraft:pale_oak_log"), "guard must be off for version " + v);
         }
     }

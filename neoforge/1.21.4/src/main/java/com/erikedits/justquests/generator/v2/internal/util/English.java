@@ -7,12 +7,12 @@ import java.util.Set;
 public final class English {
     /** Last words that are mass nouns or invariant plurals ("24 raw iron", "8 sheep"). */
     private static final Set<String> INVARIANT = new java.util.HashSet<>(java.util.Arrays.asList("iron", "gold", "copper", "coal", "cobblestone", "dirt", "sand",
-        "gravel", "clay", "wheat", "kelp", "bamboo", "cane", "beef", "mutton", "porkchop", "cod", "salmon", "dust",
+        "gravel", "clay", "wheat", "kelp", "bamboo", "cane", "beef", "mutton", "cod", "salmon", "dust",
         "lazuli", "quartz", "netherrack", "stone", "deepslate", "gunpowder", "leather", "string", "wool", "snow", "ice",
         "obsidian", "bread", "rice", "straw", "glass", "terracotta", "basalt", "blackstone", "tuff", "calcite", "andesite",
         "granite", "diorite", "sandstone", "sugar", "dough", "ore", "sheep", "fish", "silverfish", "debris", "scrap",
         "wart", "meal", "cocoa", "pasta", "stew", "soup", "cider", "juice", "milk", "honey", "slime", "moss", "mud",
-        "concrete", "powder", "chocolate", "tea", "custard", "salad", "steak", "bacon", "ham", "limestone", "asurine",
+        "concrete", "powder", "chocolate", "tea", "custard", "salad", "bacon", "ham", "limestone", "asurine",
         "crimsite", "ochrum", "veridium", "scoria", "scorchia", "zinc", "brass", "cabbage", "chicken", "rabbit", "squid",
         "cheesecake", "compost", "soil", "grass", "purpur", "prismarine", "shrub", "cactus", "seagrass", "coral",
         "firewood", "flesh", "ink", "wood", "alloy", "meat", "sulfur", "paper", "flint", "charcoal", "fruit", "cream",
@@ -69,6 +69,14 @@ public final class English {
         if (name == null || name.isEmpty()) {
             return name;
         }
+        // 0.6.5: "lily of the valley" -> "lilies of the valley", "block of iron" -> "blocks of iron"
+        int of = name.indexOf(" of ");
+        if (of < 0) {
+            of = name.indexOf(" o' ");
+        }
+        if (of > 0) {
+            return plural(name.substring(0, of), entity) + name.substring(of);
+        }
         int sp = name.lastIndexOf(' ');
         String head = sp < 0 ? "" : name.substring(0, sp + 1);
         String last = sp < 0 ? name : name.substring(sp + 1);
@@ -101,6 +109,59 @@ public final class English {
 
     private static String keepCase(String word, String suffix) {
         return word.isEmpty() || Character.isLowerCase(word.charAt(word.length() - 1)) ? suffix : suffix.toUpperCase(Locale.ROOT);
+    }
+
+    /** Mass nouns that take no "a": one of them is "1 gunpowder", not "a gunpowder" (0.6.5). */
+    private static final Set<String> NO_ARTICLE;
+
+    static {
+        Set<String> s = new java.util.HashSet<>(INVARIANT);
+        s.removeAll(Set.of("porkchop", "cod", "salmon", "sheep", "fish", "silverfish", "chicken", "rabbit", "squid",
+            "cabbage", "cheesecake", "salad", "cactus", "shrub", "coral", "steak", "ham", "stew", "soup", "cider", "juice",
+            "tea", "custard"));
+        NO_ARTICLE = Set.copyOf(s);
+    }
+
+    /** Last words of things that come in pairs ("a pair of diamond boots"). */
+    private static final Set<String> PAIRS = Set.of("boots", "leggings", "shears");
+    /** Last words of food served in a bowl ("3 bowls of mushroom stew"). */
+    private static final Set<String> BOWLS = Set.of("stew", "soup");
+
+    /**
+     * An amount of a thing in a sentence (0.6.5): "a wolf", "16 wolves", "a pair of diamond boots", "3 bowls of
+     * rabbit stew", "one gunpowder" (a mass noun takes no "a").
+     *
+     * @param singular the name in a sentence (lower case), one of them
+     * @param plural   the plural in a sentence
+     * @param count    how many
+     * @return the words for the amount and the thing
+     */
+    public static String counted(String singular, String plural, int count) {
+        String last = lastWord(singular);
+        if (PAIRS.contains(last)) {
+            return count == 1 ? "a pair of " + singular : count + " pairs of " + singular;
+        }
+        if (BOWLS.contains(last)) {
+            return count == 1 ? "a bowl of " + singular : count + " bowls of " + singular;
+        }
+        if (count == 1) {
+            // "one netherite scrap", "one emerald ore": a mass noun takes no "a"
+            return NO_ARTICLE.contains(last) ? "one " + singular : withArticle(singular);
+        }
+        return count + " " + plural;
+    }
+
+    private static String lastWord(String s) {
+        if (s == null) {
+            return "";
+        }
+        String t = s.trim();
+        int of = t.indexOf(" of ");
+        if (of > 0) {
+            t = t.substring(0, of);
+        }
+        int sp = t.lastIndexOf(' ');
+        return (sp < 0 ? t : t.substring(sp + 1)).toLowerCase(Locale.ROOT);
     }
 
     /** "a wolf" / "an ocelot". */

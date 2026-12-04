@@ -44,9 +44,7 @@
         "{Name}作り",
         "{Name}の依頼",
         "{Name}の量産",
-        "{Name}を組み立てよう",
         "{Name}のリクエスト",
-        "{Name}の組み立て",
         "{Name}のクラフト"
       ],
       "smelt_item": [
@@ -55,7 +53,6 @@
         "{Name}製錬所",
         "アツアツの{Name}",
         "{Name}のまとめ焼き",
-        "かまど：{Name}",
         "{Name}の熱",
         "{Name}に火を入れよう"
       ],
@@ -85,7 +82,6 @@
       ],
       "tame_animal": [
         "新しい友達",
-        "{Name}を飼いならそう",
         "{Name}の相棒",
         "{Name}使い",
         "忠実な{Name}",
@@ -96,7 +92,6 @@
         "{Name}を味わおう",
         "{Name}の試食",
         "{Name}でおやつ",
-        "{Name}で一休み",
         "{Name}ランチ",
         "{Name}が食べたい",
         "{Name}の食事",
@@ -109,7 +104,6 @@
         "{Name}プロジェクト",
         "{Name}工事",
         "{Name}のレイアウト",
-        "飾りつけ：{Name}",
         "{Name}の建設",
         "{Name}デザイン"
       ],
@@ -144,14 +138,12 @@
       ],
       "trade_villager": [
         "{Name}の取引",
-        "市場：{Name}",
         "{Name}を買おう",
         "{Name}のお買い得",
         "{Name}の商談"
       ],
       "brew_potion": [
         "{Name}の醸造",
-        "錬金術：{Name}",
         "{Name}の仕込み",
         "醸造の注文"
       ],
@@ -159,12 +151,10 @@
         "{Name}の配達",
         "{Name}を届けよう",
         "{Name}の出荷",
-        "{Name}の補給",
         "{Name}の納品"
       ],
       "find_biome": [
         "{Name}探検",
-        "{Name}を探索",
         "{Name}への旅",
         "{Name}の偵察"
       ],
@@ -177,14 +167,30 @@
       "cut_item": [
         "{Name}を刻もう",
         "{Name}の下ごしらえ",
-        "まな板：{Name}",
         "{Name}の薄切り"
       ],
       "cook_item": [
         "{Name}を作ろう",
         "{Name}の厨房",
-        "シェフ：{Name}",
         "{Name}の注文"
+      ],
+      "stat": [
+        "{Name}の練習",
+        "{Name}チャレンジ"
+      ],
+      "interact_entity": [
+        "{Name}のお世話",
+        "{Name}の面倒を見よう",
+        "{Name}を訪ねて"
+      ],
+      "use_block": [
+        "{Name}の当番",
+        "{Name}の仕事"
+      ],
+      "anvil_item": [
+        "金床仕事",
+        "{Name}の修理",
+        "鍛冶の腕前"
       ]
     },
     "phrases": {
@@ -260,6 +266,18 @@
       ],
       "cook_item": [
         "{name}{count}個の調理"
+      ],
+      "stat": [
+        "{name}{count}回"
+      ],
+      "interact_entity": [
+        "{name}{count}匹とのふれあい"
+      ],
+      "use_block": [
+        "{name}{count}回の使用"
+      ],
+      "anvil_item": [
+        "金床で{name}{count}個の修理"
       ]
     },
     "variants": {
@@ -289,7 +307,6 @@
           "{name}{count}個の飲用"
         ],
         "titles": [
-          "{Name}で一休み",
           "{Name}を味わおう",
           "{Name}で乾杯"
         ]
@@ -305,11 +322,219 @@
           "{Name}キッチン",
           "{Name}の注文"
         ]
+      },
+      "jump": {
+        "phrases": [
+          "ジャンプ{count}回"
+        ],
+        "titles": [
+          "跳んでみよう",
+          "ジャンプ三昧",
+          "ジャンプ特訓"
+        ]
+      },
+      "walk": {
+        "phrases": [
+          "{count}ブロックの歩行"
+        ],
+        "titles": [
+          "長い散歩",
+          "徒歩の旅",
+          "ウォーキング"
+        ]
+      },
+      "sprint": {
+        "phrases": [
+          "{count}ブロックのダッシュ"
+        ],
+        "titles": [
+          "ダッシュ特訓",
+          "全速力",
+          "短距離走"
+        ]
+      },
+      "swim": {
+        "phrases": [
+          "{count}ブロックの水泳"
+        ],
+        "titles": [
+          "水泳の練習",
+          "遠泳",
+          "水の中へ"
+        ]
+      },
+      "boat": {
+        "phrases": [
+          "ボートで{count}ブロックの移動"
+        ],
+        "titles": [
+          "ボートの旅",
+          "ボートをこごう",
+          "川下り"
+        ]
+      },
+      "ride": {
+        "phrases": [
+          "ウマで{count}ブロックの移動"
+        ],
+        "titles": [
+          "乗馬",
+          "鞍をつけて",
+          "ポニー急便"
+        ]
+      },
+      "climb": {
+        "phrases": [
+          "{count}ブロックの登はん"
+        ],
+        "titles": [
+          "登はんの練習",
+          "はしごを上れ",
+          "ツタ登り"
+        ]
+      },
+      "fly": {
+        "phrases": [
+          "エリトラで{count}ブロックの飛行"
+        ],
+        "titles": [
+          "空へ",
+          "エリトラ飛行",
+          "空のグライダー"
+        ]
+      },
+      "sleep": {
+        "phrases": [
+          "ベッドで{count}回の睡眠"
+        ],
+        "titles": [
+          "おやすみ",
+          "いい夢を",
+          "ひと休み"
+        ]
+      },
+      "bell": {
+        "phrases": [
+          "鐘を{count}回鳴らすこと"
+        ],
+        "titles": [
+          "鐘を鳴らそう",
+          "鐘つき係",
+          "村の警報"
+        ]
+      },
+      "noteblock": {
+        "phrases": [
+          "音符ブロック{count}回の演奏"
+        ],
+        "titles": [
+          "音楽を奏でよう",
+          "音符ブロックの調べ",
+          "小さな演奏会"
+        ]
+      },
+      "cake": {
+        "phrases": [
+          "ケーキ{count}切れ"
+        ],
+        "titles": [
+          "ケーキの時間",
+          "ケーキひと切れ",
+          "パーティーケーキ"
+        ]
+      },
+      "shear": {
+        "phrases": [
+          "{name}{count}匹の毛刈り"
+        ],
+        "titles": [
+          "毛刈りの日",
+          "羊毛の収穫",
+          "羊の毛刈り職人"
+        ]
+      },
+      "milk": {
+        "phrases": [
+          "{name}{count}匹の乳しぼり"
+        ],
+        "titles": [
+          "乳しぼりの時間",
+          "しぼりたてミルク",
+          "酪農当番"
+        ]
+      },
+      "brush": {
+        "phrases": [
+          "{name}{count}匹のブラッシング"
+        ],
+        "titles": [
+          "やさしくブラッシング",
+          "ウロコ集め",
+          "アルマジロのお世話"
+        ]
+      },
+      "talk": {
+        "phrases": [
+          "{name}{count}人との会話"
+        ],
+        "titles": [
+          "村でおしゃべり",
+          "ご近所さんに会おう",
+          "親しい訪問"
+        ]
+      },
+      "stew": {
+        "phrases": [
+          "{name}{count}匹からキノコシチュー"
+        ],
+        "titles": [
+          "ムーシュルームのランチ",
+          "ひづめのシチュー"
+        ]
+      },
+      "compost": {
+        "phrases": [
+          "コンポスターへの{count}回の投入"
+        ],
+        "titles": [
+          "堆肥づくり",
+          "庭の堆肥",
+          "コンポスターに餌を"
+        ]
+      },
+      "honey": {
+        "phrases": [
+          "巣箱からのハチミツ{count}回の採取"
+        ],
+        "titles": [
+          "ハチミツの収穫",
+          "甘いハチミツ",
+          "養蜂家の一日"
+        ]
+      },
+      "rename": {
+        "phrases": [
+          "金床で{name}{count}個の命名"
+        ],
+        "titles": [
+          "命名の日",
+          "名前をつけよう",
+          "名札職人"
+        ]
+      },
+      "repair": {
+        "phrases": [
+          "金床で{name}{count}個の修理"
+        ],
+        "titles": [
+          "金床仕事",
+          "ツルハシの修理",
+          "鍛冶の腕前"
+        ]
       }
     },
     "fallbackTitles": [
       "{Name}のタスク",
-      "{Name}の仕事",
       "{Name}のおつかい",
       "{Name}の任務",
       "{Name}ミッション",
@@ -318,15 +543,119 @@
     "comboTitles": [
       "{Family}の注文",
       "{Family}のおつかい",
-      "{Family}の仕事",
       "{Family}の物資",
       "{Family}の任務",
       "{Family}の雑用"
     ],
+    "leads": {
+      "collect_item": [
+        "蓄えが足りない：{list}",
+        "備えておこう：{list}",
+        "倉庫が補充を待っている：{list}"
+      ],
+      "mine_block": [
+        "掘りに行こう：{list}",
+        "道具を持って出かけよう：{list}"
+      ],
+      "craft_item": [
+        "工房が必要としている：{list}",
+        "作業台の出番だ：{list}",
+        "クラフトの時間：{list}"
+      ],
+      "smelt_item": [
+        "かまどに火を入れよう：{list}",
+        "かまどを休ませるな：{list}"
+      ],
+      "kill_mob": [
+        "辺りの安全を守ろう：{list}",
+        "住民が助けを求めている：{list}",
+        "一掃する時だ：{list}"
+      ],
+      "breed_animal": [
+        "農場に動物が足りない：{list}",
+        "農場を大きくしよう：{list}"
+      ],
+      "tame_animal": [
+        "新しい友達を作ろう：{list}"
+      ],
+      "consume_item": [
+        "ひと休みしよう：{list}",
+        "ごほうびの時間：{list}"
+      ],
+      "place_block": [
+        "すてきな物を建てよう：{list}",
+        "建築の時間：{list}"
+      ],
+      "enchant_item": [
+        "少し魔法が必要だ：{list}"
+      ],
+      "use_item": [
+        "役立てよう：{list}"
+      ],
+      "fish_item": [
+        "水辺で静かな一日：{list}"
+      ],
+      "trade_villager": [
+        "いい取引をしよう：{list}"
+      ],
+      "brew_potion": [
+        "醸造台が待っている：{list}"
+      ],
+      "submit_item": [
+        "誰かが待っている：{list}"
+      ],
+      "find_biome": [
+        "探検に出かけよう：{list}"
+      ],
+      "find_structure": [
+        "うわさが道を示す：{list}"
+      ],
+      "cut_item": [
+        "キッチンの下ごしらえ：{list}"
+      ],
+      "cook_item": [
+        "今日の料理当番：{list}"
+      ],
+      "stat": [
+        "ちょっとした挑戦：{list}",
+        "今日はこれをやってみよう：{list}"
+      ],
+      "interact_entity": [
+        "手を貸そう：{list}"
+      ],
+      "use_block": [
+        "使ってみよう：{list}"
+      ],
+      "anvil_item": [
+        "金床が待っている：{list}"
+      ]
+    },
+    "chainTitles": [
+      "{Family}の物語",
+      "{Family}の伝説",
+      "{Family}の記録",
+      "{Family}の道"
+    ],
+    "chainLeads": {
+      "first": [
+        "最初の一歩：{list}",
+        "すべてはここから：{list}"
+      ],
+      "next": [
+        "次の段階：{list}",
+        "ここまでお見事。次は：{list}"
+      ],
+      "final": [
+        "最後の段階：{list}",
+        "最後の仕事：{list}"
+      ]
+    },
     "sentences": {
       "tag": "{noun}なら種類は問わない。",
       "dimension": "{dimension}で見つかる。",
-      "list": "{list}をこなそう"
+      "list": "{list}をこなそう",
+      "recipe": "レシピ：{hint}",
+      "chainNext": "達成すると次の章が解放される。"
     },
     "tools": {
       "stone": "石のツルハシ以上が必要",
@@ -351,7 +680,7 @@
       "savanna": "サバンナを探そう。",
       "badlands": "荒野を探そう。",
       "mountains": "山を探そう。",
-      "plains": "平原によくある。",
+      "plains": "平原を探そう。",
       "flower_forest": "花の森に一番多い。",
       "dark_forest": "暗い森にたくさんある。",
       "mushroom_fields": "キノコ島を探そう。",
@@ -489,6 +818,9 @@
       "storage_blocks": "宝物庫",
       "deliveries": "配達",
       "landmarks": "名所",
+      "exercise": "運動",
+      "journeys": "旅",
+      "home_life": "我が家",
       "mek_osmium": "オスミウム",
       "mek_tin": "錫",
       "mek_lead": "鉛",
@@ -1500,12 +1832,12 @@
     "Use a glass bottle on a full hive.": "満タンの巣にガラス瓶を使う。",
     "Bees breed with flowers.": "ミツバチは花で繁殖する。",
     "Cows breed with wheat.": "ウシは小麦で繁殖する。",
-    "Cook raw beef.": "生の牛肉を焼く。",
+    "Raw beef cooks in a furnace, smoker or on a campfire.": "生の牛肉はかまど・燻製器・焚き火で焼ける。",
     "Pigs breed with carrots, potatoes or beetroots.": "ブタはニンジン、ジャガイモ、ビートルートで繁殖する。",
-    "Cook raw porkchops.": "生の豚肉を焼く。",
+    "Raw porkchops cook in a furnace, smoker or on a campfire.": "生の豚肉はかまど・燻製器・焚き火で焼ける。",
     "Chickens breed with seeds.": "ニワトリは種で繁殖する。",
     "Chickens lay eggs over time.": "ニワトリはときどき卵を産む。",
-    "Cook raw chicken.": "生の鶏肉を焼く。",
+    "Raw chicken cooks in a furnace, smoker or on a campfire.": "生の鶏肉はかまど・燻製器・焚き火で焼ける。",
     "Sheep breed with wheat.": "ヒツジは小麦で繁殖する。",
     "Shear sheep.": "ヒツジの毛を刈る。",
     "Rabbits breed with carrots or dandelions.": "ウサギはニンジンかタンポポで繁殖する。",
@@ -1525,8 +1857,14 @@
     "Tame parrots with seeds.": "種でオウムを飼いならす。",
     "Squid drop ink sacs.": "イカはイカスミを落とす。",
     "Glow squid live in dark water.": "ヒカリイカは暗い水中にいる。",
+    "Zombies drop rotten flesh.": "ゾンビは腐った肉を落とす。",
+    "Skeletons drop bones.": "スケルトンは骨を落とす。",
     "Skeletons drop arrows.": "スケルトンは矢を落とす。",
+    "Spiders drop string.": "クモは糸を落とす。",
+    "Spiders drop spider eyes.": "クモはクモの目を落とす。",
+    "Creepers drop gunpowder.": "クリーパーは火薬を落とす。",
     "Five gunpowder and four sand.": "火薬5個と砂4個。",
+    "Endermen drop ender pearls.": "エンダーマンはエンダーパールを落とす。",
     "Coal or charcoal on a stick.": "棒の上に石炭か木炭。",
     "Build with oak planks.": "オークの板材で建てる。",
     "Three wheat make a loaf.": "小麦3個でパンが1個できる。",
@@ -1571,6 +1909,7 @@
     "Golden apples can be eaten any time.": "金のリンゴはいつでも食べられる。",
     "Baby turtles drop a scute when they grow up.": "子ガメは大人になるとウロコを落とす。",
     "They hide in infested stone in mountains and strongholds.": "山や要塞の虫食い石に隠れている。",
+    "Phantoms come after three nights without sleep.": "ファントムは3晩眠らないとやって来る。",
     "Piglins attack players without gold armor.": "ピグリンは金の防具を着ていないプレイヤーを襲う。",
     "Nether gold ore drops gold nuggets.": "ネザー金鉱石から金塊が出る。",
     "Fossils in soul sand valleys.": "ソウルサンドの谷の化石から。",
@@ -1594,7 +1933,6 @@
     "Any enchantment counts.": "エンチャントの種類は問わない。",
     "Shovel snow and throw the snowballs.": "雪を掘って雪玉を投げる。",
     "Chickens lay eggs.": "ニワトリが卵を産む。",
-    "Endermen drop ender pearls.": "エンダーマンはエンダーパールを落とす。",
     "Use bone meal on crops or grass.": "作物や草に骨粉を使う。",
     "Craft rockets from paper and gunpowder.": "紙と火薬でロケット花火を作る。",
     "Brew an Awkward Potion with sugar.": "奇妙なポーションに砂糖を加えて醸造する。",
@@ -1608,6 +1946,34 @@
     "Fletchers sell arrows for emeralds.": "矢師はエメラルドで矢を売っている。",
     "Clerics sell redstone for emeralds.": "聖職者はエメラルドでレッドストーンを売っている。",
     "Hand them in with the quest book or /quest submit.": "クエストブックか /quest submit で納品しよう。",
+    "Every jump counts, anywhere.": "どこでもジャンプは数に入る。",
+    "Swim in any water.": "どこの水で泳いでもよい。",
+    "Ladders, vines and scaffolding count.": "はしご、ツタ、足場が使える。",
+    "Craft a boat from five planks.": "板材5枚でボートを作ろう。",
+    "Tame a horse and saddle it.": "ウマを手なずけて鞍をつけよう。",
+    "Elytra come from End cities.": "エリトラはエンドシティで手に入る。",
+    "Lie down in a bed at night.": "夜にベッドで横になろう。",
+    "Make a note block from planks and redstone.": "板材とレッドストーンダストで音符ブロックを作ろう。",
+    "A cake needs milk, sugar, an egg and wheat.": "ケーキには牛乳、砂糖、卵、小麦が必要。",
+    "Right-click a villager to talk.": "村人を右クリックして話そう。",
+    "Sheep regrow wool by eating grass.": "ヒツジは草を食べると毛が戻る。",
+    "Use an empty bucket on a cow.": "空のバケツをウシに使おう。",
+    "Use an empty bucket on a goat.": "空のバケツをヤギに使おう。",
+    "Use a bowl on a mooshroom.": "ムーシュルームにボウルを使おう。",
+    "Brush armadillos for scutes.": "アルマジロをブラッシングするとウロコが取れる。",
+    "Six armadillo scutes.": "アルマジロのウロコ6個。",
+    "Seeds, leaves and crops all fill it.": "種、葉、作物で満たせる。",
+    "Combine it with iron ingots or a second one.": "鉄インゴットかもう1本と組み合わせよう。",
+    "Name tags come from fishing, chests and librarians.": "名札は釣り、チェスト、司書から手に入る。",
+    "Breezes drop breeze rods.": "ブリーズはブリーズロッドを落とす。",
+    "One breeze rod makes four wind charges.": "ブリーズロッド1本でウィンドチャージ4個。",
+    "Trial spawners drop trial keys.": "試練のスポナーは試練の鍵を落とす。",
+    "Iron ingots, a crafting table, redstone and a dropper.": "鉄インゴット、作業台、レッドストーンダスト、ドロッパー。",
+    "String and leather.": "糸と革。",
+    "A creaking heart grows resin when its creaking is hit.": "クリーキングが攻撃されるとクリーキングの心臓に樹脂ができる。",
+    "It covers the ground in forests.": "森の地面に積もっている。",
+    "Cactus flowers grow on top of cacti.": "サボテンの花はサボテンの上に咲く。",
+    "Leather, glass and wool.": "革、ガラス、羊毛。",
     "Cabbage seeds come from wild cabbages on beaches.": "キャベツの種は砂浜の野生のキャベツから取れる。",
     "Nine cabbages fill a crate.": "キャベツ9個で木箱がいっぱいになる。",
     "Tomato seeds come from wild tomatoes in warm, dry biomes.": "トマトの種は暑く乾いたバイオームの野生のトマトから取れる。",
@@ -2333,8 +2699,10 @@
     "minecraft:anvil": "金床",
     "minecraft:apple": "リンゴ",
     "minecraft:armadillo": "アルマジロ",
+    "minecraft:armadillo_scute": "アルマジロのウロコ",
     "minecraft:armor_stand": "防具立て",
     "minecraft:arrow": "矢",
+    "minecraft:aviate_one_cm": "エリトラ飛行",
     "minecraft:axolotl": "ウーパールーパー",
     "minecraft:azure_bluet": "ヒナソウ",
     "minecraft:baked_potato": "ベイクドポテト",
@@ -2349,6 +2717,7 @@
     "minecraft:beetroot": "ビートルート",
     "minecraft:beetroot_seeds": "ビートルートの種",
     "minecraft:beetroot_soup": "ビートルートスープ",
+    "minecraft:bell_ring": "鐘",
     "minecraft:birch_log": "シラカバの原木",
     "minecraft:birch_sapling": "シラカバの苗木",
     "minecraft:black_dye": "黒色の染料",
@@ -2359,6 +2728,7 @@
     "minecraft:blaze_rod": "ブレイズロッド",
     "minecraft:blue_dye": "青色の染料",
     "minecraft:blue_orchid": "ヒスイラン",
+    "minecraft:boat_one_cm": "ボート移動",
     "minecraft:bogged": "ボグド",
     "minecraft:bone": "骨",
     "minecraft:bone_block": "骨ブロック",
@@ -2368,13 +2738,16 @@
     "minecraft:bow": "弓",
     "minecraft:bread": "パン",
     "minecraft:breeze": "ブリーズ",
+    "minecraft:breeze_rod": "ブリーズロッド",
     "minecraft:brewing_stand": "醸造台",
     "minecraft:brick": "レンガ",
     "minecraft:bricks": "レンガ",
     "minecraft:brown_mushroom": "茶色のキノコ",
     "minecraft:brown_mushroom_block": "茶色のキノコブロック",
     "minecraft:bucket": "バケツ",
+    "minecraft:bundle": "バンドル",
     "minecraft:cactus": "サボテン",
+    "minecraft:cactus_flower": "サボテンの花",
     "minecraft:cake": "ケーキ",
     "minecraft:calcite": "方解石",
     "minecraft:camel": "ラクダ",
@@ -2398,6 +2771,7 @@
     "minecraft:chorus_plant": "コーラスプラント",
     "minecraft:clay": "粘土",
     "minecraft:clay_ball": "粘土玉",
+    "minecraft:climb_one_cm": "登はん",
     "minecraft:clock": "時計",
     "minecraft:coal": "石炭",
     "minecraft:coal_block": "石炭ブロック",
@@ -2426,6 +2800,7 @@
     "minecraft:cow": "ウシ",
     "minecraft:cracked_deepslate_bricks": "ひび割れた深層岩レンガ",
     "minecraft:cracked_stone_bricks": "ひび割れた石レンガ",
+    "minecraft:crafter": "自動作業台",
     "minecraft:creeper": "クリーパー",
     "minecraft:crimson_forest": "真紅の森",
     "minecraft:crimson_fungus": "真紅のキノコ",
@@ -2462,11 +2837,13 @@
     "minecraft:dirt": "土",
     "minecraft:dispenser": "ディスペンサー",
     "minecraft:donkey": "ロバ",
+    "minecraft:dried_ghast": "乾燥したガスト",
     "minecraft:dried_kelp": "乾燥した昆布",
     "minecraft:dried_kelp_block": "乾燥した昆布ブロック",
     "minecraft:dripstone_block": "鍾乳石ブロック",
     "minecraft:dropper": "ドロッパー",
     "minecraft:drowned": "ドラウンド",
+    "minecraft:eat_cake_slice": "ケーキ",
     "minecraft:egg": "卵",
     "minecraft:emerald": "エメラルド",
     "minecraft:emerald_ore": "エメラルド鉱石",
@@ -2481,6 +2858,7 @@
     "minecraft:feather": "羽根",
     "minecraft:fermented_spider_eye": "発酵したクモの目",
     "minecraft:fire_resistance": "耐火のポーション",
+    "minecraft:firefly_bush": "ホタルの茂み",
     "minecraft:firework_rocket": "ロケット花火",
     "minecraft:fishing_rod": "釣竿",
     "minecraft:fletching_table": "矢細工台",
@@ -2524,6 +2902,7 @@
     "minecraft:honeycomb": "ハニカム",
     "minecraft:hopper": "ホッパー",
     "minecraft:horse": "ウマ",
+    "minecraft:horse_one_cm": "乗馬",
     "minecraft:husk": "ハスク",
     "minecraft:ice": "氷",
     "minecraft:ice_spikes": "樹氷",
@@ -2544,6 +2923,7 @@
     "minecraft:iron_sword": "鉄の剣",
     "minecraft:item_frame": "額縁",
     "minecraft:jukebox": "ジュークボックス",
+    "minecraft:jump": "ジャンプ",
     "minecraft:jungle_log": "ジャングルの原木",
     "minecraft:jungle_pyramid": "ジャングルの寺院",
     "minecraft:jungle_sapling": "ジャングルの苗木",
@@ -2554,6 +2934,7 @@
     "minecraft:lapis_lazuli": "ラピスラズリ",
     "minecraft:lapis_ore": "ラピスラズリ鉱石",
     "minecraft:lead": "リード",
+    "minecraft:leaf_litter": "落ち葉",
     "minecraft:leather": "革",
     "minecraft:leather_boots": "革のブーツ",
     "minecraft:leather_chestplate": "革の上着",
@@ -2587,6 +2968,7 @@
     "minecraft:mushroom_fields": "キノコ島",
     "minecraft:mushroom_stew": "キノコシチュー",
     "minecraft:mutton": "生の羊肉",
+    "minecraft:name_tag": "名札",
     "minecraft:nether_brick": "ネザーレンガ",
     "minecraft:nether_bricks": "ネザーレンガ",
     "minecraft:nether_gold_ore": "ネザー金鉱石",
@@ -2608,6 +2990,7 @@
     "minecraft:packed_ice": "氷塊",
     "minecraft:packed_mud": "固めた泥",
     "minecraft:painting": "絵画",
+    "minecraft:pale_moss_block": "色あせた苔ブロック",
     "minecraft:pale_oak_log": "ペールオークの原木",
     "minecraft:panda": "パンダ",
     "minecraft:paper": "紙",
@@ -2620,6 +3003,7 @@
     "minecraft:pillager": "ピリジャー",
     "minecraft:pillager_outpost": "ピリジャーの前哨基地",
     "minecraft:piston": "ピストン",
+    "minecraft:play_noteblock": "音符ブロック",
     "minecraft:pointed_dripstone": "鍾乳石",
     "minecraft:polished_andesite": "磨かれた安山岩",
     "minecraft:polished_blackstone": "磨かれたブラックストーン",
@@ -2664,6 +3048,7 @@
     "minecraft:redstone_ore": "レッドストーン鉱石",
     "minecraft:redstone_torch": "レッドストーントーチ",
     "minecraft:repeater": "レッドストーンリピーター",
+    "minecraft:resin_clump": "樹脂の塊",
     "minecraft:rotten_flesh": "腐った肉",
     "minecraft:salmon": "生鮭",
     "minecraft:sand": "砂",
@@ -2684,6 +3069,7 @@
     "minecraft:shulker_shell": "シュルカーの殻",
     "minecraft:silverfish": "シルバーフィッシュ",
     "minecraft:skeleton": "スケルトン",
+    "minecraft:sleep_in_bed": "睡眠",
     "minecraft:slime": "スライム",
     "minecraft:slime_ball": "スライムボール",
     "minecraft:smithing_table": "鍛冶台",
@@ -2704,6 +3090,7 @@
     "minecraft:spider": "クモ",
     "minecraft:spider_eye": "クモの目",
     "minecraft:sponge": "スポンジ",
+    "minecraft:sprint_one_cm": "ダッシュ",
     "minecraft:spruce_log": "トウヒの原木",
     "minecraft:spruce_sapling": "トウヒの苗木",
     "minecraft:spyglass": "望遠鏡",
@@ -2724,6 +3111,7 @@
     "minecraft:swamp_hut": "沼地の小屋",
     "minecraft:sweet_berries": "スイートベリー",
     "minecraft:swiftness": "俊敏のポーション",
+    "minecraft:swim_one_cm": "水泳",
     "minecraft:target": "的",
     "minecraft:terracotta": "テラコッタ",
     "minecraft:tnt": "TNT",
@@ -2731,12 +3119,15 @@
     "minecraft:trail_ruins": "旅路の遺跡",
     "minecraft:trapped_chest": "トラップチェスト",
     "minecraft:trial_chambers": "試練の間",
+    "minecraft:trial_key": "試練の鍵",
     "minecraft:tripwire_hook": "トリップワイヤーフック",
     "minecraft:tropical_fish": "熱帯魚",
     "minecraft:tuff": "凝灰岩",
     "minecraft:turtle": "カメ",
     "minecraft:turtle_scute": "カメのウロコ",
+    "minecraft:villager": "村人",
     "minecraft:vine": "ツタ",
+    "minecraft:walk_one_cm": "歩行",
     "minecraft:warped_forest": "歪んだ森",
     "minecraft:warped_fungus": "歪んだキノコ",
     "minecraft:warped_stem": "歪んだ幹",
@@ -2749,12 +3140,15 @@
     "minecraft:white_carpet": "白色のカーペット",
     "minecraft:white_dye": "白色の染料",
     "minecraft:white_glazed_terracotta": "白色の彩釉テラコッタ",
+    "minecraft:white_harness": "白色のハーネス",
     "minecraft:white_stained_glass": "白色の色付きガラス",
     "minecraft:white_terracotta": "白色のテラコッタ",
     "minecraft:white_wool": "白色の羊毛",
+    "minecraft:wind_charge": "ウィンドチャージ",
     "minecraft:witch": "ウィッチ",
     "minecraft:wither_skeleton": "ウィザースケルトン",
     "minecraft:wolf": "オオカミ",
+    "minecraft:wolf_armor": "オオカミの鎧",
     "minecraft:yellow_dye": "黄色の染料",
     "minecraft:zombie": "ゾンビ",
     "minecraft:zombie_villager": "村人ゾンビ",

@@ -124,6 +124,13 @@ public final class SetBuilder {
         this.quickLimit = level.quickLimit(balance.quickFraction);
     }
 
+    private boolean chains = true;
+
+    /** Whether this set may hold a quest chain (the owner's {@code generatorQuestChains}). */
+    public void chains(boolean on) {
+        chains = on;
+    }
+
     public Map<String, Long> relaxations() {
         return relaxations;
     }
@@ -169,6 +176,7 @@ public final class SetBuilder {
         }
         List<Slot> slots = planSlots(n, kept, totalSize, moddedShare, !keptQuick && balance.requireQuick);
         List<QuestDraft> accepted = new ArrayList<>();
+        addChain(slots, accepted, n);
         for (int i = 0; i < slots.size(); i++) {
             QuestDraft d = fillSlot(slots.get(i), i, null);
             if (d != null) {
@@ -188,6 +196,201 @@ public final class SetBuilder {
             }
         }
         return accepted;
+    }
+
+    // ------------------------------------------------------------------ quest chains (0.6.5)
+
+    /**
+     * Where a kind of goal stands in a chain that reads naturally: gather or hunt first, then process
+     * (smelt, cook, brew, cut), then make (craft, enchant, anvil), then use it up (place, eat, hand in, trade).
+     */
+    private static int chainStage(ObjectiveType t) {
+        switch (t) {
+            case SMELT_ITEM:
+            case COOK_ITEM:
+            case BREW_POTION:
+            case CUT_ITEM:
+                return 1;
+            case CRAFT_ITEM:
+            case ENCHANT_ITEM:
+            case ANVIL_ITEM:
+                return 2;
+            case PLACE_BLOCK:
+            case CONSUME_ITEM:
+            case USE_ITEM:
+            case USE_BLOCK:
+            case SUBMIT_ITEM:
+            case TRADE_VILLAGER:
+                return 3;
+            default:
+                return 0;
+        }
+    }
+
+    /**
+     * When {@code x} and {@code earlier} come from the same catalog entry: {@code x}'s place in it minus
+     * {@code earlier}'s (positive = {@code x} is made later). -1 for different entries.
+     */
+    private static int entryIndex(Candidate x, Candidate earlier) {
+        if (!x.profile().equals(earlier.profile()) || !x.entry().key().equals(earlier.entry().key())) {
+            return -1;
+        }
+        int a = x.entry().targets().indexOf(x.def());
+        int b = earlier.entry().targets().indexOf(earlier.def());
+        return a < 0 || b < 0 ? -1 : (a > b ? a - b : -1);
+    }
+
+    /** True when {@code x} comes before an earlier chain part's goal in the same entry (the chain would go back). */
+    private static boolean backInEntry(Candidate x, List<Candidate> before) {
+        for (Candidate p : before) {
+            if (x.profile().equals(p.profile()) && x.entry().key().equals(p.entry().key())) {
+                int a = x.entry().targets().indexOf(x.def());
+                int b = p.entry().targets().indexOf(p.def());
+                if (a >= 0 && b >= 0 && a < b) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** Kinds of goals a chain part may have: counted ones (a chain grows) and no dimension trips. */
+    private static boolean chainable(Candidate c) {
+        return c.type().counted() && c.type() != ObjectiveType.VISIT_DIMENSION;
+    }
+
+    /**
+     * Sometimes the set starts with a quest chain: 2 or 3 quests of one family, each unlocked by the one
+     * before, from easy to long, the last paying more. The chain takes the place of one plain slot (never
+     * the quick one or a slot kept for a mod) - its later parts are locked follow-ups on top of the set, so
+     * players see as many open quests as before. It goes first in {@code accepted}, so the board ids of its
+     * parts follow each other.
+     */
+    private void addChain(List<Slot> slots, List<QuestDraft> accepted, int n) {
+        if (!chains || n < balance.chainMinSet || balance.chainChance <= 0 || !rng.chance(balance.chainChance)) {
+            return;
+        }
+        List<Integer> free = new ArrayList<>();
+        for (int i = 0; i < slots.size(); i++) {
+            Slot sl = slots.get(i);
+            if (!sl.quick() && (sl.mode() == Mode.ANY || sl.mode() == Mode.VANILLA)) {
+                free.add(i);
+            }
+        }
+        if (free.isEmpty()) {
+            return;
+        }
+        int len = 2 + rng.nextInt(Math.max(1, balance.chainMaxLength - 1));
+        Slot base = slots.get(free.get(0));
+        for (int attempt = 0; attempt < 8; attempt++) {
+            List<QuestDraft> chain = tryChain(base, len);
+            if (chain != null) {
+                for (QuestDraft d : chain) {
+                    accepted.add(d);
+                    register(forRules(d));
+                }
+                slots.remove((int) free.get(free.size() - 1));
+                return;
+            }
+        }
+        // no family has enough fitting goals: this set simply has no chain (not a relaxed rule)
+    }
+
+    private List<QuestDraft> tryChain(Slot slot, int len) {
+        Map<String, List<Candidate>> byFamily = new LinkedHashMap<>();
+        for (Candidate c : pool.candidates()) {
+            if (!chainable(c) || !setEligible(c, 0) || !fitsMode(slot, c.modded(), c.profile())
+                || history.contains(c.signaturePart())) {
+                continue;
+            }
+            byFamily.computeIfAbsent(c.family(), k -> new ArrayList<>()).add(c);
+        }
+        List<String> families = new ArrayList<>();
+        for (Map.Entry<String, List<Candidate>> e : byFamily.entrySet()) {
+            Set<String> targets = new HashSet<>();
+            for (Candidate c : e.getValue()) {
+                targets.add(c.target());
+            }
+            if (targets.size() >= len) {
+                families.add(e.getKey());
+            }
+        }
+        String family = rng.weighted(families, f -> {
+            double w = 0;
+            for (Candidate c : byFamily.get(f)) {
+                w += weight(c);
+            }
+            return w;
+        });
+        if (family == null) {
+            return null;
+        }
+        int titleChoice = text.pickChainTitle(rng);
+        List<QuestDraft> parts = new ArrayList<>();
+        Set<String> targets = new HashSet<>();
+        QuestDraft prev = null;
+        int startCount = acceptedCount;
+        for (int i = 0; i < len; i++) {
+            // the parts grow: a short start, a long last step
+            double frac = 0.15 + 0.65 * i / (len - 1);
+            double target = (level.minMinutes + (level.maxMinutes - level.minMinutes) * frac) * rng.range(0.9, 1.1);
+            List<Candidate> options = new ArrayList<>();
+            for (Candidate c : byFamily.get(family)) {
+                if (!targets.contains(c.target())) {
+                    options.add(c);
+                }
+            }
+            Candidate last = prev == null ? null : prev.objectives.get(0).c();
+            List<Candidate> before = new ArrayList<>();
+            for (QuestDraft p : parts) {
+                before.add(p.objectives.get(0).c());
+            }
+            // a chain reads best when the steps differ and go forward (mine, then smelt, then craft) and
+            // climb in tier; the first part leans to gathering. An entry lists its goals in the order they
+            // are made (red sandstone before smooth red sandstone): a later part never goes back in it.
+            Candidate c = rng.weighted(options, x -> backInEntry(x, before) ? 0.0 : weight(x) * capacity(x, target)
+                * (last == null ? (chainStage(x.type()) == 0 ? 1.0 : 0.4)
+                    : (x.type() == last.type() ? 0.3 : 1.0)
+                    * (chainStage(x.type()) < chainStage(last.type()) && entryIndex(x, last) < 0 ? 0.15 : 1.0)
+                    // the next step of the same thing (iron ore, then iron ingots) tells the best story
+                    * (entryIndex(x, last) > 0 ? 2.5 : 1.0)
+                    * (x.tier() < last.tier() ? 0.25 : 1.0)));
+            if (c == null) {
+                acceptedCount = startCount;
+                return null;
+            }
+            QuestDraft d = new QuestDraft();
+            d.targetMinutes = target;
+            d.overhead = c.overhead();
+            d.objectives.add(size(c, target - c.overhead()));
+            d.chainPart = i + 1;
+            d.chainLength = len;
+            d.chainPrev = prev;
+            d.chainFamily = family;
+            d.chainTitleChoice = titleChoice;
+            d.rewardBonus = i == len - 1 ? balance.chainFinalBonus : 1.0;
+            boolean ok = checkRange(d, false, 0) && (prev == null || d.estMinutes > prev.estMinutes * 1.1);
+            if (!ok || !finish(d)) {
+                acceptedCount = startCount;
+                return null;
+            }
+            for (QuestDraft p : parts) {
+                if (p.title.equalsIgnoreCase(d.title) || p.signature().equals(d.signature())) {
+                    acceptedCount = startCount;
+                    return null;
+                }
+            }
+            acceptedCount++;   // the validator sees the board id each part will get
+            parts.add(d);
+            targets.add(c.target());
+            prev = d;
+        }
+        for (QuestDraft d : parts) {
+            d.explain.add(0, "chain " + family + " part " + d.chainPart + "/" + len
+                + (d.chainPrev != null ? " (unlocked by part " + (d.chainPart - 1) + ")" : "")
+                + (d.rewardBonus > 1.0 ? String.format(Locale.ROOT, ", reward ×%.1f", d.rewardBonus) : ""));
+        }
+        return parts;
     }
 
     // ------------------------------------------------------------------ planning
@@ -462,7 +665,9 @@ public final class SetBuilder {
         }
         double per = c.effortPerUnit();
         double raw = Math.max(0.0, minutes) / per;
-        int count = NiceNumbers.round(raw, c.min(), c.max(), c.stack(), balance.countCapScale != 1.0);
+        // 0.6.5: distances of a statistic (blocks walked, swum ...) get a scale of their own up to 5000
+        int stack = c.type() == ObjectiveType.STAT && c.max() > 128 ? NiceNumbers.DISTANCE : c.stack();
+        int count = NiceNumbers.round(raw, c.min(), c.max(), stack, balance.countCapScale != 1.0);
         return new QuestDraft.Objective(c, count, count * per);
     }
 
@@ -769,6 +974,13 @@ public final class SetBuilder {
 
     // ------------------------------------------------------------------ set bookkeeping
 
+    /** A quest as the set rules see it: the later parts of a chain come on top, so their goal types don't count. */
+    private static Kept forRules(QuestDraft d) {
+        Kept k = Kept.of(d);
+        return d.chainPart <= 1 ? k : new Kept(k.families(), k.targets(), k.signature(), Set.of(), k.title(), k.quick(),
+            k.profiles(), k.modded());
+    }
+
     private void register(Kept d) {
         usedFamilies.addAll(d.families());
         usedTargets.addAll(d.targets());
@@ -794,7 +1006,7 @@ public final class SetBuilder {
             register(k);
         }
         for (QuestDraft a : accepted) {
-            register(Kept.of(a));
+            register(forRules(a));
         }
     }
 
@@ -805,7 +1017,7 @@ public final class SetBuilder {
         }
         for (int i = accepted.size() - 1; i >= 0 && distinctTypes(accepted, kept).size() < needed; i--) {
             QuestDraft old = accepted.get(i);
-            if (old.quick) {
+            if (old.quick || old.chainPart > 0) {
                 continue;
             }
             List<QuestDraft> others = new ArrayList<>(accepted);

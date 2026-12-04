@@ -48,6 +48,8 @@ public final class QuestDraft {
     /** Phrase template index per objective (-1 = default phrase) and theme description index (-1 = none). */
     public int[] phraseChoice;
     public int themeDescriptionChoice = -1;
+    /** 0.6.5: index of the lead-in of a quest with one objective (templates.leads), -1 = none. */
+    public int leadChoice = -1;
     public String themeKey;
     public List<String> themeNames = List.of();
     public List<String> themeDescriptions = List.of();
@@ -59,6 +61,17 @@ public final class QuestDraft {
     public double budget;
     public double rewardValue;
     public boolean quick;
+    /**
+     * 0.6.5 quest chains: this quest's part (1 = first, 0 = not in a chain), the number of parts, the part
+     * before it (its id goes into "requires"), the chain's family and title template, and the reward factor
+     * (the last part pays more).
+     */
+    public int chainPart;
+    public int chainLength;
+    public QuestDraft chainPrev;
+    public String chainFamily;
+    public int chainTitleChoice;
+    public double rewardBonus = 1.0;
 
     public int tier() {
         int t = 0;

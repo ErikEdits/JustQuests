@@ -44,9 +44,7 @@
         "Hacer {name}",
         "Encargo de {name}",
         "Lote de {name}",
-        "Construir {name}",
         "Solicitud de {name}",
-        "Montaje de {name}",
         "Fabricación de {name}"
       ],
       "smelt_item": [
@@ -55,7 +53,6 @@
         "Fundición de {name}",
         "Al rojo: {name}",
         "Hornada de {name}",
-        "Horno: {name}",
         "Fuego: {name}",
         "A fundir: {name}"
       ],
@@ -85,7 +82,6 @@
       ],
       "tame_animal": [
         "Nuevo amigo",
-        "Domesticar: {name}",
         "Compañero: {name}",
         "Susurrador: {name}",
         "Leal: {name}",
@@ -96,7 +92,6 @@
         "Probar {name}",
         "Degustación de {name}",
         "Tentempié: {name}",
-        "Pausa: {name}",
         "Almuerzo: {name}",
         "Hambre de {name}",
         "Comida: {name}",
@@ -109,7 +104,6 @@
         "Proyecto de {name}",
         "Obras de {name}",
         "Plano de {name}",
-        "Decorar: {name}",
         "Construcción: {name}",
         "Diseño de {name}"
       ],
@@ -144,14 +138,12 @@
       ],
       "trade_villager": [
         "Comercio de {name}",
-        "Mercado: {name}",
         "Comprar {name}",
         "Ganga: {name}",
         "Trato: {name}"
       ],
       "brew_potion": [
         "Preparar {name}",
-        "Alquimia: {name}",
         "Tanda de {name}",
         "Encargo del alquimista"
       ],
@@ -159,12 +151,10 @@
         "Entrega de {name}",
         "Entregar {name}",
         "Envío de {name}",
-        "Suministro de {name}",
         "Depósito de {name}"
       ],
       "find_biome": [
         "Expedición: {name}",
-        "Explorar: {name}",
         "Excursión: {name}",
         "Explorador: {name}"
       ],
@@ -177,14 +167,30 @@
       "cut_item": [
         "Cortar {name}",
         "Preparación de {name}",
-        "Tabla: {name}",
         "Rodajas de {name}"
       ],
       "cook_item": [
         "Cocinar {name}",
         "Cocina: {name}",
-        "Chef: {name}",
         "Pedido de {name}"
+      ],
+      "stat": [
+        "Práctica: {name}",
+        "Reto: {name}"
+      ],
+      "interact_entity": [
+        "Cuidado de {name}",
+        "Atiende: {name}",
+        "Visita: {name}"
+      ],
+      "use_block": [
+        "Servicio: {name}",
+        "Trabajo: {name}"
+      ],
+      "anvil_item": [
+        "Trabajo en el yunque",
+        "Reparación: {name}",
+        "Toque de herrero"
       ]
     },
     "phrases": {
@@ -260,6 +266,18 @@
       ],
       "cook_item": [
         "Cocina {count}× {name}"
+      ],
+      "stat": [
+        "Haz {count}× {name}"
+      ],
+      "interact_entity": [
+        "Interactúa con {count}× {name}"
+      ],
+      "use_block": [
+        "Usa {count}× {name}"
+      ],
+      "anvil_item": [
+        "Repara o mejora {count}× {name} en un yunque"
       ]
     },
     "variants": {
@@ -289,7 +307,6 @@
           "Bebe {count}× {name}"
         ],
         "titles": [
-          "Pausa: {name}",
           "Probar {name}",
           "Ronda de {name}"
         ]
@@ -305,11 +322,219 @@
           "Cocina: {name}",
           "Pedido de {name}"
         ]
+      },
+      "jump": {
+        "phrases": [
+          "Salta {count} veces"
+        ],
+        "titles": [
+          "¡A saltar!",
+          "Saltos sin parar",
+          "Entrenamiento de salto"
+        ]
+      },
+      "walk": {
+        "phrases": [
+          "Camina {count} bloques"
+        ],
+        "titles": [
+          "Paseo largo",
+          "A pie",
+          "Excursión"
+        ]
+      },
+      "sprint": {
+        "phrases": [
+          "Esprinta {count} bloques"
+        ],
+        "titles": [
+          "Entrenamiento de sprint",
+          "A toda velocidad",
+          "Carrera rápida"
+        ]
+      },
+      "swim": {
+        "phrases": [
+          "Nada {count} bloques"
+        ],
+        "titles": [
+          "Práctica de natación",
+          "Nado largo",
+          "Al agua"
+        ]
+      },
+      "boat": {
+        "phrases": [
+          "Recorre {count} bloques en barca"
+        ],
+        "titles": [
+          "Paseo en barca",
+          "A remar",
+          "Crucero por el río"
+        ]
+      },
+      "ride": {
+        "phrases": [
+          "Recorre {count} bloques a caballo"
+        ],
+        "titles": [
+          "Paseo a caballo",
+          "A la silla",
+          "Poni exprés"
+        ]
+      },
+      "climb": {
+        "phrases": [
+          "Escala {count} bloques"
+        ],
+        "titles": [
+          "Práctica de escalada",
+          "Escalera arriba",
+          "Trepador de enredaderas"
+        ]
+      },
+      "fly": {
+        "phrases": [
+          "Vuela {count} bloques con élitros"
+        ],
+        "titles": [
+          "Despega",
+          "Vuelo con élitros",
+          "Planeador"
+        ]
+      },
+      "sleep": {
+        "phrases": [
+          "Duerme {count} veces en una cama"
+        ],
+        "titles": [
+          "Buenas noches",
+          "Dulces sueños",
+          "Descanso"
+        ]
+      },
+      "bell": {
+        "phrases": [
+          "Toca una campana {count} veces"
+        ],
+        "titles": [
+          "Toca la campana",
+          "Campanero",
+          "Alarma en la aldea"
+        ]
+      },
+      "noteblock": {
+        "phrases": [
+          "Toca un bloque musical {count} veces"
+        ],
+        "titles": [
+          "Algo de música",
+          "Melodía musical",
+          "Pequeño concierto"
+        ]
+      },
+      "cake": {
+        "phrases": [
+          "Come {count} trozos de tarta"
+        ],
+        "titles": [
+          "Hora de la tarta",
+          "Un trozo de tarta",
+          "Tarta de fiesta"
+        ]
+      },
+      "shear": {
+        "phrases": [
+          "Esquila {count}× {name}"
+        ],
+        "titles": [
+          "Día de esquila",
+          "Cosecha de lana",
+          "Esquilador"
+        ]
+      },
+      "milk": {
+        "phrases": [
+          "Ordeña {count}× {name}"
+        ],
+        "titles": [
+          "Hora de ordeñar",
+          "Leche fresca",
+          "Turno de lechería"
+        ]
+      },
+      "brush": {
+        "phrases": [
+          "Cepilla {count}× {name}"
+        ],
+        "titles": [
+          "Cepillado suave",
+          "Colector de escamas",
+          "Cuidado del armadillo"
+        ]
+      },
+      "talk": {
+        "phrases": [
+          "Habla con {count}× {name}"
+        ],
+        "titles": [
+          "Charla en la aldea",
+          "Conoce a los vecinos",
+          "Visita amistosa"
+        ]
+      },
+      "stew": {
+        "phrases": [
+          "Consigue estofado de champiñones de {count}× {name}"
+        ],
+        "titles": [
+          "Almuerzo de mooshroom",
+          "Estofado con pezuñas"
+        ]
+      },
+      "compost": {
+        "phrases": [
+          "Llena un compostador {count} veces"
+        ],
+        "titles": [
+          "Turno de compost",
+          "Compost del jardín",
+          "Alimenta el compostador"
+        ]
+      },
+      "honey": {
+        "phrases": [
+          "Embotella miel de una colmena {count} veces"
+        ],
+        "titles": [
+          "Cosecha de miel",
+          "Dulce miel",
+          "Día del apicultor"
+        ]
+      },
+      "rename": {
+        "phrases": [
+          "Nombra {count}× {name} en un yunque"
+        ],
+        "titles": [
+          "Día del nombre",
+          "Ponle nombre",
+          "Herrero de etiquetas"
+        ]
+      },
+      "repair": {
+        "phrases": [
+          "Repara o mejora {count}× {name} en un yunque"
+        ],
+        "titles": [
+          "Trabajo en el yunque",
+          "Reparación de pico",
+          "Toque de herrero"
+        ]
       }
     },
     "fallbackTitles": [
       "Tarea: {name}",
-      "Trabajo: {name}",
       "Recado: {name}",
       "Deber: {name}",
       "Misión: {name}",
@@ -318,15 +543,119 @@
     "comboTitles": [
       "Pedido: {Family}",
       "Recado: {Family}",
-      "Trabajo: {Family}",
       "Suministros: {Family}",
       "Deber: {Family}",
       "Tareas: {Family}"
     ],
+    "leads": {
+      "collect_item": [
+        "Las provisiones escasean: {list}",
+        "Haz acopio: {list}",
+        "El almacén necesita más: {list}"
+      ],
+      "mine_block": [
+        "Hora de cavar: {list}",
+        "Coge tus herramientas: {list}"
+      ],
+      "craft_item": [
+        "El taller lo necesita: {list}",
+        "Manos a la mesa de trabajo: {list}",
+        "Tu mesa de trabajo tiene tarea: {list}"
+      ],
+      "smelt_item": [
+        "Enciende el horno: {list}",
+        "Mantén el horno encendido: {list}"
+      ],
+      "kill_mob": [
+        "Mantén la zona segura: {list}",
+        "Los vecinos piden ayuda: {list}",
+        "Hora de limpiar la zona: {list}"
+      ],
+      "breed_animal": [
+        "La granja necesita más animales: {list}",
+        "Haz crecer la granja: {list}"
+      ],
+      "tame_animal": [
+        "Haz un nuevo amigo: {list}"
+      ],
+      "consume_item": [
+        "Hora de un descanso: {list}",
+        "Date un capricho: {list}"
+      ],
+      "place_block": [
+        "Construye algo bonito: {list}",
+        "Hora de construir: {list}"
+      ],
+      "enchant_item": [
+        "Un poco de magia ayuda: {list}"
+      ],
+      "use_item": [
+        "Dale buen uso: {list}"
+      ],
+      "fish_item": [
+        "Un día tranquilo junto al agua: {list}"
+      ],
+      "trade_villager": [
+        "Cierra un buen trato: {list}"
+      ],
+      "brew_potion": [
+        "El soporte para pociones te espera: {list}"
+      ],
+      "submit_item": [
+        "Alguien lo está esperando: {list}"
+      ],
+      "find_biome": [
+        "Sal a explorar: {list}"
+      ],
+      "find_structure": [
+        "Los rumores señalan el camino: {list}"
+      ],
+      "cut_item": [
+        "Prepara la cocina: {list}"
+      ],
+      "cook_item": [
+        "Hoy cocinas tú: {list}"
+      ],
+      "stat": [
+        "Un pequeño reto: {list}",
+        "Prueba esto hoy: {list}"
+      ],
+      "interact_entity": [
+        "Echa una mano: {list}"
+      ],
+      "use_block": [
+        "A trabajar: {list}"
+      ],
+      "anvil_item": [
+        "El yunque te espera: {list}"
+      ]
+    },
+    "chainTitles": [
+      "Saga: {Family}",
+      "Historia: {Family}",
+      "Crónica: {Family}",
+      "Camino: {Family}"
+    ],
+    "chainLeads": {
+      "first": [
+        "El primer paso: {list}",
+        "Todo empieza aquí: {list}"
+      ],
+      "next": [
+        "Siguiente paso: {list}",
+        "Buen trabajo hasta ahora. Ahora: {list}"
+      ],
+      "final": [
+        "Último paso: {list}",
+        "Una última tarea: {list}"
+      ]
+    },
     "sentences": {
       "tag": "Vale cualquier tipo.",
       "dimension": "Se encuentra {dimension_in}.",
-      "list": "{list}"
+      "list": "{list}",
+      "recipe": "Receta: {hint}",
+      "chainNext": "Termínala para desbloquear la siguiente parte."
     },
     "tools": {
       "stone": "Necesita un pico de piedra o mejor",
@@ -351,7 +680,7 @@
       "savanna": "Busca en sabanas.",
       "badlands": "Busca en tierras baldías.",
       "mountains": "Busca en las montañas.",
-      "plains": "Común en llanuras.",
+      "plains": "Busca en llanuras.",
       "flower_forest": "Los bosques florales tienen más.",
       "dark_forest": "Los bosques oscuros tienen muchos.",
       "mushroom_fields": "Busca en islas de champiñones.",
@@ -489,6 +818,9 @@
       "storage_blocks": "Tesoro",
       "deliveries": "Entrega",
       "landmarks": "Lieu",
+      "exercise": "Ejercicio",
+      "journeys": "Viaje",
+      "home_life": "Hogar",
       "mek_osmium": "Osmio",
       "mek_tin": "Estaño",
       "mek_lead": "Plomo",
@@ -1500,12 +1832,12 @@
     "Use a glass bottle on a full hive.": "Usa un frasco de cristal en un apiario lleno.",
     "Bees breed with flowers.": "Las abejas se reproducen con flores.",
     "Cows breed with wheat.": "Las vacas se reproducen con trigo.",
-    "Cook raw beef.": "Cocina filete crudo.",
+    "Raw beef cooks in a furnace, smoker or on a campfire.": "El filete crudo se cocina en un horno, ahumador o fogata.",
     "Pigs breed with carrots, potatoes or beetroots.": "Los cerdos se reproducen con zanahorias, patatas o remolachas.",
-    "Cook raw porkchops.": "Cocina chuletas de cerdo crudas.",
+    "Raw porkchops cook in a furnace, smoker or on a campfire.": "Las chuletas de cerdo crudas se cocinan en un horno, ahumador o fogata.",
     "Chickens breed with seeds.": "Los pollos se reproducen con semillas.",
     "Chickens lay eggs over time.": "Los pollos ponen huevos con el tiempo.",
-    "Cook raw chicken.": "Cocina pollo crudo.",
+    "Raw chicken cooks in a furnace, smoker or on a campfire.": "El pollo crudo se cocina en un horno, ahumador o fogata.",
     "Sheep breed with wheat.": "Las ovejas se reproducen con trigo.",
     "Shear sheep.": "Esquila ovejas.",
     "Rabbits breed with carrots or dandelions.": "Los conejos se reproducen con zanahorias o dientes de león.",
@@ -1525,8 +1857,14 @@
     "Tame parrots with seeds.": "Domestica loros con semillas.",
     "Squid drop ink sacs.": "Los calamares sueltan sacos de tinta.",
     "Glow squid live in dark water.": "Los calamares luminosos viven en aguas oscuras.",
+    "Zombies drop rotten flesh.": "Los zombis sueltan carne podrida.",
+    "Skeletons drop bones.": "Los esqueletos sueltan huesos.",
     "Skeletons drop arrows.": "Los esqueletos sueltan flechas.",
+    "Spiders drop string.": "Las arañas sueltan cuerda.",
+    "Spiders drop spider eyes.": "Las arañas sueltan ojos de araña.",
+    "Creepers drop gunpowder.": "Los creepers sueltan pólvora.",
     "Five gunpowder and four sand.": "Cinco de pólvora y cuatro de arena.",
+    "Endermen drop ender pearls.": "Los endermen sueltan perlas de ender.",
     "Coal or charcoal on a stick.": "Carbón o carbón vegetal sobre un palo.",
     "Build with oak planks.": "Construye con tablones de roble.",
     "Three wheat make a loaf.": "Tres de trigo hacen un pan.",
@@ -1571,6 +1909,7 @@
     "Golden apples can be eaten any time.": "Las manzanas doradas se pueden comer en cualquier momento.",
     "Baby turtles drop a scute when they grow up.": "Las tortugas bebé sueltan una escama al crecer.",
     "They hide in infested stone in mountains and strongholds.": "Se esconden en piedra infestada en montañas y fortalezas.",
+    "Phantoms come after three nights without sleep.": "Los phantoms llegan tras tres noches sin dormir.",
     "Piglins attack players without gold armor.": "Los piglins atacan a jugadores sin armadura de oro.",
     "Nether gold ore drops gold nuggets.": "La mena de oro del Nether suelta pepitas de oro.",
     "Fossils in soul sand valleys.": "Fósiles en los valles de almas.",
@@ -1594,7 +1933,6 @@
     "Any enchantment counts.": "Vale cualquier encantamiento.",
     "Shovel snow and throw the snowballs.": "Recoge nieve con la pala y lanza las bolas.",
     "Chickens lay eggs.": "Los pollos ponen huevos.",
-    "Endermen drop ender pearls.": "Los endermen sueltan perlas de ender.",
     "Use bone meal on crops or grass.": "Usa polvo de hueso en cultivos o hierba.",
     "Craft rockets from paper and gunpowder.": "Fabrica cohetes con papel y pólvora.",
     "Brew an Awkward Potion with sugar.": "Prepara una poción rara con azúcar.",
@@ -1608,6 +1946,34 @@
     "Fletchers sell arrows for emeralds.": "Los flecheros venden flechas por esmeraldas.",
     "Clerics sell redstone for emeralds.": "Los clérigos venden redstone por esmeraldas.",
     "Hand them in with the quest book or /quest submit.": "Entrégalos con el libro de misiones o /quest submit.",
+    "Every jump counts, anywhere.": "Cada salto cuenta, donde sea.",
+    "Swim in any water.": "Nada en cualquier agua.",
+    "Ladders, vines and scaffolding count.": "Cuentan escaleras de mano, enredaderas y andamios.",
+    "Craft a boat from five planks.": "Fabrica una barca con cinco tablones.",
+    "Tame a horse and saddle it.": "Doma un caballo y ponle una montura.",
+    "Elytra come from End cities.": "Los élitros están en las ciudades del End.",
+    "Lie down in a bed at night.": "Acuéstate en una cama de noche.",
+    "Make a note block from planks and redstone.": "Fabrica un bloque musical con tablones y polvo de redstone.",
+    "A cake needs milk, sugar, an egg and wheat.": "Una tarta necesita leche, azúcar, un huevo y trigo.",
+    "Right-click a villager to talk.": "Haz clic derecho en un aldeano para hablar.",
+    "Sheep regrow wool by eating grass.": "Las ovejas recuperan la lana comiendo hierba.",
+    "Use an empty bucket on a cow.": "Usa un cubo vacío con una vaca.",
+    "Use an empty bucket on a goat.": "Usa un cubo vacío con una cabra.",
+    "Use a bowl on a mooshroom.": "Usa un cuenco con una mooshroom.",
+    "Brush armadillos for scutes.": "Cepilla armadillos para conseguir escamas.",
+    "Six armadillo scutes.": "Seis escamas de armadillo.",
+    "Seeds, leaves and crops all fill it.": "Las semillas, las hojas y los cultivos lo llenan.",
+    "Combine it with iron ingots or a second one.": "Combínalo con lingotes de hierro o con otro.",
+    "Name tags come from fishing, chests and librarians.": "Las etiquetas se consiguen pescando, en cofres y con bibliotecarios.",
+    "Breezes drop breeze rods.": "Los breezes sueltan varas de breeze.",
+    "One breeze rod makes four wind charges.": "Una vara de breeze da cuatro cargas de viento.",
+    "Trial spawners drop trial keys.": "Los generadores de desafío sueltan llaves de desafío.",
+    "Iron ingots, a crafting table, redstone and a dropper.": "Lingotes de hierro, una mesa de trabajo, polvo de redstone y un soltador.",
+    "String and leather.": "Hilo y cuero.",
+    "A creaking heart grows resin when its creaking is hit.": "Un corazón de crepitante crea resina cuando golpean a su crepitante.",
+    "It covers the ground in forests.": "Cubren el suelo de los bosques.",
+    "Cactus flowers grow on top of cacti.": "Las flores de cactus crecen encima de los cactus.",
+    "Leather, glass and wool.": "Cuero, cristal y lana.",
     "Cabbage seeds come from wild cabbages on beaches.": "Las semillas de col salen de coles silvestres en las playas.",
     "Nine cabbages fill a crate.": "Nueve coles llenan un cajón.",
     "Tomato seeds come from wild tomatoes in warm, dry biomes.": "Las semillas de tomate salen de tomates silvestres en biomas cálidos y secos.",
@@ -2333,8 +2699,10 @@
     "minecraft:anvil": "Yunque",
     "minecraft:apple": "Manzana",
     "minecraft:armadillo": "Armadillo",
+    "minecraft:armadillo_scute": "Escama de armadillo",
     "minecraft:armor_stand": "Soporte para armadura",
     "minecraft:arrow": "Flecha",
+    "minecraft:aviate_one_cm": "Vuelo con élitros",
     "minecraft:axolotl": "Ajolote",
     "minecraft:azure_bluet": "Azure bluet",
     "minecraft:baked_potato": "Patata cocida",
@@ -2349,6 +2717,7 @@
     "minecraft:beetroot": "Remolacha",
     "minecraft:beetroot_seeds": "Semillas de remolacha",
     "minecraft:beetroot_soup": "Estofado de remolacha",
+    "minecraft:bell_ring": "Campana",
     "minecraft:birch_log": "Tronco de abedul",
     "minecraft:birch_sapling": "Brote de abedul",
     "minecraft:black_dye": "Tinte negro",
@@ -2359,6 +2728,7 @@
     "minecraft:blaze_rod": "Vara de blaze",
     "minecraft:blue_dye": "Tinte azul",
     "minecraft:blue_orchid": "Orquídea azul",
+    "minecraft:boat_one_cm": "Barca",
     "minecraft:bogged": "Ciénago",
     "minecraft:bone": "Hueso",
     "minecraft:bone_block": "Bloque de huesos",
@@ -2368,13 +2738,16 @@
     "minecraft:bow": "Arco",
     "minecraft:bread": "Pan",
     "minecraft:breeze": "Breeze",
+    "minecraft:breeze_rod": "Vara de breeze",
     "minecraft:brewing_stand": "Soporte para pociones",
     "minecraft:brick": "Ladrillo",
     "minecraft:bricks": "Ladrillos",
     "minecraft:brown_mushroom": "Champiñón marrón",
     "minecraft:brown_mushroom_block": "Bloque de champiñón marrón",
     "minecraft:bucket": "Cubo",
+    "minecraft:bundle": "Saco",
     "minecraft:cactus": "Cactus",
+    "minecraft:cactus_flower": "Flor de cactus",
     "minecraft:cake": "Tarta",
     "minecraft:calcite": "Calcita",
     "minecraft:camel": "Camello",
@@ -2398,6 +2771,7 @@
     "minecraft:chorus_plant": "Planta chorus",
     "minecraft:clay": "Bloque de arcilla",
     "minecraft:clay_ball": "Bola de arcilla",
+    "minecraft:climb_one_cm": "Escalada",
     "minecraft:clock": "Reloj",
     "minecraft:coal": "Carbón",
     "minecraft:coal_block": "Bloque de carbón",
@@ -2426,6 +2800,7 @@
     "minecraft:cow": "Vaca",
     "minecraft:cracked_deepslate_bricks": "Ladrillos de pizarra profunda agrietados",
     "minecraft:cracked_stone_bricks": "Ladrillos de piedra agrietados",
+    "minecraft:crafter": "Fabricador",
     "minecraft:creeper": "Creeper",
     "minecraft:crimson_forest": "bosque carmesí",
     "minecraft:crimson_fungus": "Hongo carmesí",
@@ -2462,11 +2837,13 @@
     "minecraft:dirt": "Tierra",
     "minecraft:dispenser": "Dispensador",
     "minecraft:donkey": "Burro",
+    "minecraft:dried_ghast": "Ghast seco",
     "minecraft:dried_kelp": "Algas secas",
     "minecraft:dried_kelp_block": "Bloque de algas secas",
     "minecraft:dripstone_block": "Bloque de caliza",
     "minecraft:dropper": "Soltador",
     "minecraft:drowned": "Ahogado",
+    "minecraft:eat_cake_slice": "Trozo de tarta",
     "minecraft:egg": "Huevo",
     "minecraft:emerald": "Esmeralda",
     "minecraft:emerald_ore": "Mena de esmeralda",
@@ -2481,6 +2858,7 @@
     "minecraft:feather": "Pluma",
     "minecraft:fermented_spider_eye": "Ojo de araña fermentado",
     "minecraft:fire_resistance": "poción de resistencia al fuego",
+    "minecraft:firefly_bush": "Arbusto de luciérnagas",
     "minecraft:firework_rocket": "Cohete de fuegos artificiales",
     "minecraft:fishing_rod": "Caña de pescar",
     "minecraft:fletching_table": "Mesa de flechas",
@@ -2524,6 +2902,7 @@
     "minecraft:honeycomb": "Panal",
     "minecraft:hopper": "Tolva",
     "minecraft:horse": "Caballo",
+    "minecraft:horse_one_cm": "Equitación",
     "minecraft:husk": "Disecado",
     "minecraft:ice": "Hielo",
     "minecraft:ice_spikes": "picos de hielo",
@@ -2544,6 +2923,7 @@
     "minecraft:iron_sword": "Espada de hierro",
     "minecraft:item_frame": "Marco",
     "minecraft:jukebox": "Tocadiscos",
+    "minecraft:jump": "Saltos",
     "minecraft:jungle_log": "Tronco de jungla",
     "minecraft:jungle_pyramid": "templo de la jungla",
     "minecraft:jungle_sapling": "Brote de jungla",
@@ -2554,6 +2934,7 @@
     "minecraft:lapis_lazuli": "Lapislázuli",
     "minecraft:lapis_ore": "Mena de lapislázuli",
     "minecraft:lead": "Rienda",
+    "minecraft:leaf_litter": "Hojas secas",
     "minecraft:leather": "Cuero",
     "minecraft:leather_boots": "Botas de cuero",
     "minecraft:leather_chestplate": "Túnica de cuero",
@@ -2587,6 +2968,7 @@
     "minecraft:mushroom_fields": "campos de champiñones",
     "minecraft:mushroom_stew": "Estofado de champiñones",
     "minecraft:mutton": "Cordero crudo",
+    "minecraft:name_tag": "Etiqueta",
     "minecraft:nether_brick": "Ladrillo del Nether",
     "minecraft:nether_bricks": "Ladrillos del Nether",
     "minecraft:nether_gold_ore": "Mena de oro del Nether",
@@ -2608,6 +2990,7 @@
     "minecraft:packed_ice": "Hielo compacto",
     "minecraft:packed_mud": "Adobe",
     "minecraft:painting": "Cuadro",
+    "minecraft:pale_moss_block": "Bloque de musgo pálido",
     "minecraft:pale_oak_log": "Tronco de roble pálido",
     "minecraft:panda": "Panda",
     "minecraft:paper": "Papel",
@@ -2620,6 +3003,7 @@
     "minecraft:pillager": "Saqueador",
     "minecraft:pillager_outpost": "puesto de saqueadores",
     "minecraft:piston": "Pistón",
+    "minecraft:play_noteblock": "Bloque musical",
     "minecraft:pointed_dripstone": "Caliza puntiaguda",
     "minecraft:polished_andesite": "Andesita pulida",
     "minecraft:polished_blackstone": "Piedra negra pulida",
@@ -2664,6 +3048,7 @@
     "minecraft:redstone_ore": "Mena de redstone",
     "minecraft:redstone_torch": "Antorcha de redstone",
     "minecraft:repeater": "Repetidor de redstone",
+    "minecraft:resin_clump": "Grumo de resina",
     "minecraft:rotten_flesh": "Carne podrida",
     "minecraft:salmon": "Salmón crudo",
     "minecraft:sand": "Arena",
@@ -2684,6 +3069,7 @@
     "minecraft:shulker_shell": "Caparazón de shulker",
     "minecraft:silverfish": "Lepisma",
     "minecraft:skeleton": "Esqueleto",
+    "minecraft:sleep_in_bed": "Sueño",
     "minecraft:slime": "Slime",
     "minecraft:slime_ball": "Bola de slime",
     "minecraft:smithing_table": "Mesa de herrería",
@@ -2704,6 +3090,7 @@
     "minecraft:spider": "Araña",
     "minecraft:spider_eye": "Ojo de araña",
     "minecraft:sponge": "Esponja",
+    "minecraft:sprint_one_cm": "Esprintar",
     "minecraft:spruce_log": "Tronco de abeto",
     "minecraft:spruce_sapling": "Brote de abeto",
     "minecraft:spyglass": "Catalejo",
@@ -2724,6 +3111,7 @@
     "minecraft:swamp_hut": "cabaña del pantano",
     "minecraft:sweet_berries": "Bayas dulces",
     "minecraft:swiftness": "poción de rapidez",
+    "minecraft:swim_one_cm": "Natación",
     "minecraft:target": "Diana",
     "minecraft:terracotta": "Terracota",
     "minecraft:tnt": "Dinamita",
@@ -2731,12 +3119,15 @@
     "minecraft:trail_ruins": "ruinas senderas",
     "minecraft:trapped_chest": "Cofre trampa",
     "minecraft:trial_chambers": "cámaras de desafío",
+    "minecraft:trial_key": "Llave de desafío",
     "minecraft:tripwire_hook": "Gancho de cuerda",
     "minecraft:tropical_fish": "Pez tropical",
     "minecraft:tuff": "Toba",
     "minecraft:turtle": "Tortuga",
     "minecraft:turtle_scute": "Escama de tortuga",
+    "minecraft:villager": "Aldeano",
     "minecraft:vine": "Enredaderas",
+    "minecraft:walk_one_cm": "Caminar",
     "minecraft:warped_forest": "bosque distorsionado",
     "minecraft:warped_fungus": "Hongo distorsionado",
     "minecraft:warped_stem": "Tallo distorsionado",
@@ -2749,12 +3140,15 @@
     "minecraft:white_carpet": "Alfombra blanca",
     "minecraft:white_dye": "Tinte blanco",
     "minecraft:white_glazed_terracotta": "Azulejo blanco",
+    "minecraft:white_harness": "Arnés blanco",
     "minecraft:white_stained_glass": "Cristal tintado de blanco",
     "minecraft:white_terracotta": "Terracota blanca",
     "minecraft:white_wool": "Lana blanca",
+    "minecraft:wind_charge": "Carga de viento",
     "minecraft:witch": "Bruja",
     "minecraft:wither_skeleton": "Esqueleto del Wither",
     "minecraft:wolf": "Lobo",
+    "minecraft:wolf_armor": "Armadura para lobo",
     "minecraft:yellow_dye": "Tinte amarillo",
     "minecraft:zombie": "Zombi",
     "minecraft:zombie_villager": "Aldeano zombi",

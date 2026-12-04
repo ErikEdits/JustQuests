@@ -23,7 +23,7 @@ final class StrictQuestCheck {
         Map.entry("justquests:place_block", "block"), Map.entry("justquests:visit_dimension", "dimension"),
         Map.entry("justquests:enchant_item", "item"), Map.entry("justquests:use_item", "item"));
     private static final Set<String> QUEST_KEYS = Set.of("title", "description", "category", "mode", "sort",
-        "objectives", "rewards");
+        "objectives", "rewards", "requires", "auto_accept");
     private static final Map<String, Set<String>> REWARD_KEYS = Map.of(
         "justquests:give_item", Set.of("type", "item", "count"),
         "justquests:xp", Set.of("type", "amount"),
@@ -41,7 +41,18 @@ final class StrictQuestCheck {
                 p.add("unknown key " + k);
             }
         }
-        if (q.has("requires") || q.has("repeatable") || q.has("cooldown_hours")) {
+        if (q.has("requires")) {
+            // 0.6.5: a later part of a quest chain needs exactly the part before it and is never auto-accepted
+            var req = q.get("requires");
+            if (!req.isJsonArray() || req.getAsJsonArray().size() != 1
+                || !req.getAsJsonArray().get(0).getAsString().startsWith("justquests:gen/")
+                || !q.has("auto_accept") || q.get("auto_accept").getAsBoolean()) {
+                p.add("bad chain link " + req + " auto_accept " + q.get("auto_accept"));
+            }
+        } else if (q.has("auto_accept")) {
+            p.add("auto_accept without requires");
+        }
+        if (q.has("repeatable") || q.has("cooldown_hours")) {
             p.add("forbidden quest field");
         }
         List<String> titles = texts(q.get("title"));

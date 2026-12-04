@@ -1,33 +1,182 @@
 {
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_10": {
     "title": {
-      "en_us": "Smooth Stone Slab Job",
-      "de_de": "Job: Glatte Steinstufe",
-      "fr_fr": "Boulot : dalle de roche lisse",
-      "es_es": "Trabajo: losa de piedra lisa",
-      "ja_jp": "滑らかな石のハーフブロックの仕事"
+      "en_us": "Sky Firework Rockets",
+      "de_de": "Am Himmel: Feuerwerksrakete",
+      "fr_fr": "Ciel : fusée de feu d'artifice",
+      "es_es": "Cohete de fuegos artificiales",
+      "ja_jp": "空にロケット花火"
     },
     "description": {
-      "en_us": "Craft 40 smooth stone slabs. Three smooth stone make six slabs.",
-      "de_de": "Stelle 40× Glatte Steinstufe her. Drei glatte Steine ergeben sechs Stufen.",
-      "fr_fr": "Fabriquez 40× dalle de roche lisse. Trois roches lisses font six dalles.",
-      "es_es": "Fabrica 40× losa de piedra lisa. Tres de piedra lisa hacen seis losas.",
-      "ja_jp": "滑らかな石のハーフブロック40個の作成をこなそう。滑らかな石3個でハーフブロックが6個できる。"
+      "en_us": "Launch 8 firework rockets. Craft rockets from paper and gunpowder.",
+      "de_de": "Zünde 8× Feuerwerksrakete. Stelle Raketen aus Papier und Schwarzpulver her.",
+      "fr_fr": "Tirez 8× fusée de feu d'artifice. Fabriquez des fusées avec du papier et de la poudre à canon.",
+      "es_es": "Dispara 8× cohete de fuegos artificiales. Fabrica cohetes con papel y pólvora.",
+      "ja_jp": "ロケット花火8個の打ち上げをこなそう。紙と火薬でロケット花火を作る。"
+    },
+    "category": "generated",
+    "sort": 4,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:firework_rocket",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone",
+        "count": 15
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 12
+      }
+    ]
+  },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Masonry Chronicle I",
+      "de_de": "Chronik: Mauerwerk I",
+      "fr_fr": "Chronique : Maçonnerie I",
+      "es_es": "Crónica: Albañilería I",
+      "ja_jp": "石工の記録 I"
+    },
+    "description": {
+      "en_us": "It all starts here: make 5 bricks. Finish it to unlock the next part. Four bricks make a brick block.",
+      "de_de": "Hier fängt alles an: Fertige 5× Ziegelsteine an. Schaffst du das, wird der nächste Teil frei. Vier Ziegel ergeben einen Ziegelsteinblock.",
+      "fr_fr": "Tout commence ici : façonnez 5× briques. Terminez-la pour débloquer la partie suivante. Quatre briques font un bloc de briques.",
+      "es_es": "Todo empieza aquí: haz 5× ladrillos. Termínala para desbloquear la siguiente parte. Cuatro ladrillos forman un bloque de ladrillos.",
+      "ja_jp": "すべてはここから：レンガ5個の製作。達成すると次の章が解放される。レンガ4個でレンガブロックになる。"
     },
     "category": "generated",
     "sort": 5,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:smooth_stone_slab",
-        "count": 40
+        "item": "minecraft:bricks",
+        "count": 5
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:apple",
+        "item": "minecraft:lapis_lazuli",
+        "count": 17
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 13
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Mine Sand",
+      "de_de": "Sand abbauen",
+      "fr_fr": "Extraction de sable",
+      "es_es": "Minar arena",
+      "ja_jp": "砂を掘ろう"
+    },
+    "description": {
+      "en_us": "Mine 96 sand. Look along beaches.",
+      "de_de": "Baue 96× Sand ab. Suche an Stränden.",
+      "fr_fr": "Minez 96× sable. Cherchez le long des plages.",
+      "es_es": "Mina 96× arena. Busca en las playas.",
+      "ja_jp": "砂96個の採掘をこなそう。砂浜を探そう。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:sand",
+        "count": 96
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:copper_ingot",
+        "count": 23
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 14
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Smelt White Glazed Terracotta",
+      "de_de": "Aufgabe: Weiße glasierte Keramik",
+      "fr_fr": "Terre cuite émaillée blanche",
+      "es_es": "Fundir azulejo blanco",
+      "ja_jp": "白色の彩釉テラコッタを製錬しよう"
+    },
+    "description": {
+      "en_us": "Keep the furnace busy: smelt 8 white glazed terracotta. Smelt white terracotta.",
+      "de_de": "Halt den Ofen am Laufen: Schmelze 8× Weiße glasierte Keramik. Brenne weiße Keramik.",
+      "fr_fr": "Gardez le fourneau en marche : faites fondre 8× terre cuite émaillée blanche. Faites cuire de la terre cuite blanche.",
+      "es_es": "Mantén el horno encendido: funde 8× azulejo blanco. Cuece terracota blanca.",
+      "ja_jp": "かまどを休ませるな：白色の彩釉テラコッタ8個の製錬。白色のテラコッタを焼く。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:white_glazed_terracotta",
         "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_beef",
+        "count": 7
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 16
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Flint Supply",
+      "de_de": "Nachschub: Feuerstein",
+      "fr_fr": "Stock de silex",
+      "es_es": "Suministro de pedernal",
+      "ja_jp": "火打石の補給"
+    },
+    "description": {
+      "en_us": "Stock up for later: pick up 16 flint. Gravel sometimes drops flint.",
+      "de_de": "Leg dir einen Vorrat an: Hebe 16× Feuerstein auf. Kies lässt manchmal Feuerstein fallen.",
+      "fr_fr": "Faites des provisions : ramassez 16× silex. Le gravier donne parfois du silex.",
+      "es_es": "Haz acopio: recolecta 16× pedernal. La grava a veces suelta pedernal.",
+      "ja_jp": "備えておこう：火打石16個の回収。砂利からときどき火打石が出る。"
+    },
+    "category": "generated",
+    "sort": 6,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:flint",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:oak_sapling",
+        "count": 16
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone",
+        "count": 12
       },
       {
         "type": "justquests:xp",
@@ -35,234 +184,187 @@
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Gather Oxeye Daisies",
-      "de_de": "Margerite sammeln",
-      "fr_fr": "Récolte de marguerite",
-      "es_es": "Recolectar margarita",
-      "ja_jp": "フランスギクを集めよう"
+      "en_us": "Craft Blue Dyes",
+      "de_de": "Blauer Farbstoff herstellen",
+      "fr_fr": "Fabriquer : teinture bleue",
+      "es_es": "Fabricar tinte azul",
+      "ja_jp": "青色の染料を作ろう"
     },
     "description": {
-      "en_us": "Gather 24 oxeye daisies.",
-      "de_de": "Trage 24× Margerite zusammen.",
-      "fr_fr": "Rassemblez 24× marguerite.",
-      "es_es": "Reúne 24× margarita.",
-      "ja_jp": "フランスギク24個の採集をこなそう。"
+      "en_us": "Get crafting: make 24 blue dyes. From cornflowers or lapis lazuli.",
+      "de_de": "Ran an die Werkbank: Fertige 24× Blauer Farbstoff an. Aus Kornblumen oder Lapislazuli.",
+      "fr_fr": "À l'établi : façonnez 24× teinture bleue. À partir de bleuets ou de lapis-lazuli.",
+      "es_es": "Manos a la mesa de trabajo: haz 24× tinte azul. De acianos o lapislázuli.",
+      "ja_jp": "作業台の出番だ：青色の染料24個の製作。ヤグルマギクかラピスラズリから。"
     },
     "category": "generated",
-    "sort": 5,
+    "sort": 6,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:oxeye_daisy",
+        "type": "justquests:craft_item",
+        "item": "minecraft:blue_dye",
         "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:paper",
-        "count": 30
+        "item": "minecraft:book",
+        "count": 4
       },
       {
         "type": "justquests:xp",
         "amount": 14
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Someone will write songs about this.",
-          "de_de": "Darüber wird man noch Lieder singen.",
-          "fr_fr": "On en fera des chansons.",
-          "es_es": "Alguien compondrá canciones sobre esto.",
-          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
-        }
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Terracotta Supply",
-      "de_de": "Nachschub: Keramik",
-      "fr_fr": "Stock de terre cuite",
-      "es_es": "Suministro de terracota",
-      "ja_jp": "テラコッタの補給"
+      "en_us": "Masonry Chronicle II",
+      "de_de": "Chronik: Mauerwerk II",
+      "fr_fr": "Chronique : Maçonnerie II",
+      "es_es": "Crónica: Albañilería II",
+      "ja_jp": "石工の記録 II"
     },
     "description": {
-      "en_us": "Smelt 16 terracotta. Smelt clay blocks. Look along rivers.",
-      "de_de": "Schmelze 16× Keramik. Brenne Tonblöcke. Suche an Flüssen.",
-      "fr_fr": "Faites fondre 16× terre cuite. Faites cuire des blocs d'argile. Cherchez le long des rivières.",
-      "es_es": "Funde 16× terracota. Cuece bloques de arcilla. Busca a lo largo de los ríos.",
-      "ja_jp": "テラコッタ16個の製錬をこなそう。粘土ブロックを焼く。川沿いを探そう。"
+      "en_us": "One last task: make 48 deepslate tiles. Found deep underground.",
+      "de_de": "Eine letzte Aufgabe: Fertige 48× Tiefenschieferfliesen an. Tief unter der Erde zu finden.",
+      "fr_fr": "Une dernière tâche : façonnez 48× ardoise des abîmes carrelée. Se trouve en profondeur.",
+      "es_es": "Una última tarea: haz 48× baldosas de pizarra profunda. Se encuentra a gran profundidad.",
+      "ja_jp": "最後の仕事：深層岩タイル48個の製作。地下深くで見つかる。"
     },
     "category": "generated",
-    "sort": 6,
+    "sort": 7,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:terracotta",
-        "count": 16
+        "type": "justquests:craft_item",
+        "item": "minecraft:deepslate_tiles",
+        "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:lapis_lazuli",
-        "count": 21
+        "item": "minecraft:cooked_beef",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 17
+        "amount": 37
       }
-    ]
+    ],
+    "requires": [
+      "justquests:gen/1790510400_0"
+    ],
+    "auto_accept": false
   },
-  "justquests:gen/1790510400_8": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Mangrove Log Delivery",
-      "de_de": "Lieferung: Mangrovenstamm",
-      "fr_fr": "Livraison de bûche de palétuvier",
-      "es_es": "Entrega de tronco de mangle",
-      "ja_jp": "マングローブの原木の配達"
+      "en_us": "Cobbled Deepslate Haul",
+      "de_de": "Ausbeute: Bruchtiefenschiefer",
+      "fr_fr": "Butin : pierres des abîmes",
+      "es_es": "Botín de pizarra profunda rocosa",
+      "ja_jp": "深層岩の丸石の運搬"
     },
     "description": {
-      "en_us": "Collect 48 mangrove logs. Look in mangrove swamps.",
-      "de_de": "Sammle 48× Mangrovenstamm. Suche in Mangrovensümpfen.",
-      "fr_fr": "Récoltez 48× bûche de palétuvier. Cherchez dans les marais à mangroves.",
-      "es_es": "Recoge 48× tronco de mangle. Busca en manglares.",
-      "ja_jp": "マングローブの原木48個の収集をこなそう。マングローブの沼地を探そう。"
+      "en_us": "Gather 80 cobbled deepslate. Found deep underground.",
+      "de_de": "Trage 80× Bruchtiefenschiefer zusammen. Tief unter der Erde zu finden.",
+      "fr_fr": "Rassemblez 80× pierres des abîmes. Se trouve en profondeur.",
+      "es_es": "Reúne 80× pizarra profunda rocosa. Se encuentra a gran profundidad.",
+      "ja_jp": "深層岩の丸石80個の採集をこなそう。地下深くで見つかる。"
     },
     "category": "generated",
     "sort": 7,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "minecraft:mangrove_log",
-        "count": 48
+        "item": "minecraft:cobbled_deepslate",
+        "count": 80
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:torch",
-        "count": 32
+        "item": "minecraft:amethyst_shard",
+        "count": 15
       },
       {
+        "type": "justquests:xp",
+        "amount": 21
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Hunt the Bogged",
+      "de_de": "Sumpfskelett jagen",
+      "fr_fr": "Traquer : embourbé",
+      "es_es": "Cazar: ciénago",
+      "ja_jp": "ボグドを狩れ"
+    },
+    "description": {
+      "en_us": "Slay 4 bogged. Look in swamps.",
+      "de_de": "Erlege 4× Sumpfskelett. Suche in Sümpfen.",
+      "fr_fr": "Terrassez 4× embourbé. Cherchez dans les marais.",
+      "es_es": "Abate 4× ciénago. Busca en pantanos.",
+      "ja_jp": "ボグド4体の撃破をこなそう。沼地を探そう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:bogged",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_beef",
+        "item": "minecraft:book",
+        "count": 7
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 24
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Craft Honey Blocks",
+      "de_de": "Honigblock herstellen",
+      "fr_fr": "Fabriquer : bloc de miel",
+      "es_es": "Fabricar bloque de miel",
+      "ja_jp": "ハチミツブロックを作ろう"
+    },
+    "description": {
+      "en_us": "Get crafting: make 2 honey blocks. Needs bees and flowers.",
+      "de_de": "Ran an die Werkbank: Fertige 2× Honigblock an. Braucht Bienen und Blumen.",
+      "fr_fr": "À l'établi : façonnez 2× bloc de miel. Il faut des abeilles et des fleurs.",
+      "es_es": "Manos a la mesa de trabajo: haz 2× bloque de miel. Necesita abejas y flores.",
+      "ja_jp": "作業台の出番だ：ハチミツブロック2個の製作。ミツバチと花が必要。"
+    },
+    "category": "generated",
+    "sort": 11,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:honey_block",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:hay_block",
         "count": 6
       },
       {
         "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Handy Bone Meal",
-      "de_de": "Praktisch: Knochenmehl",
-      "fr_fr": "Astuce : poudre d'os",
-      "es_es": "A mano: polvo de hueso",
-      "ja_jp": "便利な骨粉"
-    },
-    "description": {
-      "en_us": "Use 48 bone meal. Use bone meal on crops or grass. They spawn at night and in dark caves.",
-      "de_de": "Benutze 48× Knochenmehl. Benutze Knochenmehl an Pflanzen oder Gras. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Utilisez 48× poudre d'os. Utilisez de la poudre d'os sur des cultures ou de l'herbe. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Usa 48× polvo de hueso. Usa polvo de hueso en cultivos o hierba. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "骨粉48個の使用をこなそう。作物や草に骨粉を使う。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:use_item",
-        "item": "minecraft:bone_meal",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:baked_potato",
-        "count": 22
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "More Cows",
-      "de_de": "Nachwuchs: Kuh",
-      "fr_fr": "Portée : vache",
-      "es_es": "Camada de vaca",
-      "ja_jp": "ウシを増やそう"
-    },
-    "description": {
-      "en_us": "Breed 8 cows. Cows breed with wheat. Common in plains.",
-      "de_de": "Züchte 8× Kuh. Kühe vermehren sich mit Weizen. Häufig in Ebenen.",
-      "fr_fr": "Élevez 8× vache. Les vaches se reproduisent avec du blé. Courant dans les plaines.",
-      "es_es": "Cría 8× vaca. Las vacas se reproducen con trigo. Común en llanuras.",
-      "ja_jp": "ウシ8匹の繁殖をこなそう。ウシは小麦で繁殖する。平原によくある。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:cow",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Make White Terracotta",
-      "de_de": "Weiße Keramik anfertigen",
-      "fr_fr": "Façonner : terre cuite blanche",
-      "es_es": "Hacer terracota blanca",
-      "ja_jp": "白色のテラコッタ作り"
-    },
-    "description": {
-      "en_us": "Make 16 white terracotta. Terracotta around white dye.",
-      "de_de": "Fertige 16× Weiße Keramik an. Keramik um weißen Farbstoff.",
-      "fr_fr": "Façonnez 16× terre cuite blanche. De la terre cuite autour de teinture blanche.",
-      "es_es": "Haz 16× terracota blanca. Terracota alrededor de tinte blanco.",
-      "ja_jp": "白色のテラコッタ16個の製作をこなそう。白色の染料をテラコッタで囲む。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:white_terracotta",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 36
+        "amount": 29
       },
       {
         "type": "justquests:message",
@@ -276,111 +378,39 @@
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Gather Wool",
-      "de_de": "Wolle sammeln",
-      "fr_fr": "Récolte de laine",
-      "es_es": "Recolectar lana",
-      "ja_jp": "羊毛を集めよう"
-    },
-    "description": {
-      "en_us": "Collect 32 wool. Shear sheep. Any wool counts. Use shears.",
-      "de_de": "Sammle 32× Wolle. Schere Schafe. Jede Sorte zählt. Benutze eine Schere.",
-      "fr_fr": "Récoltez 32× laine. Tondez des moutons. Toutes les variétés comptent. Utilisez des cisailles.",
-      "es_es": "Recoge 32× lana. Esquila ovejas. Vale cualquier tipo. Usa tijeras.",
-      "ja_jp": "羊毛32個の収集をこなそう。ヒツジの毛を刈る。羊毛なら種類は問わない。ハサミを使う。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "#minecraft:wool",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:redstone_block",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 31
-      }
-    ]
-  },
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Black Dye Order",
-      "de_de": "Bestellung: Schwarzer Farbstoff",
-      "fr_fr": "Commande de teinture noire",
-      "es_es": "Pedido de tinte negro",
-      "ja_jp": "黒色の染料の注文"
+      "en_us": "Deepslate Copper Ore Dig",
+      "de_de": "Arbeit: Tiefenschiefer-Kupfererz",
+      "fr_fr": "Minerai de cuivre des abîmes",
+      "es_es": "Mena de cobre de pizarra",
+      "ja_jp": "深層銅鉱石掘り"
     },
     "description": {
-      "en_us": "Craft 16 black dyes. From ink sacs or wither roses.",
-      "de_de": "Stelle 16× Schwarzer Farbstoff her. Aus Tintenbeuteln oder Wither-Rosen.",
-      "fr_fr": "Fabriquez 16× teinture noire. À partir de poches d'encre ou de roses de Wither.",
-      "es_es": "Fabrica 16× tinte negro. De sacos de tinta o rosas del Wither.",
-      "ja_jp": "黒色の染料16個の作成をこなそう。イカスミかウィザーローズから。"
+      "en_us": "Break 24 deepslate copper ore. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Zerstöre 24× Tiefenschiefer-Kupfererz. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Cassez 24× minerai de cuivre des abîmes. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
+      "es_es": "Rompe 24× mena de cobre de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
+      "ja_jp": "深層銅鉱石24個の破壊をこなそう。地下深くで見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:black_dye",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 5
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Mine Melons",
-      "de_de": "Melone abbauen",
-      "fr_fr": "Extraction de pastèque",
-      "es_es": "Minar sandía",
-      "ja_jp": "スイカを掘ろう"
-    },
-    "description": {
-      "en_us": "Break 16 melons. Look in jungles.",
-      "de_de": "Zerstöre 16× Melone. Suche in Dschungeln.",
-      "fr_fr": "Cassez 16× pastèque. Cherchez dans les jungles.",
-      "es_es": "Rompe 16× sandía. Busca en junglas.",
-      "ja_jp": "スイカ16個の破壊をこなそう。ジャングルを探そう。"
-    },
-    "category": "generated",
-    "sort": 9,
+    "sort": 11,
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:melon",
-        "count": 16
+        "block": "minecraft:deepslate_copper_ore",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 13
+        "item": "minecraft:bookshelf",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 30
+        "amount": 19
       }
     ]
   }

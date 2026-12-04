@@ -100,7 +100,7 @@ class ServerSetsTest {
             assertFalse(history.contains(q.signature()), "repeated " + q.signature());
         }
         // a stand-alone set changes nothing on the board
-        assertEquals(5, g.servedQuests().size());
+        assertEquals(5, TestSupport.boardSlots(g.servedQuests()));
     }
 
     @Test

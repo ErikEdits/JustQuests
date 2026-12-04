@@ -63,7 +63,7 @@ class ClaimsTest {
         assertTrue(g.servedQuests().isEmpty());
         assertEquals(ClaimResult.NOT_GENERATED, g.tryClaim("minecraft:whatever", A));
         g.updateConfig(TestSupport.config(Difficulty.NORMAL, 5));
-        assertEquals(5, g.servedQuests().size());
+        assertEquals(5, TestSupport.boardSlots(g.servedQuests()));
         assertEquals(ClaimState.CLAIMED, g.claim(q.get(2)).state(), "claims survive disable/enable");
     }
 

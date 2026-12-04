@@ -82,7 +82,39 @@ class ClaimsPropertyTest {
         return cycleOf(q) < max;
     }
 
+    /** 0.6.5 quest chains: the quest a chain part needs (its "requires"), or null. */
+    static String prevOf(QuestGeneratorV2 g, String q) {
+        var json = g.servedQuests().get(q);
+        return json != null && json.has("requires") ? json.getAsJsonArray("requires").get(0).getAsString() : null;
+    }
+
+    /** All quests linked to {@code q} through "requires" (its chain, q included). */
+    static Set<String> chainOf(QuestGeneratorV2 g, String q) {
+        Map<String, String> prev = new HashMap<>();
+        for (String s : g.servedQuests().keySet()) {
+            String p = prevOf(g, s);
+            if (p != null) {
+                prev.put(s, p);
+            }
+        }
+        Set<String> out = new HashSet<>(Set.of(q));
+        boolean grew = true;
+        while (grew) {
+            grew = false;
+            for (Map.Entry<String, String> e : prev.entrySet()) {
+                if (out.contains(e.getKey()) != out.contains(e.getValue())) {
+                    grew |= out.add(e.getKey()) | out.add(e.getValue());
+                }
+            }
+        }
+        return out;
+    }
+
     private static ClaimResult expected(GeneratorConfig cfg, Model m, Set<String> served, String q, UUID p) {
+        return expected(cfg, m, served, q, p, null);
+    }
+
+    private static ClaimResult expected(GeneratorConfig cfg, Model m, Set<String> served, String q, UUID p, String prev) {
         if (!served.contains(q)) {
             return ClaimResult.NOT_SERVED;
         }
@@ -96,7 +128,11 @@ class ClaimsPropertyTest {
         if (cfg.exclusiveClaims() && !m.holders(q).isEmpty()) {
             return ClaimResult.CLAIMED_BY_OTHER;
         }
-        if (isRetained(q, served)) {
+        Set<UUID> prevDone = prev != null && served.contains(prev) ? m.completions.getOrDefault(prev, Set.of()) : Set.of();
+        if (cfg.exclusiveClaims() && !prevDone.isEmpty() && !prevDone.contains(p)) {
+            return ClaimResult.CLAIMED_BY_OTHER;   // the next chain part belongs to who finished the one before
+        }
+        if (isRetained(q, served) && !prevDone.contains(p)) {
             return ClaimResult.NOT_SERVED;
         }
         if (cfg.oneActivePerPlayer()) {
@@ -145,11 +181,15 @@ class ClaimsPropertyTest {
         for (String q : served) {
             if (isRetained(q, served)) {
                 retained++;
-                assertTrue(!m.holders(q).isEmpty() || !m.completions.getOrDefault(q, Set.of()).isEmpty(),
-                    ctx + ": retained quest " + q + " without holders or completions");
+                boolean used = false;
+                for (String c : chainOf(g, q)) {   // a started quest chain stays whole (0.6.5)
+                    used |= !m.holders(c).isEmpty() || !m.completions.getOrDefault(c, Set.of()).isEmpty();
+                }
+                assertTrue(used, ctx + ": retained quest " + q + " without holders or completions");
             }
         }
-        assertTrue(served.size() <= cfg.questsPerCycle() + retained, ctx + ": served " + served.size());
+        long followUps = served.stream().filter(q -> prevOf(g, q) != null).count();   // later chain parts
+        assertTrue(served.size() <= cfg.questsPerCycle() + retained + followUps, ctx + ": served " + served.size());
         assertTrue(g.selfTest().isEmpty(), ctx + ": " + g.selfTest());
         assertEquals(0, host.log.count("ERROR"), ctx + ": " + host.log.lines);
     }
@@ -186,7 +226,7 @@ class ClaimsPropertyTest {
                 : served.get(rng.nextInt(served.size()));
             int op = rng.nextInt(100);
             if (op < 35) {
-                ClaimResult want = expected(cfg, m, new HashSet<>(served), q, p);
+                ClaimResult want = expected(cfg, m, new HashSet<>(served), q, p, prevOf(g, q));
                 ClaimResult got = g.tryClaim(q, p);
                 assertEquals(want, got, ctx + ": tryClaim " + q + " by " + p);
                 hit("claim " + got);

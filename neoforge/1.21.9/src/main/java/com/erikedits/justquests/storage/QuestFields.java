@@ -195,37 +195,43 @@ public final class QuestFields {
     private static void runFolder(Folder f, Settings s, String version, Check check, Out out, Result result) throws IOException {
         if (!Files.isDirectory(f.dir())) return;
         List<Path> files = jsonFiles(f.dir());
+        // only the files that change are kept in memory; the others are copied into the backup from the disk
         Map<Path, byte[]> original = new LinkedHashMap<>();
         Map<Path, Plan> plans = new LinkedHashMap<>();
-        // files too big to read safely: left as they are, but copied into the backup too
-        List<Path> big = new ArrayList<>();
+        List<Path> others = new ArrayList<>();
         for (Path p : files) {
             String rel = rel(f.dir(), p);
             byte[] bytes;
             try {
                 long size = Files.size(p);
                 if (size > MAX_BYTES) {
-                    big.add(p);
+                    others.add(p);
                     out.info("Quest fields: left " + f.name() + "/" + rel + " as it is (" + size / (1024 * 1024)
                         + " MB, more than the " + MAX_BYTES / (1024 * 1024) + " MB it reads)");
                     continue;
                 }
                 bytes = Files.readAllBytes(p);
             } catch (IOException e) {
+                others.add(p);
                 out.warn("Quest fields: could not read " + f.name() + "/" + rel + " (" + e.getMessage() + ")");
                 continue;
             }
-            original.put(p, bytes);
             try {
                 Plan plan = plan(bytes, f.datapack(), s);
-                if (plan != null) plans.put(p, plan);
+                if (plan != null) {
+                    plans.put(p, plan);
+                    original.put(p, bytes);
+                } else {
+                    others.add(p);
+                }
             } catch (RuntimeException | StackOverflowError e) {
+                others.add(p);
                 out.info("Quest fields: left " + f.name() + "/" + rel + " as it is (" + e.getMessage() + ")");
             }
         }
         if (plans.isEmpty()) return;
 
-        // 1. the backup: everything in the folder, read back to be sure it is complete
+        // 1. the backup: everything in the folder, checked to be complete
         Path run = newRun(f.dir(), version);
         for (Map.Entry<Path, byte[]> e : original.entrySet()) {
             Path to = run.resolve(rel(f.dir(), e.getKey()));
@@ -233,10 +239,16 @@ public final class QuestFields {
             Files.write(to, e.getValue());
             if (!Arrays.equals(Files.readAllBytes(to), e.getValue())) throw new IOException("the backup of " + rel(f.dir(), e.getKey()) + " is not complete");
         }
-        for (Path p : big) {
+        for (Path p : others) {
             Path to = run.resolve(rel(f.dir(), p));
             Files.createDirectories(to.getParent());
-            Files.copy(p, to, StandardCopyOption.REPLACE_EXISTING);
+            try {
+                Files.copy(p, to, StandardCopyOption.REPLACE_EXISTING);
+            } catch (IOException e) {
+                // a file that can't even be read stays as it is; it is not changed either
+                out.warn("Quest fields: could not copy " + f.name() + "/" + rel(f.dir(), p) + " into the backup (" + e.getMessage() + ")");
+                continue;
+            }
             if (Files.size(to) != Files.size(p)) throw new IOException("the backup of " + rel(f.dir(), p) + " is not complete");
         }
         List<String> changed = new ArrayList<>();
@@ -250,6 +262,14 @@ public final class QuestFields {
             String rel = rel(f.dir(), p);
             String why;
             try {
+                // saved by someone (an editor) since it was read: left as it is now, nothing is put back over it
+                if (!Arrays.equals(Files.readAllBytes(p), original.get(p))) {
+                    String now = rel + ": it changed while JustQuests was working on it, so it was left as it is";
+                    restored.add(now);
+                    result.problems.add(f.name() + "/" + now);
+                    out.warn("Quest fields: " + f.name() + "/" + now);
+                    continue;
+                }
                 writeAtomic(p, e.getValue().bytes);
                 why = verify(Files.readAllBytes(p), original.get(p), e.getValue(), f.datapack(), check);
             } catch (Exception | StackOverflowError ex) {
@@ -278,7 +298,8 @@ public final class QuestFields {
     private static List<Path> jsonFiles(Path dir) throws IOException {
         List<Path> out = new ArrayList<>();
         try (Stream<Path> walk = Files.walk(dir)) {
-            walk.filter(p -> Files.isRegularFile(p) && p.getFileName().toString().toLowerCase(Locale.ROOT).endsWith(".json"))
+            // ".json" exactly as the quest loaders read it (a "Quest.JSON" is no quest file to them)
+            walk.filter(p -> Files.isRegularFile(p) && p.getFileName().toString().endsWith(".json"))
                 .filter(p -> !inBackup(rel(dir, p)))
                 .sorted()
                 .forEach(out::add);
@@ -366,6 +387,7 @@ public final class QuestFields {
             } catch (IOException e) {
                 continue;
             }
+            int here = 0;
             for (Path run : runs) {
                 try {
                     Path info = run.resolve(INFO);
@@ -376,11 +398,14 @@ public final class QuestFields {
                     if (!clean || now - created < KEEP_MS) continue;
                     deleteTree(run);
                     deleted++;
+                    here++;
                     out.info("Quest fields: deleted the 3 days old backup " + f.name() + "/" + BACKUP + "/" + run.getFileName());
                 } catch (Exception e) {
                     out.warn("Quest fields: could not delete the old backup " + run + " (" + e.getMessage() + ")");
                 }
             }
+            // backup/ goes only when this emptied it: an empty folder of the owner's own stays
+            if (here == 0) continue;
             try (Stream<Path> left = Files.list(base)) {
                 if (left.findAny().isEmpty()) Files.delete(base);
             } catch (IOException ignored) {
@@ -555,7 +580,7 @@ public final class QuestFields {
      * when the key is there already or the file can't be read safely. Nothing else in the file changes.
      */
     public static String withSection(String text, String key, JsonElement value) {
-        boolean bom = text.startsWith("﻿");
+        boolean bom = text.startsWith("\uFEFF");
         String t = bom ? text.substring(1) : text;
         JsonObject parsed;
         Node root;
@@ -588,7 +613,7 @@ public final class QuestFields {
         } catch (RuntimeException e) {
             return null;
         }
-        return bom ? "﻿" + out : out;
+        return bom ? "\uFEFF" + out : out;
     }
 
     /** Why the written file is not right, or null. */

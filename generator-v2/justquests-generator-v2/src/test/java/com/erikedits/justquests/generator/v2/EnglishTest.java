@@ -18,7 +18,18 @@ class EnglishTest {
         assertEquals("Liveroot", English.plural("Liveroot"));
         assertEquals("Raw Venison", English.plural("Raw Venison"));
         // steak is a mass noun, as for vanilla steak; the Twilight Forest profile sets its own plural
-        assertEquals("Venison Steak", English.plural("Venison Steak"));
+        // 0.6.5: steaks and porkchops are counted ("eat 6 steaks"), raw beef is not
+        assertEquals("Venison Steaks", English.plural("Venison Steak"));
+        assertEquals("Cooked Porkchops", English.plural("Cooked Porkchop"));
+        assertEquals("Raw Beef", English.plural("Raw Beef"));
+        assertEquals("Lilies of the Valley", English.plural("Lily of the Valley"));
+        assertEquals("Blocks of Iron", English.plural("Block of Iron"));
+        assertEquals("a pair of diamond boots", English.counted("diamond boots", "diamond boots", 1));
+        assertEquals("2 pairs of shears", English.counted("shears", "shears", 2));
+        assertEquals("3 bowls of rabbit stew", English.counted("rabbit stew", "rabbit stew", 3));
+        assertEquals("one gunpowder", English.counted("gunpowder", "gunpowder", 1));
+        assertEquals("an ender pearl", English.counted("ender pearl", "ender pearls", 1));
+        assertEquals("16 ender pearls", English.counted("ender pearl", "ender pearls", 16));
         assertEquals("Raw Ironwood", English.plural("Raw Ironwood"));
         assertEquals("Ironwood Ingots", English.plural("Ironwood Ingot"));
         assertEquals("Torchberries", English.plural("Torchberries"));

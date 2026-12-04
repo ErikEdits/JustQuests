@@ -2,86 +2,85 @@
 
 Generator v2: enabled, difficulty easy, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_0  "Mystical Red Petal Job"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective craft_item botania:red_petal ×24
-  effort 0.20 min/unit → 4.8 min (target 5.5, range 4–10 min)
+justquests:gen/1790510400_2  "Oak Log Quarry"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:oak_log ×48
+  effort 0.09 min/unit → 4.3 min (target 4.0, range 4–10 min)
+  tier 0 (always available), family wood, profile vanilla
+estimated 4.3 min (quick)
+reward give_item minecraft:redstone ×16 (value 3.2) + xp 13 (value 1.1)  → 4.3 / budget 4.3
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Beef Stew Snack"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective consume_item farmersdelight:beef_stew ×2
+  effort 2.20 min/unit → 4.4 min (target 5.1, range 4–10 min)
+  tier 1 (always available), family fd_stews, profile farmersdelight
+estimated 4.4 min (quick)
+reward give_item minecraft:coal ×13 (value 3.3) + xp 14 (value 1.2)  → 4.4 / budget 4.4
+rejected alternatives: craft_item farmersdelight:beef_stew (Cooking Pot output is not a crafting grid)
+state: AVAILABLE
+
+justquests:gen/1790510400_0  "Mystical White Petal Request"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item botania:white_petal ×24
+  effort 0.20 min/unit → 4.8 min (target 5.0, range 4–10 min)
   tier 1 (always available), family bot_petals, profile botania
 estimated 4.8 min (quick)
-reward give_item minecraft:lapis_block ×2 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
+reward give_item mekanism:basic_control_circuit ×1 (value 4.0) + xp 10 (value 0.8)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Jungle Log Shift"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective mine_block minecraft:jungle_log ×40
-  effort 0.10 min/unit (×1.40 jungle) → 5.6 min (target 5.6, range 4–10 min)
-  tier 0 (always available), family wood, profile vanilla, hints jungle
-estimated 5.6 min (quick)
-reward give_item minecraft:coal ×17 (value 4.3) + xp 16 (value 1.3)  → 5.6 / budget 5.6
+justquests:gen/1790510400_1  "White Stained Glass Commission"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:white_stained_glass ×24
+  effort 0.20 min/unit → 4.8 min (target 5.0, range 4–10 min)
+  tier 0 (always available), family decor, profile vanilla
+estimated 4.8 min (quick)
+reward give_item farmersdelight:sweet_berry_cookie ×24 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Need Cabbage"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item farmersdelight:cabbage ×48
-  effort 0.15 min/unit → 7.2 min (target 7.2, range 4–10 min)
-  tier 0 (always available), family fd_crops, profile farmersdelight, hints farm
-estimated 7.2 min
-reward give_item mekanism:ingot_tin ×6 (value 5.1) + xp 25 (value 2.1) + message  → 7.2 / budget 7.2
-rejected alternatives: craft_item farmersdelight:carrot_crate/potato_crate/beetroot_crate (recipes depend on the FD config option vanilla_crates_enabled)
+justquests:gen/1790510400_9  "Dig Diorite"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:diorite ×96
+  effort 0.05 min/unit → 4.8 min (target 7.9, range 4–10 min)
+  tier 0 (always available), family stone, profile vanilla, tool wood
+estimated 4.8 min (quick)
+reward give_item minecraft:lead ×2 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Melon Slice Run"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:melon_slice ×96
-  effort 0.06 min/unit (×1.40 jungle) → 8.1 min (target 8.0, range 4–10 min)
-  tier 0 (always available), family fruit, profile vanilla, hints jungle
-estimated 8.1 min
-reward give_item create:linear_chassis ×10 (value 6.0) + xp 25 (value 2.1)  → 8.1 / budget 8.1
+justquests:gen/1790510400_4  "Book Crafting"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective craft_item minecraft:book ×5
+  effort 1.20 min/unit → 6.0 min (target 5.5, range 4–10 min)
+  tier 0 (always available), family library, profile vanilla
+estimated 6.0 min
+reward give_item minecraft:redstone_block ×3 (value 5.4) + xp 7 (value 0.6)  → 6.0 / budget 6.0
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Donkey Breeder"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective breed_animal minecraft:donkey ×2
-  effort 4.00 min/unit → 8.0 min (target 5.4, range 4–10 min)
-  tier 1 (always available), family horses, profile vanilla, hints plains
+justquests:gen/1790510400_8  "Beetroot Seeds Run"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:beetroot_seeds ×32
+  effort 0.15 min/unit (×1.20 village) → 5.8 min (target 5.6, range 4–10 min)
+  tier 0 (always available), family crops, profile vanilla, hints village
+estimated 5.8 min (quick)
+reward give_item farmersdelight:tomato ×29 (value 4.4) + xp 17 (value 1.4)  → 5.8 / budget 5.8
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Cogwheel Project"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective place_block create:cogwheel ×32
+  effort 0.25 min/unit → 8.0 min (target 9.1, range 4–10 min)
+  tier 1 (always available), family create_kinetics, profile create
 estimated 8.0 min
-reward give_item minecraft:pumpkin_pie ×6 (value 6.0) + xp 24 (value 2.0) + message  → 8.0 / budget 8.0
-rejected alternatives: tame_animal minecraft:horse (horses/donkeys/llamas are not counted on Fabric)
+reward give_item minecraft:crossbow ×1 (value 2.2) + give_item minecraft:white_wool ×15 (value 3.8) + xp 25 (value 2.1)  → 8.0 / budget 8.0
 state: AVAILABLE
 
-justquests:gen/1790510400_6  "Deepslate Lead Ore Dig"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective mine_block mekanism:deepslate_lead_ore ×8
-  effort 0.90 min/unit (×1.10 deep) → 7.9 min (target 7.7, range 4–10 min)
-  tier 1 (always available), family mek_lead, profile mekanism, tool stone, hints caves/deep
-estimated 7.9 min
-reward give_item minecraft:lantern ×7 (value 5.6) + xp 28 (value 2.3)  → 7.9 / budget 7.9
+justquests:gen/1790510400_6  "Fluorite Bundle"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective collect_item mekanism:fluorite_gem ×24
+  effort 0.32 min/unit → 7.7 min (target 8.7, range 4–10 min)
+  tier 1 (always available), family mek_fluorite, profile mekanism, tool stone, hints caves
+estimated 7.7 min
+reward give_item farmersdelight:honey_cookie ×29 (value 5.8) + xp 23 (value 1.9)  → 7.7 / budget 7.7
+rejected alternatives: craft_item mekanism:block_fluorite (tier 1 above EASY cap)
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "Bring Gunpowder"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:gunpowder ×8
-  effort 1.00 min/unit → 8.0 min (target 7.4, range 4–10 min)
-  tier 0 (always available), family monsters, profile vanilla, hints night
-estimated 8.0 min
-reward give_item minecraft:cooked_porkchop ×12 (value 6.0) + xp 24 (value 2.0)  → 8.0 / budget 8.0
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Cut Limestone Builder"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective place_block create:cut_limestone ×48
-  effort 0.14 min/unit (×1.30 layers) → 8.7 min (target 9.3, range 4–10 min)
-  tier 1 (always available), family create_masonry, profile create, hints layers
-estimated 8.7 min
-reward give_item minecraft:coal_block ×3 (value 6.9) + xp 22 (value 1.8)  → 8.7 / budget 8.7
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Llama Family"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective breed_animal minecraft:llama ×3
-  effort 2.50 min/unit (×1.20 savanna) → 9.0 min (target 8.4, range 4–10 min)
-  tier 0 (always available), family wild_animals, profile vanilla, hints savanna
-estimated 9.0 min
-reward give_item minecraft:experience_bottle ×6 (value 7.2) + xp 22 (value 1.8)  → 9.0 / budget 9.0
-rejected alternatives: tame_animal minecraft:llama (not counted on Fabric)
-state: AVAILABLE
-
-justquests:gen/1790510400_1  "Cave Spider Slayer"  (EASY, cycle 1790510400, seed 0xEE71…)
-objective kill_mob minecraft:cave_spider ×5
-  effort 1.50 min/unit (×1.30 mineshaft) → 9.8 min (target 9.5, range 4–10 min)
-  tier 1 (always available), family arthropods, profile vanilla, hints mineshaft
-estimated 9.8 min
-reward give_item minecraft:glass ×32 (value 3.2) + give_item farmersdelight:rice ×32 (value 3.8) + xp 33 (value 2.8)  → 9.8 / budget 9.8
+justquests:gen/1790510400_3  "Baby Camels"  (EASY, cycle 1790510400, seed 0xEE71…)
+objective breed_animal minecraft:camel ×2
+  effort 4.00 min/unit (×1.30 desert ×1.20 village) → 12.5 min (target 5.2, range 4–10 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints desert/village
+estimated 12.5 min
+reward give_item minecraft:saddle ×1 (value 6.0) + xp 80 (value 6.7)  → 12.7 / budget 12.5
 state: AVAILABLE
 

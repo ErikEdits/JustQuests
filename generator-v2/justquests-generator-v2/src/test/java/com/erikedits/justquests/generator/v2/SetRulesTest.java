@@ -36,7 +36,8 @@ class SetRulesTest {
         var level = TestSupport.catalog().balance.level(d);
         double quickLimit = level.quickLimit(TestSupport.catalog().balance.quickFraction);
         for (QuestDraft q : r.drafts()) {
-            for (String f : q.families()) {
+            for (String f : q.chainPart > 1 ? java.util.Set.<String>of() : q.families()) {
+                // the later parts of a quest chain share the family of its first part (0.6.5)
                 if (!families.add(f) && !r.relaxations().containsKey("family")) {
                     // one quest may use a family twice (theme/combo), but never two quests
                     boolean inThisQuestOnly = q.objectives.stream().filter(o -> o.c().family().equals(f)).count() > 1;
@@ -51,11 +52,14 @@ class SetRulesTest {
             assertTrue(titles.add(q.title.toLowerCase(Locale.ROOT)), "duplicate title " + q.title + ": " + ctx);
             for (String t : q.types()) {
                 types.add(t);
-                typeCount.merge(t, 1, Integer::sum);
+                if (q.chainPart <= 1) {
+                    typeCount.merge(t, 1, Integer::sum);   // later chain parts come on top of the set
+                }
             }
             quick |= q.estMinutes <= quickLimit + 1e-9;
         }
-        assertEquals(n, r.drafts().size(), "set not filled: " + ctx);
+        // a quest chain takes one slot; its later parts are locked follow-ups on top (0.6.5)
+        assertEquals(n, r.drafts().stream().filter(q -> q.chainPart <= 1).count(), "set not filled: " + ctx);
         if (!r.relaxations().containsKey("distinct_types")) {
             assertTrue(types.size() >= Math.min(n, 3), "only " + types + ": " + ctx);
         }
@@ -115,7 +119,7 @@ class SetRulesTest {
         for (Difficulty d : Difficulty.values()) {
             for (long seed = 1; seed <= 50; seed++) {
                 Generation.Result r = TestSupport.generate(host, TestSupport.config(d, 20), TestSupport.freshProgression(), seed, 20);
-                assertTrue(r.drafts().size() <= 20);
+                assertTrue(TestSupport.slots(r.drafts()) <= 20);
                 assertTrue(r.relaxations().containsKey("family"), "two families cannot fill 20 slots without relaxing");
                 Set<String> targets = new HashSet<>();
                 for (QuestDraft q : r.drafts()) {

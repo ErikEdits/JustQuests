@@ -1,219 +1,205 @@
 {
-  "justquests:gen/1790510400_0": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Packed Ice Excavation",
-      "de_de": "Ausgrabung: Packeis",
-      "fr_fr": "Excavation : glace compactée",
-      "es_es": "Extracción de hielo compacto",
-      "ja_jp": "氷塊の発掘"
+      "en_us": "Venison Steak Smeltery",
+      "de_de": "Schmelzerei: Hirschsteak",
+      "fr_fr": "Fonderie : steak de chevreuil",
+      "es_es": "Fundición de filete de venado",
+      "ja_jp": "鹿肉ステーキ製錬所"
     },
     "description": {
-      "en_us": "Mine 32 packed ice. Look in snowy biomes. Rare, so take your time.",
-      "de_de": "Baue 32× Packeis ab. Suche in verschneiten Biomen. Selten, also lass dir Zeit.",
-      "fr_fr": "Minez 32× glace compactée. Cherchez dans les biomes enneigés. Rare, alors prenez votre temps.",
-      "es_es": "Mina 32× hielo compacto. Busca en biomas nevados. Es raro, tómatelo con calma.",
-      "ja_jp": "氷塊32個の採掘をこなそう。雪のバイオームを探そう。珍しいので気長に探そう。"
+      "en_us": "Smelt 8 venison steaks. Cook raw venison in a furnace, smoker or campfire. Found in the Twilight Forest.",
+      "de_de": "Schmelze 8× Hirschsteak. Brate rohes Hirschfleisch im Ofen, Räucherofen oder Lagerfeuer. Zu finden im Dämmerwald.",
+      "fr_fr": "Faites fondre 8× steak de chevreuil. Faites cuire du chevreuil cru au fourneau, au fumoir ou au feu de camp.",
+      "es_es": "Funde 8× filete de venado. Cocina venado crudo en un horno, ahumador o fogata. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "鹿肉ステーキ8個の製錬をこなそう。生の鹿肉をかまど、燻製器、焚き火で焼く。黄昏の森で見つかる。"
     },
     "category": "generated",
     "sort": 13,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:packed_ice",
-        "count": 32
+        "type": "justquests:smelt_item",
+        "item": "twilightforest:cooked_venison",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "create:zinc_ingot",
-        "count": 17
+        "item": "create:wrench",
+        "count": 1
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:haste",
+        "seconds": 360,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 55
+        "amount": 135
       }
     ]
   },
   "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Cook Cooked Bacon",
-      "de_de": "Gebratener Speck zubereiten",
-      "fr_fr": "Cuisiner : bacon cuit",
-      "es_es": "Cocinar tocino cocido",
-      "ja_jp": "焼きベーコンを料理しよう"
+      "en_us": "Produce Duty",
+      "de_de": "Dienst: Gemüse",
+      "fr_fr": "Service : Primeurs",
+      "es_es": "Deber: Hortalizas",
+      "ja_jp": "野菜の任務"
     },
     "description": {
-      "en_us": "Cook 32 bacon. Cut porkchops on a cutting board, then cook. Use a Farmer's Delight knife.",
-      "de_de": "Bereite 32× Gebratener Speck zu. Schneide Schweinefleisch auf dem Schneidebrett und brate es dann. Benutze ein Messer aus Farmer's Delight.",
-      "fr_fr": "Cuisinez 32× bacon cuit. Découpez des côtelettes sur une planche à découper, puis faites cuire. Utilisez un couteau de Farmer's Delight.",
-      "es_es": "Cocina 32× tocino cocido. Corta chuletas en una tabla de picar y luego cocínalas. Usa un cuchillo de Farmer's Delight.",
-      "ja_jp": "焼きベーコン32個の調理をこなそう。まな板で豚肉を切ってから焼く。Farmer's Delightのナイフを使う。"
+      "en_us": "Make 6 tomato crates and gather 48 cabbage. Nine tomatoes fill a crate. Grow them on a farm.",
+      "de_de": "Fertige 6× Tomatenkiste an und trage 48× Weißkohl zusammen. Neun Tomaten füllen eine Kiste. Baue sie auf einem Feld an.",
+      "fr_fr": "Façonnez 6× caisse de tomates et rassemblez 48× chou. Neuf tomates remplissent une caisse. Cultivez-les dans une ferme.",
+      "es_es": "Haz 6× cajón de tomates y reúne 48× col. Nueve tomates llenan un cajón. Cultívalos en una granja.",
+      "ja_jp": "トマト入り木箱6個の製作とキャベツ48個の採集をこなそう。トマト9個で木箱がいっぱいになる。畑で育てよう。キャベツの種は砂浜の野生のキャベツから取れる。"
     },
     "category": "generated",
     "sort": 16,
+    "mode": "all",
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "farmersdelight:cooked_bacon",
-        "count": 32
+        "type": "justquests:craft_item",
+        "item": "farmersdelight:tomato_crate",
+        "count": 6
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "farmersdelight:cabbage",
+        "count": 48
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
+        "item": "minecraft:emerald",
         "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 80
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Honeyed Apple Supper",
-      "de_de": "Abendbrot: Honigapfel",
-      "fr_fr": "Souper : pomme au miel",
-      "es_es": "Cena: manzana con miel",
-      "ja_jp": "リンゴのハチミツがけの夕食"
+      "en_us": "Beekeeper",
+      "de_de": "Imker",
+      "fr_fr": "Apiculteur",
+      "es_es": "Apicultor",
+      "ja_jp": "養蜂家"
     },
     "description": {
-      "en_us": "Eat 4 honeyed apples. Fill apples with honey using a spout.",
-      "de_de": "Iss 4× Honigapfel. Fülle Äpfel mit einem Ausguss mit Honig.",
-      "fr_fr": "Mangez 4× pomme au miel. Remplissez des pommes de miel avec un bec verseur.",
-      "es_es": "Come 4× manzana con miel. Rellena manzanas con miel usando un surtidor.",
-      "ja_jp": "リンゴのハチミツがけ4個の実食をこなそう。注液口でリンゴにハチミツをかける。"
+      "en_us": "Tend the hives: gather 8 honeycombs and drink 3 honey bottles. Shear a full bee nest. Needs bees and flowers.",
+      "de_de": "Kümmere dich um die Bienenstöcke: Trage 8× Honigwabe zusammen und trink 3× Honigflasche. Schere ein volles Bienennest.",
+      "fr_fr": "Occupez-vous des ruches : rassemblez 8× rayon de miel et buvez 3× fiole de miel. Tondez un nid d'abeilles plein.",
+      "es_es": "Cuida las colmenas: reúne 8× panal y bebe 3× frasco con miel. Esquila una colmena llena. Necesita abejas y flores.",
+      "ja_jp": "巣箱の世話をしよう：ハニカム8個の採集とハチミツ入りの瓶3個の飲用。満タンのミツバチの巣をハサミで採る。ミツバチと花が必要。満タンの巣にガラス瓶を使う。"
     },
     "category": "generated",
     "sort": 16,
+    "mode": "all",
     "objectives": [
       {
+        "type": "justquests:collect_item",
+        "item": "minecraft:honeycomb",
+        "count": 8
+      },
+      {
         "type": "justquests:consume_item",
-        "item": "create:honeyed_apple",
-        "count": 4
+        "item": "minecraft:honey_bottle",
+        "count": 3
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "mekanism:ingot_lead",
-        "count": 19
+        "count": 21
       },
       {
         "type": "justquests:xp",
-        "amount": 70
+        "amount": 80
       }
     ]
   },
-  "justquests:gen/1790510400_7": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Mana Pool Crafting",
-      "de_de": "Manabecken fertigen",
-      "fr_fr": "Fabrication : bassin de mana",
-      "es_es": "Fabricación de pila de maná",
-      "ja_jp": "マナプールのクラフト"
+      "en_us": "Mine Zinc Ore",
+      "de_de": "Zinkerz abbauen",
+      "fr_fr": "Extraction de minerai de zinc",
+      "es_es": "Minar mena de cinc",
+      "ja_jp": "亜鉛鉱石を掘ろう"
     },
     "description": {
-      "en_us": "Make a mana pool. Five livingrock; a Pure Daisy turns stone into livingrock.",
-      "de_de": "Fertige 1× Manabecken an. Fünf Lebestein; ein Reines Gänseblümchen verwandelt Stein in Lebestein.",
-      "fr_fr": "Façonnez 1× bassin de mana. Cinq viveroches ; une pâquerette pure transforme la roche en viveroche.",
-      "es_es": "Haz 1× pila de maná. Cinco de piedra viviente; una margarita pura convierte la piedra en piedra viviente.",
-      "ja_jp": "マナプール1個の製作をこなそう。リビングロック5個。ピュアデイジーは石をリビングロックに変える。"
+      "en_us": "Time to get digging: mine 20 zinc ore. Found in caves. Needs an iron pickaxe or better.",
+      "de_de": "Zeit zum Graben: Baue 20× Zinkerz ab. In Höhlen zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Au travail : minez 20× minerai de zinc. Se trouve dans les grottes. Il faut au moins une pioche en fer.",
+      "es_es": "Hora de cavar: mina 20× mena de cinc. Se encuentra en cuevas. Necesita un pico de hierro o mejor.",
+      "ja_jp": "掘りに行こう：亜鉛鉱石20個の採掘。洞窟で見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
     "sort": 16,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "botania:mana_pool",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_osmium",
+        "type": "justquests:mine_block",
+        "block": "create:zinc_ore",
         "count": 20
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 70
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Raw Meef Collector",
-      "de_de": "Sammelauftrag: Rohes Meeffleisch",
-      "fr_fr": "Collecte de viande de meef crue",
-      "es_es": "Acopio de meef crudo",
-      "ja_jp": "生のミノ肉コレクター"
-    },
-    "description": {
-      "en_us": "Pick up 6 raw meef. Minotaurs in the labyrinths drop meef. Found in the Twilight Forest.",
-      "de_de": "Hebe 6× Rohes Meeffleisch auf. Minotauren in den Labyrinthen lassen Meeffleisch fallen. Zu finden im Dämmerwald.",
-      "fr_fr": "Ramassez 6× viande de meef crue. Les minotaures des labyrinthes donnent de la viande de Meef. Se trouve dans la Forêt du Crépuscule.",
-      "es_es": "Recolecta 6× meef crudo. Los minotauros de los laberintos sueltan carne de meef. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "生のミノ肉6個の回収をこなそう。迷宮のミノタウロスはミーフを落とす。黄昏の森で見つかる。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "twilightforest:raw_meef",
-        "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:golden_carrot",
-        "count": 13
+        "item": "minecraft:obsidian",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 70
+        "amount": 95
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "The quest board has a new hero.",
+          "de_de": "Das Auftragsbrett hat einen neuen Helden.",
+          "fr_fr": "Le tableau des quêtes a un nouveau héros.",
+          "es_es": "El tablón de misiones tiene un nuevo héroe.",
+          "ja_jp": "クエストボードに新たな英雄が誕生した。"
+        }
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Nether Mason Errand",
-      "de_de": "Besorgung: Nether-Maurer",
-      "fr_fr": "Course : Maçon du Nether",
-      "es_es": "Recado: Albañil del Nether",
-      "ja_jp": "ネザーの石工のおつかい"
+      "en_us": "Dig Deepslate Gold Ore",
+      "de_de": "Tiefenschiefer-Golderz ausgraben",
+      "fr_fr": "Tâche : minerai d'or des abîmes",
+      "es_es": "Mena de oro de pizarra profunda",
+      "ja_jp": "深層金鉱石を掘り出そう"
     },
     "description": {
-      "en_us": "Make 5 magma cream and smelt 5 smooth quartz. Found in the Nether.",
-      "de_de": "Fertige 5× Magmacreme an und schmelze 5× Glatter Quarzblock. Zu finden im Nether.",
-      "fr_fr": "Façonnez 5× crème de magma et faites fondre 5× bloc de quartz lisse. Se trouve dans le Nether.",
-      "es_es": "Haz 5× crema de magma y funde 5× bloque de cuarzo liso. Se encuentra en el Nether.",
-      "ja_jp": "マグマクリーム5個の製作と滑らかなクォーツブロック5個の製錬をこなそう。ネザーで見つかる。"
+      "en_us": "Break 12 deepslate gold ore. Found deep underground. Needs an iron pickaxe or better.",
+      "de_de": "Zerstöre 12× Tiefenschiefer-Golderz. Tief unter der Erde zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "Cassez 12× minerai d'or des abîmes. Se trouve en profondeur. Il faut au moins une pioche en fer.",
+      "es_es": "Rompe 12× mena de oro de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de hierro o mejor.",
+      "ja_jp": "深層金鉱石12個の破壊をこなそう。地下深くで見つかる。鉄のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 18,
-    "mode": "all",
+    "sort": 16,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:magma_cream",
-        "count": 5
-      },
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:smooth_quartz",
-        "count": 5
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate_gold_ore",
+        "count": 12
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "botania:manasteel_ingot",
-        "count": 6
+        "item": "minecraft:obsidian",
+        "count": 16
       },
       {
         "type": "justquests:xp",
@@ -221,41 +207,35 @@
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Builder's Order",
-      "de_de": "Bauauftrag",
-      "fr_fr": "Commande du bâtisseur",
-      "es_es": "Encargo del constructor",
-      "ja_jp": "建築家の注文"
+      "en_us": "Ender Pearl Toss",
+      "de_de": "Wurf: Enderperle",
+      "fr_fr": "Lancer : perle de l'Ender",
+      "es_es": "Lanzamiento: perla de ender",
+      "ja_jp": "エンダーパール投げ"
     },
     "description": {
-      "en_us": "The builders need material: smelt 64 glass and place 64 deepslate tiles. Smelt sand in a furnace. Found deep underground.",
-      "de_de": "Die Bauleute brauchen Material: Schmelze 64× Glas und platziere 64× Tiefenschieferfliesen. Schmelze Sand im Ofen.",
-      "fr_fr": "Les bâtisseurs ont besoin de matériaux : faites fondre 64× verre et posez 64× ardoise des abîmes carrelée. Se trouve en profondeur.",
-      "es_es": "Los constructores necesitan material: funde 64× cristal y coloca 64× baldosas de pizarra profunda. Funde arena en un horno.",
-      "ja_jp": "建築家たちが資材を求めている：ガラス64個の製錬と深層岩タイル64個の設置。砂をかまどで焼く。地下深くで見つかる。"
+      "en_us": "Put it to good use: throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
+      "de_de": "Setz es gut ein: Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Faites-en bon usage : lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender.",
+      "es_es": "Dale buen uso: lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "役立てよう：エンダーパール8個の投てき。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 18,
-    "mode": "all",
+    "sort": 20,
     "objectives": [
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:glass",
-        "count": 64
-      },
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:deepslate_tiles",
-        "count": 64
+        "type": "justquests:use_item",
+        "item": "minecraft:ender_pearl",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
+        "item": "minecraft:bone_meal",
+        "count": 32
       },
       {
         "type": "justquests:give_item",
@@ -264,126 +244,168 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 120
+        "amount": 185
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Stop the Silverfish",
+      "de_de": "Silberfischchen aufhalten",
+      "fr_fr": "Stopper : poisson d'argent",
+      "es_es": "Detener: lepisma",
+      "ja_jp": "シルバーフィッシュを止めろ"
+    },
+    "description": {
+      "en_us": "Slay 10 silverfish. They hide in infested stone in mountains and strongholds. Look in the mountains.",
+      "de_de": "Erlege 10× Silberfischchen. Sie verstecken sich in befallenem Stein in Bergen und Festungen. Suche in den Bergen.",
+      "fr_fr": "Terrassez 10× poisson d'argent. Ils se cachent dans la roche infestée des montagnes et des forts. Cherchez dans les montagnes.",
+      "es_es": "Abate 10× lepisma. Se esconden en piedra infestada en montañas y fortalezas. Busca en las montañas.",
+      "ja_jp": "シルバーフィッシュ10体の撃破をこなそう。山や要塞の虫食い石に隠れている。山を探そう。"
+    },
+    "category": "generated",
+    "sort": 20,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:silverfish",
+        "count": 10
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:builders_tea",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 160
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Elementium Pickaxe Request",
+      "de_de": "Anfrage: Elementiumspitzhacke",
+      "fr_fr": "Demande : pioche en élémentium",
+      "es_es": "Solicitud de pico de elementio",
+      "ja_jp": "エレメンチウムのツルハシのリクエスト"
+    },
+    "description": {
+      "en_us": "Get crafting: craft an elementium pickaxe. Recipe: elementium ingots and dreamwood twigs, both traded with the elves.",
+      "de_de": "Ran an die Werkbank: Stelle 1× Elementiumspitzhacke her. Rezept: Elementiumbarren und Traumholzzweige, beides von den Elfen eingetauscht.",
+      "fr_fr": "À l'établi : fabriquez 1× pioche en élémentium. Recette : des lingots d'élémentium et des brindilles de boisrêve, échangés avec les elfes.",
+      "es_es": "Manos a la mesa de trabajo: fabrica 1× pico de elementio.",
+      "ja_jp": "作業台の出番だ：エレメンチウムのツルハシ1個の作成。レシピ：エレメンチウムインゴットとドリームウッドの小枝。どちらもエルフとの交換で手に入る。"
+    },
+    "category": "generated",
+    "sort": 20,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "botania:elementium_pickaxe",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:raw_osmium",
+        "count": 30
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:slow_falling",
+        "seconds": 300,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 85
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Enchanted Books",
-      "de_de": "Verzaubert: Buch",
-      "fr_fr": "Enchanté : livre",
-      "es_es": "Encantar: libro",
-      "ja_jp": "エンチャントされた本"
+      "en_us": "Blaze Watch",
+      "de_de": "Wache: Lohe",
+      "fr_fr": "Veille : blaze",
+      "es_es": "Vigilancia: blaze",
+      "ja_jp": "ブレイズの見張り"
     },
     "description": {
-      "en_us": "Enchant 5 books. Enchant books on an enchanting table; any enchantment counts. Needs an iron pickaxe or better.",
-      "de_de": "Verzaubere 5× Buch. Verzaubere Bücher am Zaubertisch; jede Verzauberung zählt. Braucht mindestens eine Eisenspitzhacke.",
-      "fr_fr": "Enchantez 5× livre. Enchantez des livres sur une table d'enchantement ; tout enchantement compte. Il faut au moins une pioche en fer.",
-      "es_es": "Encanta 5× libro. Encanta libros en una mesa de encantamientos; vale cualquier encantamiento. Necesita un pico de hierro o mejor.",
-      "ja_jp": "本5個へのエンチャントをこなそう。エンチャントテーブルで本にエンチャントする。種類は問わない。鉄のツルハシ以上が必要。"
+      "en_us": "Time to clear the area: hunt 12 blazes. Found in Nether fortresses.",
+      "de_de": "Zeit, aufzuräumen: Jage 12× Lohe. In Netherfestungen zu finden.",
+      "fr_fr": "Il est temps de faire le ménage : chassez 12× blaze. Se trouve dans les forteresses du Nether.",
+      "es_es": "Hora de limpiar la zona: caza 12× blaze. Se encuentra en fortalezas del Nether.",
+      "ja_jp": "一掃する時だ：ブレイズ12体の狩猟。ネザー要塞で見つかる。"
     },
     "category": "generated",
-    "sort": 18,
+    "sort": 26,
     "objectives": [
       {
-        "type": "justquests:enchant_item",
-        "item": "minecraft:enchanted_book",
-        "count": 5
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:blaze",
+        "count": 12
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:ghast_tear",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 125
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Copper Grate Order",
-      "de_de": "Bestellung: Kupferrost",
-      "fr_fr": "Commande de grille en cuivre",
-      "es_es": "Pedido de rejilla de cobre",
-      "ja_jp": "銅の金網の注文"
-    },
-    "description": {
-      "en_us": "Make 16 copper grates.",
-      "de_de": "Fertige 16× Kupferrost an.",
-      "fr_fr": "Façonnez 16× grille en cuivre.",
-      "es_es": "Haz 16× rejilla de cobre.",
-      "ja_jp": "銅の金網16個の製作をこなそう。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:copper_grate",
+        "item": "minecraft:gold_ingot",
         "count": 16
-      }
-    ],
-    "rewards": [
+      },
       {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_steel",
-        "count": 8
+        "type": "justquests:effect",
+        "effect": "minecraft:water_breathing",
+        "seconds": 600,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 165
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Fluorite Job",
-      "de_de": "Job: Fluorit",
-      "fr_fr": "Boulot : Fluorite",
-      "es_es": "Trabajo: Fluorita",
-      "ja_jp": "蛍石の仕事"
+      "en_us": "Craft Boiler Casings",
+      "de_de": "Kesselgehäuse herstellen",
+      "fr_fr": "Fabriquer : bloc de chaudière",
+      "es_es": "Fabricar carcasa de caldera",
+      "ja_jp": "ボイラーケーシングを作ろう"
     },
     "description": {
-      "en_us": "Mine 16 fluorite ore and collect 48 fluorite. Needs a stone pickaxe or better. Found in caves. Fluorite ore drops two to four gems.",
-      "de_de": "Baue 16× Fluoriterz ab und sammle 48× Fluorit. Braucht mindestens eine Steinspitzhacke. In Höhlen zu finden.",
-      "fr_fr": "Minez 16× minerai de fluorite et récoltez 48× fluorite. Il faut au moins une pioche en pierre. Se trouve dans les grottes.",
-      "es_es": "Mina 16× mena de fluorita y recoge 48× fluorita. Necesita un pico de piedra o mejor. Se encuentra en cuevas.",
-      "ja_jp": "蛍石鉱石16個の採掘と蛍石48個の収集をこなそう。石のツルハシ以上が必要。洞窟で見つかる。蛍石鉱石から宝石が2〜4個出る。"
+      "en_us": "Make 8 boiler casings. Steel ingots around an iron ingot; steel comes from the Metallurgic Infuser.",
+      "de_de": "Fertige 8× Kesselgehäuse an. Stahlbarren um einen Eisenbarren; Stahl kommt aus der Metallurgischen Infusionsanlage.",
+      "fr_fr": "Façonnez 8× bloc de chaudière. Des lingots d'acier autour d'un lingot de fer ; l'acier vient de l'infuseur métallurgique.",
+      "es_es": "Haz 8× carcasa de caldera. Lingotes de acero alrededor de un lingote de hierro; el acero sale del infusor metalúrgico.",
+      "ja_jp": "ボイラーケーシング8個の製作をこなそう。鉄インゴットを鋼鉄インゴットで囲む。鋼鉄は冶金吹込機で作る。"
     },
     "category": "generated",
-    "sort": 30,
-    "mode": "all",
+    "sort": 40,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "mekanism:fluorite_ore",
-        "count": 16
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "mekanism:fluorite_gem",
-        "count": 48
+        "type": "justquests:craft_item",
+        "item": "mekanism:boiler_casing",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 24
+        "item": "farmersdelight:honey_glazed_ham",
+        "count": 2
       },
       {
         "type": "justquests:give_item",
-        "item": "botania:manasteel_ingot",
-        "count": 6
+        "item": "mekanism:ingot_tin",
+        "count": 32
       },
       {
         "type": "justquests:xp",
-        "amount": 165
+        "amount": 225
       }
     ]
   }

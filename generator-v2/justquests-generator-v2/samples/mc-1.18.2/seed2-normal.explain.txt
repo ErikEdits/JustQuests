@@ -2,87 +2,91 @@
 
 Generator v2: enabled, difficulty normal, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.18.2 (forge)
 
-justquests:gen/1790510400_1  "Snowball Pitch"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective use_item minecraft:snowball ×64
-  effort 0.08 min/unit (×1.30 snowy) → 6.7 min (target 8.9, range 8–20 min)
-  tier 0 (always available), family use_items, profile vanilla, hints snowy/throw
-estimated 6.7 min (quick)
-reward give_item minecraft:apple ×8 (value 3.2) + give_item minecraft:redstone ×14 (value 2.8) + xp 24 (value 2.0)  → 8.0 / budget 8.0
+justquests:gen/1790510400_0  "Baby Rabbits"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective breed_animal minecraft:rabbit ×4
+  effort 2.00 min/unit (×1.30 desert) → 10.4 min (target 10.7, range 8–20 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints desert
+estimated 10.4 min (quick)
+reward give_item minecraft:amethyst_shard ×16 (value 5.6) + give_item minecraft:mushroom_stew ×1 (value 2.0) + xp 60 (value 5.0)  → 12.6 / budget 12.5
 state: AVAILABLE
 
-justquests:gen/1790510400_0  "Mine Dark Oak Logs"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:dark_oak_log ×64
-  effort 0.10 min/unit (×1.30 dark_forest) → 8.3 min (target 9.2, range 8–20 min)
-  tier 0 (always available), family wood, profile vanilla, hints dark_forest
-estimated 8.3 min (quick)
-reward give_item minecraft:honeycomb ×7 (value 7.0) + xp 36 (value 3.0)  → 10.0 / budget 10.0
+justquests:gen/1790510400_3  "Flint Gathering"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:flint ×24
+  effort 0.40 min/unit → 9.6 min (target 11.0, range 8–20 min)
+  tier 0 (always available), family soil, profile vanilla
+estimated 9.6 min (quick)
+reward give_item minecraft:tnt ×3 (value 7.5) + xp 48 (value 4.0)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Black Dye Order"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective craft_item minecraft:black_dye ×16
-  effort 0.50 min/unit → 8.0 min (target 8.4, range 8–20 min)
-  tier 0 (always available), family dyes, profile vanilla
-estimated 8.0 min (quick)
-reward give_item minecraft:glow_ink_sac ×7 (value 7.0) + xp 31 (value 2.6)  → 9.6 / budget 9.6
+justquests:gen/1790510400_8  "Glow Ink Sac Gathering"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:glow_ink_sac ×8
+  effort 1.00 min/unit (×1.20 ocean) → 9.6 min (target 16.8, range 8–20 min)
+  tier 1 (always available), family ocean, profile vanilla, hints ocean
+estimated 9.6 min (quick)
+reward give_item minecraft:pumpkin_pie ×8 (value 8.0) + xp 42 (value 3.5)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "Hot Bricks"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective smelt_item minecraft:brick ×64
-  effort 0.12 min/unit → 7.7 min (target 9.2, range 8–20 min)
-  tier 0 (always available), family soil, profile vanilla, hints river
-estimated 7.7 min (quick)
-reward give_item minecraft:cooked_salmon ×8 (value 7.2) + xp 24 (value 2.0)  → 9.2 / budget 9.2
+justquests:gen/1790510400_9  "Throw Eggs"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective use_item minecraft:egg ×16
+  effort 0.60 min/unit → 9.6 min (target 10.3, range 8–20 min)
+  tier 0 (always available), family use_items, profile vanilla, hints throw
+estimated 9.6 min (quick)
+reward give_item minecraft:leather ×16 (value 6.4) + effect minecraft:fire_resistance 240s (value 2.8) + xp 28 (value 2.3)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Blast Furnace Batch"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective craft_item minecraft:blast_furnace ×3
-  effort 3.00 min/unit → 9.0 min (target 8.6, range 8–20 min)
-  tier 1 (always available), family stonework, profile vanilla
-estimated 9.0 min (quick)
-reward give_item minecraft:sugar ×32 (value 3.2) + effect minecraft:speed 270s (value 2.7) + xp 60 (value 5.0)  → 10.9 / budget 10.8
+justquests:gen/1790510400_1  "Orchard Order"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective consume_item minecraft:melon_slice ×16
+  effort 0.28 min/unit (×1.40 jungle) → 6.3 min (target 8.4, range 8–20 min)
+  tier 0 (always available), family fruit, profile vanilla, hints jungle
+objective collect_item minecraft:sweet_berries ×32
+  effort 0.12 min/unit (×1.20 taiga) → 4.6 min (target 8.4, range 8–20 min)
+  tier 0 (always available), family fruit, profile vanilla, hints taiga
+combo within family fruit
+estimated 10.9 min (quick)
+reward give_item minecraft:redstone ×32 (value 6.4) + give_item minecraft:experience_bottle ×4 (value 4.8) + xp 38 (value 3.2)  → 14.4 / budget 14.4
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Baked Potato Order"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective smelt_item minecraft:baked_potato ×48
-  effort 0.20 min/unit (×1.20 village) → 11.5 min (target 11.8, range 8–20 min)
-  tier 0 (always available), family crops, profile vanilla, hints village/farm/cook
-estimated 11.5 min (quick)
-reward give_item minecraft:cooked_porkchop ×15 (value 7.5) + effect minecraft:haste 270s (value 3.6) + xp 33 (value 2.8)  → 13.9 / budget 13.8
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Dig Redstone Ore"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+justquests:gen/1790510400_7  "Redstone Ore Dig"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
 objective mine_block minecraft:redstone_ore ×12
-  effort 0.90 min/unit (×1.10 deep) → 11.9 min (target 13.0, range 8–20 min)
+  effort 0.90 min/unit (×1.10 deep) → 11.9 min (target 11.0, range 8–20 min)
   tier 2 (always available), family redstone, profile vanilla, tool iron, hints deep
 estimated 11.9 min (quick)
-reward give_item minecraft:gold_ingot ×8 (value 10.4) + xp 46 (value 3.8)  → 14.2 / budget 14.3
+reward give_item minecraft:obsidian ×11 (value 11.0) + xp 39 (value 3.3)  → 14.3 / budget 14.3
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Winter Prep"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:ice ×48
-  effort 0.12 min/unit (×1.30 snowy) → 7.5 min (target 16.9, range 8–20 min)
-  tier 0 (always available), family snow, profile vanilla, hints snowy
-objective breed_animal minecraft:sheep ×8
-  effort 1.00 min/unit → 8.0 min (target 16.9, range 8–20 min)
-  tier 0 (always available), family wool, profile vanilla
-theme winter_prep
-estimated 15.5 min
-reward give_item minecraft:iron_ingot ×24 (value 14.4) + xp 75 (value 6.3)  → 20.7 / budget 20.4
+justquests:gen/1790510400_6  "Break Cobwebs"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective mine_block minecraft:cobweb ×20
+  effort 0.50 min/unit (×1.30 mineshaft) → 13.0 min (target 12.1, range 8–20 min)
+  tier 1 (always available), family arthropods, profile vanilla, hints mineshaft
+estimated 13.0 min
+reward give_item minecraft:sugar ×32 (value 3.2) + give_item minecraft:golden_apple ×1 (value 9.0) + xp 41 (value 3.4)  → 15.6 / budget 15.6
 state: AVAILABLE
 
-justquests:gen/1790510400_6  "Drowned Trouble"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective kill_mob minecraft:drowned ×12
-  effort 1.20 min/unit (×1.20 ocean) → 17.3 min (target 18.8, range 8–20 min)
-  tier 0 (always available), family undead, profile vanilla, hints ocean/night
-estimated 17.3 min
-reward give_item minecraft:emerald ×6 (value 15.0) + xp 70 (value 5.8)  → 20.8 / budget 20.7
+justquests:gen/1790510400_2  "Enderman Trouble"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective kill_mob minecraft:enderman ×6
+  effort 2.50 min/unit → 15.0 min (target 16.5, range 8–20 min)
+  tier 2 (always available), family monsters, profile vanilla, hints night
+estimated 15.0 min
+reward give_item minecraft:baked_potato ×32 (value 8.0) + give_item minecraft:glass ×32 (value 3.2) + xp 80 (value 6.7)  → 17.9 / budget 18.0
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Raw Salmon Pickup"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective collect_item minecraft:salmon ×16
-  effort 1.40 min/unit → 22.4 min (target 16.5, range 8–20 min)
-  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod
-estimated 22.4 min
-reward give_item minecraft:cooked_porkchop ×16 (value 8.0) + give_item minecraft:glass ×32 (value 3.2) + xp 190 (value 15.8)  → 27.0 / budget 26.9
+justquests:gen/1790510400_4  "Market Fair"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective craft_item minecraft:dried_kelp_block ×6
+  effort 1.00 min/unit (×1.20 ocean) → 7.2 min (target 14.7, range 8–20 min)
+  tier 0 (always available), family baking, profile vanilla, hints ocean
+objective breed_animal minecraft:pig ×8
+  effort 1.00 min/unit → 8.0 min (target 14.7, range 8–20 min)
+  tier 0 (always available), family livestock, profile vanilla
+theme village_fair
+estimated 15.2 min
+reward give_item minecraft:experience_bottle ×13 (value 15.6) + xp 55 (value 4.6)  → 20.2 / budget 20.1
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Red Sandstone Workshop"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective craft_item minecraft:red_sandstone ×32
+  effort 0.30 min/unit (×1.60 badlands) → 15.4 min (target 14.4, range 8–20 min)
+  tier 0 (always available), family sand, profile vanilla, hints badlands
+estimated 15.4 min
+reward give_item minecraft:coal_block ×4 (value 9.2) + xp 110 (value 9.2)  → 18.4 / budget 18.4
 state: AVAILABLE
 

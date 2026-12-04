@@ -90,7 +90,7 @@ class AchievabilityTest {
             for (int n : new int[]{5, 10, 20}) {
                 for (long seed = 1; seed <= 40; seed++) {
                     var r = TestSupport.generate(host, TestSupport.config(d, n), TestSupport.unlockedProgression(host), seed, n);
-                    assertEquals(n, r.drafts().size(), d + " n=" + n + " seed=" + seed + " relax=" + r.relaxNotes());
+                    assertEquals(n, TestSupport.slots(r.drafts()), d + " n=" + n + " seed=" + seed + " relax=" + r.relaxNotes());
                 }
             }
         }

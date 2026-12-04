@@ -180,6 +180,17 @@ public interface ContentView {
     }
 
     /**
+     * Statistic exists ({@code minecraft:jump}, {@code minecraft:walk_one_cm}) (0.6.5). The vanilla statistics
+     * are there on every version, so the default is true; a catalog target of a newer one sets {@code since}.
+     *
+     * @param id statistic id
+     * @return true if it exists on this build
+     */
+    default boolean statExists(String id) {
+        return true;
+    }
+
+    /**
      * Potion exists. Hosts older than 0.6.0 answer false.
      *
      * @param id potion id

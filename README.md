@@ -41,7 +41,8 @@ field and setting, with examples.
   **Farmer's Delight, Create, Mekanism, The Twilight Forest, Botania, Applied Energistics 2,
   Immersive Engineering, Biomes O' Plenty, Alex's Mobs, Tinkers' Construct and Ars Nouveau** when
   installed, three
-  difficulty levels, and Nether/End quests once players have been there.
+  difficulty levels, and Nether/End quests once players have been there. Now and then the board holds a
+  **quest chain** of 2 or 3 quests (*Lumber Saga I, II, III*), each unlocked by the one before, the last paying more.
 - **First come, first served** — on servers a generated quest someone accepted is taken; the book
   shows *Taken by Steve* or *Reserved for you*.
 - **Write your own quests** — in a datapack, in a per-world `custom-quests.json` or in as many files
@@ -133,6 +134,9 @@ What is different without a client mod:
 
 - **The board** (first come, first served) grows with the server: `baseQuests` plus one quest per
   `perPlayers` players who played in the last 7 days, up to `maxQuests`.
+- **Quest chains:** now and then the board holds a chain of 2 or 3 quests, each unlocked by the one before,
+  the last paying more; the next part belongs to whoever finished the part before it (`questChains: false`
+  turns them off).
 - **Personal quests:** every player gets their own quests each day (3 by default), which only they
   see and nobody can take from them. They follow the player's own progress - Nether quests only
   once *they* have been to the Nether.
@@ -540,6 +544,7 @@ button in the title bar moves the tracker).
 | `generatorDisabledProfiles` | `[]` | Mod profiles to ignore, e.g. `["create"]` |
 | `generatorAdaptiveBalancing` | `false` | Tune time estimates from how long quests really take |
 | `generatorStats` | `true` | Anonymous statistics in `justquests/generator_v2_stats.json` |
+| `generatorQuestChains` | `true` | A board may hold a chain of 2–3 quests, each unlocked by the one before (it takes one place on the board) |
 
 ## Permissions
 
