@@ -1,77 +1,121 @@
 {
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Hamburger Commission",
-      "de_de": "Auftrag: Hamburger",
-      "fr_fr": "Commission : hamburger",
-      "es_es": "Encargo de hamburguesa",
-      "ja_jp": "ハンバーガーの依頼"
+      "en_us": "Cook Salmon Slices",
+      "de_de": "Aufgabe: Gebratene Lachsscheibe",
+      "fr_fr": "Cuisiner : filet de saumon cuit",
+      "es_es": "Tarea: rebanada de salmón cocido",
+      "ja_jp": "焼き鮭の切り身を料理しよう"
     },
     "description": {
-      "en_us": "Craft 6 hamburgers. Bread, a beef patty, cabbage, tomato and onion.",
-      "de_de": "Stelle 6× Hamburger her. Brot, eine Rindfleischbulette, Kohl, Tomate und Zwiebel.",
-      "fr_fr": "Fabriquez 6× hamburger. Du pain, un steak haché, du chou, une tomate et un oignon.",
-      "es_es": "Fabrica 6× hamburguesa. Pan, una hamburguesa, col, tomate y cebolla.",
-      "ja_jp": "ハンバーガー6個の作成をこなそう。パン、ビーフパティ、キャベツ、トマト、タマネギ。"
+      "en_us": "Fire up the furnace: cook 16 salmon slices. Slice salmon on a cutting board, then cook. Use a fishing rod.",
+      "de_de": "Heiz den Ofen an: Bereite 16× Gebratene Lachsscheibe zu. Schneide Lachs auf dem Schneidebrett und brate ihn dann. Benutze eine Angel.",
+      "fr_fr": "Allumez le fourneau : cuisinez 16× filet de saumon cuit. Tranchez du saumon sur une planche à découper, puis faites cuire.",
+      "es_es": "Enciende el horno: cocina 16× rebanada de salmón cocido. Corta salmón en una tabla de picar y luego cocínalo. Usa una caña de pescar.",
+      "ja_jp": "かまどに火を入れよう：焼き鮭の切り身16個の調理。まな板で鮭を切り身にしてから焼く。釣竿を使う。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 14,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "farmersdelight:hamburger",
-        "count": 6
+        "type": "justquests:smelt_item",
+        "item": "farmersdelight:cooked_salmon_slice",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:obsidian",
-        "count": 16
+        "item": "minecraft:experience_bottle",
+        "count": 11
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:night_vision",
+        "seconds": 600,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 90
+        "amount": 55
       }
     ]
   },
-  "justquests:gen/1790510400_9": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Mana Pool Commission",
-      "de_de": "Auftrag: Manabecken",
-      "fr_fr": "Commission : bassin de mana",
-      "es_es": "Encargo de pila de maná",
-      "ja_jp": "マナプールの依頼"
+      "en_us": "Fortress Mason",
+      "de_de": "Festungsmaurer",
+      "fr_fr": "Maçon de forteresse",
+      "es_es": "Albañil de fortaleza",
+      "ja_jp": "要塞の石工"
     },
     "description": {
-      "en_us": "Craft a mana pool. Five livingrock; a Pure Daisy turns stone into livingrock.",
-      "de_de": "Stelle 1× Manabecken her. Fünf Lebestein; ein Reines Gänseblümchen verwandelt Stein in Lebestein.",
-      "fr_fr": "Fabriquez 1× bassin de mana. Cinq viveroches ; une pâquerette pure transforme la roche en viveroche.",
-      "es_es": "Fabrica 1× pila de maná. Cinco de piedra viviente; una margarita pura convierte la piedra en piedra viviente.",
-      "ja_jp": "マナプール1個の作成をこなそう。リビングロック5個。ピュアデイジーは石をリビングロックに変える。"
+      "en_us": "Build like the piglins: mine 64 soul soil and make 8 red Nether bricks. Found in soul sand valleys. Recipe: Nether bricks and Nether wart.",
+      "de_de": "Bau wie die Piglins: Baue 64× Seelenerde ab und fertige 8× Rote Netherziegel an. In Seelensandtälern zu finden. Zu finden im Nether.",
+      "fr_fr": "Bâtissez comme les piglins : minez 64× terre des âmes et façonnez 8× briques rouges du Nether. Se trouve dans les vallées des âmes.",
+      "es_es": "Construye como los piglins: mina 64× tierra de almas y haz 8× ladrillos del Nether rojos. Se encuentra en valles de almas.",
+      "ja_jp": "ピグリンのように建てよう：ソウルソイル64個の採掘と赤いネザーレンガ8個の製作。ソウルサンドの谷で見つかる。レシピ：ネザーレンガとネザーウォート。ネザーで見つかる。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 15,
+    "mode": "all",
     "objectives": [
       {
+        "type": "justquests:mine_block",
+        "block": "minecraft:soul_soil",
+        "count": 64
+      },
+      {
         "type": "justquests:craft_item",
-        "item": "botania:mana_pool",
-        "count": 1
+        "item": "minecraft:red_nether_bricks",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:book",
-        "count": 6
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/buried_treasure"
+        "item": "minecraft:powered_rail",
+        "count": 11
       },
       {
         "type": "justquests:xp",
-        "amount": 34
+        "amount": 85
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Zinc Block Workshop",
+      "de_de": "Werkstatt: Zinkblock",
+      "fr_fr": "Atelier : bloc de zinc",
+      "es_es": "Taller de bloque de cinc",
+      "ja_jp": "亜鉛ブロック工房"
+    },
+    "description": {
+      "en_us": "Get crafting: craft 2 zinc blocks. Found in caves. Needs an iron pickaxe or better.",
+      "de_de": "Ran an die Werkbank: Stelle 2× Zinkblock her. In Höhlen zu finden. Braucht mindestens eine Eisenspitzhacke.",
+      "fr_fr": "À l'établi : fabriquez 2× bloc de zinc. Se trouve dans les grottes. Il faut au moins une pioche en fer.",
+      "es_es": "Manos a la mesa de trabajo: fabrica 2× bloque de cinc. Se encuentra en cuevas. Necesita un pico de hierro o mejor.",
+      "ja_jp": "作業台の出番だ：亜鉛ブロック2個の作成。洞窟で見つかる。鉄のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "create:zinc_block",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:honeyed_apple",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 55
       }
     ]
   },
@@ -84,11 +128,11 @@
       "ja_jp": "レッドキャップゴブリンの見張り"
     },
     "description": {
-      "en_us": "Hunt 12 redcaps. Redcaps lurk around the hollow hills. Found in the Twilight Forest.",
-      "de_de": "Jage 12× Rotkappe. Rotkappen lauern um die hohlen Hügel. Zu finden im Dämmerwald.",
-      "fr_fr": "Chassez 12× bonnet rouge. Les bonnets rouges rôdent autour des collines creuses. Se trouve dans la Forêt du Crépuscule.",
-      "es_es": "Caza 12× gorro rojo. Los gorros rojos acechan alrededor de las colinas huecas. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "レッドキャップゴブリン12体の狩猟をこなそう。レッドキャップゴブリンは空洞の丘のまわりに潜んでいる。黄昏の森で見つかる。"
+      "en_us": "Slay 12 redcaps. Redcaps lurk around the hollow hills. Found in the Twilight Forest.",
+      "de_de": "Erlege 12× Rotkappe. Rotkappen lauern um die hohlen Hügel. Zu finden im Dämmerwald.",
+      "fr_fr": "Terrassez 12× bonnet rouge. Les bonnets rouges rôdent autour des collines creuses. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Abate 12× gorro rojo. Los gorros rojos acechan alrededor de las colinas huecas. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "レッドキャップゴブリン12体の撃破をこなそう。レッドキャップゴブリンは空洞の丘のまわりに潜んでいる。黄昏の森で見つかる。"
     },
     "category": "generated",
     "sort": 17,
@@ -111,229 +155,81 @@
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Fortress Mason",
-      "de_de": "Festungsmaurer",
-      "fr_fr": "Maçon de forteresse",
-      "es_es": "Albañil de fortaleza",
-      "ja_jp": "要塞の石工"
+      "en_us": "Lumber Supplies",
+      "de_de": "Vorräte: Holz",
+      "fr_fr": "Fournitures : Bois",
+      "es_es": "Suministros: Madera",
+      "ja_jp": "木材の物資"
     },
     "description": {
-      "en_us": "Build like the piglins: break 64 soul soil and smelt 8 smooth quartz. Found in soul sand valleys. Found in the Nether.",
-      "de_de": "Bau wie die Piglins: Zerstöre 64× Seelenerde und schmelze 8× Glatter Quarzblock. In Seelensandtälern zu finden. Zu finden im Nether.",
-      "fr_fr": "Bâtissez comme les piglins : cassez 64× terre des âmes et faites fondre 8× bloc de quartz lisse. Se trouve dans les vallées des âmes.",
-      "es_es": "Construye como los piglins: rompe 64× tierra de almas y funde 8× bloque de cuarzo liso. Se encuentra en valles de almas.",
-      "ja_jp": "ピグリンのように建てよう：ソウルソイル64個の破壊と滑らかなクォーツブロック8個の製錬。ソウルサンドの谷で見つかる。ネザーで見つかる。"
+      "en_us": "Collect 64 cherry logs and pick up 64 spruce logs. Look in cherry groves. Look in taigas.",
+      "de_de": "Sammle 64× Kirschstamm und hebe 64× Fichtenstamm auf. Suche in Kirschberghainen. Suche in Taigas.",
+      "fr_fr": "Récoltez 64× bûche de cerisier et ramassez 64× bûche de sapin. Cherchez dans les bosquets de cerisiers. Cherchez dans les taïgas.",
+      "es_es": "Recoge 64× tronco de cerezo y recolecta 64× tronco de abeto. Busca en cerezales. Busca en taigas.",
+      "ja_jp": "サクラの原木64個の収集とトウヒの原木64個の回収をこなそう。サクラの林を探そう。タイガを探そう。"
     },
     "category": "generated",
     "sort": 17,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:soul_soil",
+        "type": "justquests:collect_item",
+        "item": "minecraft:cherry_log",
         "count": 64
       },
       {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:smooth_quartz",
-        "count": 8
+        "type": "justquests:collect_item",
+        "item": "minecraft:spruce_log",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:basic_control_circuit",
-        "count": 5
+        "item": "minecraft:emerald",
+        "count": 9
       },
       {
         "type": "justquests:xp",
-        "amount": 100
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Ready to Roam",
-      "de_de": "Bereit zum Aufbruch",
-      "fr_fr": "Prêt à partir",
-      "es_es": "Listo para partir",
-      "ja_jp": "旅立ちの準備"
-    },
-    "description": {
-      "en_us": "Pack for the road: make 8 spectral arrows and craft 4 leads. String and a slimeball.",
-      "de_de": "Pack für die Reise: Fertige 8× Spektralpfeil an und stelle 4× Leine her. Faden und ein Schleimball.",
-      "fr_fr": "Préparez vos bagages : façonnez 8× flèche spectrale et fabriquez 4× laisse. De la ficelle et une boule de slime.",
-      "es_es": "Prepara el equipaje: haz 8× flecha espectral y fabrica 4× rienda. Hilo y una bola de slime.",
-      "ja_jp": "旅の支度をしよう：光の矢8個の製作とリード4個の作成。糸とスライムボール。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:spectral_arrow",
-        "count": 8
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:lead",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "botania:fertilizer",
-        "count": 16
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:honeycomb",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 120
+        "amount": 70
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Deepslate Fluorite Ore Shift",
-      "de_de": "Job: Tiefenschiefer Fluoriterz",
-      "fr_fr": "Minerais de fluorite des abîmes",
-      "es_es": "Mena de Fluorita de Pizarra",
-      "ja_jp": "深層蛍石鉱石採掘シフト"
+      "en_us": "Lead Ore Miner",
+      "de_de": "Abbau: Bleierz",
+      "fr_fr": "Mineur de minerai de plomb",
+      "es_es": "Minero de mena de plomo",
+      "ja_jp": "鉛鉱石採掘者"
     },
     "description": {
-      "en_us": "Break 16 deepslate fluorite ore. Needs a stone pickaxe or better. Found in caves. Found deep underground.",
-      "de_de": "Zerstöre 16× Tiefenschiefer Fluoriterz. Braucht mindestens eine Steinspitzhacke. In Höhlen zu finden. Tief unter der Erde zu finden.",
-      "fr_fr": "Cassez 16× minerais de fluorite des abîmes. Il faut au moins une pioche en pierre. Se trouve dans les grottes. Se trouve en profondeur.",
-      "es_es": "Rompe 16× mena de fluorita de pizarra profunda. Necesita un pico de piedra o mejor. Se encuentra en cuevas. Se encuentra a gran profundidad.",
-      "ja_jp": "深層蛍石鉱石16個の破壊をこなそう。石のツルハシ以上が必要。洞窟で見つかる。地下深くで見つかる。"
+      "en_us": "Grab your tools: break 24 lead ore. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Pack dein Werkzeug ein: Zerstöre 24× Bleierz. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Prenez vos outils : cassez 24× minerai de plomb. Se trouve dans les grottes. Il faut au moins une pioche en pierre.",
+      "es_es": "Coge tus herramientas: rompe 24× mena de plomo. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "道具を持って出かけよう：鉛鉱石24個の破壊。洞窟で見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 18,
+    "sort": 19,
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "mekanism:deepslate_fluorite_ore",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_chicken",
-        "count": 16
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:invisibility",
-        "seconds": 300,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 190
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Masonry Errand",
-      "de_de": "Besorgung: Mauerwerk",
-      "fr_fr": "Course : Maçonnerie",
-      "es_es": "Recado: Albañilería",
-      "ja_jp": "石工のおつかい"
-    },
-    "description": {
-      "en_us": "Place 64 polished cut veridium and make 64 cut asurine. Found in thick stone layers underground. Cut asurine on a stonecutter.",
-      "de_de": "Platziere 64× Poliertes geschnittenes Veridium und fertige 64× Geschnittenes Asurin an. Schneide Asurin auf der Steinsäge.",
-      "fr_fr": "Posez 64× veridium coupé poli et façonnez 64× asurine coupée. Se trouve dans les épaisses couches de roche souterraines.",
-      "es_es": "Coloca 64× veridio cortado pulido y haz 64× azurina cortada. Se encuentra en gruesas capas de roca subterráneas.",
-      "ja_jp": "磨かれた研がれた緑青岩64個の設置と研がれた瑠璃岩64個の製作をこなそう。地下の厚い岩の層で見つかる。石切台で瑠璃岩を加工する。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "create:polished_cut_veridium",
-        "count": 64
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "create:cut_asurine",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
+        "block": "mekanism:lead_ore",
         "count": 24
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:ender_pearl",
-        "count": 5
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 120
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "End Hunt Chores",
-      "de_de": "Arbeiten: Endjagd",
-      "fr_fr": "Corvées : Chasse de l'End",
-      "es_es": "Tareas: Caza del End",
-      "ja_jp": "エンドの狩りの雑用"
-    },
-    "description": {
-      "en_us": "Collect 2 shulker shells and hunt 2 shulkers. Found in End cities. Found in the End.",
-      "de_de": "Sammle 2× Shulker-Schale und jage 2× Shulker. In Endsiedlungen zu finden. Zu finden im Ende.",
-      "fr_fr": "Récoltez 2× carapace de shulker et chassez 2× shulker. Se trouve dans les cités de l'End. Se trouve dans l'End.",
-      "es_es": "Recoge 2× caparazón de shulker y caza 2× shulker. Se encuentra en ciudades del End. Se encuentra en el End.",
-      "ja_jp": "シュルカーの殻2個の収集とシュルカー2体の狩猟をこなそう。エンドシティで見つかる。エンドで見つかる。"
-    },
-    "category": "generated",
-    "sort": 22,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:shulker_shell",
-        "count": 2
-      },
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:shulker",
-        "count": 2
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 16
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:fire_resistance",
-        "seconds": 480,
-        "amplifier": 0
+        "item": "create:brass_ingot",
+        "count": 11
       },
       {
         "type": "justquests:xp",
-        "amount": 185
+        "amount": 80
       }
     ]
   },
@@ -346,11 +242,11 @@
       "ja_jp": "アンデッド掃討"
     },
     "description": {
-      "en_us": "Keep the roads safe: defeat 8 husks and hunt 8 strays. Look in deserts. They spawn at night and in dark caves. Look in snowy biomes.",
-      "de_de": "Halte die Wege sicher: Besiege 8× Wüstenzombie und jage 8× Eiswanderer. Suche in Wüsten. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Sécurisez les routes : vainquez 8× momifié et chassez 8× vagabond. Cherchez dans les déserts. Cherchez dans les biomes enneigés.",
-      "es_es": "Mantén seguros los caminos: derrota 8× disecado y caza 8× errante. Busca en desiertos. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "道の安全を守ろう：ハスク8体の討伐とストレイ8体の狩猟。砂漠を探そう。夜や暗い洞窟に出現する。雪のバイオームを探そう。"
+      "en_us": "Keep the roads safe: defeat 8 husks and defeat 8 strays. Look in deserts. They spawn at night and in dark caves. Look in snowy biomes.",
+      "de_de": "Halte die Wege sicher: Besiege 8× Wüstenzombie und besiege 8× Eiswanderer. Suche in Wüsten. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Sécurisez les routes : vainquez 8× momifié et vainquez 8× vagabond. Cherchez dans les déserts. Cherchez dans les biomes enneigés.",
+      "es_es": "Mantén seguros los caminos: derrota 8× disecado y derrota 8× errante. Busca en desiertos. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "道の安全を守ろう：ハスク8体の討伐とストレイ8体の討伐。砂漠を探そう。夜や暗い洞窟に出現する。雪のバイオームを探そう。"
     },
     "category": "generated",
     "sort": 23,
@@ -383,51 +279,143 @@
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Farm Duty",
-      "de_de": "Dienst: Hof",
-      "fr_fr": "Service : Ferme",
-      "es_es": "Deber: Granja",
-      "ja_jp": "農場の任務"
+      "en_us": "Deep Riches",
+      "de_de": "Tiefe Schätze",
+      "fr_fr": "Richesses profondes",
+      "es_es": "Riquezas profundas",
+      "ja_jp": "地底の財宝"
     },
     "description": {
-      "en_us": "Craft 8 hay blocks and collect 48 beetroots. Nine wheat make a hay bale. Grow them on a farm. Villages often have them.",
-      "de_de": "Stelle 8× Strohballen her und sammle 48× Rote Bete. Neun Weizen ergeben einen Strohballen. Baue sie auf einem Feld an.",
-      "fr_fr": "Fabriquez 8× botte de paille et récoltez 48× betterave. Neuf blés font une botte de paille. Cultivez-les dans une ferme.",
-      "es_es": "Fabrica 8× bala de heno y recoge 48× remolacha. Nueve de trigo forman una bala de heno. Cultívalos en una granja.",
-      "ja_jp": "干草の俵8個の作成とビートルート48個の収集をこなそう。小麦9個で干草の俵になる。畑で育てよう。村によくある。"
+      "en_us": "Riches lie deep underground: break one emerald ore and break 8 obsidian. Look in the mountains. Rare, so take your time.",
+      "de_de": "Reichtümer liegen tief unter der Erde: Zerstöre 1× Smaragderz und zerstöre 8× Obsidian. Suche in den Bergen. Selten, also lass dir Zeit.",
+      "fr_fr": "Les richesses dorment sous terre : cassez 1× minerai d'émeraude et cassez 8× obsidienne. Cherchez dans les montagnes.",
+      "es_es": "Las riquezas yacen bajo tierra: rompe 1× mena de esmeralda y rompe 8× obsidiana. Busca en las montañas. Es raro, tómatelo con calma.",
+      "ja_jp": "財宝は地下深くに眠っている：エメラルド鉱石1個の破壊と黒曜石8個の破壊。山を探そう。珍しいので気長に探そう。溶岩だまりに水をかけてから掘る。ダイヤモンドのツルハシが必要。"
     },
     "category": "generated",
     "sort": 23,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:hay_block",
-        "count": 8
+        "type": "justquests:mine_block",
+        "block": "minecraft:emerald_ore",
+        "count": 1
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:beetroot",
-        "count": 48
+        "type": "justquests:mine_block",
+        "block": "minecraft:obsidian",
+        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "mekanism:ingot_tin",
-        "count": 29
+        "item": "minecraft:iron_block",
+        "count": 2
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:speed",
-        "seconds": 480,
-        "amplifier": 0
+        "type": "justquests:give_item",
+        "item": "farmersdelight:hamburger",
+        "count": 6
       },
       {
         "type": "justquests:xp",
-        "amount": 95
+        "amount": 130
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Nether Hunt Duty",
+      "de_de": "Dienst: Netherjagd",
+      "fr_fr": "Service : Chasse du Nether",
+      "es_es": "Deber: Caza del Nether",
+      "ja_jp": "ネザーの狩りの任務"
+    },
+    "description": {
+      "en_us": "Collect 8 magma cream and gather 8 blaze rods. Found in basalt deltas. Found in Nether fortresses.",
+      "de_de": "Sammle 8× Magmacreme und trage 8× Lohenrute zusammen. In Basaltdeltas zu finden. In Netherfestungen zu finden.",
+      "fr_fr": "Récoltez 8× crème de magma et rassemblez 8× bâton de blaze. Se trouve dans les deltas de basalte. Se trouve dans les forteresses du Nether.",
+      "es_es": "Recoge 8× crema de magma y reúne 8× vara de blaze. Se encuentra en deltas de basalto. Se encuentra en fortalezas del Nether.",
+      "ja_jp": "マグマクリーム8個の収集とブレイズロッド8個の採集をこなそう。玄武岩の三角州で見つかる。ネザー要塞で見つかる。"
+    },
+    "category": "generated",
+    "sort": 30,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:magma_cream",
+        "count": 8
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:blaze_rod",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 16
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:baked_potato",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 265
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Mana Order",
+      "de_de": "Auftrag: Mana",
+      "fr_fr": "Commande : Mana",
+      "es_es": "Pedido: Maná",
+      "ja_jp": "マナの注文"
+    },
+    "description": {
+      "en_us": "Make a manasteel pickaxe and craft a mana pool. Manasteel ingots and livingwood twigs; iron becomes manasteel in a mana pool.",
+      "de_de": "Fertige 1× Manastahlspitzhacke an und stelle 1× Manabecken her. Manastahlbarren und Lebeholzzweige; Eisen wird im Manabecken zu Manastahl.",
+      "fr_fr": "Façonnez 1× pioche en manacier et fabriquez 1× bassin de mana. Cinq viveroches ; une pâquerette pure transforme la roche en viveroche.",
+      "es_es": "Haz 1× pico de manacero y fabrica 1× pila de maná. Cinco de piedra viviente; una margarita pura convierte la piedra en piedra viviente.",
+      "ja_jp": "マナスチールのツルハシ1個の製作とマナプール1個の作成をこなそう。マナスチールインゴットとリビングウッドの小枝。鉄はマナプールでマナスチールになる。リビングロック5個。ピュアデイジーは石をリビングロックに変える。"
+    },
+    "category": "generated",
+    "sort": 30,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "botania:manasteel_pick",
+        "count": 1
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "botania:mana_pool",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:basic_control_circuit",
+        "count": 6
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/end_city_treasure"
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 90
       }
     ]
   }

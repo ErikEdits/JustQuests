@@ -232,20 +232,20 @@ ENTRIES = [
         T("breed_animal", "minecraft:cow", 1.0, 2, 12, hint="Cows breed with wheat."),
         T("collect_item", "minecraft:beef", 0.3, 8, 48, name="Raw Beef"),
         T("collect_item", "minecraft:leather", 0.4, 4, 32),
-        T("smelt_item", "minecraft:cooked_beef", 0.4, 8, 48, name="Steak", hint="Cook raw beef.", hints=["cook"]),
+        T("smelt_item", "minecraft:cooked_beef", 0.4, 8, 48, name="Steak", hint="Raw beef cooks in a furnace, smoker or on a campfire.", hints=["cook"]),
         T("consume_item", "minecraft:cooked_beef", 1.25, 2, 6, name="Steak"),
     ], hints=["plains"]),
     E("pigs", "livestock", 0, [
         T("breed_animal", "minecraft:pig", 1.0, 2, 12, hint="Pigs breed with carrots, potatoes or beetroots."),
         T("collect_item", "minecraft:porkchop", 0.3, 8, 48, name="Raw Porkchop"),
-        T("smelt_item", "minecraft:cooked_porkchop", 0.4, 8, 48, hint="Cook raw porkchops.", hints=["cook"]),
+        T("smelt_item", "minecraft:cooked_porkchop", 0.4, 8, 48, hint="Raw porkchops cook in a furnace, smoker or on a campfire.", hints=["cook"]),
         T("consume_item", "minecraft:cooked_porkchop", 1.25, 2, 6),
     ]),
     E("chickens", "livestock", 0, [
         T("breed_animal", "minecraft:chicken", 0.8, 2, 12, hint="Chickens breed with seeds."),
         T("collect_item", "minecraft:feather", 0.3, 8, 32),
         T("collect_item", "minecraft:egg", 0.7, 4, 16, stack=16, hint="Chickens lay eggs over time."),
-        T("smelt_item", "minecraft:cooked_chicken", 0.4, 8, 48, hint="Cook raw chicken.", hints=["cook"]),
+        T("smelt_item", "minecraft:cooked_chicken", 0.4, 8, 48, hint="Raw chicken cooks in a furnace, smoker or on a campfire.", hints=["cook"]),
     ]),
     E("sheep", "wool", 0, [
         T("breed_animal", "minecraft:sheep", 1.0, 2, 12, hint="Sheep breed with wheat."),
@@ -306,11 +306,11 @@ ENTRIES = [
     # ------------------------------------------------------------ monsters
     E("zombies", "undead", 0, [
         T("kill_mob", "minecraft:zombie", 0.7, 4, 24),
-        T("collect_item", "minecraft:rotten_flesh", 0.5, 8, 32),
+        T("collect_item", "minecraft:rotten_flesh", 0.5, 8, 32, hint="Zombies drop rotten flesh."),
     ], hints=["night"]),
     E("skeletons", "undead", 0, [
         T("kill_mob", "minecraft:skeleton", 0.9, 4, 20, tag="skeletons"),
-        T("collect_item", "minecraft:bone", 0.6, 8, 32),
+        T("collect_item", "minecraft:bone", 0.6, 8, 32, hint="Skeletons drop bones."),
         T("collect_item", "minecraft:arrow", 0.6, 8, 32, hint="Skeletons drop arrows."),
     ], hints=["night"]),
     E("husks", "undead", 0, [T("kill_mob", "minecraft:husk", 1.0, 4, 16)], hints=["desert", "night"]),
@@ -319,18 +319,18 @@ ENTRIES = [
     E("bogged", "undead", 1, [T("kill_mob", "minecraft:bogged", 2.0, 2, 8)], hints=["swamp"], since="1.21"),
     E("spiders", "arthropods", 0, [
         T("kill_mob", "minecraft:spider", 0.8, 4, 20),
-        T("collect_item", "minecraft:string", 0.5, 8, 32),
-        T("collect_item", "minecraft:spider_eye", 1.2, 2, 12),
+        T("collect_item", "minecraft:string", 0.5, 8, 32, hint="Spiders drop string."),
+        T("collect_item", "minecraft:spider_eye", 1.2, 2, 12, hint="Spiders drop spider eyes."),
     ], hints=["night"]),
     E("cave_spiders", "arthropods", 1, [T("kill_mob", "minecraft:cave_spider", 1.5, 4, 12)], hints=["mineshaft"]),
     E("creepers", "monsters", 0, [
         T("kill_mob", "minecraft:creeper", 1.0, 3, 16),
-        T("collect_item", "minecraft:gunpowder", 1.0, 3, 16),
+        T("collect_item", "minecraft:gunpowder", 1.0, 3, 16, hint="Creepers drop gunpowder."),
         T("craft_item", "minecraft:tnt", 3.0, 1, 4, name="TNT", plural="TNT", hint="Five gunpowder and four sand."),
     ], hints=["night"]),
     E("endermen", "monsters", 2, [
         T("kill_mob", "minecraft:enderman", 2.5, 2, 8),
-        T("collect_item", "minecraft:ender_pearl", 3.0, 1, 6, stack=16),
+        T("collect_item", "minecraft:ender_pearl", 3.0, 1, 6, stack=16, hint="Endermen drop ender pearls."),
     ], hints=["night"]),
     E("slimes", "monsters", 1, [
         T("kill_mob", "minecraft:slime", 1.5, 4, 16),

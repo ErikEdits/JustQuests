@@ -1799,7 +1799,7 @@
             "cook"
           ],
           "name": "Steak",
-          "hint": "Cook raw beef."
+          "hint": "Raw beef cooks in a furnace, smoker or on a campfire."
         },
         {
           "type": "consume_item",
@@ -1843,7 +1843,7 @@
           "hints": [
             "cook"
           ],
-          "hint": "Cook raw porkchops."
+          "hint": "Raw porkchops cook in a furnace, smoker or on a campfire."
         },
         {
           "type": "consume_item",
@@ -1894,7 +1894,7 @@
           "hints": [
             "cook"
           ],
-          "hint": "Cook raw chicken."
+          "hint": "Raw chicken cooks in a furnace, smoker or on a campfire."
         }
       ]
     },
@@ -2376,7 +2376,8 @@
           "id": "minecraft:rotten_flesh",
           "effort": 0.5,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Zombies drop rotten flesh."
         }
       ]
     },
@@ -2403,7 +2404,8 @@
           "id": "minecraft:bone",
           "effort": 0.6,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Skeletons drop bones."
         },
         {
           "type": "collect_item",
@@ -2517,14 +2519,16 @@
           "id": "minecraft:string",
           "effort": 0.5,
           "min": 8,
-          "max": 32
+          "max": 32,
+          "hint": "Spiders drop string."
         },
         {
           "type": "collect_item",
           "id": "minecraft:spider_eye",
           "effort": 1.2,
           "min": 2,
-          "max": 12
+          "max": 12,
+          "hint": "Spiders drop spider eyes."
         }
       ]
     },
@@ -2569,7 +2573,8 @@
           "id": "minecraft:gunpowder",
           "effort": 1.0,
           "min": 3,
-          "max": 16
+          "max": 16,
+          "hint": "Creepers drop gunpowder."
         },
         {
           "type": "craft_item",
@@ -2606,6 +2611,7 @@
           "effort": 3.0,
           "min": 1,
           "max": 6,
+          "hint": "Endermen drop ender pearls.",
           "stack": 16
         }
       ]
@@ -4862,12 +4868,6 @@
       "tier": 1,
       "dimension": "minecraft:overworld",
       "tool": "none",
-      "hints": [
-        "night"
-      ],
-      "exclusions": [
-        "hint: phantoms only spawn after three nights without sleep"
-      ],
       "targets": [
         {
           "type": "kill_mob",
@@ -4875,6 +4875,7 @@
           "effort": 3.0,
           "min": 2,
           "max": 6,
+          "hint": "Phantoms come after three nights without sleep.",
           "minDifficulty": "hard"
         },
         {
@@ -4883,6 +4884,7 @@
           "effort": 3.5,
           "min": 1,
           "max": 4,
+          "hint": "Phantoms come after three nights without sleep.",
           "minDifficulty": "hard"
         }
       ]

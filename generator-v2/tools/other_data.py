@@ -139,20 +139,18 @@ TEMPLATES = {
         "mine_block": ["{Name} Miner", "Mine {Names}", "{Name} Dig", "{Name} Quarry", "Break {Names}",
                        "{Name} Excavation", "{Name} Shift", "{Name} Breaker", "Dig {Names}"],
         "craft_item": ["{Name} Order", "Craft {Names}", "{Name} Workshop", "{Name} Crafter", "Make {Names}",
-                       "{Name} Commission", "{Name} Batch", "Build {Names}", "{Name} Request", "{Name} Assembly",
-                       "{Name} Crafting"],
+                       "{Name} Commission", "{Name} Batch", "{Name} Request", "{Name} Crafting"],
         "smelt_item": ["{Name} Supply", "Smelt {Names}", "{Name} Smeltery", "Hot {Names}", "{Name} Batch",
-                       "Furnace: {Name}", "{Name} Heat", "Fire Up {Names}"],
+                       "{Name} Heat", "Fire Up {Names}"],
         "kill_mob": ["{Name} Hunt", "{Name} Patrol", "Cull the {Names}", "{Name} Bounty", "{Name} Slayer",
                      "{Name} Trouble", "{Name} Cleanup", "{Name} Menace", "Stop the {Names}", "Hunt the {Names}",
                      "{Name} Watch"],
         "breed_animal": ["{Name} Breeder", "More {Names}", "{Name} Ranch", "{Name} Family", "Breed {Names}",
                          "{Name} Herd", "Baby {Names}", "{Name} Nursery", "{Name} Farm"],
-        "tame_animal": ["New Friend", "Tame a {Name}", "{Name} Companion", "{Name} Whisperer", "Loyal {Name}", "{Name} Friend"],
-        "consume_item": ["{Name} Feast", "Taste {Name}", "{Name} Tasting", "{Name} Snack", "{Name} Break", "{Name} Lunch", "Hungry for {Name}",
+        "tame_animal": ["New Friend", "{Name} Companion", "{Name} Whisperer", "Loyal {Name}", "{Name} Friend"],
+        "consume_item": ["{Name} Feast", "Taste {Name}", "{Name} Tasting", "{Name} Snack", "{Name} Lunch", "Hungry for {Name}",
                          "{Name} Meal", "{Name} Supper"],
-        "place_block": ["{Name} Builder", "Build with {Name}", "Place {Names}", "{Name} Project", "{Name} Works", "{Name} Layout", "Decorate: {Name}",
-                        "{Name} Construction", "{Name} Design"],
+        "place_block": ["{Name} Builder", "Build with {Name}", "Place {Names}", "{Name} Project", "{Name} Works", "{Name} Layout", "{Name} Construction", "{Name} Design"],
         "visit_dimension": ["{Dimension} Trip", "Visit {Dimension}", "{Dimension} Journey", "Into {Dimension}",
                             "Gateway to {Dimension}", "{Dimension} Expedition"],
         "enchant_item": ["{Name} Enchanter", "Enchanted {Names}", "Arcane {Name}", "{Name} Enchantment",
@@ -160,13 +158,13 @@ TEMPLATES = {
         "use_item": ["{Name} Practice", "Use {Names}", "{Name} Drill", "Handy {Names}", "{Name} Training"],
         # 0.6.0
         "fish_item": ["{Name} Catch", "Fish for {Names}", "{Name} Angler", "{Name} Bait"],
-        "trade_villager": ["{Name} Trade", "Market: {Name}", "Buy {Names}", "{Name} Bargain", "{Name} Deal"],
-        "brew_potion": ["Brew {Names}", "Alchemy: {Name}", "{Name} Batch", "Brewer's Order"],
-        "submit_item": ["{Name} Delivery", "Deliver {Names}", "{Name} Shipment", "Supply Run: {Name}", "{Name} Drop-off"],
-        "find_biome": ["{Name} Expedition", "Explore: {Name}", "{Name} Trip", "{Name} Scout"],
+        "trade_villager": ["{Name} Trade", "Buy {Names}", "{Name} Bargain", "{Name} Deal"],
+        "brew_potion": ["Brew {Names}", "{Name} Batch", "Brewer's Order"],
+        "submit_item": ["{Name} Delivery", "Deliver {Names}", "{Name} Shipment", "{Name} Drop-off"],
+        "find_biome": ["{Name} Expedition", "{Name} Trip", "{Name} Scout"],
         "find_structure": ["Find the {Name}", "{Name} Hunt", "{Name} Expedition", "Lost {Name}"],
-        "cut_item": ["Chop {Names}", "{Name} Prep", "Cutting Board: {Name}", "{Name} Slices"],
-        "cook_item": ["Cook {Names}", "{Name} Kitchen", "Chef: {Name}", "{Name} Order"],
+        "cut_item": ["Chop {Names}", "{Name} Prep", "{Name} Slices"],
+        "cook_item": ["Cook {Names}", "{Name} Kitchen", "{Name} Order"],
     },
     "phrases": {
         "collect_item": ["Collect {count} {names}", "Gather {count} {names}", "Pick up {count} {names}"],
@@ -195,12 +193,82 @@ TEMPLATES = {
         "throw": {"phrases": ["Throw {count} {names}"], "titles": ["{Name} Toss", "Throw {Names}", "{Name} Volley",
                                                                "{Name} Pitch"]},
         "launch": {"phrases": ["Launch {count} {names}"], "titles": ["{Name} Show", "Launch {Names}", "Sky {Names}"]},
-        "drink": {"phrases": ["Drink {count} {names}"], "titles": ["{Name} Break", "Taste {Name}", "{Name} Round"]},
+        "drink": {"phrases": ["Drink {count} {names}"], "titles": ["Taste {Name}", "{Name} Round"]},
         "cook": {"phrases": ["Cook {count} {names}"], "titles": ["Cook {Names}", "{Name} Batch", "Hot {Names}",
                                                                "{Name} Kitchen", "{Name} Order"]},
     },
-    "fallbackTitles": ["{Name} Task", "{Name} Job", "{Name} Errand", "{Name} Duty", "{Name} Mission", "{Name} Work"],
-    "comboTitles": ["{Family} Order", "{Family} Errand", "{Family} Job", "{Family} Supplies", "{Family} Duty",
+    "leads": {
+        "collect_item": [
+                "Supplies are running low: {list}",
+                "Stock up for later: {list}",
+                "The storehouse needs more: {list}"
+        ],
+        "mine_block": [
+                "Time to get digging: {list}",
+                "Grab your tools: {list}"
+        ],
+        "craft_item": [
+                "The workshop needs it: {list}",
+                "Get crafting: {list}",
+                "Your crafting table has work: {list}"
+        ],
+        "smelt_item": [
+                "Fire up the furnace: {list}",
+                "Keep the furnace busy: {list}"
+        ],
+        "kill_mob": [
+                "Keep the area safe: {list}",
+                "The locals ask for help: {list}",
+                "Time to clear the area: {list}"
+        ],
+        "breed_animal": [
+                "The farm needs more animals: {list}",
+                "Grow the farm: {list}"
+        ],
+        "tame_animal": [
+                "Make a new friend: {list}"
+        ],
+        "consume_item": [
+                "Time for a break: {list}",
+                "Treat yourself: {list}"
+        ],
+        "place_block": [
+                "Build something nice: {list}",
+                "Time to build: {list}"
+        ],
+        "enchant_item": [
+                "A little magic helps: {list}"
+        ],
+        "use_item": [
+                "Put it to good use: {list}"
+        ],
+        "fish_item": [
+                "A quiet day by the water: {list}"
+        ],
+        "trade_villager": [
+                "Strike a deal: {list}"
+        ],
+        "brew_potion": [
+                "The brewing stand awaits: {list}"
+        ],
+        "submit_item": [
+                "Someone is waiting for it: {list}"
+        ],
+        "find_biome": [
+                "Go exploring: {list}"
+        ],
+        "find_structure": [
+                "Rumors point the way: {list}"
+        ],
+        "cut_item": [
+                "Prep the kitchen: {list}"
+        ],
+        "cook_item": [
+                "Dinner is on you: {list}"
+        ]
+    },
+    "fallbackTitles": ["{Name} Task", "{Name} Errand", "{Name} Duty", "{Name} Mission", "{Name} Work"],
+    "comboTitles": ["{Family} Order", "{Family} Errand", "{Family} Supplies", "{Family} Duty",
                     "{Family} Chores"],
     "familyNames": {
         "wood": "Lumber", "forestry": "Forestry", "stone": "Quarry", "stonework": "Masonry", "sand": "Sand",
@@ -253,7 +321,7 @@ TEMPLATES = {
         "savanna": "Look in savannas.",
         "badlands": "Look in badlands.",
         "mountains": "Look in the mountains.",
-        "plains": "Common in plains.",
+        "plains": "Look in plains.",
         "flower_forest": "Flower forests have the most.",
         "dark_forest": "Dark forests have plenty.",
         "mushroom_fields": "Look on mushroom islands.",
@@ -288,6 +356,7 @@ TEMPLATES = {
         "deep_dark": "Found in the deep dark.",
     },
     "sentences": {
+        "recipe": "Recipe: {hint}",
         "tag": "Any {noun} counts.",
         "dimension": "Found in {dimension}.",
     },

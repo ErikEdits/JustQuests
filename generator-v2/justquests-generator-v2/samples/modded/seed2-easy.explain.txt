@@ -18,68 +18,68 @@ estimated 4.2 min (quick)
 reward give_item minecraft:apple ×8 (value 3.2) + xp 12 (value 1.0)  → 4.2 / budget 4.2
 state: AVAILABLE
 
-justquests:gen/1790510400_6  "Amethyst Shard Haul"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective collect_item minecraft:amethyst_shard ×8
-  effort 0.35 min/unit (×1.30 geode) → 3.6 min (target 4.8, range 4–10 min)
-  tier 1 (always available), family amethyst, profile vanilla, tool wood, hints geode
-estimated 3.6 min (quick)
-reward give_item create:experience_nugget ×9 (value 2.7) + xp 11 (value 0.9)  → 3.6 / budget 3.6
-state: AVAILABLE
-
-justquests:gen/1790510400_2  "Sandstone Shift"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:sandstone ×64
-  effort 0.06 min/unit (×1.30 desert) → 5.0 min (target 7.2, range 4–10 min)
+justquests:gen/1790510400_2  "Sandstone Miner"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective mine_block minecraft:sandstone ×48
+  effort 0.06 min/unit (×1.30 desert) → 3.7 min (target 4.3, range 4–10 min)
   tier 0 (always available), family sand, profile vanilla, tool wood, hints desert
+estimated 3.7 min (quick)
+reward give_item minecraft:white_wool ×11 (value 2.8) + xp 12 (value 1.0)  → 3.8 / budget 3.7
+state: AVAILABLE
+
+justquests:gen/1790510400_7  "Snowball Pitch"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective use_item minecraft:snowball ×48
+  effort 0.08 min/unit (×1.30 snowy) → 5.0 min (target 4.2, range 4–10 min)
+  tier 0 (always available), family use_items, profile vanilla, hints snowy/throw
 estimated 5.0 min (quick)
-reward give_item minecraft:cooked_porkchop ×7 (value 3.5) + xp 18 (value 1.5)  → 5.0 / budget 5.0
+reward give_item minecraft:slime_ball ×2 (value 3.0) + xp 24 (value 2.0)  → 5.0 / budget 5.0
+rejected alternatives: use_item minecraft:ender_pearl (tier 2 above EASY cap)
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "Mystical Purple Petal Workshop"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective craft_item botania:purple_petal ×24
-  effort 0.20 min/unit → 4.8 min (target 4.0, range 4–10 min)
-  tier 1 (always available), family bot_petals, profile botania
-estimated 4.8 min (quick)
-reward give_item farmersdelight:sweet_berry_cookie ×24 (value 3.6) + xp 14 (value 1.2)  → 4.8 / budget 4.8
-state: AVAILABLE
-
-justquests:gen/1790510400_4  "Need Brown Mushrooms"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective collect_item minecraft:brown_mushroom ×16
-  effort 0.30 min/unit (×1.30 dark_forest) → 6.2 min (target 7.0, range 4–10 min)
-  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
-estimated 6.2 min
-reward give_item minecraft:bread ×10 (value 4.5) + xp 21 (value 1.8)  → 6.3 / budget 6.2
-state: AVAILABLE
-
-justquests:gen/1790510400_3  "Craft Gearboxes"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective craft_item create:gearbox ×4
-  effort 1.80 min/unit → 7.2 min (target 8.6, range 4–10 min)
+justquests:gen/1790510400_3  "Cogwheel Order"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective craft_item create:cogwheel ×32
+  effort 0.20 min/unit → 6.4 min (target 7.0, range 4–10 min)
   tier 1 (always available), family create_kinetics, profile create
-estimated 7.2 min
-reward give_item minecraft:honey_bottle ×5 (value 6.0) + xp 14 (value 1.2)  → 7.2 / budget 7.2
+estimated 6.4 min
+reward give_item minecraft:honeycomb ×5 (value 5.0) + xp 17 (value 1.4)  → 6.4 / budget 6.4
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Beetroot Soup Order"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective craft_item minecraft:beetroot_soup ×4
-  effort 1.80 min/unit → 7.2 min (target 6.7, range 4–10 min)
-  tier 0 (always available), family baking, profile vanilla
-estimated 7.2 min
-reward give_item create:linear_chassis ×9 (value 5.4) + xp 22 (value 1.8)  → 7.2 / budget 7.2
+justquests:gen/1790510400_8  "Craft Mystical Yellow Petals"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective craft_item botania:yellow_petal ×32
+  effort 0.20 min/unit → 6.4 min (target 9.8, range 4–10 min)
+  tier 1 (always available), family bot_petals, profile botania
+estimated 6.4 min
+reward give_item minecraft:baked_potato ×19 (value 4.8) + xp 20 (value 1.7)  → 6.4 / budget 6.4
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Creeper Slayer"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective kill_mob minecraft:creeper ×8
-  effort 1.00 min/unit → 8.0 min (target 8.1, range 4–10 min)
-  tier 0 (always available), family monsters, profile vanilla, hints night
+justquests:gen/1790510400_9  "Glow Berries Supper"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective consume_item minecraft:glow_berries ×8
+  effort 0.50 min/unit (×1.40 lush_caves) → 5.6 min (target 6.8, range 4–10 min)
+  tier 1 (always available), family lush, profile vanilla, hints lush_caves
+estimated 5.6 min (quick)
+reward give_item minecraft:string ×10 (value 4.0) + xp 19 (value 1.6) + message  → 5.6 / budget 5.6
+state: AVAILABLE
+
+justquests:gen/1790510400_4  "Rotten Flesh Delivery"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:rotten_flesh ×16
+  effort 0.50 min/unit → 8.0 min (target 9.6, range 4–10 min)
+  tier 0 (always available), family undead, profile vanilla, hints night
 estimated 8.0 min
-reward give_item minecraft:cooked_beef ×12 (value 6.0) + xp 24 (value 2.0)  → 8.0 / budget 8.0
+reward give_item minecraft:emerald ×2 (value 5.0) + xp 36 (value 3.0) + message  → 8.0 / budget 8.0
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Mine Deepslate Fluorite Ore"  (EASY, cycle 1790510400, seed 0xDC9F…)
-objective mine_block mekanism:deepslate_fluorite_ore ×8
-  effort 1.00 min/unit (×1.10 deep) → 8.8 min (target 8.1, range 4–10 min)
-  tier 1 (always available), family mek_fluorite, profile mekanism, tool stone, hints caves/deep
-estimated 8.8 min
-reward give_item minecraft:lantern ×8 (value 6.4) + xp 29 (value 2.4)  → 8.8 / budget 8.8
-rejected alternatives: craft_item mekanism:block_fluorite (tier 1 above EASY cap)
+justquests:gen/1790510400_5  "Mine Tin Ore"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective mine_block mekanism:tin_ore ×12
+  effort 0.70 min/unit → 8.4 min (target 8.7, range 4–10 min)
+  tier 1 (always available), family mek_tin, profile mekanism, tool stone, hints caves
+estimated 8.4 min
+reward give_item minecraft:music_disc_cat ×1 (value 6.0) + xp 29 (value 2.4)  → 8.4 / budget 8.4
+state: AVAILABLE
+
+justquests:gen/1790510400_6  "Pumpkin Stockpile"  (EASY, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:pumpkin ×24
+  effort 0.40 min/unit → 9.6 min (target 8.9, range 4–10 min)
+  tier 0 (always available), family fruit, profile vanilla, hints plains
+estimated 9.6 min
+reward give_item minecraft:iron_ingot ×12 (value 7.2) + xp 29 (value 2.4)  → 9.6 / budget 9.6
 state: AVAILABLE
 

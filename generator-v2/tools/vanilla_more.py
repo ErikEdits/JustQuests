@@ -138,9 +138,9 @@ MORE = [
     E("silverfish", "arthropods", 1, [T("kill_mob", "minecraft:silverfish", 1.5, 4, 12, minDifficulty="normal",
       hint="They hide in infested stone in mountains and strongholds.")], hints=["mountains"]),
     E("phantoms", "undead", 1, [
-        T("kill_mob", "minecraft:phantom", 3.0, 2, 6, minDifficulty="hard"),
-        T("collect_item", "minecraft:phantom_membrane", 3.5, 1, 4, minDifficulty="hard"),
-    ], hints=["night"], exclusions=["hint: phantoms only spawn after three nights without sleep"]),
+        T("kill_mob", "minecraft:phantom", 3.0, 2, 6, minDifficulty="hard", hint="Phantoms come after three nights without sleep."),
+        T("collect_item", "minecraft:phantom_membrane", 3.5, 1, 4, minDifficulty="hard", hint="Phantoms come after three nights without sleep."),
+    ]),
     E("piglin_hunt", "nether_mobs", 3, [T("kill_mob", "minecraft:piglin", 1.4, 4, 12,
       hint="Piglins attack players without gold armor.")], dim=NE, hints=["crimson_forest"]),
     E("prismarine", "ocean", 2, [

@@ -1,73 +1,83 @@
 {
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Mystical Blue Petal Commission",
-      "de_de": "Mystisches Blaues Blütenblatt",
-      "fr_fr": "Tâche : pétale mystique bleu",
-      "es_es": "Encargo de pétalo místico azul",
-      "ja_jp": "青色の神秘的な花びらの依頼"
+      "en_us": "Mystical Yellow Petal Commission",
+      "de_de": "Mystisches Gelbes Blütenblatt",
+      "fr_fr": "Tâche : pétale mystique jaune",
+      "es_es": "Tarea: pétalo místico amarillo",
+      "ja_jp": "黄色の神秘的な花びらの依頼"
     },
     "description": {
-      "en_us": "Make 32 mystical blue petals. One mystical flower makes two petals.",
-      "de_de": "Fertige 32× Mystisches Blaues Blütenblatt an. Eine mystische Blume ergibt zwei Blütenblätter.",
-      "fr_fr": "Façonnez 32× pétale mystique bleu. Une fleur mystique donne deux pétales.",
-      "es_es": "Haz 32× pétalo místico azul. Una flor mística da dos pétalos.",
-      "ja_jp": "青色の神秘的な花びら32個の製作をこなそう。神秘の花1本で花びらが2枚できる。"
+      "en_us": "Craft 32 mystical yellow petals. One mystical flower makes two petals.",
+      "de_de": "Stelle 32× Mystisches Gelbes Blütenblatt her. Eine mystische Blume ergibt zwei Blütenblätter.",
+      "fr_fr": "Fabriquez 32× pétale mystique jaune. Une fleur mystique donne deux pétales.",
+      "es_es": "Fabrica 32× pétalo místico amarillo. Una flor mística da dos pétalos.",
+      "ja_jp": "黄色の神秘的な花びら32個の作成をこなそう。神秘の花1本で花びらが2枚できる。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "botania:blue_petal",
+        "item": "botania:yellow_petal",
         "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "create:experience_nugget",
-        "count": 20
+        "item": "mekanism:fluorite_gem",
+        "count": 17
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 25
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Another job well done.",
+          "de_de": "Wieder ein Auftrag gut erledigt.",
+          "fr_fr": "Encore un travail bien fait.",
+          "es_es": "Otro trabajo bien hecho.",
+          "ja_jp": "今回もいい仕事だった。"
+        }
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Bone Meal Training",
-      "de_de": "Training: Knochenmehl",
-      "fr_fr": "Entraînement : poudre d'os",
-      "es_es": "Entrenamiento: polvo de hueso",
-      "ja_jp": "骨粉トレーニング"
+      "en_us": "Bacon Sandwich Lunch",
+      "de_de": "Mittagessen: Specksandwich",
+      "fr_fr": "Déjeuner : sandwich au bacon",
+      "es_es": "Almuerzo: sándwich de tocino",
+      "ja_jp": "ベーコンサンドランチ"
     },
     "description": {
-      "en_us": "Use 48 bone meal. Use bone meal on crops or grass. They spawn at night and in dark caves.",
-      "de_de": "Benutze 48× Knochenmehl. Benutze Knochenmehl an Pflanzen oder Gras. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Utilisez 48× poudre d'os. Utilisez de la poudre d'os sur des cultures ou de l'herbe. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Usa 48× polvo de hueso. Usa polvo de hueso en cultivos o hierba. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "骨粉48個の使用をこなそう。作物や草に骨粉を使う。夜や暗い洞窟に出現する。"
+      "en_us": "Time for a break: eat 4 bacon sandwiches.",
+      "de_de": "Zeit für eine Pause: Iss 4× Specksandwich.",
+      "fr_fr": "C'est l'heure de la pause : mangez 4× sandwich au bacon.",
+      "es_es": "Hora de un descanso: come 4× sándwich de tocino.",
+      "ja_jp": "ひと休みしよう：ベーコンサンド4個の実食。"
     },
     "category": "generated",
     "sort": 7,
     "objectives": [
       {
-        "type": "justquests:use_item",
-        "item": "minecraft:bone_meal",
-        "count": 48
+        "type": "justquests:consume_item",
+        "item": "farmersdelight:bacon_sandwich",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:bacon_sandwich",
-        "count": 4
+        "item": "create:large_cogwheel",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 17
+        "amount": 36
       }
     ]
   },
@@ -107,107 +117,83 @@
       }
     ]
   },
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Fluorite Collector",
-      "de_de": "Sammelauftrag: Fluorit",
-      "fr_fr": "Collecte de fluorite",
-      "es_es": "Acopio de fluorita",
-      "ja_jp": "蛍石コレクター"
+      "en_us": "Enchanter's Study",
+      "de_de": "Zauberstube",
+      "fr_fr": "Cabinet de l'enchanteur",
+      "es_es": "Estudio del encantador",
+      "ja_jp": "エンチャンターの書斎"
     },
     "description": {
-      "en_us": "Collect 32 fluorite. Fluorite ore drops two to four gems. Needs a stone pickaxe or better. Found in caves.",
-      "de_de": "Sammle 32× Fluorit. Fluoriterz lässt zwei bis vier Edelsteine fallen. Braucht mindestens eine Steinspitzhacke. In Höhlen zu finden.",
-      "fr_fr": "Récoltez 32× fluorite. Le minerai de fluorite donne deux à quatre gemmes. Il faut au moins une pioche en pierre. Se trouve dans les grottes.",
-      "es_es": "Recoge 32× fluorita. La mena de fluorita suelta de dos a cuatro gemas. Necesita un pico de piedra o mejor. Se encuentra en cuevas.",
-      "ja_jp": "蛍石32個の収集をこなそう。蛍石鉱石から宝石が2〜4個出る。石のツルハシ以上が必要。洞窟で見つかる。"
+      "en_us": "The enchanter needs supplies: break 3 deepslate lapis ore and craft 4 books. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Der Verzauberer braucht Nachschub: Zerstöre 3× Tiefenschiefer-Lapislazulierz und stelle 4× Buch her. Tief unter der Erde zu finden.",
+      "fr_fr": "L'enchanteur a besoin de fournitures : cassez 3× minerai de lapis-lazuli des abîmes et fabriquez 4× livre. Se trouve en profondeur.",
+      "es_es": "El encantador necesita suministros: rompe 3× mena de lapislázuli de pizarra profunda y fabrica 4× libro. Se encuentra a gran profundidad.",
+      "ja_jp": "エンチャンターが材料を求めている：深層ラピスラズリ鉱石3個の破壊と本4個の作成。地下深くで見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 9,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate_lapis_ore",
+        "count": 3
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:book",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "farmersdelight:barbecue_stick",
+        "count": 5
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:speed",
+        "seconds": 300,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 25
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Gather Ink Sacs",
+      "de_de": "Tintenbeutel sammeln",
+      "fr_fr": "Récolte de poche d'encre",
+      "es_es": "Recolectar saco de tinta",
+      "ja_jp": "イカスミを集めよう"
+    },
+    "description": {
+      "en_us": "The storehouse needs more: collect 16 ink sacs. Squid drop ink sacs. Look in and near oceans.",
+      "de_de": "Das Lager braucht Nachschub: Sammle 16× Tintenbeutel. Tintenfische lassen Tintenbeutel fallen. Suche in und an Ozeanen.",
+      "fr_fr": "L'entrepôt en redemande : récoltez 16× poche d'encre. Les poulpes donnent des poches d'encre. Cherchez dans les océans et à proximité.",
+      "es_es": "El almacén necesita más: recoge 16× saco de tinta. Los calamares sueltan sacos de tinta. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "倉庫が補充を待っている：イカスミ16個の収集。イカはイカスミを落とす。海の中や近くを探そう。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "mekanism:fluorite_gem",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:music_disc_13",
-        "count": 1
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 75
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Salmon Roll Request",
-      "de_de": "Anfrage: Lachsrolle",
-      "fr_fr": "Demande : roulés au saumon",
-      "es_es": "Solicitud de rollos de salmon",
-      "ja_jp": "サーモンの握り寿司のリクエスト"
-    },
-    "description": {
-      "en_us": "Make 6 salmon rolls. Salmon slices and cooked rice.",
-      "de_de": "Fertige 6× Lachsrolle an. Lachsscheiben und gekochter Reis.",
-      "fr_fr": "Façonnez 6× roulés au saumon. Des tranches de saumon et du riz cuit.",
-      "es_es": "Haz 6× rollos de salmon. Rodajas de salmón y arroz cocido.",
-      "ja_jp": "サーモンの握り寿司6個の製作をこなそう。鮭の切り身とご飯。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "farmersdelight:salmon_roll",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
+        "item": "minecraft:ink_sac",
         "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 42
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Book Order",
-      "de_de": "Bestellung: Buch",
-      "fr_fr": "Commande de livre",
-      "es_es": "Pedido de libro",
-      "ja_jp": "本の注文"
-    },
-    "description": {
-      "en_us": "Make 8 books.",
-      "de_de": "Fertige 8× Buch an.",
-      "fr_fr": "Façonnez 8× livre.",
-      "es_es": "Haz 8× libro.",
-      "ja_jp": "本8個の製作をこなそう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:book",
-        "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
-        "count": 6
+        "item": "botania:fertilizer",
+        "count": 14
       },
       {
         "type": "justquests:xp",
@@ -215,45 +201,35 @@
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Lumber Chores",
-      "de_de": "Arbeiten: Holz",
-      "fr_fr": "Corvées : Bois",
-      "es_es": "Tareas: Madera",
-      "ja_jp": "木材の雑用"
+      "en_us": "Fire Up Smooth Stone",
+      "de_de": "Feuer frei: Glatter Stein",
+      "fr_fr": "Allumez : roche lisse",
+      "es_es": "A fundir: piedra lisa",
+      "ja_jp": "滑らかな石に火を入れよう"
     },
     "description": {
-      "en_us": "Mine 40 cherry logs and collect 80 logs. Look in cherry groves. Chop any kind of tree. Any log counts.",
-      "de_de": "Baue 40× Kirschstamm ab und sammle 80× Stamm. Suche in Kirschberghainen. Fälle Bäume jeder Art. Jede Sorte zählt.",
-      "fr_fr": "Minez 40× bûche de cerisier et récoltez 80× bûche. Cherchez dans les bosquets de cerisiers. Abattez n'importe quel arbre.",
-      "es_es": "Mina 40× tronco de cerezo y recoge 80× tronco. Busca en cerezales. Tala cualquier tipo de árbol. Vale cualquier tipo.",
-      "ja_jp": "サクラの原木40個の採掘と原木80個の収集をこなそう。サクラの林を探そう。種類を問わず木を切る。原木なら種類は問わない。"
+      "en_us": "Smelt 64 smooth stone. Smelt stone a second time.",
+      "de_de": "Schmelze 64× Glatter Stein. Brenne Stein ein zweites Mal.",
+      "fr_fr": "Faites fondre 64× roche lisse. Faites cuire la roche une seconde fois.",
+      "es_es": "Funde 64× piedra lisa. Funde la piedra una segunda vez.",
+      "ja_jp": "滑らかな石64個の製錬をこなそう。石をもう一度焼く。"
     },
     "category": "generated",
-    "sort": 13,
-    "mode": "all",
+    "sort": 10,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:cherry_log",
-        "count": 40
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "#minecraft:logs",
-        "count": 80
+        "type": "justquests:smelt_item",
+        "item": "minecraft:smooth_stone",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:copper_ingot",
-        "count": 32
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/village/village_weaponsmith"
+        "item": "minecraft:saddle",
+        "count": 1
       },
       {
         "type": "justquests:xp",
@@ -261,20 +237,114 @@
       }
     ]
   },
-  "justquests:gen/1790510400_5": {
+  "justquests:gen/1790510400_1": {
     "title": {
-      "en_us": "Polished Cut Veridium Design",
-      "de_de": "Poliertes geschnittenes Veridium",
-      "fr_fr": "Design : veridium coupé poli",
-      "es_es": "Diseño de veridio cortado pulido",
-      "ja_jp": "磨かれた研がれた緑青岩デザイン"
+      "en_us": "Ender Pearl Pickup",
+      "de_de": "Abholung: Enderperle",
+      "fr_fr": "Ramassage : perle de l'Ender",
+      "es_es": "Recogida de perla de ender",
+      "ja_jp": "エンダーパールの回収"
     },
     "description": {
-      "en_us": "Build with 64 polished cut veridium. Found in thick stone layers underground.",
-      "de_de": "Baue mit 64× Poliertes geschnittenes Veridium. In dicken Gesteinsschichten unter der Erde zu finden.",
-      "fr_fr": "Construisez avec 64× veridium coupé poli. Se trouve dans les épaisses couches de roche souterraines.",
-      "es_es": "Construye con 64× veridio cortado pulido. Se encuentra en gruesas capas de roca subterráneas.",
-      "ja_jp": "磨かれた研がれた緑青岩64個での建築をこなそう。地下の厚い岩の層で見つかる。"
+      "en_us": "Gather 4 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
+      "de_de": "Trage 4× Enderperle zusammen. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Rassemblez 4× perle de l'Ender. Les Endermen donnent des perles de l'Ender. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Reúne 4× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "エンダーパール4個の採集をこなそう。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:ender_pearl",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glow_berries",
+        "count": 16
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:haste",
+        "seconds": 270,
+        "amplifier": 0
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 80
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Sweet Tooth",
+      "de_de": "Naschkatze",
+      "fr_fr": "Bec sucré",
+      "es_es": "Goloso",
+      "ja_jp": "甘党"
+    },
+    "description": {
+      "en_us": "The village bake sale needs you: craft 3 bowls of beetroot soup and collect 16 pumpkins. Look in plains.",
+      "de_de": "Der Kuchenbasar im Dorf braucht dich: Stelle 3× Borschtsch her und sammle 16× Kürbis. Suche in Ebenen.",
+      "fr_fr": "La vente de pâtisseries du village a besoin de vous : fabriquez 3× soupe de betteraves et récoltez 16× citrouille.",
+      "es_es": "La venta de pasteles del pueblo te necesita: fabrica 3× estofado de remolacha y recoge 16× calabaza. Busca en llanuras.",
+      "ja_jp": "村の焼き菓子バザーがあなたを待っている：ビートルートスープ3個の作成とカボチャ16個の収集。平原を探そう。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:beetroot_soup",
+        "count": 3
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:pumpkin",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "create:zinc_ingot",
+        "count": 13
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 47
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "The village thanks you!",
+          "de_de": "Das Dorf dankt dir!",
+          "fr_fr": "Le village vous remercie !",
+          "es_es": "¡El pueblo te lo agradece!",
+          "ja_jp": "村のみんなが感謝しているよ！"
+        }
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Build with Polished Cut Veridium",
+      "de_de": "Poliertes geschnittenes Veridium",
+      "fr_fr": "Bâtir en veridium coupé poli",
+      "es_es": "Tarea: veridio cortado pulido",
+      "ja_jp": "磨かれた研がれた緑青岩で建てよう"
+    },
+    "description": {
+      "en_us": "Build something nice: place 64 polished cut veridium. Found in thick stone layers underground.",
+      "de_de": "Bau etwas Schönes: Platziere 64× Poliertes geschnittenes Veridium. In dicken Gesteinsschichten unter der Erde zu finden.",
+      "fr_fr": "Construisez quelque chose de beau : posez 64× veridium coupé poli. Se trouve dans les épaisses couches de roche souterraines.",
+      "es_es": "Construye algo bonito: coloca 64× veridio cortado pulido. Se encuentra en gruesas capas de roca subterráneas.",
+      "ja_jp": "すてきな物を建てよう：磨かれた研がれた緑青岩64個の設置。地下の厚い岩の層で見つかる。"
     },
     "category": "generated",
     "sort": 13,
@@ -288,100 +358,48 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:coal_block",
-        "count": 3
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/abandoned_mineshaft"
+        "item": "minecraft:cooked_porkchop",
+        "count": 16
       },
       {
         "type": "justquests:xp",
-        "amount": 25
+        "amount": 95
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Slime Watch",
-      "de_de": "Wache: Schleim",
-      "fr_fr": "Veille : slime",
-      "es_es": "Vigilancia: slime",
-      "ja_jp": "スライムの見張り"
+      "en_us": "Fire Up Osmium Ingots",
+      "de_de": "Feuer frei: Osmiumbarren",
+      "fr_fr": "Allumez : lingot d'osmium",
+      "es_es": "A fundir: lingote de osmio",
+      "ja_jp": "オスミウムインゴットに火を入れよう"
     },
     "description": {
-      "en_us": "Hunt 8 slimes. Look in swamps.",
-      "de_de": "Jage 8× Schleim. Suche in Sümpfen.",
-      "fr_fr": "Chassez 8× slime. Cherchez dans les marais.",
-      "es_es": "Caza 8× slime. Busca en pantanos.",
-      "ja_jp": "スライム8体の狩猟をこなそう。沼地を探そう。"
+      "en_us": "Fire up the furnace: smelt 24 osmium ingots. Smelt raw osmium in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Heiz den Ofen an: Schmelze 24× Osmiumbarren. Schmelze rohes Osmium im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Allumez le fourneau : faites fondre 24× lingot d'osmium. Faites fondre de l'osmium brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Enciende el horno: funde 24× lingote de osmio. Funde osmio en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "かまどに火を入れよう：オスミウムインゴット24個の製錬。オスミウムの原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 18,
     "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:slime",
-        "count": 8
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lantern",
-        "count": 8
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:haste",
-        "seconds": 360,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 90
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Catch of the Day",
-      "de_de": "Fang des Tages",
-      "fr_fr": "Pêche du jour",
-      "es_es": "Pesca del día",
-      "ja_jp": "本日の釣果"
-    },
-    "description": {
-      "en_us": "A day by the water: pick up 6 raw salmon and cook 6 salmon. Use a fishing rod.",
-      "de_de": "Ein Tag am Wasser: Hebe 6× Roher Lachs auf und bereite 6× Gebratener Lachs zu. Benutze eine Angel.",
-      "fr_fr": "Une journée au bord de l'eau : ramassez 6× saumon cru et cuisinez 6× saumon cuit. Utilisez une canne à pêche.",
-      "es_es": "Un día junto al agua: recolecta 6× salmón crudo y cocina 6× salmón ahumado. Usa una caña de pescar.",
-      "ja_jp": "水辺で過ごす一日：生鮭6個の回収と焼き鮭6個の調理。釣竿を使う。"
-    },
-    "category": "generated",
-    "sort": 17,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:salmon",
-        "count": 6
-      },
       {
         "type": "justquests:smelt_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 6
+        "item": "mekanism:ingot_osmium",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "farmersdelight:barbecue_stick",
-        "count": 8
+        "item": "create:zinc_block",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 150
+        "amount": 75
       }
     ]
   }

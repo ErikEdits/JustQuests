@@ -65,6 +65,15 @@ tasks.register('catalogReport', JavaExec) {
     args project.file('samples/catalog-report.md').absolutePath
 }
 
+// 0.6.5: every target's English phrases and hints, to read and check the texts (build/text-audit.tsv).
+tasks.register('textAudit', JavaExec) {
+    group = 'documentation'
+    description = 'Writes build/text-audit.tsv.'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.erikedits.justquests.generator.v2.TextAudit'
+    args project.file('build/text-audit.tsv').absolutePath
+}
+
 // Writes samples/simulation/ (14 simulated days per difficulty with stats).
 tasks.register('simulate', JavaExec) {
     group = 'documentation'

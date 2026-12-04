@@ -1,153 +1,223 @@
 {
   "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Coal Ore Excavation",
-      "de_de": "Ausgrabung: Steinkohle",
-      "fr_fr": "Excavation : minerai de charbon",
-      "es_es": "Extracción de mena de carbón",
-      "ja_jp": "石炭鉱石の発掘"
+      "en_us": "Packed Ice Excavation",
+      "de_de": "Ausgrabung: Packeis",
+      "fr_fr": "Excavation : glace compactée",
+      "es_es": "Extracción de hielo compacto",
+      "ja_jp": "氷塊の発掘"
     },
     "description": {
-      "en_us": "Mine 64 coal ore. Found in caves.",
-      "de_de": "Baue 64× Steinkohle ab. In Höhlen zu finden.",
-      "fr_fr": "Minez 64× minerai de charbon. Se trouve dans les grottes.",
-      "es_es": "Mina 64× mena de carbón. Se encuentra en cuevas.",
-      "ja_jp": "石炭鉱石64個の採掘をこなそう。洞窟で見つかる。"
+      "en_us": "Grab your tools: mine 32 packed ice. Look in snowy biomes. Rare, so take your time.",
+      "de_de": "Pack dein Werkzeug ein: Baue 32× Packeis ab. Suche in verschneiten Biomen. Selten, also lass dir Zeit.",
+      "fr_fr": "Prenez vos outils : minez 32× glace compactée. Cherchez dans les biomes enneigés. Rare, alors prenez votre temps.",
+      "es_es": "Coge tus herramientas: mina 32× hielo compacto. Busca en biomas nevados. Es raro, tómatelo con calma.",
+      "ja_jp": "道具を持って出かけよう：氷塊32個の採掘。雪のバイオームを探そう。珍しいので気長に探そう。"
     },
     "category": "generated",
-    "sort": 16,
+    "sort": 13,
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:coal_ore",
-        "count": 64
+        "block": "minecraft:packed_ice",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_salmon",
-        "count": 16
+        "item": "minecraft:honey_bottle",
+        "count": 8
       },
       {
         "type": "justquests:xp",
-        "amount": 115
+        "amount": 125
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_4": {
     "title": {
-      "en_us": "Treasure Hunter",
-      "de_de": "Schatzjäger",
-      "fr_fr": "Chasseur de trésors",
-      "es_es": "Cazatesoros",
-      "ja_jp": "トレジャーハンター"
+      "en_us": "Strider Breeder",
+      "de_de": "Züchter: Schreiter",
+      "fr_fr": "Éleveur : arpenteur",
+      "es_es": "Criador de lavagante",
+      "ja_jp": "ストライダーブリーダー"
     },
     "description": {
-      "en_us": "Riches lie deep underground: break 6 deepslate lapis ore and mine 3 crying obsidian. Found deep underground. Needs a diamond pickaxe.",
-      "de_de": "Reichtümer liegen tief unter der Erde: Zerstöre 6× Tiefenschiefer-Lapislazulierz und baue 3× Weinender Obsidian ab.",
-      "fr_fr": "Les richesses dorment sous terre : cassez 6× minerai de lapis-lazuli des abîmes et minez 3× obsidienne pleureuse. Se trouve en profondeur.",
-      "es_es": "Las riquezas yacen bajo tierra: rompe 6× mena de lapislázuli de pizarra profunda y mina 3× obsidiana llorosa. Necesita un pico de diamante.",
-      "ja_jp": "財宝は地下深くに眠っている：深層ラピスラズリ鉱石6個の破壊と泣く黒曜石3個の採掘。地下深くで見つかる。ダイヤモンドのツルハシが必要。荒廃したポータルの周りを探そう。"
+      "en_us": "Breed 4 striders. Striders breed with warped fungus. Found in the Nether.",
+      "de_de": "Züchte 4× Schreiter. Schreiter vermehren sich mit Wirrpilzen. Zu finden im Nether.",
+      "fr_fr": "Élevez 4× arpenteur. Les arpenteurs se reproduisent avec des champignons biscornus. Se trouve dans le Nether.",
+      "es_es": "Cría 4× lavagante. Los lavagantes se reproducen con hongos distorsionados. Se encuentra en el Nether.",
+      "ja_jp": "ストライダー4匹の繁殖をこなそう。ストライダーは歪んだキノコで繁殖する。ネザーで見つかる。"
     },
     "category": "generated",
-    "sort": 16,
-    "mode": "all",
+    "sort": 15,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:deepslate_lapis_ore",
-        "count": 6
-      },
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:crying_obsidian",
-        "count": 3
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:strider",
+        "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 16
+        "item": "minecraft:diamond_pickaxe",
+        "count": 1
+      },
+      {
+        "type": "justquests:effect",
+        "effect": "minecraft:dolphins_grace",
+        "seconds": 300,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 95
+        "amount": 55
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Harvest Time",
-      "de_de": "Erntezeit",
-      "fr_fr": "Temps des récoltes",
-      "es_es": "Tiempo de cosecha",
-      "ja_jp": "収穫の時"
+      "en_us": "Crimson Harvest",
+      "de_de": "Karmesinernte",
+      "fr_fr": "Récolte carmin",
+      "es_es": "Cosecha carmesí",
+      "ja_jp": "真紅の収穫"
     },
     "description": {
-      "en_us": "Bring in the harvest: collect 32 beetroot seeds and collect 64 carrots. Villages often have them. Grow them on a farm.",
-      "de_de": "Bring die Ernte ein: Sammle 32× Rote-Bete-Samen und sammle 64× Karotte. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
-      "fr_fr": "Rentrez la récolte : récoltez 32× graines de betterave et récoltez 64× carotte. Les villages en ont souvent. Cultivez-les dans une ferme.",
-      "es_es": "Recoge la cosecha: recoge 32× semillas de remolacha y recoge 64× zanahoria. Los pueblos suelen tenerlos. Cultívalos en una granja.",
-      "ja_jp": "収穫の時期だ：ビートルートの種32個の収集とニンジン64個の収集。村によくある。畑で育てよう。"
+      "en_us": "Even the Nether has a garden: break 64 warped stems and mine 64 crimson nylium. Found in warped forests. Found in crimson forests.",
+      "de_de": "Sogar der Nether hat einen Garten: Zerstöre 64× Wirrstiel und baue 64× Karmesin-Nezel ab. In Wirrwäldern zu finden.",
+      "fr_fr": "Même le Nether a son jardin : cassez 64× tige biscornue et minez 64× nylium carmin. Se trouve dans les forêts biscornues.",
+      "es_es": "Hasta el Nether tiene un jardín: rompe 64× tallo distorsionado y mina 64× necelio carmesí. Se encuentra en bosques distorsionados.",
+      "ja_jp": "ネザーにも庭はある：歪んだ幹64個の破壊と真紅のナイリウム64個の採掘。歪んだ森で見つかる。真紅の森で見つかる。"
     },
     "category": "generated",
-    "sort": 17,
+    "sort": 18,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:beetroot_seeds",
-        "count": 32
+        "type": "justquests:mine_block",
+        "block": "minecraft:warped_stem",
+        "count": 64
       },
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:carrot",
+        "type": "justquests:mine_block",
+        "block": "minecraft:crimson_nylium",
         "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 14
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:fire_resistance",
-        "seconds": 480,
-        "amplifier": 0
+        "item": "minecraft:golden_apple",
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 75
+        "amount": 150
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Bake Sale",
-      "de_de": "Kuchenbasar",
-      "fr_fr": "Vente de pâtisseries",
-      "es_es": "Venta de pasteles",
-      "ja_jp": "焼き菓子バザー"
+      "en_us": "Enderman Hunt",
+      "de_de": "Jagd: Enderman",
+      "fr_fr": "Chasse : enderman",
+      "es_es": "Caza de enderman",
+      "ja_jp": "エンダーマン狩り"
     },
     "description": {
-      "en_us": "The village bake sale needs you: make 2 honey blocks and pick up 4 apples. Needs bees and flowers.",
-      "de_de": "Der Kuchenbasar im Dorf braucht dich: Fertige 2× Honigblock an und hebe 4× Apfel auf. Braucht Bienen und Blumen.",
-      "fr_fr": "La vente de pâtisseries du village a besoin de vous : façonnez 2× bloc de miel et ramassez 4× pomme. Il faut des abeilles et des fleurs.",
-      "es_es": "La venta de pasteles del pueblo te necesita: haz 2× bloque de miel y recolecta 4× manzana. Necesita abejas y flores.",
-      "ja_jp": "村の焼き菓子バザーがあなたを待っている：ハチミツブロック2個の製作とリンゴ4個の回収。ミツバチと花が必要。オークとダークオークの葉からときどきリンゴが出る。"
+      "en_us": "Slay 8 endermen. They spawn at night and in dark caves.",
+      "de_de": "Erlege 8× Enderman. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Terrassez 8× enderman. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Abate 8× enderman. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "エンダーマン8体の撃破をこなそう。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 20,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:enderman",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:blaze_rod",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 185
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Mine Lapis Ore",
+      "de_de": "Lapislazulierz abbauen",
+      "fr_fr": "Tâche : minerai de lapis-lazuli",
+      "es_es": "Minar mena de lapislázuli",
+      "ja_jp": "ラピスラズリ鉱石を掘ろう"
+    },
+    "description": {
+      "en_us": "Grab your tools: break 16 lapis ore. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Pack dein Werkzeug ein: Zerstöre 16× Lapislazulierz. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Prenez vos outils : cassez 16× minerai de lapis-lazuli. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
+      "es_es": "Coge tus herramientas: rompe 16× mena de lapislázuli. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
+      "ja_jp": "道具を持って出かけよう：ラピスラズリ鉱石16個の破壊。地下深くで見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 21,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:lapis_ore",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:obsidian",
+        "count": 16
+      },
+      {
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/village/village_weaponsmith"
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 105
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Sweet Tooth",
+      "de_de": "Naschkatze",
+      "fr_fr": "Bec sucré",
+      "es_es": "Goloso",
+      "ja_jp": "甘党"
+    },
+    "description": {
+      "en_us": "The village bake sale needs you: craft 32 bread and pick up 4 apples. Three wheat make a loaf.",
+      "de_de": "Der Kuchenbasar im Dorf braucht dich: Stelle 32× Brot her und hebe 4× Apfel auf. Drei Weizen ergeben ein Brot.",
+      "fr_fr": "La vente de pâtisseries du village a besoin de vous : fabriquez 32× pain et ramassez 4× pomme. Trois blés font un pain.",
+      "es_es": "La venta de pasteles del pueblo te necesita: fabrica 32× pan y recolecta 4× manzana. Tres de trigo hacen un pan.",
+      "ja_jp": "村の焼き菓子バザーがあなたを待っている：パン32個の作成とリンゴ4個の回収。小麦3個でパンが1個できる。オークとダークオークの葉からときどきリンゴが出る。"
+    },
+    "category": "generated",
+    "sort": 22,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:honey_block",
-        "count": 2
+        "item": "minecraft:bread",
+        "count": 32
       },
       {
         "type": "justquests:collect_item",
@@ -158,265 +228,187 @@
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_block",
-        "count": 2
+        "item": "minecraft:lapis_block",
+        "count": 4
       },
       {
-        "type": "justquests:effect",
-        "effect": "minecraft:haste",
-        "seconds": 480,
-        "amplifier": 0
+        "type": "justquests:loot_table",
+        "loot_table": "minecraft:chests/abandoned_mineshaft"
       },
       {
         "type": "justquests:xp",
-        "amount": 165
+        "amount": 275
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Snowbound",
-      "de_de": "Eingeschneit",
-      "fr_fr": "Bloqué par la neige",
-      "es_es": "Atrapado en la nieve",
-      "ja_jp": "雪に閉ざされて"
+      "en_us": "Clay Works",
+      "de_de": "Tonwerk",
+      "fr_fr": "Travail de l'argile",
+      "es_es": "Obras de arcilla",
+      "ja_jp": "粘土細工"
     },
     "description": {
-      "en_us": "Get ready for the cold: break 48 ice and pick up 48 wool. Look in snowy biomes. Shear sheep. Any wool counts. Use shears.",
-      "de_de": "Mach dich bereit für die Kälte: Zerstöre 48× Eis und hebe 48× Wolle auf. Suche in verschneiten Biomen. Schere Schafe. Jede Sorte zählt.",
-      "fr_fr": "Préparez-vous au froid : cassez 48× glace et ramassez 48× laine. Cherchez dans les biomes enneigés. Tondez des moutons.",
-      "es_es": "Prepárate para el frío: rompe 48× hielo y recolecta 48× lana. Busca en biomas nevados. Esquila ovejas. Vale cualquier tipo. Usa tijeras.",
-      "ja_jp": "寒さに備えよう：氷48個の破壊と羊毛48個の回収。雪のバイオームを探そう。ヒツジの毛を刈る。羊毛なら種類は問わない。ハサミを使う。"
+      "en_us": "The potter's kiln is waiting: break 32 clay and craft 32 white terracotta. Look along rivers. Recipe: terracotta around white dye.",
+      "de_de": "Der Brennofen des Töpfers wartet: Zerstöre 32× Ton und stelle 32× Weiße Keramik her. Suche an Flüssen. Rezept: Keramik um weißen Farbstoff.",
+      "fr_fr": "Le four du potier attend : cassez 32× argile et fabriquez 32× terre cuite blanche. Cherchez le long des rivières.",
+      "es_es": "El horno del alfarero espera: rompe 32× bloque de arcilla y fabrica 32× terracota blanca. Busca a lo largo de los ríos.",
+      "ja_jp": "陶芸家の窯が待っている：粘土32個の破壊と白色のテラコッタ32個の作成。川沿いを探そう。レシピ：白色の染料をテラコッタで囲む。"
     },
     "category": "generated",
-    "sort": 19,
+    "sort": 26,
     "mode": "all",
     "objectives": [
       {
         "type": "justquests:mine_block",
-        "block": "minecraft:ice",
-        "count": 48
+        "block": "minecraft:clay",
+        "count": 32
       },
       {
-        "type": "justquests:collect_item",
-        "item": "#minecraft:wool",
-        "count": 48
+        "type": "justquests:craft_item",
+        "item": "minecraft:white_terracotta",
+        "count": 32
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
+        "item": "minecraft:iron_block",
+        "count": 2
       },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/jungle_temple"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 180
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Stray Patrol",
-      "de_de": "Patrouille: Eiswanderer",
-      "fr_fr": "Patrouille : vagabond",
-      "es_es": "Patrulla: errante",
-      "ja_jp": "ストレイパトロール"
-    },
-    "description": {
-      "en_us": "Slay 12 strays. Look in snowy biomes. They spawn at night and in dark caves.",
-      "de_de": "Erlege 12× Eiswanderer. Suche in verschneiten Biomen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Terrassez 12× vagabond. Cherchez dans les biomes enneigés. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Abate 12× errante. Busca en biomas nevados. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "ストレイ12体の撃破をこなそう。雪のバイオームを探そう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 19,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:stray",
-        "count": 12
-      }
-    ],
-    "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 8
+        "item": "minecraft:bookshelf",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 95
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Piglin Watch",
-      "de_de": "Wache: Piglin",
-      "fr_fr": "Veille : piglin",
-      "es_es": "Vigilancia: piglin",
-      "ja_jp": "ピグリンの見張り"
-    },
-    "description": {
-      "en_us": "Defeat 12 piglins. Piglins attack players without gold armor. Found in crimson forests. Found in the Nether.",
-      "de_de": "Besiege 12× Piglin. Piglins greifen Spieler ohne Goldrüstung an. In Karmesinwäldern zu finden. Zu finden im Nether.",
-      "fr_fr": "Vainquez 12× piglin. Les piglins attaquent les joueurs sans armure en or. Se trouve dans les forêts carmin. Se trouve dans le Nether.",
-      "es_es": "Derrota 12× piglin. Los piglins atacan a jugadores sin armadura de oro. Se encuentra en bosques carmesí. Se encuentra en el Nether.",
-      "ja_jp": "ピグリン12体の討伐をこなそう。ピグリンは金の防具を着ていないプレイヤーを襲う。真紅の森で見つかる。ネザーで見つかる。"
-    },
-    "category": "generated",
-    "sort": 23,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:piglin",
-        "count": 12
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:powered_rail",
-        "count": 12
-      },
-      {
-        "type": "justquests:effect",
-        "effect": "minecraft:conduit_power",
-        "seconds": 300,
-        "amplifier": 0
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 150
+        "amount": 160
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Craft Powered Rails",
-      "de_de": "Antriebsschiene herstellen",
-      "fr_fr": "Fabriquer : rails de propulsion",
-      "es_es": "Fabricar raíl propulsor",
-      "ja_jp": "パワードレールを作ろう"
+      "en_us": "Blaze Trouble",
+      "de_de": "Ärger: Lohe",
+      "fr_fr": "Ennuis : blaze",
+      "es_es": "Problema: blaze",
+      "ja_jp": "ブレイズ騒動"
     },
     "description": {
-      "en_us": "Make 16 powered rails. Gold ingots, a stick and redstone.",
-      "de_de": "Fertige 16× Antriebsschiene an. Goldbarren, ein Stock und Redstone.",
-      "fr_fr": "Façonnez 16× rails de propulsion. Des lingots d'or, un bâton et de la redstone.",
-      "es_es": "Haz 16× raíl propulsor. Lingotes de oro, un palo y redstone.",
-      "ja_jp": "パワードレール16個の製作をこなそう。金インゴット、棒、レッドストーン。"
+      "en_us": "Hunt 12 blazes. Found in Nether fortresses.",
+      "de_de": "Jage 12× Lohe. In Netherfestungen zu finden.",
+      "fr_fr": "Chassez 12× blaze. Se trouve dans les forteresses du Nether.",
+      "es_es": "Caza 12× blaze. Se encuentra en fortalezas del Nether.",
+      "ja_jp": "ブレイズ12体の狩猟をこなそう。ネザー要塞で見つかる。"
     },
     "category": "generated",
     "sort": 26,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:powered_rail",
-        "count": 16
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:blaze",
+        "count": 12
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:iron_ingot",
-        "count": 24
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:paper",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 240
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Hot Sponges",
-      "de_de": "Glühend: Schwamm",
-      "fr_fr": "Brûlant : éponge",
-      "es_es": "Al rojo: esponja",
-      "ja_jp": "アツアツのスポンジ"
-    },
-    "description": {
-      "en_us": "Smelt 4 sponges. Dry wet sponges from ocean monuments. Found at ocean monuments.",
-      "de_de": "Schmelze 4× Schwamm. Trockne nasse Schwämme aus Ozeanmonumenten. An Ozeanmonumenten zu finden.",
-      "fr_fr": "Faites fondre 4× éponge. Faites sécher des éponges mouillées des monuments sous-marins. Se trouve dans les monuments sous-marins.",
-      "es_es": "Funde 4× esponja. Seca esponjas mojadas de los monumentos oceánicos. Se encuentra en monumentos oceánicos.",
-      "ja_jp": "スポンジ4個の製錬をこなそう。海底神殿の濡れたスポンジを乾かす。海底神殿で見つかる。"
-    },
-    "category": "generated",
-    "sort": 26,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:sponge",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:ender_pearl",
+        "item": "minecraft:book",
         "count": 8
       },
       {
-        "type": "justquests:xp",
-        "amount": 220
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Metal Duty",
-      "de_de": "Dienst: Metall",
-      "fr_fr": "Service : Métal",
-      "es_es": "Deber: Metal",
-      "ja_jp": "金属の任務"
-    },
-    "description": {
-      "en_us": "Collect 32 raw iron and collect 16 raw gold. Iron ore drops raw iron. Found in caves. Gold ore drops raw gold. Found deep underground.",
-      "de_de": "Sammle 32× Roheisen und sammle 16× Rohgold. Eisenerz lässt Roheisen fallen. In Höhlen zu finden. Golderz lässt Rohgold fallen.",
-      "fr_fr": "Récoltez 32× fer brut et récoltez 16× or brut. Le minerai de fer donne du fer brut. Se trouve dans les grottes. Se trouve en profondeur.",
-      "es_es": "Recoge 32× hierro en bruto y recoge 16× oro en bruto. La mena de hierro suelta hierro en bruto. Se encuentra en cuevas.",
-      "ja_jp": "鉄の原石32個の収集と金の原石16個の収集をこなそう。鉄鉱石から鉄の原石が出る。洞窟で見つかる。金鉱石から金の原石が出る。鉄のツルハシ以上が必要。地下深くで見つかる。"
-    },
-    "category": "generated",
-    "sort": 37,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:raw_iron",
+        "type": "justquests:give_item",
+        "item": "minecraft:white_wool",
         "count": 32
       },
       {
+        "type": "justquests:xp",
+        "amount": 265
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Shulker Shell Supply",
+      "de_de": "Nachschub: Shulker-Schale",
+      "fr_fr": "Stock de carapace de shulker",
+      "es_es": "Tarea: caparazón de shulker",
+      "ja_jp": "シュルカーの殻の補給"
+    },
+    "description": {
+      "en_us": "The storehouse needs more: pick up 6 shulker shells. Found in End cities.",
+      "de_de": "Das Lager braucht Nachschub: Hebe 6× Shulker-Schale auf. In Endsiedlungen zu finden.",
+      "fr_fr": "L'entrepôt en redemande : ramassez 6× carapace de shulker. Se trouve dans les cités de l'End.",
+      "es_es": "El almacén necesita más: recolecta 6× caparazón de shulker. Se encuentra en ciudades del End.",
+      "ja_jp": "倉庫が補充を待っている：シュルカーの殻6個の回収。エンドシティで見つかる。"
+    },
+    "category": "generated",
+    "sort": 32,
+    "objectives": [
+      {
         "type": "justquests:collect_item",
-        "item": "minecraft:raw_gold",
-        "count": 16
+        "item": "minecraft:shulker_shell",
+        "count": 6
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:powered_rail",
-        "count": 12
+        "item": "minecraft:prismarine_crystals",
+        "count": 8
       },
       {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/village/village_weaponsmith"
+        "type": "justquests:effect",
+        "effect": "minecraft:dolphins_grace",
+        "seconds": 300,
+        "amplifier": 0
       },
       {
         "type": "justquests:xp",
-        "amount": 405
+        "amount": 410
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Hot Netherite Scrap",
+      "de_de": "Glühend: Netheritplatten",
+      "fr_fr": "Brûlant : fragments de netherite",
+      "es_es": "Al rojo: fragmentos de netherita",
+      "ja_jp": "アツアツのネザライトの欠片"
+    },
+    "description": {
+      "en_us": "Smelt 2 netherite scrap. Rare, so take your time. Found in the Nether. Needs a diamond pickaxe.",
+      "de_de": "Schmelze 2× Netheritplatten. Selten, also lass dir Zeit. Zu finden im Nether. Braucht eine Diamantspitzhacke.",
+      "fr_fr": "Faites fondre 2× fragments de netherite. Rare, alors prenez votre temps. Se trouve dans le Nether. Il faut une pioche en diamant.",
+      "es_es": "Funde 2× fragmentos de netherita. Es raro, tómatelo con calma. Se encuentra en el Nether. Necesita un pico de diamante.",
+      "ja_jp": "ネザライトの欠片2個の製錬をこなそう。珍しいので気長に探そう。ネザーで見つかる。ダイヤモンドのツルハシが必要。"
+    },
+    "category": "generated",
+    "sort": 38,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:netherite_scrap",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:ghast_tear",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 410
       }
     ]
   }

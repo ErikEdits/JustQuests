@@ -1,7 +1,7 @@
 """Writes the bundled data files into src/main/resources/justquests_genv2/."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from catalog_dsl import dump
+from catalog_dsl import dump, recipe_hints
 import lang_data
 from vanilla_catalog import VANILLA
 from mod_profiles import FARMERS_DELIGHT, CREATE
@@ -40,11 +40,13 @@ dump({"format": 1, "profiles": ["farmersdelight.json", "create.json", "mekanism.
                                 "botania.json"] + list(EXTRA)},
      os.path.join(ROOT, "catalog", "profiles", "index.json"))
 dump(REWARDS, os.path.join(ROOT, "rewards.json"))
+PROFILES = [VANILLA, FARMERS_DELIGHT, CREATE, MEKANISM, TWILIGHT_FOREST, BOTANIA] + list(EXTRA.values())
+# 0.6.5: catalog hints of crafted things that only list the ingredients; the quest shows them as "Recipe: ..."
+TEMPLATES["recipeHints"] = recipe_hints(PROFILES)
 dump(TEMPLATES, os.path.join(ROOT, "templates.json"))
 dump(THEMES, os.path.join(ROOT, "themes.json"))
 dump(BALANCE, os.path.join(ROOT, "balance.json"))
 dump(TAGS, os.path.join(ROOT, "tags.json"))
-PROFILES = [VANILLA, FARMERS_DELIGHT, CREATE, MEKANISM, TWILIGHT_FOREST, BOTANIA] + list(EXTRA.values())
 os.makedirs(os.path.join(ROOT, "lang"), exist_ok=True)
 for code, data in lang_data.build(TEMPLATES, THEMES["themes"], PROFILES, REWARDS["messages"], TAGS).items():
     dump(data, os.path.join(ROOT, "lang", code + ".json"))

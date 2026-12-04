@@ -2,98 +2,92 @@
 
 Generator v2: enabled, difficulty normal, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.18.2 (forge)
 
-justquests:gen/1790510400_0  "Craft Deepslate Bricks"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective craft_item minecraft:deepslate_bricks ×64
-  effort 0.12 min/unit (×1.10 deep) → 8.4 min (target 9.4, range 8–20 min)
-  tier 1 (always available), family stonework, profile vanilla, hints deep
-estimated 8.4 min (quick)
-reward give_item minecraft:obsidian ×8 (value 8.0) + xp 26 (value 2.2)  → 10.2 / budget 10.1
-state: AVAILABLE
-
-justquests:gen/1790510400_3  "Railway Builder"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective craft_item minecraft:hopper ×1
-  effort 3.50 min/unit → 3.5 min (target 8.3, range 8–20 min)
+justquests:gen/1790510400_7  "Iron Chain Builder"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective place_block minecraft:iron_chain ×12
+  effort 0.75 min/unit → 9.0 min (target 8.8, range 8–20 min)
   tier 1 (always available), family iron_works, profile vanilla
-objective place_block minecraft:rail ×16
-  effort 0.30 min/unit → 4.8 min (target 8.3, range 8–20 min)
-  tier 1 (always available), family iron_works, profile vanilla
-theme railway_builder
-estimated 8.3 min (quick)
-reward give_item minecraft:sea_lantern ×1 (value 5.5) + xp 65 (value 5.4)  → 10.9 / budget 11.0
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Iron Sword Enchanter"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective enchant_item minecraft:iron_sword ×3
-  effort 3.00 min/unit → 9.0 min (target 9.4, range 8–20 min)
-  tier 2 (always available), family enchanting, profile vanilla, tool iron
 estimated 9.0 min (quick)
-reward give_item minecraft:gold_ingot ×6 (value 7.8) + xp 36 (value 3.0)  → 10.8 / budget 10.8
-rejected alternatives: enchant_item minecraft:diamond_sword (tier 2 above NORMAL cap)
+reward give_item minecraft:bread ×16 (value 7.2) + xp 43 (value 3.6)  → 10.8 / budget 10.8
 state: AVAILABLE
 
-justquests:gen/1790510400_8  "Supper Time"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective smelt_item minecraft:cooked_salmon ×3
-  effort 1.50 min/unit → 4.5 min (target 8.8, range 8–20 min)
-  tier 0 (always available), family fishing, profile vanilla, tool fishing_rod, hints cook
-objective consume_item minecraft:cooked_beef ×4
-  effort 1.25 min/unit → 5.0 min (target 8.8, range 8–20 min)
-  tier 0 (always available), family livestock, profile vanilla, hints plains
-theme camp_cook
-estimated 9.5 min (quick)
-reward give_item minecraft:rabbit_foot ×2 (value 8.0) + xp 55 (value 4.6)  → 12.6 / budget 12.5
+justquests:gen/1790510400_0  "Mossy Stone Bricks Crafting"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:mossy_stone_bricks ×48
+  effort 0.20 min/unit → 9.6 min (target 9.4, range 8–20 min)
+  tier 0 (always available), family stonework, profile vanilla
+estimated 9.6 min (quick)
+reward give_item minecraft:experience_bottle ×7 (value 8.4) + xp 37 (value 3.1)  → 11.5 / budget 11.5
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Need Raw Gold"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:raw_gold ×8
-  effort 1.20 min/unit (×1.10 deep) → 10.6 min (target 13.7, range 8–20 min)
-  tier 2 (always available), family metals, profile vanilla, tool iron, hints deep
+justquests:gen/1790510400_4  "Lapis Lazuli Supply"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:lapis_lazuli ×48
+  effort 0.20 min/unit (×1.10 deep) → 10.6 min (target 11.7, range 8–20 min)
+  tier 2 (always available), family gems, profile vanilla, tool stone, hints deep
 estimated 10.6 min (quick)
-reward give_item minecraft:cooked_beef ×16 (value 8.0) + xp 55 (value 4.6)  → 12.6 / budget 12.7
-rejected alternatives: collect_item minecraft:gold_ore (drops raw_gold, needs Silk Touch)
+reward give_item minecraft:quartz ×32 (value 9.6) + xp 37 (value 3.1)  → 12.7 / budget 12.7
 state: AVAILABLE
 
-justquests:gen/1790510400_1  "Bone Supply"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective collect_item minecraft:bone ×24
-  effort 0.60 min/unit → 14.4 min (target 14.9, range 8–20 min)
-  tier 0 (always available), family undead, profile vanilla, hints night
-estimated 14.4 min
-reward give_item minecraft:name_tag ×1 (value 8.0) + xp 110 (value 9.2)  → 17.2 / budget 17.3
+justquests:gen/1790510400_2  "TNT Crafting"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective craft_item minecraft:tnt ×4
+  effort 3.00 min/unit → 12.0 min (target 16.8, range 8–20 min)
+  tier 0 (always available), family monsters, profile vanilla, hints night
+estimated 12.0 min
+reward give_item minecraft:redstone ×32 (value 6.4) + give_item minecraft:bone_meal ×32 (value 3.2) + xp 60 (value 5.0)  → 14.6 / budget 14.4
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Hot Cooked Mutton"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective smelt_item minecraft:cooked_mutton ×32
-  effort 0.45 min/unit → 14.4 min (target 13.2, range 8–20 min)
-  tier 0 (always available), family wool, profile vanilla, hints cook
-estimated 14.4 min
-reward give_item minecraft:gold_ingot ×9 (value 11.7) + effect minecraft:dolphins_grace 300s (value 2.0) + xp 43 (value 3.6)  → 17.3 / budget 17.3
+justquests:gen/1790510400_6  "Brown Mushroom Bundle"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:brown_mushroom ×32
+  effort 0.30 min/unit (×1.30 dark_forest) → 12.5 min (target 18.2, range 8–20 min)
+  tier 0 (always available), family mushrooms, profile vanilla, hints dark_forest
+estimated 12.5 min
+reward give_item minecraft:experience_bottle ×9 (value 10.8) + xp 50 (value 4.2)  → 15.0 / budget 15.0
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Prismarine Dig"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:prismarine ×32
-  effort 0.35 min/unit (×1.60 monument) → 17.9 min (target 18.5, range 8–20 min)
-  tier 2 (always available), family ocean, profile vanilla, tool iron, hints monument
-estimated 17.9 min
-reward give_item minecraft:rabbit_foot ×2 (value 8.0) + give_item minecraft:honey_bottle ×7 (value 8.4) + xp 60 (value 5.0)  → 21.4 / budget 21.5
+justquests:gen/1790510400_3  "Stable Hand"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective breed_animal minecraft:horse ×2
+  effort 4.00 min/unit → 8.0 min (target 8.4, range 8–20 min)
+  tier 1 (always available), family horses, profile vanilla, hints plains
+objective craft_item minecraft:detector_rail ×6
+  effort 1.00 min/unit → 6.0 min (target 8.4, range 8–20 min)
+  tier 1 (always available), family transport, profile vanilla
+theme stable_hand
+estimated 14.0 min
+reward give_item minecraft:nautilus_shell ×2 (value 10.0) + xp 100 (value 8.3)  → 18.3 / budget 18.5
+rejected alternatives: tame_animal minecraft:horse (horses/donkeys/llamas are not counted on Fabric); craft_item minecraft:oak_boat (max count takes only 1.2 min)
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Camp Setup"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective mine_block minecraft:oak_log ×96
-  effort 0.09 min/unit → 8.6 min (target 19.8, range 8–20 min)
-  tier 0 (always available), family wood, profile vanilla
-objective craft_item minecraft:torch ×128
-  effort 0.07 min/unit → 9.0 min (target 19.8, range 8–20 min)
-  tier 0 (always available), family lighting, profile vanilla
-theme camp_setup
-estimated 17.6 min
-reward give_item minecraft:bread ×16 (value 7.2) + give_item minecraft:cooked_salmon ×11 (value 9.9) + xp 75 (value 6.3)  → 23.4 / budget 23.2
-rejected alternatives: place_block minecraft:torch (wall torches are a different block id)
+justquests:gen/1790510400_1  "Goat Farm"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective breed_animal minecraft:goat ×6
+  effort 2.00 min/unit (×1.30 mountains) → 15.6 min (target 15.6, range 8–20 min)
+  tier 0 (always available), family wild_animals, profile vanilla, hints mountains
+estimated 15.6 min
+reward give_item minecraft:gold_ingot ×11 (value 14.3) + xp 55 (value 4.6) + message  → 18.9 / budget 18.7
 state: AVAILABLE
 
-justquests:gen/1790510400_7  "Breed Axolotls"  (NORMAL, cycle 1790510400, seed 0x2897…)
-objective breed_animal minecraft:axolotl ×4
-  effort 3.50 min/unit (×1.40 lush_caves) → 19.6 min (target 18.2, range 8–20 min)
-  tier 1 (always available), family wild_animals, profile vanilla, hints lush_caves
-estimated 19.6 min
-reward give_item minecraft:golden_carrot ×12 (value 18.0) + xp 65 (value 5.4)  → 23.4 / budget 23.5
+justquests:gen/1790510400_5  "Crying Obsidian Dig"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective mine_block minecraft:crying_obsidian ×6
+  effort 2.00 min/unit (×1.40 ruined_portal) → 16.8 min (target 18.5, range 8–20 min)
+  tier 2 (always available), family obsidian, profile vanilla, tool diamond, hints ruined_portal
+estimated 16.8 min
+reward give_item minecraft:rabbit_foot ×2 (value 8.0) + give_item minecraft:crossbow ×1 (value 2.2) + xp 120 (value 10.0)  → 20.2 / budget 20.2
+state: AVAILABLE
+
+justquests:gen/1790510400_9  "Leatherworker"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective collect_item minecraft:beef ×32
+  effort 0.30 min/unit → 9.6 min (target 17.2, range 8–20 min)
+  tier 0 (always available), family livestock, profile vanilla, hints plains
+objective craft_item minecraft:book ×6
+  effort 1.20 min/unit → 7.2 min (target 17.2, range 8–20 min)
+  tier 0 (always available), family library, profile vanilla
+theme leatherworker
+estimated 16.8 min
+reward give_item minecraft:arrow ×32 (value 4.8) + give_item minecraft:slime_ball ×8 (value 12.0) + xp 65 (value 5.4)  → 22.2 / budget 22.2
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Husk Slayer"  (NORMAL, cycle 1790510400, seed 0x2897…)
+objective kill_mob minecraft:husk ×16
+  effort 1.00 min/unit (×1.30 desert) → 20.8 min (target 19.5, range 8–20 min)
+  tier 0 (always available), family undead, profile vanilla, hints desert/night
+estimated 20.8 min
+reward give_item minecraft:book ×8 (value 9.6) + give_item minecraft:glow_berries ×16 (value 4.0) + xp 135 (value 11.3)  → 24.9 / budget 25.0
 state: AVAILABLE
 

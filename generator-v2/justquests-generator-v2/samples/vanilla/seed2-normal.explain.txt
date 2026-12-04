@@ -2,12 +2,12 @@
 
 Generator v2: enabled, difficulty normal, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_2  "Bone Meal Training"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+justquests:gen/1790510400_3  "Bone Meal Practice"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
 objective use_item minecraft:bone_meal ×48
-  effort 0.15 min/unit → 7.2 min (target 11.4, range 8–20 min)
+  effort 0.15 min/unit → 7.2 min (target 11.7, range 8–20 min)
   tier 0 (always available), family use_items, profile vanilla, hints night
 estimated 7.2 min (quick)
-reward give_item minecraft:coal_block ×3 (value 6.9) + xp 21 (value 1.8)  → 8.6 / budget 8.6
+reward give_item minecraft:phantom_membrane ×2 (value 6.0) + xp 32 (value 2.7)  → 8.7 / budget 8.6
 state: AVAILABLE
 
 justquests:gen/1790510400_0  "Bring Dark Oak Logs"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
@@ -18,28 +18,40 @@ estimated 8.3 min (quick)
 reward give_item minecraft:honeycomb ×7 (value 7.0) + xp 36 (value 3.0)  → 10.0 / budget 10.0
 state: AVAILABLE
 
-justquests:gen/1790510400_5  "Break Moss Blocks"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:moss_block ×48
-  effort 0.12 min/unit (×1.40 lush_caves) → 8.1 min (target 9.5, range 8–20 min)
-  tier 1 (always available), family lush, profile vanilla, hints lush_caves
-estimated 8.1 min (quick)
-reward give_item minecraft:cake ×1 (value 3.0) + give_item minecraft:diamond ×1 (value 5.0) + xp 20 (value 1.7)  → 9.7 / budget 9.7
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "Cherry Sapling Design"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective place_block minecraft:cherry_sapling ×16
-  effort 0.35 min/unit (×1.50 cherry_grove) → 8.4 min (target 14.9, range 8–20 min)
-  tier 0 (always available), family forestry, profile vanilla, hints cherry_grove
-estimated 8.4 min (quick)
-reward give_item minecraft:bookshelf ×2 (value 9.0) + xp 13 (value 1.1)  → 10.1 / budget 10.1
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Mossy Stone Bricks Job"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective craft_item minecraft:mossy_stone_bricks ×48
-  effort 0.20 min/unit → 9.6 min (target 14.0, range 8–20 min)
+justquests:gen/1790510400_7  "Stone Bricks Crafter"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective craft_item minecraft:stone_bricks ×64
+  effort 0.13 min/unit → 8.3 min (target 10.7, range 8–20 min)
   tier 0 (always available), family stonework, profile vanilla
-estimated 9.6 min (quick)
-reward give_item minecraft:tnt ×3 (value 7.5) + effect minecraft:dolphins_grace 300s (value 2.0) + xp 24 (value 2.0)  → 11.5 / budget 11.5
+estimated 8.3 min (quick)
+reward give_item minecraft:music_disc_13 ×1 (value 6.0) + xp 48 (value 4.0)  → 10.0 / budget 10.0
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Hot Smooth Sandstone"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective smelt_item minecraft:smooth_sandstone ×64
+  effort 0.12 min/unit (×1.30 desert) → 10.0 min (target 16.3, range 8–20 min)
+  tier 0 (always available), family sand, profile vanilla, tool wood, hints desert
+estimated 10.0 min (quick)
+reward give_item minecraft:iron_block ×2 (value 10.8) + xp 14 (value 1.2)  → 12.0 / budget 12.0
+state: AVAILABLE
+
+justquests:gen/1790510400_6  "Hunt the Witch"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective kill_mob minecraft:witch ×1
+  effort 5.00 min/unit (×1.30 swamp ×1.60 rare) → 10.4 min (target 13.5, range 8–20 min)
+  tier 1 (always available), family monsters, profile vanilla, hints swamp/rare
+estimated 10.4 min (quick)
+reward give_item minecraft:obsidian ×7 (value 7.0) + effect minecraft:night_vision 480s (value 3.2) + xp 27 (value 2.3)  → 12.5 / budget 12.5
+state: AVAILABLE
+
+justquests:gen/1790510400_4  "Cave Survey"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective mine_block minecraft:deepslate_lapis_ore ×4
+  effort 1.20 min/unit (×1.10 deep) → 5.3 min (target 11.9, range 8–20 min)
+  tier 2 (always available), family gems, profile vanilla, tool stone, hints deep
+objective mine_block minecraft:stone ×128
+  effort 0.05 min/unit → 5.8 min (target 11.9, range 8–20 min)
+  tier 0 (always available), family stone, profile vanilla, tool wood
+theme mining_expedition
+estimated 11.0 min (quick)
+reward give_item minecraft:cooked_salmon ×12 (value 10.8) + xp 45 (value 3.8)  → 14.6 / budget 14.6
 state: AVAILABLE
 
 justquests:gen/1790510400_1  "Village Fair"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
@@ -55,39 +67,27 @@ reward give_item minecraft:experience_bottle ×12 (value 14.4) + xp 55 (value 4.
 rejected alternatives: consume_item minecraft:cake (cake is eaten as a placed block, not a use action)
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Need Amethyst Shards"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective collect_item minecraft:amethyst_shard ×32
-  effort 0.35 min/unit (×1.30 geode) → 14.6 min (target 17.5, range 8–20 min)
-  tier 1 (always available), family amethyst, profile vanilla, tool wood, hints geode
-estimated 14.6 min
-reward give_item minecraft:obsidian ×13 (value 13.0) + xp 55 (value 4.6)  → 17.6 / budget 17.5
-state: AVAILABLE
-
-justquests:gen/1790510400_9  "Sculk Sensor Dig"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective mine_block minecraft:sculk_sensor ×8
-  effort 1.20 min/unit (×1.60 deep_dark) → 15.4 min (target 17.9, range 8–20 min)
-  tier 2 (always available), family deep_dark, profile vanilla, hints deep_dark
-estimated 15.4 min
-reward give_item minecraft:golden_apple ×2 (value 18.0) + xp 5 (value 0.4)  → 18.4 / budget 18.4
-state: AVAILABLE
-
-justquests:gen/1790510400_7  "Guardian Bounty"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective kill_mob minecraft:guardian ×4
-  effort 2.50 min/unit (×1.60 monument) → 16.0 min (target 14.6, range 8–20 min)
-  tier 2 (always available), family ocean, profile vanilla, tool iron, hints monument
+justquests:gen/1790510400_2  "Coal Run"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective collect_item minecraft:coal ×64
+  effort 0.25 min/unit → 16.0 min (target 18.5, range 8–20 min)
+  tier 0 (always available), family coal, profile vanilla, tool wood, hints caves
 estimated 16.0 min
-reward give_item minecraft:cooked_salmon ×16 (value 14.4) + xp 60 (value 5.0)  → 19.4 / budget 19.2
+reward give_item minecraft:white_wool ×32 (value 8.0) + give_item minecraft:cooked_porkchop ×13 (value 6.5) + xp 55 (value 4.6)  → 19.1 / budget 19.2
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Ranch Hand"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
-objective breed_animal minecraft:chicken ×12
-  effort 0.80 min/unit → 9.6 min (target 18.4, range 8–20 min)
-  tier 0 (always available), family livestock, profile vanilla
-objective breed_animal minecraft:cow ×10
-  effort 1.00 min/unit → 10.0 min (target 18.4, range 8–20 min)
-  tier 0 (always available), family livestock, profile vanilla, hints plains
-theme ranch_hand
-estimated 19.6 min
-reward give_item minecraft:bookshelf ×4 (value 18.0) + xp 95 (value 7.9)  → 25.9 / budget 25.9
+justquests:gen/1790510400_9  "Prismarine Miner"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective mine_block minecraft:prismarine ×32
+  effort 0.35 min/unit (×1.60 monument) → 17.9 min (target 17.4, range 8–20 min)
+  tier 2 (always available), family ocean, profile vanilla, tool iron, hints monument
+estimated 17.9 min
+reward give_item minecraft:rabbit_foot ×2 (value 8.0) + give_item minecraft:lead ×2 (value 3.6) + xp 120 (value 10.0)  → 21.6 / budget 21.5
+state: AVAILABLE
+
+justquests:gen/1790510400_8  "Cave Spider Patrol"  (NORMAL, cycle 1790510400, seed 0xDC9F…)
+objective kill_mob minecraft:cave_spider ×10
+  effort 1.50 min/unit (×1.30 mineshaft) → 19.5 min (target 18.4, range 8–20 min)
+  tier 1 (always available), family arthropods, profile vanilla, hints mineshaft
+estimated 19.5 min
+reward give_item minecraft:glistering_melon_slice ×8 (value 12.0) + xp 135 (value 11.3)  → 23.3 / budget 23.4
 state: AVAILABLE
 

@@ -48,6 +48,8 @@ public final class QuestDraft {
     /** Phrase template index per objective (-1 = default phrase) and theme description index (-1 = none). */
     public int[] phraseChoice;
     public int themeDescriptionChoice = -1;
+    /** 0.6.5: index of the lead-in of a quest with one objective (templates.leads), -1 = none. */
+    public int leadChoice = -1;
     public String themeKey;
     public List<String> themeNames = List.of();
     public List<String> themeDescriptions = List.of();

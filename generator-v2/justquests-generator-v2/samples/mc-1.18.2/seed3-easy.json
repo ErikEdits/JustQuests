@@ -1,37 +1,119 @@
 {
-  "justquests:gen/1790510400_6": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Baked Potato Lunch",
-      "de_de": "Mittagessen: Ofenkartoffel",
-      "fr_fr": "Déjeuner : pomme de terre cuite",
-      "es_es": "Almuerzo: patata cocida",
-      "ja_jp": "ベイクドポテトランチ"
+      "en_us": "Cookie Tasting",
+      "de_de": "Verkostung: Keks",
+      "fr_fr": "Dégustation : cookie",
+      "es_es": "Degustación de galleta",
+      "ja_jp": "クッキーの試食"
     },
     "description": {
-      "en_us": "Eat 6 baked potatoes. Villages often have them. Grow them on a farm.",
-      "de_de": "Iss 6× Ofenkartoffel. In Dörfern gibt es sie oft. Baue sie auf einem Feld an.",
-      "fr_fr": "Mangez 6× pomme de terre cuite. Les villages en ont souvent. Cultivez-les dans une ferme.",
-      "es_es": "Come 6× patata cocida. Los pueblos suelen tenerlos. Cultívalos en una granja.",
-      "ja_jp": "ベイクドポテト6個の実食をこなそう。村によくある。畑で育てよう。"
+      "en_us": "Treat yourself: eat 16 cookies.",
+      "de_de": "Gönn dir was: Iss 16× Keks.",
+      "fr_fr": "Faites-vous plaisir : mangez 16× cookie.",
+      "es_es": "Date un capricho: come 16× galleta.",
+      "ja_jp": "ごほうびの時間：クッキー16個の実食。"
     },
     "category": "generated",
     "sort": 5,
     "objectives": [
       {
         "type": "justquests:consume_item",
-        "item": "minecraft:baked_potato",
-        "count": 6
+        "item": "minecraft:cookie",
+        "count": 16
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_porkchop",
-        "count": 8
+        "item": "minecraft:arrow",
+        "count": 26
       },
       {
         "type": "justquests:xp",
-        "amount": 17
+        "amount": 15
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "The village thanks you!",
+          "de_de": "Das Dorf dankt dir!",
+          "fr_fr": "Le village vous remercie !",
+          "es_es": "¡El pueblo te lo agradece!",
+          "ja_jp": "村のみんなが感謝しているよ！"
+        }
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Dark Oak Log Pickup",
+      "de_de": "Abholung: Schwarzeichenstamm",
+      "fr_fr": "Ramassage : bûche de chêne noir",
+      "es_es": "Tarea: tronco de roble oscuro",
+      "ja_jp": "ダークオークの原木の回収"
+    },
+    "description": {
+      "en_us": "Collect 40 dark oak logs. Dark forests have plenty.",
+      "de_de": "Sammle 40× Schwarzeichenstamm. Dunkle Wälder haben jede Menge.",
+      "fr_fr": "Récoltez 40× bûche de chêne noir. Les forêts sombres en regorgent.",
+      "es_es": "Recoge 40× tronco de roble oscuro. Los bosques oscuros tienen muchos.",
+      "ja_jp": "ダークオークの原木40個の収集をこなそう。暗い森にたくさんある。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:dark_oak_log",
+        "count": 40
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 14
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Sandstone Dig",
+      "de_de": "Grabung: Sandstein",
+      "fr_fr": "Fouille : grès",
+      "es_es": "Excavación de arenisca",
+      "ja_jp": "砂岩掘り"
+    },
+    "description": {
+      "en_us": "Grab your tools: mine 64 sandstone. Look in deserts.",
+      "de_de": "Pack dein Werkzeug ein: Baue 64× Sandstein ab. Suche in Wüsten.",
+      "fr_fr": "Prenez vos outils : minez 64× grès. Cherchez dans les déserts.",
+      "es_es": "Coge tus herramientas: mina 64× arenisca. Busca en desiertos.",
+      "ja_jp": "道具を持って出かけよう：砂岩64個の採掘。砂漠を探そう。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:sandstone",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:pumpkin_pie",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 12
       }
     ]
   },
@@ -44,11 +126,11 @@
       "ja_jp": "ゾンビを狩れ"
     },
     "description": {
-      "en_us": "Slay 8 zombies. They spawn at night and in dark caves.",
-      "de_de": "Erlege 8× Zombie. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Terrassez 8× zombie. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Abate 8× zombi. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "ゾンビ8体の撃破をこなそう。夜や暗い洞窟に出現する。"
+      "en_us": "Time to clear the area: hunt 8 zombies. They spawn at night and in dark caves.",
+      "de_de": "Zeit, aufzuräumen: Jage 8× Zombie. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Il est temps de faire le ménage : chassez 8× zombie. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Hora de limpiar la zona: caza 8× zombi. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "一掃する時だ：ゾンビ8体の狩猟。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 6,
@@ -71,71 +153,35 @@
       }
     ]
   },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Spruce Log Pickup",
-      "de_de": "Abholung: Fichtenstamm",
-      "fr_fr": "Ramassage : bûche de sapin",
-      "es_es": "Recogida de tronco de abeto",
-      "ja_jp": "トウヒの原木の回収"
-    },
-    "description": {
-      "en_us": "Pick up 48 spruce logs. Look in taigas.",
-      "de_de": "Hebe 48× Fichtenstamm auf. Suche in Taigas.",
-      "fr_fr": "Ramassez 48× bûche de sapin. Cherchez dans les taïgas.",
-      "es_es": "Recolecta 48× tronco de abeto. Busca en taigas.",
-      "ja_jp": "トウヒの原木48個の回収をこなそう。タイガを探そう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:spruce_log",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal",
-        "count": 17
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 18
-      }
-    ]
-  },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Brown Mushroom Block Quarry",
-      "de_de": "Steinbruch: Brauner Pilzblock",
-      "fr_fr": "Tâche : bloc de champignon brun",
-      "es_es": "Bloque de champiñón marrón",
-      "ja_jp": "茶色のキノコブロックの採石場"
+      "en_us": "Blue Dye Crafter",
+      "de_de": "Handwerk: Blauer Farbstoff",
+      "fr_fr": "Artisan : teinture bleue",
+      "es_es": "Artesano de tinte azul",
+      "ja_jp": "青色の染料職人"
     },
     "description": {
-      "en_us": "Break 32 brown mushroom blocks. Dark forests have plenty.",
-      "de_de": "Zerstöre 32× Brauner Pilzblock. Dunkle Wälder haben jede Menge.",
-      "fr_fr": "Cassez 32× bloc de champignon brun. Les forêts sombres en regorgent.",
-      "es_es": "Rompe 32× bloque de champiñón marrón. Los bosques oscuros tienen muchos.",
-      "ja_jp": "茶色のキノコブロック32個の破壊をこなそう。暗い森にたくさんある。"
+      "en_us": "The workshop needs it: make 24 blue dyes. From cornflowers or lapis lazuli.",
+      "de_de": "Die Werkstatt braucht es: Fertige 24× Blauer Farbstoff an. Aus Kornblumen oder Lapislazuli.",
+      "fr_fr": "L'atelier en a besoin : façonnez 24× teinture bleue. À partir de bleuets ou de lapis-lazuli.",
+      "es_es": "El taller lo necesita: haz 24× tinte azul. De acianos o lapislázuli.",
+      "ja_jp": "工房が必要としている：青色の染料24個の製作。ヤグルマギクかラピスラズリから。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:brown_mushroom_block",
-        "count": 32
+        "type": "justquests:craft_item",
+        "item": "minecraft:blue_dye",
+        "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "minecraft:white_wool",
-        "count": 19
+        "count": 18
       },
       {
         "type": "justquests:xp",
@@ -145,180 +191,98 @@
   },
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Stone Quarry",
-      "de_de": "Steinbruch: Stein",
-      "fr_fr": "Carrière de roche",
-      "es_es": "Cantera de piedra",
-      "ja_jp": "石の採石場"
+      "en_us": "Book Crafter",
+      "de_de": "Handwerk: Buch",
+      "fr_fr": "Artisan : livre",
+      "es_es": "Artesano de libro",
+      "ja_jp": "本職人"
     },
     "description": {
-      "en_us": "Mine 128 stone.",
-      "de_de": "Baue 128× Stein ab.",
-      "fr_fr": "Minez 128× roche.",
-      "es_es": "Mina 128× piedra.",
-      "ja_jp": "石128個の採掘をこなそう。"
+      "en_us": "Make 5 books.",
+      "de_de": "Fertige 5× Buch an.",
+      "fr_fr": "Façonnez 5× livre.",
+      "es_es": "Haz 5× libro.",
+      "ja_jp": "本5個の製作をこなそう。"
     },
     "category": "generated",
     "sort": 6,
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:stone",
-        "count": 128
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:paper",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 23
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Turtle Breeder",
-      "de_de": "Züchter: Schildkröte",
-      "fr_fr": "Éleveur : tortue",
-      "es_es": "Criador de tortuga",
-      "ja_jp": "カメブリーダー"
-    },
-    "description": {
-      "en_us": "Breed 2 turtles. Turtles breed with seagrass. Look along beaches.",
-      "de_de": "Züchte 2× Schildkröte. Schildkröten vermehren sich mit Seegras. Suche an Stränden.",
-      "fr_fr": "Élevez 2× tortue. Les tortues se reproduisent avec de l'herbe aquatique. Cherchez le long des plages.",
-      "es_es": "Cría 2× tortuga. Las tortugas se reproducen con hierba marina. Busca en las playas.",
-      "ja_jp": "カメ2匹の繁殖をこなそう。カメは海草で繁殖する。砂浜を探そう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:turtle",
-        "count": 2
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:baked_potato",
-        "count": 22
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "The village thanks you!",
-          "de_de": "Das Dorf dankt dir!",
-          "fr_fr": "Le village vous remercie !",
-          "es_es": "¡El pueblo te lo agradece!",
-          "ja_jp": "村のみんなが感謝しているよ！"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Make Beetroot Soup",
-      "de_de": "Borschtsch anfertigen",
-      "fr_fr": "Façonner : soupe de betteraves",
-      "es_es": "Hacer estofado de remolacha",
-      "ja_jp": "ビートルートスープ作り"
-    },
-    "description": {
-      "en_us": "Make 4 beetroot soup.",
-      "de_de": "Fertige 4× Borschtsch an.",
-      "fr_fr": "Façonnez 4× soupe de betteraves.",
-      "es_es": "Haz 4× estofado de remolacha.",
-      "ja_jp": "ビートルートスープ4個の製作をこなそう。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
         "type": "justquests:craft_item",
-        "item": "minecraft:beetroot_soup",
-        "count": 4
+        "item": "minecraft:book",
+        "count": 5
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:coal",
-        "count": 22
+        "item": "minecraft:arrow",
+        "count": 30
       },
       {
         "type": "justquests:xp",
-        "amount": 20
+        "amount": 18
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_8": {
     "title": {
-      "en_us": "Melon Slice Run",
-      "de_de": "Sammeltour: Melonenscheibe",
-      "fr_fr": "Tournée : tranche de pastèque",
-      "es_es": "Ronda de rodaja de sandía",
-      "ja_jp": "スイカの薄切り集めの旅"
+      "en_us": "Stone Bricks Project",
+      "de_de": "Projekt: Steinziegel",
+      "fr_fr": "Projet : pierre taillée",
+      "es_es": "Proyecto de ladrillos de piedra",
+      "ja_jp": "石レンガプロジェクト"
     },
     "description": {
-      "en_us": "Pick up 96 melon slices. Look in jungles.",
-      "de_de": "Hebe 96× Melonenscheibe auf. Suche in Dschungeln.",
-      "fr_fr": "Ramassez 96× tranche de pastèque. Cherchez dans les jungles.",
-      "es_es": "Recolecta 96× rodaja de sandía. Busca en junglas.",
-      "ja_jp": "スイカの薄切り96個の回収をこなそう。ジャングルを探そう。"
+      "en_us": "Time to build: place 48 stone bricks.",
+      "de_de": "Zeit zum Bauen: Platziere 48× Steinziegel.",
+      "fr_fr": "À vous de construire : posez 48× pierre taillée.",
+      "es_es": "Hora de construir: coloca 48× ladrillos de piedra.",
+      "ja_jp": "建築の時間：石レンガ48個の設置。"
+    },
+    "category": "generated",
+    "sort": 7,
+    "objectives": [
+      {
+        "type": "justquests:place_block",
+        "block": "minecraft:stone_bricks",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:book",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 14
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Need String",
+      "de_de": "Faden gesucht",
+      "fr_fr": "On cherche : ficelle",
+      "es_es": "Se busca: hilo",
+      "ja_jp": "糸求む"
+    },
+    "description": {
+      "en_us": "Pick up 16 string. Spiders drop string. They spawn at night and in dark caves.",
+      "de_de": "Hebe 16× Faden auf. Spinnen lassen Fäden fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Ramassez 16× ficelle. Les araignées donnent de la ficelle. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Recolecta 16× hilo. Las arañas sueltan cuerda. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "糸16個の回収をこなそう。クモは糸を落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 8,
     "objectives": [
       {
         "type": "justquests:collect_item",
-        "item": "minecraft:melon_slice",
-        "count": 96
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_block",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 32
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Creeper Bounty",
-      "de_de": "Kopfgeld: Creeper",
-      "fr_fr": "Prime : creeper",
-      "es_es": "Recompensa: creeper",
-      "ja_jp": "クリーパーの懸賞金"
-    },
-    "description": {
-      "en_us": "Slay 8 creepers. They spawn at night and in dark caves.",
-      "de_de": "Erlege 8× Creeper. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Terrassez 8× creeper. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Abate 8× creeper. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "クリーパー8体の撃破をこなそう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:creeper",
-        "count": 8
+        "item": "minecraft:string",
+        "count": 16
       }
     ],
     "rewards": [
@@ -330,42 +294,88 @@
       {
         "type": "justquests:xp",
         "amount": 24
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Well done, adventurer.",
+          "de_de": "Gut gemacht, Abenteurer.",
+          "fr_fr": "Bien joué, aventurier.",
+          "es_es": "Bien hecho, aventurero.",
+          "ja_jp": "よくやった、冒険者よ。"
+        }
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Make Rails",
-      "de_de": "Schiene anfertigen",
-      "fr_fr": "Façonner : rails",
-      "es_es": "Hacer raíl",
-      "ja_jp": "レール作り"
+      "en_us": "Smooth Stone Smeltery",
+      "de_de": "Schmelzerei: Glatter Stein",
+      "fr_fr": "Fonderie : roche lisse",
+      "es_es": "Fundición de piedra lisa",
+      "ja_jp": "滑らかな石製錬所"
     },
     "description": {
-      "en_us": "Make 40 rails.",
-      "de_de": "Fertige 40× Schiene an.",
-      "fr_fr": "Façonnez 40× rails.",
-      "es_es": "Haz 40× raíl.",
-      "ja_jp": "レール40個の製作をこなそう。"
+      "en_us": "Keep the furnace busy: smelt 64 smooth stone. Smelt stone a second time.",
+      "de_de": "Halt den Ofen am Laufen: Schmelze 64× Glatter Stein. Brenne Stein ein zweites Mal.",
+      "fr_fr": "Gardez le fourneau en marche : faites fondre 64× roche lisse. Faites cuire la roche une seconde fois.",
+      "es_es": "Mantén el horno encendido: funde 64× piedra lisa. Funde la piedra una segunda vez.",
+      "ja_jp": "かまどを休ませるな：滑らかな石64個の製錬。石をもう一度焼く。"
     },
     "category": "generated",
     "sort": 10,
     "objectives": [
       {
-        "type": "justquests:craft_item",
-        "item": "minecraft:rail",
-        "count": 40
+        "type": "justquests:smelt_item",
+        "item": "minecraft:smooth_stone",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:obsidian",
-        "count": 8
+        "item": "minecraft:honeycomb",
+        "count": 7
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 31
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Deepslate Iron Ore Dig",
+      "de_de": "Grabung: Tiefenschiefer-Eisenerz",
+      "fr_fr": "Minerai de fer des abîmes",
+      "es_es": "Mena de hierro de pizarra",
+      "ja_jp": "深層鉄鉱石掘り"
+    },
+    "description": {
+      "en_us": "Mine 16 deepslate iron ore. Found deep underground. Needs a stone pickaxe or better.",
+      "de_de": "Baue 16× Tiefenschiefer-Eisenerz ab. Tief unter der Erde zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Minez 16× minerai de fer des abîmes. Se trouve en profondeur. Il faut au moins une pioche en pierre.",
+      "es_es": "Mina 16× mena de hierro de pizarra profunda. Se encuentra a gran profundidad. Necesita un pico de piedra o mejor.",
+      "ja_jp": "深層鉄鉱石16個の採掘をこなそう。地下深くで見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 11,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:deepslate_iron_ore",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:hay_block",
+        "count": 6
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 26
       }
     ]
   }

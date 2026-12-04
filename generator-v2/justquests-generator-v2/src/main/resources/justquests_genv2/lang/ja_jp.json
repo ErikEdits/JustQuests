@@ -44,9 +44,7 @@
         "{Name}作り",
         "{Name}の依頼",
         "{Name}の量産",
-        "{Name}を組み立てよう",
         "{Name}のリクエスト",
-        "{Name}の組み立て",
         "{Name}のクラフト"
       ],
       "smelt_item": [
@@ -55,7 +53,6 @@
         "{Name}製錬所",
         "アツアツの{Name}",
         "{Name}のまとめ焼き",
-        "かまど：{Name}",
         "{Name}の熱",
         "{Name}に火を入れよう"
       ],
@@ -85,7 +82,6 @@
       ],
       "tame_animal": [
         "新しい友達",
-        "{Name}を飼いならそう",
         "{Name}の相棒",
         "{Name}使い",
         "忠実な{Name}",
@@ -96,7 +92,6 @@
         "{Name}を味わおう",
         "{Name}の試食",
         "{Name}でおやつ",
-        "{Name}で一休み",
         "{Name}ランチ",
         "{Name}が食べたい",
         "{Name}の食事",
@@ -109,7 +104,6 @@
         "{Name}プロジェクト",
         "{Name}工事",
         "{Name}のレイアウト",
-        "飾りつけ：{Name}",
         "{Name}の建設",
         "{Name}デザイン"
       ],
@@ -144,14 +138,12 @@
       ],
       "trade_villager": [
         "{Name}の取引",
-        "市場：{Name}",
         "{Name}を買おう",
         "{Name}のお買い得",
         "{Name}の商談"
       ],
       "brew_potion": [
         "{Name}の醸造",
-        "錬金術：{Name}",
         "{Name}の仕込み",
         "醸造の注文"
       ],
@@ -159,12 +151,10 @@
         "{Name}の配達",
         "{Name}を届けよう",
         "{Name}の出荷",
-        "{Name}の補給",
         "{Name}の納品"
       ],
       "find_biome": [
         "{Name}探検",
-        "{Name}を探索",
         "{Name}への旅",
         "{Name}の偵察"
       ],
@@ -177,13 +167,11 @@
       "cut_item": [
         "{Name}を刻もう",
         "{Name}の下ごしらえ",
-        "まな板：{Name}",
         "{Name}の薄切り"
       ],
       "cook_item": [
         "{Name}を作ろう",
         "{Name}の厨房",
-        "シェフ：{Name}",
         "{Name}の注文"
       ]
     },
@@ -289,7 +277,6 @@
           "{name}{count}個の飲用"
         ],
         "titles": [
-          "{Name}で一休み",
           "{Name}を味わおう",
           "{Name}で乾杯"
         ]
@@ -309,7 +296,6 @@
     },
     "fallbackTitles": [
       "{Name}のタスク",
-      "{Name}の仕事",
       "{Name}のおつかい",
       "{Name}の任務",
       "{Name}ミッション",
@@ -318,15 +304,85 @@
     "comboTitles": [
       "{Family}の注文",
       "{Family}のおつかい",
-      "{Family}の仕事",
       "{Family}の物資",
       "{Family}の任務",
       "{Family}の雑用"
     ],
+    "leads": {
+      "collect_item": [
+        "蓄えが足りない：{list}",
+        "備えておこう：{list}",
+        "倉庫が補充を待っている：{list}"
+      ],
+      "mine_block": [
+        "掘りに行こう：{list}",
+        "道具を持って出かけよう：{list}"
+      ],
+      "craft_item": [
+        "工房が必要としている：{list}",
+        "作業台の出番だ：{list}",
+        "クラフトの時間：{list}"
+      ],
+      "smelt_item": [
+        "かまどに火を入れよう：{list}",
+        "かまどを休ませるな：{list}"
+      ],
+      "kill_mob": [
+        "辺りの安全を守ろう：{list}",
+        "住民が助けを求めている：{list}",
+        "一掃する時だ：{list}"
+      ],
+      "breed_animal": [
+        "農場に動物が足りない：{list}",
+        "農場を大きくしよう：{list}"
+      ],
+      "tame_animal": [
+        "新しい友達を作ろう：{list}"
+      ],
+      "consume_item": [
+        "ひと休みしよう：{list}",
+        "ごほうびの時間：{list}"
+      ],
+      "place_block": [
+        "すてきな物を建てよう：{list}",
+        "建築の時間：{list}"
+      ],
+      "enchant_item": [
+        "少し魔法が必要だ：{list}"
+      ],
+      "use_item": [
+        "役立てよう：{list}"
+      ],
+      "fish_item": [
+        "水辺で静かな一日：{list}"
+      ],
+      "trade_villager": [
+        "いい取引をしよう：{list}"
+      ],
+      "brew_potion": [
+        "醸造台が待っている：{list}"
+      ],
+      "submit_item": [
+        "誰かが待っている：{list}"
+      ],
+      "find_biome": [
+        "探検に出かけよう：{list}"
+      ],
+      "find_structure": [
+        "うわさが道を示す：{list}"
+      ],
+      "cut_item": [
+        "キッチンの下ごしらえ：{list}"
+      ],
+      "cook_item": [
+        "今日の料理当番：{list}"
+      ]
+    },
     "sentences": {
       "tag": "{noun}なら種類は問わない。",
       "dimension": "{dimension}で見つかる。",
-      "list": "{list}をこなそう"
+      "list": "{list}をこなそう",
+      "recipe": "レシピ：{hint}"
     },
     "tools": {
       "stone": "石のツルハシ以上が必要",
@@ -351,7 +407,7 @@
       "savanna": "サバンナを探そう。",
       "badlands": "荒野を探そう。",
       "mountains": "山を探そう。",
-      "plains": "平原によくある。",
+      "plains": "平原を探そう。",
       "flower_forest": "花の森に一番多い。",
       "dark_forest": "暗い森にたくさんある。",
       "mushroom_fields": "キノコ島を探そう。",
@@ -1500,12 +1556,12 @@
     "Use a glass bottle on a full hive.": "満タンの巣にガラス瓶を使う。",
     "Bees breed with flowers.": "ミツバチは花で繁殖する。",
     "Cows breed with wheat.": "ウシは小麦で繁殖する。",
-    "Cook raw beef.": "生の牛肉を焼く。",
+    "Raw beef cooks in a furnace, smoker or on a campfire.": "生の牛肉はかまど・燻製器・焚き火で焼ける。",
     "Pigs breed with carrots, potatoes or beetroots.": "ブタはニンジン、ジャガイモ、ビートルートで繁殖する。",
-    "Cook raw porkchops.": "生の豚肉を焼く。",
+    "Raw porkchops cook in a furnace, smoker or on a campfire.": "生の豚肉はかまど・燻製器・焚き火で焼ける。",
     "Chickens breed with seeds.": "ニワトリは種で繁殖する。",
     "Chickens lay eggs over time.": "ニワトリはときどき卵を産む。",
-    "Cook raw chicken.": "生の鶏肉を焼く。",
+    "Raw chicken cooks in a furnace, smoker or on a campfire.": "生の鶏肉はかまど・燻製器・焚き火で焼ける。",
     "Sheep breed with wheat.": "ヒツジは小麦で繁殖する。",
     "Shear sheep.": "ヒツジの毛を刈る。",
     "Rabbits breed with carrots or dandelions.": "ウサギはニンジンかタンポポで繁殖する。",
@@ -1525,8 +1581,14 @@
     "Tame parrots with seeds.": "種でオウムを飼いならす。",
     "Squid drop ink sacs.": "イカはイカスミを落とす。",
     "Glow squid live in dark water.": "ヒカリイカは暗い水中にいる。",
+    "Zombies drop rotten flesh.": "ゾンビは腐った肉を落とす。",
+    "Skeletons drop bones.": "スケルトンは骨を落とす。",
     "Skeletons drop arrows.": "スケルトンは矢を落とす。",
+    "Spiders drop string.": "クモは糸を落とす。",
+    "Spiders drop spider eyes.": "クモはクモの目を落とす。",
+    "Creepers drop gunpowder.": "クリーパーは火薬を落とす。",
     "Five gunpowder and four sand.": "火薬5個と砂4個。",
+    "Endermen drop ender pearls.": "エンダーマンはエンダーパールを落とす。",
     "Coal or charcoal on a stick.": "棒の上に石炭か木炭。",
     "Build with oak planks.": "オークの板材で建てる。",
     "Three wheat make a loaf.": "小麦3個でパンが1個できる。",
@@ -1571,6 +1633,7 @@
     "Golden apples can be eaten any time.": "金のリンゴはいつでも食べられる。",
     "Baby turtles drop a scute when they grow up.": "子ガメは大人になるとウロコを落とす。",
     "They hide in infested stone in mountains and strongholds.": "山や要塞の虫食い石に隠れている。",
+    "Phantoms come after three nights without sleep.": "ファントムは3晩眠らないとやって来る。",
     "Piglins attack players without gold armor.": "ピグリンは金の防具を着ていないプレイヤーを襲う。",
     "Nether gold ore drops gold nuggets.": "ネザー金鉱石から金塊が出る。",
     "Fossils in soul sand valleys.": "ソウルサンドの谷の化石から。",
@@ -1594,7 +1657,6 @@
     "Any enchantment counts.": "エンチャントの種類は問わない。",
     "Shovel snow and throw the snowballs.": "雪を掘って雪玉を投げる。",
     "Chickens lay eggs.": "ニワトリが卵を産む。",
-    "Endermen drop ender pearls.": "エンダーマンはエンダーパールを落とす。",
     "Use bone meal on crops or grass.": "作物や草に骨粉を使う。",
     "Craft rockets from paper and gunpowder.": "紙と火薬でロケット花火を作る。",
     "Brew an Awkward Potion with sugar.": "奇妙なポーションに砂糖を加えて醸造する。",

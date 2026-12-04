@@ -2,21 +2,34 @@
 
 Generator v2: enabled, difficulty hard, 10 current + 0 retained, cycle 1790510400 (next rotation 2026-09-28 00:00), 0 claimed, Nether unlocked, End unlocked, profiles [vanilla, farmersdelight, create, mekanism, twilightforest, botania], Minecraft 1.21.1 (neoforge)
 
-justquests:gen/1790510400_7  "Hamburger Commission"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective craft_item farmersdelight:hamburger ×6
-  effort 2.60 min/unit → 15.6 min (target 16.3, range 15–35 min)
-  tier 1 (always available), family fd_meals, profile farmersdelight
-estimated 15.6 min (quick)
-reward give_item minecraft:obsidian ×16 (value 16.0) + xp 90 (value 7.5)  → 23.5 / budget 23.4
+justquests:gen/1790510400_7  "Cook Salmon Slices"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective smelt_item farmersdelight:cooked_salmon_slice ×16
+  effort 0.90 min/unit → 14.4 min (target 27.5, range 15–35 min)
+  tier 0 (always available), family fd_seafood, profile farmersdelight, tool fishing_rod, hints cook
+estimated 14.4 min (quick)
+reward give_item minecraft:experience_bottle ×11 (value 13.2) + effect minecraft:night_vision 600s (value 4.0) + xp 55 (value 4.6)  → 21.8 / budget 21.6
 state: AVAILABLE
 
-justquests:gen/1790510400_9  "Mana Pool Commission"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective craft_item botania:mana_pool ×1
-  effort 16.00 min/unit → 16.0 min (target 26.6, range 15–35 min)
-  tier 2 (always available), family bot_mana, profile botania
-estimated 16.0 min (quick)
-reward give_item minecraft:book ×6 (value 7.2) + loot_table minecraft:chests/buried_treasure (value 14.0) + xp 34 (value 2.8)  → 24.0 / budget 24.0
-rejected alternatives: craft_item botania:mana_spreader (its grid recipe varies between versions)
+justquests:gen/1790510400_3  "Fortress Mason"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:soul_soil ×64
+  effort 0.05 min/unit (×1.20 soul_sand_valley) → 3.8 min (target 19.2, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_blocks, profile vanilla, hints soul_sand_valley, minecraft:the_nether
+objective craft_item minecraft:red_nether_bricks ×8
+  effort 1.00 min/unit → 8.0 min (target 19.2, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_crafts, profile vanilla, minecraft:the_nether
+travel overhead 3.0 min
+theme nether_builder
+estimated 14.8 min (quick)
+reward give_item minecraft:powered_rail ×11 (value 17.6) + xp 85 (value 7.1)  → 24.7 / budget 24.5
+state: AVAILABLE
+
+justquests:gen/1790510400_5  "Zinc Block Workshop"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective craft_item create:zinc_block ×2
+  effort 7.50 min/unit → 15.0 min (target 26.4, range 15–35 min)
+  tier 1 (always available), family create_zinc, profile create, tool iron, hints caves
+estimated 15.0 min (quick)
+reward give_item create:honeyed_apple ×6 (value 18.0) + xp 55 (value 4.6)  → 22.6 / budget 22.5
+rejected alternatives: collect_item create:zinc_ore (drops raw zinc, needs Silk Touch)
 state: AVAILABLE
 
 justquests:gen/1790510400_0  "Redcap Watch"  (HARD, cycle 1790510400, seed 0xEE71…)
@@ -28,63 +41,24 @@ estimated 17.0 min (quick)
 reward give_item twilightforest:ironwood_ingot ×8 (value 17.6) + xp 95 (value 7.9)  → 25.5 / budget 25.5
 state: AVAILABLE
 
-justquests:gen/1790510400_3  "Fortress Mason"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective mine_block minecraft:soul_soil ×64
-  effort 0.05 min/unit (×1.20 soul_sand_valley) → 3.8 min (target 22.1, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_blocks, profile vanilla, hints soul_sand_valley, minecraft:the_nether
-objective smelt_item minecraft:smooth_quartz ×8
-  effort 1.30 min/unit → 10.4 min (target 22.1, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_crafts, profile vanilla, minecraft:the_nether
-travel overhead 3.0 min
-theme nether_builder
-estimated 17.2 min (quick)
-reward give_item mekanism:basic_control_circuit ×5 (value 20.0) + xp 100 (value 8.3)  → 28.3 / budget 28.4
+justquests:gen/1790510400_4  "Lumber Supplies"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:cherry_log ×64
+  effort 0.10 min/unit (×1.50 cherry_grove) → 9.6 min (target 22.5, range 15–35 min)
+  tier 0 (always available), family wood, profile vanilla, hints cherry_grove
+objective collect_item minecraft:spruce_log ×64
+  effort 0.10 min/unit (×1.20 taiga) → 7.7 min (target 22.5, range 15–35 min)
+  tier 0 (always available), family wood, profile vanilla, hints taiga
+combo within family wood
+estimated 17.3 min (quick)
+reward give_item minecraft:emerald ×9 (value 22.5) + xp 70 (value 5.8)  → 28.3 / budget 28.5
 state: AVAILABLE
 
-justquests:gen/1790510400_4  "Ready to Roam"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:spectral_arrow ×8
-  effort 1.20 min/unit → 9.6 min (target 31.8, range 15–35 min)
-  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family archery, profile vanilla
-objective craft_item minecraft:lead ×4
-  effort 1.80 min/unit → 7.2 min (target 31.8, range 15–35 min)
-  tier 1 (always available), family transport, profile vanilla
-theme adventurers_kit
-estimated 16.8 min (quick)
-reward give_item botania:fertilizer ×16 (value 9.6) + give_item minecraft:honeycomb ×8 (value 8.0) + xp 120 (value 10.0)  → 27.6 / budget 27.7
-rejected alternatives: craft_item minecraft:crossbow (max count takes only 4.4 min); craft_item minecraft:flint_and_steel (max count takes only 2.4 min); craft_item minecraft:oak_boat (max count takes only 1.2 min)
-state: AVAILABLE
-
-justquests:gen/1790510400_6  "Deepslate Fluorite Ore Shift"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective mine_block mekanism:deepslate_fluorite_ore ×16
-  effort 1.00 min/unit (×1.10 deep) → 17.6 min (target 22.6, range 15–35 min)
-  tier 1 (always available), family mek_fluorite, profile mekanism, tool stone, hints caves/deep
-estimated 17.6 min (quick)
-reward give_item minecraft:cooked_chicken ×16 (value 8.0) + effect minecraft:invisibility 300s (value 2.5) + xp 190 (value 15.8)  → 26.3 / budget 26.4
-state: AVAILABLE
-
-justquests:gen/1790510400_5  "Masonry Errand"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective place_block create:polished_cut_veridium ×64
-  effort 0.16 min/unit (×1.30 layers) → 13.3 min (target 30.9, range 15–35 min)
-  tier 1 (always available), family create_masonry, profile create, hints layers
-objective craft_item create:cut_asurine ×64
-  effort 0.11 min/unit (×1.30 layers) → 9.2 min (target 30.9, range 15–35 min)
-  tier 1 (always available), family create_masonry, profile create, hints layers
-combo within family create_masonry
-estimated 22.5 min
-reward give_item minecraft:iron_ingot ×24 (value 14.4) + give_item minecraft:ender_pearl ×5 (value 12.5) + xp 120 (value 10.0)  → 36.9 / budget 37.1
-state: AVAILABLE
-
-justquests:gen/1790510400_8  "End Hunt Chores"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective collect_item minecraft:shulker_shell ×2
-  effort 3.00 min/unit (×1.50 end_city) → 9.0 min (target 20.7, range 15–35 min)
-  tier 4 (unlocked: 50% online have minecraft:story/enter_the_end), family end_mobs, profile vanilla, hints end_city, minecraft:the_end
-objective kill_mob minecraft:shulker ×2
-  effort 2.50 min/unit (×1.50 end_city) → 7.5 min (target 20.7, range 15–35 min)
-  tier 4 (unlocked: 50% online have minecraft:story/enter_the_end), family end_mobs, profile vanilla, hints end_city, minecraft:the_end
-travel overhead 5.0 min
-combo within family end_mobs
-estimated 21.5 min (quick)
-reward give_item minecraft:cooked_salmon ×16 (value 14.4) + effect minecraft:fire_resistance 480s (value 5.6) + xp 185 (value 15.4)  → 35.4 / budget 35.5
+justquests:gen/1790510400_6  "Lead Ore Miner"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block mekanism:lead_ore ×24
+  effort 0.80 min/unit → 19.2 min (target 31.6, range 15–35 min)
+  tier 1 (always available), family mek_lead, profile mekanism, tool stone, hints caves
+estimated 19.2 min (quick)
+reward give_item create:brass_ingot ×11 (value 22.0) + xp 80 (value 6.7)  → 28.7 / budget 28.8
 state: AVAILABLE
 
 justquests:gen/1790510400_1  "Undead Purge"  (HARD, cycle 1790510400, seed 0xEE71…)
@@ -99,16 +73,42 @@ estimated 22.9 min
 reward give_item minecraft:bookshelf ×4 (value 18.0) + loot_table minecraft:chests/simple_dungeon (value 8.0) + xp 140 (value 11.7)  → 37.7 / budget 37.8
 state: AVAILABLE
 
-justquests:gen/1790510400_2  "Farm Duty"  (HARD, cycle 1790510400, seed 0xEE71…)
-objective craft_item minecraft:hay_block ×8
-  effort 1.40 min/unit → 11.2 min (target 28.5, range 15–35 min)
-  tier 0 (always available), family crops, profile vanilla, hints farm
-objective collect_item minecraft:beetroot ×48
-  effort 0.20 min/unit (×1.20 village) → 11.5 min (target 28.5, range 15–35 min)
-  tier 0 (always available), family crops, profile vanilla, hints village/farm
-combo within family crops
-estimated 22.7 min
-reward give_item mekanism:ingot_tin ×29 (value 24.7) + effect minecraft:speed 480s (value 4.8) + xp 95 (value 7.9)  → 37.4 / budget 37.5
-rejected alternatives: mine_block minecraft:wheat (breaking crops at any stage counts)
+justquests:gen/1790510400_8  "Deep Riches"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective mine_block minecraft:emerald_ore ×1
+  effort 7.00 min/unit (×1.30 mountains ×1.60 rare) → 14.6 min (target 16.6, range 15–35 min)
+  tier 2 (always available), family gems, profile vanilla, tool iron, hints mountains/rare
+objective mine_block minecraft:obsidian ×8
+  effort 1.00 min/unit → 8.0 min (target 16.6, range 15–35 min)
+  tier 2 (always available), family obsidian, profile vanilla, tool diamond
+theme treasure_hunter
+estimated 22.6 min
+reward give_item minecraft:iron_block ×2 (value 10.8) + give_item farmersdelight:hamburger ×6 (value 15.6) + xp 130 (value 10.8)  → 37.2 / budget 37.2
+rejected alternatives: collect_item minecraft:emerald (villager trades do not count as pickups)
+state: AVAILABLE
+
+justquests:gen/1790510400_2  "Nether Hunt Duty"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective collect_item minecraft:magma_cream ×8
+  effort 1.40 min/unit (×1.20 basalt_deltas) → 13.4 min (target 30.6, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_mobs, profile vanilla, hints basalt_deltas, minecraft:the_nether
+objective collect_item minecraft:blaze_rod ×8
+  effort 1.30 min/unit (×1.30 fortress) → 13.5 min (target 30.6, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family nether_mobs, profile vanilla, hints fortress, minecraft:the_nether
+travel overhead 3.0 min
+combo within family nether_mobs
+estimated 30.0 min
+reward give_item minecraft:experience_bottle ×16 (value 19.2) + give_item minecraft:baked_potato ×32 (value 8.0) + xp 265 (value 22.1)  → 49.3 / budget 49.4
+state: AVAILABLE
+
+justquests:gen/1790510400_9  "Mana Order"  (HARD, cycle 1790510400, seed 0xEE71…)
+objective craft_item botania:manasteel_pick ×1
+  effort 14.00 min/unit → 14.0 min (target 27.1, range 15–35 min)
+  tier 3 (unlocked: 100% online have minecraft:story/enter_the_nether), family bot_mana, profile botania
+objective craft_item botania:mana_pool ×1
+  effort 16.00 min/unit → 16.0 min (target 27.1, range 15–35 min)
+  tier 2 (always available), family bot_mana, profile botania
+combo within family bot_mana
+estimated 30.0 min
+reward give_item mekanism:basic_control_circuit ×6 (value 24.0) + loot_table minecraft:chests/end_city_treasure (value 18.0) + xp 90 (value 7.5)  → 49.5 / budget 49.5
+rejected alternatives: craft_item botania:mana_spreader (its grid recipe varies between versions)
 state: AVAILABLE
 

@@ -8,11 +8,11 @@
       "ja_jp": "腐った肉集めの旅"
     },
     "description": {
-      "en_us": "Pick up 8 rotten flesh. They spawn at night and in dark caves.",
-      "de_de": "Hebe 8× Verrottetes Fleisch auf. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Ramassez 8× chair putréfiée. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Recolecta 8× carne podrida. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "腐った肉8個の回収をこなそう。夜や暗い洞窟に出現する。"
+      "en_us": "Pick up 8 rotten flesh. Zombies drop rotten flesh. They spawn at night and in dark caves.",
+      "de_de": "Hebe 8× Verrottetes Fleisch auf. Zombies lassen verrottetes Fleisch fallen. Sie erscheinen nachts und in dunklen Höhlen.",
+      "fr_fr": "Ramassez 8× chair putréfiée. Les zombies donnent de la chair putréfiée. Ils apparaissent la nuit et dans les grottes sombres.",
+      "es_es": "Recolecta 8× carne podrida. Los zombis sueltan carne podrida. Aparecen de noche y en cuevas oscuras.",
+      "ja_jp": "腐った肉8個の回収をこなそう。ゾンビは腐った肉を落とす。夜や暗い洞窟に出現する。"
     },
     "category": "generated",
     "sort": 4,
@@ -37,179 +37,25 @@
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Hunt the Creepers",
-      "de_de": "Creeper jagen",
-      "fr_fr": "Traquer : creeper",
-      "es_es": "Cazar: creeper",
-      "ja_jp": "クリーパーを狩れ"
+      "en_us": "Amethyst Shard Haul",
+      "de_de": "Ausbeute: Amethystscherbe",
+      "fr_fr": "Butin : éclat d'améthyste",
+      "es_es": "Botín de fragmento de amatista",
+      "ja_jp": "アメジストの欠片の運搬"
     },
     "description": {
-      "en_us": "Slay 4 creepers. They spawn at night and in dark caves.",
-      "de_de": "Erlege 4× Creeper. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Terrassez 4× creeper. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Abate 4× creeper. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "クリーパー4体の撃破をこなそう。夜や暗い洞窟に出現する。"
+      "en_us": "Stock up for later: collect 8 amethyst shards. Break amethyst clusters. Look inside amethyst geodes.",
+      "de_de": "Leg dir einen Vorrat an: Sammle 8× Amethystscherbe. Zerstöre Amethysthaufen. Suche in Amethystgeoden.",
+      "fr_fr": "Faites des provisions : récoltez 8× éclat d'améthyste. Cassez des amas d'améthyste. Cherchez dans les géodes d'améthyste.",
+      "es_es": "Haz acopio: recoge 8× fragmento de amatista. Rompe cúmulos de amatista. Busca dentro de geodas de amatista.",
+      "ja_jp": "備えておこう：アメジストの欠片8個の収集。アメジストの塊を壊す。アメジストジオードの中を探そう。"
     },
     "category": "generated",
     "sort": 4,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:creeper",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:torch",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 21
-      }
-    ]
-  },
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Decorate: Hay Block",
-      "de_de": "Dekorieren: Strohballen",
-      "fr_fr": "Décorer : botte de paille",
-      "es_es": "Decorar: bala de heno",
-      "ja_jp": "飾りつけ：干草の俵"
-    },
-    "description": {
-      "en_us": "Build with 4 hay blocks. Grow them on a farm.",
-      "de_de": "Baue mit 4× Strohballen. Baue sie auf einem Feld an.",
-      "fr_fr": "Construisez avec 4× botte de paille. Cultivez-les dans une ferme.",
-      "es_es": "Construye con 4× bala de heno. Cultívalos en una granja.",
-      "ja_jp": "干草の俵4個での建築をこなそう。畑で育てよう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:hay_block",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:bread",
-        "count": 10
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 16
-      },
-      {
-        "type": "justquests:message",
-        "message": {
-          "en_us": "Word of your deeds spreads.",
-          "de_de": "Deine Taten sprechen sich herum.",
-          "fr_fr": "Vos exploits font parler d'eux.",
-          "es_es": "Tus hazañas corren de boca en boca.",
-          "ja_jp": "あなたの活躍が噂になっている。"
-        }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Oak Log Quarry",
-      "de_de": "Steinbruch: Eichenstamm",
-      "fr_fr": "Carrière de bûche de chêne",
-      "es_es": "Cantera de tronco de roble",
-      "ja_jp": "オークの原木の採石場"
-    },
-    "description": {
-      "en_us": "Mine 64 oak logs.",
-      "de_de": "Baue 64× Eichenstamm ab.",
-      "fr_fr": "Minez 64× bûche de chêne.",
-      "es_es": "Mina 64× tronco de roble.",
-      "ja_jp": "オークの原木64個の採掘をこなそう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:oak_log",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:paper",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 31
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Smooth Stone Smeltery",
-      "de_de": "Schmelzerei: Glatter Stein",
-      "fr_fr": "Fonderie : roche lisse",
-      "es_es": "Fundición de piedra lisa",
-      "ja_jp": "滑らかな石製錬所"
-    },
-    "description": {
-      "en_us": "Smelt 48 smooth stone. Smelt stone a second time.",
-      "de_de": "Schmelze 48× Glatter Stein. Brenne Stein ein zweites Mal.",
-      "fr_fr": "Faites fondre 48× roche lisse. Faites cuire la roche une seconde fois.",
-      "es_es": "Funde 48× piedra lisa. Funde la piedra una segunda vez.",
-      "ja_jp": "滑らかな石48個の製錬をこなそう。石をもう一度焼く。"
-    },
-    "category": "generated",
-    "sort": 7,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:smooth_stone",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:coal",
-        "count": 22
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 20
-      }
-    ]
-  },
-  "justquests:gen/1790510400_2": {
-    "title": {
-      "en_us": "Make Detector Rails",
-      "de_de": "Sensorschiene anfertigen",
-      "fr_fr": "Façonner : rails détecteurs",
-      "es_es": "Hacer raíl detector",
-      "ja_jp": "ディテクターレール作り"
-    },
-    "description": {
-      "en_us": "Craft 8 detector rails.",
-      "de_de": "Stelle 8× Sensorschiene her.",
-      "fr_fr": "Fabriquez 8× rails détecteurs.",
-      "es_es": "Fabrica 8× raíl detector.",
-      "ja_jp": "ディテクターレール8個の作成をこなそう。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:detector_rail",
+        "type": "justquests:collect_item",
+        "item": "minecraft:amethyst_shard",
         "count": 8
       }
     ],
@@ -217,79 +63,187 @@
       {
         "type": "justquests:give_item",
         "item": "minecraft:book",
-        "count": 5
+        "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 24
+        "amount": 15
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Break Brown Mushroom Blocks",
+      "de_de": "Brauner Pilzblock abtragen",
+      "fr_fr": "Casser : bloc de champignon brun",
+      "es_es": "Bloque de champiñón marrón",
+      "ja_jp": "茶色のキノコブロックを壊そう"
+    },
+    "description": {
+      "en_us": "Mine 24 brown mushroom blocks. Dark forests have plenty.",
+      "de_de": "Baue 24× Brauner Pilzblock ab. Dunkle Wälder haben jede Menge.",
+      "fr_fr": "Minez 24× bloc de champignon brun. Les forêts sombres en regorgent.",
+      "es_es": "Mina 24× bloque de champiñón marrón. Los bosques oscuros tienen muchos.",
+      "ja_jp": "茶色のキノコブロック24個の採掘をこなそう。暗い森にたくさんある。"
+    },
+    "category": "generated",
+    "sort": 5,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:brown_mushroom_block",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glass",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 18
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Cooked Chicken Feast",
+      "de_de": "Festmahl: Gebratenes Hühnchen",
+      "fr_fr": "Festin : poulet rôti",
+      "es_es": "Festín de pollo asado",
+      "ja_jp": "焼き鳥のごちそう"
+    },
+    "description": {
+      "en_us": "Time for a break: eat 5 cooked chicken.",
+      "de_de": "Zeit für eine Pause: Iss 5× Gebratenes Hühnchen.",
+      "fr_fr": "C'est l'heure de la pause : mangez 5× poulet rôti.",
+      "es_es": "Hora de un descanso: come 5× pollo asado.",
+      "ja_jp": "ひと休みしよう：焼き鳥5個の実食。"
+    },
+    "category": "generated",
+    "sort": 6,
+    "objectives": [
+      {
+        "type": "justquests:consume_item",
+        "item": "minecraft:cooked_chicken",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:redstone_block",
+        "count": 2
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 23
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Hot Glass",
+      "de_de": "Glühend: Glas",
+      "fr_fr": "Brûlant : verre",
+      "es_es": "Al rojo: cristal",
+      "ja_jp": "アツアツのガラス"
+    },
+    "description": {
+      "en_us": "Keep the furnace busy: smelt 64 glass. Smelt sand in a furnace.",
+      "de_de": "Halt den Ofen am Laufen: Schmelze 64× Glas. Schmelze Sand im Ofen.",
+      "fr_fr": "Gardez le fourneau en marche : faites fondre 64× verre. Faites fondre du sable dans un fourneau.",
+      "es_es": "Mantén el horno encendido: funde 64× cristal. Funde arena en un horno.",
+      "ja_jp": "かまどを休ませるな：ガラス64個の製錬。砂をかまどで焼く。"
+    },
+    "category": "generated",
+    "sort": 6,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "minecraft:glass",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bone_meal",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 38
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "White Carpet Crafter",
+      "de_de": "Handwerk: Weißer Teppich",
+      "fr_fr": "Artisan : tapis blanc",
+      "es_es": "Artesano de alfombra blanca",
+      "ja_jp": "白色のカーペット職人"
+    },
+    "description": {
+      "en_us": "Get crafting: make 48 white carpets. Two wool make three carpets.",
+      "de_de": "Ran an die Werkbank: Fertige 48× Weißer Teppich an. Zwei Wolle ergeben drei Teppiche.",
+      "fr_fr": "À l'établi : façonnez 48× tapis blanc. Deux laines font trois tapis.",
+      "es_es": "Manos a la mesa de trabajo: haz 48× alfombra blanca. Dos de lana hacen tres alfombras.",
+      "ja_jp": "作業台の出番だ：白色のカーペット48個の製作。羊毛2個でカーペットが3枚できる。"
+    },
+    "category": "generated",
+    "sort": 7,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:white_carpet",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:cooked_chicken",
+        "count": 11
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 20
       }
     ]
   },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Spider Watch",
-      "de_de": "Wache: Spinne",
-      "fr_fr": "Veille : araignée",
-      "es_es": "Vigilancia: araña",
-      "ja_jp": "クモの見張り"
+      "en_us": "Snowball Toss",
+      "de_de": "Wurf: Schneeball",
+      "fr_fr": "Lancer : boule de neige",
+      "es_es": "Lanzamiento: bola de nieve",
+      "ja_jp": "雪玉投げ"
     },
     "description": {
-      "en_us": "Defeat 10 spiders. They spawn at night and in dark caves.",
-      "de_de": "Besiege 10× Spinne. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Vainquez 10× araignée. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Derrota 10× araña. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "クモ10体の討伐をこなそう。夜や暗い洞窟に出現する。"
+      "en_us": "Throw 64 snowballs. Shovel snow and throw the snowballs. Look in snowy biomes.",
+      "de_de": "Wirf 64× Schneeball. Schaufle Schnee und wirf die Schneebälle. Suche in verschneiten Biomen.",
+      "fr_fr": "Lancez 64× boule de neige. Pelletez de la neige et lancez les boules. Cherchez dans les biomes enneigés.",
+      "es_es": "Lanza 64× bola de nieve. Recoge nieve con la pala y lanza las bolas. Busca en biomas nevados.",
+      "ja_jp": "雪玉64個の投てきをこなそう。雪を掘って雪玉を投げる。雪のバイオームを探そう。"
     },
     "category": "generated",
-    "sort": 8,
+    "sort": 7,
     "objectives": [
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:spider",
-        "count": 10
+        "type": "justquests:use_item",
+        "item": "minecraft:snowball",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
+        "item": "minecraft:lantern",
         "count": 6
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Goat Farm",
-      "de_de": "Hof: Ziege",
-      "fr_fr": "Ferme : chèvre",
-      "es_es": "Granja de cabra",
-      "ja_jp": "ヤギファーム"
-    },
-    "description": {
-      "en_us": "Breed 3 goats. Goats breed with wheat. Look in the mountains.",
-      "de_de": "Züchte 3× Ziege. Ziegen vermehren sich mit Weizen. Suche in den Bergen.",
-      "fr_fr": "Élevez 3× chèvre. Les chèvres se reproduisent avec du blé. Cherchez dans les montagnes.",
-      "es_es": "Cría 3× cabra. Las cabras se reproducen con trigo. Busca en las montañas.",
-      "ja_jp": "ヤギ3匹の繁殖をこなそう。ヤギは小麦で繁殖する。山を探そう。"
-    },
-    "category": "generated",
-    "sort": 8,
-    "objectives": [
-      {
-        "type": "justquests:breed_animal",
-        "entity": "minecraft:goat",
-        "count": 3
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:experience_bottle",
-        "count": 5
       },
       {
         "type": "justquests:xp",
@@ -297,20 +251,97 @@
       }
     ]
   },
-  "justquests:gen/1790510400_1": {
+  "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Blast Furnace Crafter",
-      "de_de": "Handwerk: Schmelzofen",
-      "fr_fr": "Artisan : haut fourneau",
-      "es_es": "Artesano de alto horno",
-      "ja_jp": "溶鉱炉職人"
+      "en_us": "Cornflower Gathering",
+      "de_de": "Kornblume einsammeln",
+      "fr_fr": "Récupérer : bleuet",
+      "es_es": "Recolección de aciano",
+      "ja_jp": "ヤグルマギク集め"
     },
     "description": {
-      "en_us": "Craft 3 blast furnaces.",
-      "de_de": "Stelle 3× Schmelzofen her.",
-      "fr_fr": "Fabriquez 3× haut fourneau.",
-      "es_es": "Fabrica 3× alto horno.",
-      "ja_jp": "溶鉱炉3個の作成をこなそう。"
+      "en_us": "The storehouse needs more: gather 24 cornflowers. Flower forests have the most.",
+      "de_de": "Das Lager braucht Nachschub: Trage 24× Kornblume zusammen. Blumenwälder haben am meisten.",
+      "fr_fr": "L'entrepôt en redemande : rassemblez 24× bleuet. Les forêts fleuries en ont le plus.",
+      "es_es": "El almacén necesita más: reúne 24× aciano. Los bosques florales tienen más.",
+      "ja_jp": "倉庫が補充を待っている：ヤグルマギク24個の採集。花の森に一番多い。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:cornflower",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glass",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal",
+        "count": 12
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 26
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Copper Block Project",
+      "de_de": "Projekt: Kupferblock",
+      "fr_fr": "Projet : bloc de cuivre",
+      "es_es": "Proyecto de bloque de cobre",
+      "ja_jp": "銅ブロックプロジェクト"
+    },
+    "description": {
+      "en_us": "Build with 6 copper blocks. Watch it oxidize over time.",
+      "de_de": "Baue mit 6× Kupferblock. Sieh zu, wie es mit der Zeit oxidiert.",
+      "fr_fr": "Construisez avec 6× bloc de cuivre. Regardez-le s'oxyder avec le temps.",
+      "es_es": "Construye con 6× bloque de cobre. Mira cómo se oxida con el tiempo.",
+      "ja_jp": "銅ブロック6個での建築をこなそう。時間とともに酸化していく。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:place_block",
+        "block": "minecraft:copper_block",
+        "count": 6
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:diamond",
+        "count": 1
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 37
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Make Blast Furnaces",
+      "de_de": "Schmelzofen anfertigen",
+      "fr_fr": "Façonner : haut fourneau",
+      "es_es": "Hacer alto horno",
+      "ja_jp": "溶鉱炉作り"
+    },
+    "description": {
+      "en_us": "Get crafting: make 3 blast furnaces.",
+      "de_de": "Ran an die Werkbank: Fertige 3× Schmelzofen an.",
+      "fr_fr": "À l'établi : façonnez 3× haut fourneau.",
+      "es_es": "Manos a la mesa de trabajo: haz 3× alto horno.",
+      "ja_jp": "作業台の出番だ：溶鉱炉3個の製作。"
     },
     "category": "generated",
     "sort": 9,
@@ -340,42 +371,6 @@
           "es_es": "Bien hecho, aventurero.",
           "ja_jp": "よくやった、冒険者よ。"
         }
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Melon Breaker",
-      "de_de": "Melone knacken",
-      "fr_fr": "Briseur de pastèque",
-      "es_es": "Rompedor de sandía",
-      "ja_jp": "スイカブレイカー"
-    },
-    "description": {
-      "en_us": "Break 16 melons. Look in jungles.",
-      "de_de": "Zerstöre 16× Melone. Suche in Dschungeln.",
-      "fr_fr": "Cassez 16× pastèque. Cherchez dans les jungles.",
-      "es_es": "Rompe 16× sandía. Busca en junglas.",
-      "ja_jp": "スイカ16個の破壊をこなそう。ジャングルを探そう。"
-    },
-    "category": "generated",
-    "sort": 9,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:melon",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:lapis_lazuli",
-        "count": 32
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 31
       }
     ]
   }

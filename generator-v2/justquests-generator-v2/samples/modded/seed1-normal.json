@@ -1,382 +1,414 @@
 {
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Mystical Yellow Petal Assembly",
-      "de_de": "Mystisches Gelbes Blütenblatt",
-      "fr_fr": "Tâche : pétale mystique jaune",
-      "es_es": "Tarea: pétalo místico amarillo",
-      "ja_jp": "黄色の神秘的な花びらの組み立て"
-    },
-    "description": {
-      "en_us": "Make 32 mystical yellow petals. One mystical flower makes two petals.",
-      "de_de": "Fertige 32× Mystisches Gelbes Blütenblatt an. Eine mystische Blume ergibt zwei Blütenblätter.",
-      "fr_fr": "Façonnez 32× pétale mystique jaune. Une fleur mystique donne deux pétales.",
-      "es_es": "Haz 32× pétalo místico amarillo. Una flor mística da dos pétalos.",
-      "ja_jp": "黄色の神秘的な花びら32個の製作をこなそう。神秘の花1本で花びらが2枚できる。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "botania:yellow_petal",
-        "count": 32
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:prismarine_crystals",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Craft Deepslate Tiles",
-      "de_de": "Tiefenschieferfliesen herstellen",
-      "fr_fr": "Ardoise des abîmes carrelée",
-      "es_es": "Baldosas de pizarra profunda",
-      "ja_jp": "深層岩タイルを作ろう"
-    },
-    "description": {
-      "en_us": "Craft 64 deepslate tiles. Found deep underground.",
-      "de_de": "Stelle 64× Tiefenschieferfliesen her. Tief unter der Erde zu finden.",
-      "fr_fr": "Fabriquez 64× ardoise des abîmes carrelée. Se trouve en profondeur.",
-      "es_es": "Fabrica 64× baldosas de pizarra profunda. Se encuentra a gran profundidad.",
-      "ja_jp": "深層岩タイル64個の作成をこなそう。地下深くで見つかる。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:deepslate_tiles",
-        "count": 64
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:sea_lantern",
-        "count": 2
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 10
-      }
-    ]
-  },
-  "justquests:gen/1790510400_5": {
-    "title": {
-      "en_us": "Prismarine Shard Haul",
-      "de_de": "Ausbeute: Prismarinscherbe",
-      "fr_fr": "Butin : éclat de prismarine",
-      "es_es": "Botín de fragmento de prismarina",
-      "ja_jp": "プリズマリンの欠片の運搬"
-    },
-    "description": {
-      "en_us": "Collect 4 prismarine shards. Needs an iron pickaxe or better. Found at ocean monuments.",
-      "de_de": "Sammle 4× Prismarinscherbe. Braucht mindestens eine Eisenspitzhacke. An Ozeanmonumenten zu finden.",
-      "fr_fr": "Récoltez 4× éclat de prismarine. Il faut au moins une pioche en fer. Se trouve dans les monuments sous-marins.",
-      "es_es": "Recoge 4× fragmento de prismarina. Necesita un pico de hierro o mejor. Se encuentra en monumentos oceánicos.",
-      "ja_jp": "プリズマリンの欠片4個の収集をこなそう。鉄のツルハシ以上が必要。海底神殿で見つかる。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:prismarine_shard",
-        "count": 4
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_steel",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 30
-      }
-    ]
-  },
-  "justquests:gen/1790510400_6": {
-    "title": {
-      "en_us": "Coal Ore Shift",
-      "de_de": "Schicht: Steinkohle",
-      "fr_fr": "Corvée de minerai de charbon",
-      "es_es": "Turno de mena de carbón",
-      "ja_jp": "石炭鉱石採掘シフト"
-    },
-    "description": {
-      "en_us": "Break 40 coal ore. Found in caves.",
-      "de_de": "Zerstöre 40× Steinkohle. In Höhlen zu finden.",
-      "fr_fr": "Cassez 40× minerai de charbon. Se trouve dans les grottes.",
-      "es_es": "Rompe 40× mena de carbón. Se encuentra en cuevas.",
-      "ja_jp": "石炭鉱石40個の破壊をこなそう。洞窟で見つかる。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "minecraft:coal_ore",
-        "count": 40
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "create:andesite_alloy",
-        "count": 26
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 35
-      }
-    ]
-  },
   "justquests:gen/1790510400_7": {
     "title": {
-      "en_us": "Cogwheel Batch",
-      "de_de": "Charge: Zahnrad",
-      "fr_fr": "Fournée de roue dentée",
-      "es_es": "Lote de engranaje",
-      "ja_jp": "歯車の量産"
+      "en_us": "Gearbox Workshop",
+      "de_de": "Werkstatt: Getriebe",
+      "fr_fr": "Atelier : boîte à roues dentées",
+      "es_es": "Taller de caja de transmisión",
+      "ja_jp": "ギアボックス工房"
     },
     "description": {
-      "en_us": "Make 48 cogwheels. A shaft and wooden planks.",
-      "de_de": "Fertige 48× Zahnrad an. Eine Welle und Holzbretter.",
-      "fr_fr": "Façonnez 48× roue dentée. Un rotor et des planches.",
-      "es_es": "Haz 48× engranaje. Un eje y tablones de madera.",
-      "ja_jp": "歯車48個の製作をこなそう。シャフトと板材。"
+      "en_us": "Craft 4 gearboxes. Recipe: four cogwheels and an andesite casing.",
+      "de_de": "Stelle 4× Getriebe her. Rezept: Vier Zahnräder und ein Andesitgehäuse.",
+      "fr_fr": "Fabriquez 4× boîte à roues dentées. Recette : quatre roues dentées et un boîtier d'andésite.",
+      "es_es": "Fabrica 4× caja de transmisión. Receta: cuatro engranajes y un revestimiento de andesita.",
+      "ja_jp": "ギアボックス4個の作成をこなそう。レシピ：歯車4個と安山岩ケーシング。"
     },
     "category": "generated",
-    "sort": 10,
+    "sort": 7,
     "objectives": [
       {
         "type": "justquests:craft_item",
-        "item": "create:cogwheel",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:leather",
-        "count": 16
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 60
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Venison Steak Break",
-      "de_de": "Pause: Hirschsteak",
-      "fr_fr": "Pause : steak de chevreuil",
-      "es_es": "Pausa: filete de venado",
-      "ja_jp": "鹿肉ステーキで一休み"
-    },
-    "description": {
-      "en_us": "Eat 6 venison steaks. Found in the Twilight Forest.",
-      "de_de": "Iss 6× Hirschsteak. Zu finden im Dämmerwald.",
-      "fr_fr": "Mangez 6× steak de chevreuil. Se trouve dans la Forêt du Crépuscule.",
-      "es_es": "Come 6× filete de venado. Se encuentra en el Bosque crepuscular.",
-      "ja_jp": "鹿肉ステーキ6個の実食をこなそう。黄昏の森で見つかる。"
-    },
-    "category": "generated",
-    "sort": 12,
-    "objectives": [
-      {
-        "type": "justquests:consume_item",
-        "item": "twilightforest:cooked_venison",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:emerald",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 47
-      }
-    ]
-  },
-  "justquests:gen/1790510400_9": {
-    "title": {
-      "en_us": "Decorator Order",
-      "de_de": "Auftrag: Dekoration",
-      "fr_fr": "Commande : Décoration",
-      "es_es": "Pedido: Decoración",
-      "ja_jp": "インテリアの注文"
-    },
-    "description": {
-      "en_us": "Place 48 white carpets and craft 4 beds. Three wool and three planks. Any bed counts.",
-      "de_de": "Platziere 48× Weißer Teppich und stelle 4× Bett her. Drei Wolle und drei Bretter. Jede Sorte zählt.",
-      "fr_fr": "Posez 48× tapis blanc et fabriquez 4× lit. Trois laines et trois planches. Toutes les variétés comptent.",
-      "es_es": "Coloca 48× alfombra blanca y fabrica 4× cama. Tres de lana y tres tablones. Vale cualquier tipo.",
-      "ja_jp": "白色のカーペット48個の設置とベッド4個の作成をこなそう。羊毛3個と板材3個。ベッドなら種類は問わない。"
-    },
-    "category": "generated",
-    "sort": 13,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:place_block",
-        "block": "minecraft:white_carpet",
-        "count": 48
-      },
-      {
-        "type": "justquests:craft_item",
-        "item": "#minecraft:beds",
+        "item": "create:gearbox",
         "count": 4
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:redstone",
+        "item": "minecraft:copper_ingot",
         "count": 32
       },
       {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/abandoned_mineshaft"
+        "type": "justquests:xp",
+        "amount": 46
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Craft Red Petal Blocks",
+      "de_de": "Roter Blütenblock herstellen",
+      "fr_fr": "Tâche : bloc de pétales rouges",
+      "es_es": "Fabricar bloque de pétalos rojos",
+      "ja_jp": "赤色の花びらブロックを作ろう"
+    },
+    "description": {
+      "en_us": "Your crafting table has work: craft 4 red petal blocks. Recipe: nine mystical red petals.",
+      "de_de": "Deine Werkbank hat zu tun: Stelle 4× Roter Blütenblock her. Rezept: Neun mystische rote Blütenblätter.",
+      "fr_fr": "Votre établi a du travail : fabriquez 4× bloc de pétales rouges. Recette : neuf pétales mystiques rouges.",
+      "es_es": "Tu mesa de trabajo tiene tarea: fabrica 4× bloque de pétalos rojos. Receta: nueve pétalos místicos rojos.",
+      "ja_jp": "クラフトの時間：赤色の花びらブロック4個の作成。レシピ：赤色の神秘的な花びら9枚。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "botania:red_petal_block",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:honey_bottle",
+        "count": 6
       },
       {
         "type": "justquests:xp",
-        "amount": 39
+        "amount": 29
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Someone will write songs about this.",
+          "de_de": "Darüber wird man noch Lieder singen.",
+          "fr_fr": "On en fera des chansons.",
+          "es_es": "Alguien compondrá canciones sobre esto.",
+          "ja_jp": "いつか誰かがこの話を歌にするだろう。"
+        }
       }
     ]
   },
   "justquests:gen/1790510400_2": {
     "title": {
-      "en_us": "Cooked Chicken Cuts Order",
-      "de_de": "Job: Gebratene Hähnchenstücke",
-      "fr_fr": "Escalopes de poulet cuites",
-      "es_es": "Tarea: cortes de pollo cocidos",
-      "ja_jp": "カットした焼き鳥の注文"
+      "en_us": "Wild Cabbages Shift",
+      "de_de": "Schicht: Wildweißkohl",
+      "fr_fr": "Corvée de chou sauvage",
+      "es_es": "Turno de col silvestre",
+      "ja_jp": "野生のキャベツ採掘シフト"
     },
     "description": {
-      "en_us": "Cook 32 chicken cuts. Cut chicken on a cutting board, then cook. Use a Farmer's Delight knife.",
-      "de_de": "Bereite 32× Gebratene Hähnchenstücke zu. Schneide Hühnchen auf dem Schneidebrett und brate es dann. Benutze ein Messer aus Farmer's Delight.",
-      "fr_fr": "Cuisinez 32× escalopes de poulet cuites. Découpez du poulet sur une planche à découper, puis faites cuire.",
-      "es_es": "Cocina 32× cortes de pollo cocidos. Corta pollo en una tabla de picar y luego cocínalo. Usa un cuchillo de Farmer's Delight.",
-      "ja_jp": "カットした焼き鳥32個の調理をこなそう。まな板で鶏肉を切ってから焼く。Farmer's Delightのナイフを使う。"
+      "en_us": "Break 12 wild cabbages. Wild cabbages grow on beaches. Look along beaches.",
+      "de_de": "Zerstöre 12× Wildweißkohl. Wilder Kohl wächst an Stränden. Suche an Stränden.",
+      "fr_fr": "Cassez 12× chou sauvage. Les choux sauvages poussent sur les plages. Cherchez le long des plages.",
+      "es_es": "Rompe 12× col silvestre. Las coles silvestres crecen en las playas. Busca en las playas.",
+      "ja_jp": "野生のキャベツ12個の破壊をこなそう。野生のキャベツは砂浜に生える。砂浜を探そう。"
     },
     "category": "generated",
-    "sort": 14,
+    "sort": 9,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "farmersdelight:wild_cabbages",
+        "count": 12
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "farmersdelight:hamburger",
+        "count": 3
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 31
+      }
+    ]
+  },
+  "justquests:gen/1790510400_0": {
+    "title": {
+      "en_us": "Stone Brick Stairs Crafting",
+      "de_de": "Steinziegeltreppe fertigen",
+      "fr_fr": "Escalier en pierre taillée",
+      "es_es": "Escaleras de ladrillos de piedra",
+      "ja_jp": "石レンガの階段のクラフト"
+    },
+    "description": {
+      "en_us": "Craft 48 stone brick stairs.",
+      "de_de": "Stelle 48× Steinziegeltreppe her.",
+      "fr_fr": "Fabriquez 48× escalier en pierre taillée.",
+      "es_es": "Fabrica 48× escaleras de ladrillos de piedra.",
+      "ja_jp": "石レンガの階段48個の作成をこなそう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:stone_brick_stairs",
+        "count": 48
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:coal_block",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 28
+      }
+    ]
+  },
+  "justquests:gen/1790510400_3": {
+    "title": {
+      "en_us": "Blacksmith's Order",
+      "de_de": "Auftrag der Schmiede",
+      "fr_fr": "Commande du forgeron",
+      "es_es": "Encargo del herrero",
+      "ja_jp": "鍛冶屋の注文"
+    },
+    "description": {
+      "en_us": "The smithy needs help: smelt 16 iron ingots and make 2 iron pickaxes. Smelt raw iron in a furnace. Found in caves.",
+      "de_de": "Die Schmiede braucht Hilfe: Schmelze 16× Eisenbarren und fertige 2× Eisenspitzhacke an. Schmelze Roheisen im Ofen. In Höhlen zu finden.",
+      "fr_fr": "La forge a besoin d'aide : faites fondre 16× lingot de fer et façonnez 2× pioche en fer. Faites fondre du fer brut dans un fourneau.",
+      "es_es": "La herrería necesita ayuda: funde 16× lingote de hierro y haz 2× pico de hierro. Funde hierro en bruto en un horno. Se encuentra en cuevas.",
+      "ja_jp": "鍛冶場が手を借りたいそうだ：鉄インゴット16個の製錬と鉄のツルハシ2個の製作。鉄の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "mode": "all",
     "objectives": [
       {
         "type": "justquests:smelt_item",
-        "item": "farmersdelight:cooked_chicken_cuts",
+        "item": "minecraft:iron_ingot",
+        "count": 16
+      },
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:iron_pickaxe",
+        "count": 2
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "mekanism:ingot_lead",
+        "count": 13
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 48
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "The traders are impressed.",
+          "de_de": "Die Händler sind beeindruckt.",
+          "fr_fr": "Les marchands sont impressionnés.",
+          "es_es": "Los comerciantes están impresionados.",
+          "ja_jp": "商人たちも感心している。"
+        }
+      }
+    ]
+  },
+  "justquests:gen/1790510400_9": {
+    "title": {
+      "en_us": "Wildlife Errand",
+      "de_de": "Besorgung: Wildtiere",
+      "fr_fr": "Course : Faune",
+      "es_es": "Recado: Fauna",
+      "ja_jp": "野生動物のおつかい"
+    },
+    "description": {
+      "en_us": "Breed 2 goats and gather 5 raw rabbit. Goats breed with wheat. Look in the mountains. Look in deserts.",
+      "de_de": "Züchte 2× Ziege und trage 5× Kaninchen zusammen. Ziegen vermehren sich mit Weizen. Suche in den Bergen. Suche in Wüsten.",
+      "fr_fr": "Élevez 2× chèvre et rassemblez 5× lapin. Les chèvres se reproduisent avec du blé. Cherchez dans les montagnes. Cherchez dans les déserts.",
+      "es_es": "Cría 2× cabra y reúne 5× conejo. Las cabras se reproducen con trigo. Busca en las montañas. Busca en desiertos.",
+      "ja_jp": "ヤギ2匹の繁殖とウサギ5個の採集をこなそう。ヤギは小麦で繁殖する。山を探そう。砂漠を探そう。"
+    },
+    "category": "generated",
+    "sort": 12,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:goat",
+        "count": 2
+      },
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:rabbit",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bread",
+        "count": 16
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 100
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Venison Duty",
+      "de_de": "Dienst: Wildbret",
+      "fr_fr": "Service : Gibier",
+      "es_es": "Deber: Venado",
+      "ja_jp": "鹿肉の任務"
+    },
+    "description": {
+      "en_us": "Gather 5 raw venison and eat 4 venison steaks. Deer drop venison. Found in the Twilight Forest.",
+      "de_de": "Trage 5× Rohes Hirschfleisch zusammen und iss 4× Hirschsteak. Hirsche lassen Hirschfleisch fallen. Zu finden im Dämmerwald.",
+      "fr_fr": "Rassemblez 5× chevreuil cru et mangez 4× steak de chevreuil. Les cerfs donnent du chevreuil. Se trouve dans la Forêt du Crépuscule.",
+      "es_es": "Reúne 5× venado crudo y come 4× filete de venado. Los ciervos sueltan carne de venado. Se encuentra en el Bosque crepuscular.",
+      "ja_jp": "生の鹿肉5個の採集と鹿肉ステーキ4個の実食をこなそう。黄昏鹿は鹿肉を落とす。黄昏の森で見つかる。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "mode": "all",
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "twilightforest:raw_venison",
+        "count": 5
+      },
+      {
+        "type": "justquests:consume_item",
+        "item": "twilightforest:cooked_venison",
+        "count": 4
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "twilightforest:raven_feather",
+        "count": 8
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:emerald",
+        "count": 3
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 44
+      }
+    ]
+  },
+  "justquests:gen/1790510400_6": {
+    "title": {
+      "en_us": "Amethyst Shard Supply",
+      "de_de": "Nachschub: Amethystscherbe",
+      "fr_fr": "Stock d'éclat d'améthyste",
+      "es_es": "Tarea: fragmento de amatista",
+      "ja_jp": "アメジストの欠片の補給"
+    },
+    "description": {
+      "en_us": "Pick up 32 amethyst shards. Break amethyst clusters. Look inside amethyst geodes.",
+      "de_de": "Hebe 32× Amethystscherbe auf. Zerstöre Amethysthaufen. Suche in Amethystgeoden.",
+      "fr_fr": "Ramassez 32× éclat d'améthyste. Cassez des amas d'améthyste. Cherchez dans les géodes d'améthyste.",
+      "es_es": "Recolecta 32× fragmento de amatista. Rompe cúmulos de amatista. Busca dentro de geodas de amatista.",
+      "ja_jp": "アメジストの欠片32個の回収をこなそう。アメジストの塊を壊す。アメジストジオードの中を探そう。"
+    },
+    "category": "generated",
+    "sort": 15,
+    "objectives": [
+      {
+        "type": "justquests:collect_item",
+        "item": "minecraft:amethyst_shard",
         "count": 32
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:book",
+        "count": 8
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 95
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Tin Ingot Batch",
+      "de_de": "Charge: Zinnbarren",
+      "fr_fr": "Fournée de lingot d'étain",
+      "es_es": "Hornada de lingote de estaño",
+      "ja_jp": "錫インゴットのまとめ焼き"
+    },
+    "description": {
+      "en_us": "Smelt 24 tin ingots. Smelt raw tin in a furnace. Found in caves. Needs a stone pickaxe or better.",
+      "de_de": "Schmelze 24× Zinnbarren. Schmelze rohes Zinn im Ofen. In Höhlen zu finden. Braucht mindestens eine Steinspitzhacke.",
+      "fr_fr": "Faites fondre 24× lingot d'étain. Faites fondre de l'étain brut dans un fourneau. Se trouve dans les grottes.",
+      "es_es": "Funde 24× lingote de estaño. Funde estaño en bruto en un horno. Se encuentra en cuevas. Necesita un pico de piedra o mejor.",
+      "ja_jp": "錫インゴット24個の製錬をこなそう。錫の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
+    },
+    "category": "generated",
+    "sort": 18,
+    "objectives": [
+      {
+        "type": "justquests:smelt_item",
+        "item": "mekanism:ingot_tin",
+        "count": 24
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:bookshelf",
+        "count": 4
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 43
+      },
+      {
+        "type": "justquests:message",
+        "message": {
+          "en_us": "Well done, adventurer.",
+          "de_de": "Gut gemacht, Abenteurer.",
+          "fr_fr": "Bien joué, aventurier.",
+          "es_es": "Bien hecho, aventurero.",
+          "ja_jp": "よくやった、冒険者よ。"
+        }
+      }
+    ]
+  },
+  "justquests:gen/1790510400_5": {
+    "title": {
+      "en_us": "Cull the Guardians",
+      "de_de": "Wächter dezimieren",
+      "fr_fr": "Éliminer : gardien",
+      "es_es": "Purga de guardián",
+      "ja_jp": "ガーディアンを間引こう"
+    },
+    "description": {
+      "en_us": "Defeat 5 guardians. Found at ocean monuments.",
+      "de_de": "Besiege 5× Wächter. An Ozeanmonumenten zu finden.",
+      "fr_fr": "Vainquez 5× gardien. Se trouve dans les monuments sous-marins.",
+      "es_es": "Derrota 5× guardián. Se encuentra en monumentos oceánicos.",
+      "ja_jp": "ガーディアン5体の討伐をこなそう。海底神殿で見つかる。"
+    },
+    "category": "generated",
+    "sort": 20,
+    "objectives": [
+      {
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:guardian",
+        "count": 5
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
         "item": "minecraft:gold_ingot",
-        "count": 10
+        "count": 14
       },
       {
         "type": "justquests:xp",
-        "amount": 50
-      }
-    ]
-  },
-  "justquests:gen/1790510400_3": {
-    "title": {
-      "en_us": "Beekeeper",
-      "de_de": "Imker",
-      "fr_fr": "Apiculteur",
-      "es_es": "Apicultor",
-      "ja_jp": "養蜂家"
-    },
-    "description": {
-      "en_us": "Tend the hives: collect 5 honeycombs and pick up 16 lily of the valleys. Shear a full bee nest. Use shears. Needs bees and flowers.",
-      "de_de": "Kümmere dich um die Bienenstöcke: Sammle 5× Honigwabe und hebe 16× Maiglöckchen auf. Schere ein volles Bienennest. Benutze eine Schere.",
-      "fr_fr": "Occupez-vous des ruches : récoltez 5× rayon de miel et ramassez 16× muguet. Tondez un nid d'abeilles plein. Utilisez des cisailles.",
-      "es_es": "Cuida las colmenas: recoge 5× panal y recolecta 16× convalaria. Esquila una colmena llena. Usa tijeras. Necesita abejas y flores.",
-      "ja_jp": "巣箱の世話をしよう：ハニカム5個の収集とスズラン16個の回収。満タンのミツバチの巣をハサミで採る。ハサミを使う。ミツバチと花が必要。花の森に一番多い。"
-    },
-    "category": "generated",
-    "sort": 14,
-    "mode": "all",
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:honeycomb",
-        "count": 5
-      },
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:lily_of_the_valley",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "mekanism:ingot_osmium",
-        "count": 15
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 55
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Dig Deepslate Lead Ore",
-      "de_de": "Tiefenschiefer Bleierz ausgraben",
-      "fr_fr": "Minerais de plomb des abîmes",
-      "es_es": "Mena de Plomo de Pizarra",
-      "ja_jp": "深層鉛鉱石を掘り出そう"
-    },
-    "description": {
-      "en_us": "Break 16 deepslate lead ore. Needs a stone pickaxe or better. Found in caves. Found deep underground.",
-      "de_de": "Zerstöre 16× Tiefenschiefer Bleierz. Braucht mindestens eine Steinspitzhacke. In Höhlen zu finden. Tief unter der Erde zu finden.",
-      "fr_fr": "Cassez 16× minerais de plomb des abîmes. Il faut au moins une pioche en pierre. Se trouve dans les grottes. Se trouve en profondeur.",
-      "es_es": "Rompe 16× mena de plomo de pizarra profunda. Necesita un pico de piedra o mejor. Se encuentra en cuevas. Se encuentra a gran profundidad.",
-      "ja_jp": "深層鉛鉱石16個の破壊をこなそう。石のツルハシ以上が必要。洞窟で見つかる。地下深くで見つかる。"
-    },
-    "category": "generated",
-    "sort": 16,
-    "objectives": [
-      {
-        "type": "justquests:mine_block",
-        "block": "mekanism:deepslate_lead_ore",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "farmersdelight:rope",
-        "count": 32
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "farmersdelight:hamburger",
-        "count": 4
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 75
+        "amount": 70
       }
     ]
   }

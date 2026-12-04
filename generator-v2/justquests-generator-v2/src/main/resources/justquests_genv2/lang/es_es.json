@@ -44,9 +44,7 @@
         "Hacer {name}",
         "Encargo de {name}",
         "Lote de {name}",
-        "Construir {name}",
         "Solicitud de {name}",
-        "Montaje de {name}",
         "Fabricación de {name}"
       ],
       "smelt_item": [
@@ -55,7 +53,6 @@
         "Fundición de {name}",
         "Al rojo: {name}",
         "Hornada de {name}",
-        "Horno: {name}",
         "Fuego: {name}",
         "A fundir: {name}"
       ],
@@ -85,7 +82,6 @@
       ],
       "tame_animal": [
         "Nuevo amigo",
-        "Domesticar: {name}",
         "Compañero: {name}",
         "Susurrador: {name}",
         "Leal: {name}",
@@ -96,7 +92,6 @@
         "Probar {name}",
         "Degustación de {name}",
         "Tentempié: {name}",
-        "Pausa: {name}",
         "Almuerzo: {name}",
         "Hambre de {name}",
         "Comida: {name}",
@@ -109,7 +104,6 @@
         "Proyecto de {name}",
         "Obras de {name}",
         "Plano de {name}",
-        "Decorar: {name}",
         "Construcción: {name}",
         "Diseño de {name}"
       ],
@@ -144,14 +138,12 @@
       ],
       "trade_villager": [
         "Comercio de {name}",
-        "Mercado: {name}",
         "Comprar {name}",
         "Ganga: {name}",
         "Trato: {name}"
       ],
       "brew_potion": [
         "Preparar {name}",
-        "Alquimia: {name}",
         "Tanda de {name}",
         "Encargo del alquimista"
       ],
@@ -159,12 +151,10 @@
         "Entrega de {name}",
         "Entregar {name}",
         "Envío de {name}",
-        "Suministro de {name}",
         "Depósito de {name}"
       ],
       "find_biome": [
         "Expedición: {name}",
-        "Explorar: {name}",
         "Excursión: {name}",
         "Explorador: {name}"
       ],
@@ -177,13 +167,11 @@
       "cut_item": [
         "Cortar {name}",
         "Preparación de {name}",
-        "Tabla: {name}",
         "Rodajas de {name}"
       ],
       "cook_item": [
         "Cocinar {name}",
         "Cocina: {name}",
-        "Chef: {name}",
         "Pedido de {name}"
       ]
     },
@@ -289,7 +277,6 @@
           "Bebe {count}× {name}"
         ],
         "titles": [
-          "Pausa: {name}",
           "Probar {name}",
           "Ronda de {name}"
         ]
@@ -309,7 +296,6 @@
     },
     "fallbackTitles": [
       "Tarea: {name}",
-      "Trabajo: {name}",
       "Recado: {name}",
       "Deber: {name}",
       "Misión: {name}",
@@ -318,15 +304,85 @@
     "comboTitles": [
       "Pedido: {Family}",
       "Recado: {Family}",
-      "Trabajo: {Family}",
       "Suministros: {Family}",
       "Deber: {Family}",
       "Tareas: {Family}"
     ],
+    "leads": {
+      "collect_item": [
+        "Las provisiones escasean: {list}",
+        "Haz acopio: {list}",
+        "El almacén necesita más: {list}"
+      ],
+      "mine_block": [
+        "Hora de cavar: {list}",
+        "Coge tus herramientas: {list}"
+      ],
+      "craft_item": [
+        "El taller lo necesita: {list}",
+        "Manos a la mesa de trabajo: {list}",
+        "Tu mesa de trabajo tiene tarea: {list}"
+      ],
+      "smelt_item": [
+        "Enciende el horno: {list}",
+        "Mantén el horno encendido: {list}"
+      ],
+      "kill_mob": [
+        "Mantén la zona segura: {list}",
+        "Los vecinos piden ayuda: {list}",
+        "Hora de limpiar la zona: {list}"
+      ],
+      "breed_animal": [
+        "La granja necesita más animales: {list}",
+        "Haz crecer la granja: {list}"
+      ],
+      "tame_animal": [
+        "Haz un nuevo amigo: {list}"
+      ],
+      "consume_item": [
+        "Hora de un descanso: {list}",
+        "Date un capricho: {list}"
+      ],
+      "place_block": [
+        "Construye algo bonito: {list}",
+        "Hora de construir: {list}"
+      ],
+      "enchant_item": [
+        "Un poco de magia ayuda: {list}"
+      ],
+      "use_item": [
+        "Dale buen uso: {list}"
+      ],
+      "fish_item": [
+        "Un día tranquilo junto al agua: {list}"
+      ],
+      "trade_villager": [
+        "Cierra un buen trato: {list}"
+      ],
+      "brew_potion": [
+        "El soporte para pociones te espera: {list}"
+      ],
+      "submit_item": [
+        "Alguien lo está esperando: {list}"
+      ],
+      "find_biome": [
+        "Sal a explorar: {list}"
+      ],
+      "find_structure": [
+        "Los rumores señalan el camino: {list}"
+      ],
+      "cut_item": [
+        "Prepara la cocina: {list}"
+      ],
+      "cook_item": [
+        "Hoy cocinas tú: {list}"
+      ]
+    },
     "sentences": {
       "tag": "Vale cualquier tipo.",
       "dimension": "Se encuentra {dimension_in}.",
-      "list": "{list}"
+      "list": "{list}",
+      "recipe": "Receta: {hint}"
     },
     "tools": {
       "stone": "Necesita un pico de piedra o mejor",
@@ -351,7 +407,7 @@
       "savanna": "Busca en sabanas.",
       "badlands": "Busca en tierras baldías.",
       "mountains": "Busca en las montañas.",
-      "plains": "Común en llanuras.",
+      "plains": "Busca en llanuras.",
       "flower_forest": "Los bosques florales tienen más.",
       "dark_forest": "Los bosques oscuros tienen muchos.",
       "mushroom_fields": "Busca en islas de champiñones.",
@@ -1500,12 +1556,12 @@
     "Use a glass bottle on a full hive.": "Usa un frasco de cristal en un apiario lleno.",
     "Bees breed with flowers.": "Las abejas se reproducen con flores.",
     "Cows breed with wheat.": "Las vacas se reproducen con trigo.",
-    "Cook raw beef.": "Cocina filete crudo.",
+    "Raw beef cooks in a furnace, smoker or on a campfire.": "El filete crudo se cocina en un horno, ahumador o fogata.",
     "Pigs breed with carrots, potatoes or beetroots.": "Los cerdos se reproducen con zanahorias, patatas o remolachas.",
-    "Cook raw porkchops.": "Cocina chuletas de cerdo crudas.",
+    "Raw porkchops cook in a furnace, smoker or on a campfire.": "Las chuletas de cerdo crudas se cocinan en un horno, ahumador o fogata.",
     "Chickens breed with seeds.": "Los pollos se reproducen con semillas.",
     "Chickens lay eggs over time.": "Los pollos ponen huevos con el tiempo.",
-    "Cook raw chicken.": "Cocina pollo crudo.",
+    "Raw chicken cooks in a furnace, smoker or on a campfire.": "El pollo crudo se cocina en un horno, ahumador o fogata.",
     "Sheep breed with wheat.": "Las ovejas se reproducen con trigo.",
     "Shear sheep.": "Esquila ovejas.",
     "Rabbits breed with carrots or dandelions.": "Los conejos se reproducen con zanahorias o dientes de león.",
@@ -1525,8 +1581,14 @@
     "Tame parrots with seeds.": "Domestica loros con semillas.",
     "Squid drop ink sacs.": "Los calamares sueltan sacos de tinta.",
     "Glow squid live in dark water.": "Los calamares luminosos viven en aguas oscuras.",
+    "Zombies drop rotten flesh.": "Los zombis sueltan carne podrida.",
+    "Skeletons drop bones.": "Los esqueletos sueltan huesos.",
     "Skeletons drop arrows.": "Los esqueletos sueltan flechas.",
+    "Spiders drop string.": "Las arañas sueltan cuerda.",
+    "Spiders drop spider eyes.": "Las arañas sueltan ojos de araña.",
+    "Creepers drop gunpowder.": "Los creepers sueltan pólvora.",
     "Five gunpowder and four sand.": "Cinco de pólvora y cuatro de arena.",
+    "Endermen drop ender pearls.": "Los endermen sueltan perlas de ender.",
     "Coal or charcoal on a stick.": "Carbón o carbón vegetal sobre un palo.",
     "Build with oak planks.": "Construye con tablones de roble.",
     "Three wheat make a loaf.": "Tres de trigo hacen un pan.",
@@ -1571,6 +1633,7 @@
     "Golden apples can be eaten any time.": "Las manzanas doradas se pueden comer en cualquier momento.",
     "Baby turtles drop a scute when they grow up.": "Las tortugas bebé sueltan una escama al crecer.",
     "They hide in infested stone in mountains and strongholds.": "Se esconden en piedra infestada en montañas y fortalezas.",
+    "Phantoms come after three nights without sleep.": "Los phantoms llegan tras tres noches sin dormir.",
     "Piglins attack players without gold armor.": "Los piglins atacan a jugadores sin armadura de oro.",
     "Nether gold ore drops gold nuggets.": "La mena de oro del Nether suelta pepitas de oro.",
     "Fossils in soul sand valleys.": "Fósiles en los valles de almas.",
@@ -1594,7 +1657,6 @@
     "Any enchantment counts.": "Vale cualquier encantamiento.",
     "Shovel snow and throw the snowballs.": "Recoge nieve con la pala y lanza las bolas.",
     "Chickens lay eggs.": "Los pollos ponen huevos.",
-    "Endermen drop ender pearls.": "Los endermen sueltan perlas de ender.",
     "Use bone meal on crops or grass.": "Usa polvo de hueso en cultivos o hierba.",
     "Craft rockets from paper and gunpowder.": "Fabrica cohetes con papel y pólvora.",
     "Brew an Awkward Potion with sugar.": "Prepara una poción rara con azúcar.",

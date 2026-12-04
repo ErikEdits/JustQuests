@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 I18N = os.path.join(HERE, "i18n")
 LANGS = ["de_de", "fr_fr", "es_es", "ja_jp"]
 PLACEHOLDERS = {"{Name}", "{Names}", "{name}", "{names}", "{a_name}", "{de_name}", "{count}", "{Dimension}",
-                "{dimension}", "{dimension_to}", "{dimension_in}", "{Family}", "{list}", "{noun}"}
+                "{dimension}", "{dimension_to}", "{dimension_in}", "{Family}", "{list}", "{noun}", "{hint}"}
 
 
 def _load(path):
@@ -99,8 +99,9 @@ def build(templates, themes, profiles, messages, tags):
         _aligned(where + ".variants", templates["variants"], local.get("variants"), problems)
         _aligned(where + ".fallbackTitles", templates["fallbackTitles"], local.get("fallbackTitles"), problems)
         _aligned(where + ".comboTitles", templates["comboTitles"], local.get("comboTitles"), problems)
+        _aligned(where + ".leads", templates["leads"], local.get("leads"), problems)   # 0.6.5
         sentences = local.get("sentences", {})
-        for k in ("tag", "dimension", "list"):
+        for k in ("tag", "dimension", "list", "recipe"):
             if not sentences.get(k):
                 problems.append("%s.sentences: missing %s" % (where, k))
         tpl = {
@@ -109,6 +110,7 @@ def build(templates, themes, profiles, messages, tags):
             "variants": local.get("variants"),
             "fallbackTitles": local.get("fallbackTitles"),
             "comboTitles": local.get("comboTitles"),
+            "leads": local.get("leads"),
             "sentences": sentences,
             "tools": _pick(common["tools"], idx, "common.tools", templates["tools"], problems),
             "hints": _pick(common["hints"], idx, "common.hints", templates["hints"], problems),

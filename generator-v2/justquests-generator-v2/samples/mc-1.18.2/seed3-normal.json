@@ -1,61 +1,61 @@
 {
-  "justquests:gen/1790510400_4": {
-    "title": {
-      "en_us": "Note Block Crafter",
-      "de_de": "Handwerk: Notenblock",
-      "fr_fr": "Artisan : bloc musical",
-      "es_es": "Artesano de bloque musical",
-      "ja_jp": "音符ブロック職人"
-    },
-    "description": {
-      "en_us": "Craft 6 note blocks.",
-      "de_de": "Stelle 6× Notenblock her.",
-      "fr_fr": "Fabriquez 6× bloc musical.",
-      "es_es": "Fabrica 6× bloque musical.",
-      "ja_jp": "音符ブロック6個の作成をこなそう。"
-    },
-    "category": "generated",
-    "sort": 6,
-    "objectives": [
-      {
-        "type": "justquests:craft_item",
-        "item": "minecraft:note_block",
-        "count": 6
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:cooked_beef",
-        "count": 12
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 24
-      }
-    ]
-  },
   "justquests:gen/1790510400_6": {
     "title": {
-      "en_us": "Apple Pickup",
-      "de_de": "Abholung: Apfel",
-      "fr_fr": "Ramassage : pomme",
-      "es_es": "Recogida de manzana",
-      "ja_jp": "リンゴの回収"
+      "en_us": "Detector Rail Crafter",
+      "de_de": "Handwerk: Sensorschiene",
+      "fr_fr": "Artisan : rails détecteurs",
+      "es_es": "Artesano de raíl detector",
+      "ja_jp": "ディテクターレール職人"
     },
     "description": {
-      "en_us": "Collect 4 apples. Oak and dark oak leaves sometimes drop apples.",
-      "de_de": "Sammle 4× Apfel. Eichen- und Schwarzeichenlaub lässt manchmal Äpfel fallen.",
-      "fr_fr": "Récoltez 4× pomme. Les feuilles de chêne et de chêne noir donnent parfois des pommes.",
-      "es_es": "Recoge 4× manzana. Las hojas de roble y roble oscuro a veces sueltan manzanas.",
-      "ja_jp": "リンゴ4個の収集をこなそう。オークとダークオークの葉からときどきリンゴが出る。"
+      "en_us": "Craft 8 detector rails.",
+      "de_de": "Stelle 8× Sensorschiene her.",
+      "fr_fr": "Fabriquez 8× rails détecteurs.",
+      "es_es": "Fabrica 8× raíl detector.",
+      "ja_jp": "ディテクターレール8個の作成をこなそう。"
     },
     "category": "generated",
     "sort": 8,
     "objectives": [
       {
-        "type": "justquests:collect_item",
-        "item": "minecraft:apple",
+        "type": "justquests:craft_item",
+        "item": "minecraft:detector_rail",
+        "count": 8
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:hay_block",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 31
+      }
+    ]
+  },
+  "justquests:gen/1790510400_8": {
+    "title": {
+      "en_us": "Pumpkin Pie Supper",
+      "de_de": "Abendbrot: Kürbiskuchen",
+      "fr_fr": "Souper : tarte à la citrouille",
+      "es_es": "Cena: tarta de calabaza",
+      "ja_jp": "パンプキンパイの夕食"
+    },
+    "description": {
+      "en_us": "Eat 4 pumpkin pies. Look in plains.",
+      "de_de": "Iss 4× Kürbiskuchen. Suche in Ebenen.",
+      "fr_fr": "Mangez 4× tarte à la citrouille. Cherchez dans les plaines.",
+      "es_es": "Come 4× tarta de calabaza. Busca en llanuras.",
+      "ja_jp": "パンプキンパイ4個の実食をこなそう。平原を探そう。"
+    },
+    "category": "generated",
+    "sort": 8,
+    "objectives": [
+      {
+        "type": "justquests:consume_item",
+        "item": "minecraft:pumpkin_pie",
         "count": 4
       }
     ],
@@ -67,155 +67,7 @@
       },
       {
         "type": "justquests:xp",
-        "amount": 38
-      }
-    ]
-  },
-  "justquests:gen/1790510400_0": {
-    "title": {
-      "en_us": "Spider Watch",
-      "de_de": "Wache: Spinne",
-      "fr_fr": "Veille : araignée",
-      "es_es": "Vigilancia: araña",
-      "ja_jp": "クモの見張り"
-    },
-    "description": {
-      "en_us": "Hunt 12 spiders. They spawn at night and in dark caves.",
-      "de_de": "Jage 12× Spinne. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Chassez 12× araignée. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Caza 12× araña. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "クモ12体の狩猟をこなそう。夜や暗い洞窟に出現する。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:spider",
-        "count": 12
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:phantom_membrane",
-        "count": 3
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 30
-      }
-    ]
-  },
-  "justquests:gen/1790510400_1": {
-    "title": {
-      "en_us": "Witch Watch",
-      "de_de": "Wache: Hexe",
-      "fr_fr": "Veille : sorcière",
-      "es_es": "Vigilancia: bruja",
-      "ja_jp": "ウィッチの見張り"
-    },
-    "description": {
-      "en_us": "Hunt a witch. Look in swamps. Rare, so take your time.",
-      "de_de": "Jage 1× Hexe. Suche in Sümpfen. Selten, also lass dir Zeit.",
-      "fr_fr": "Chassez 1× sorcière. Cherchez dans les marais. Rare, alors prenez votre temps.",
-      "es_es": "Caza 1× bruja. Busca en pantanos. Es raro, tómatelo con calma.",
-      "ja_jp": "ウィッチ1体の狩猟をこなそう。沼地を探そう。珍しいので気長に探そう。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:witch",
-        "count": 1
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:string",
-        "count": 10
-      },
-      {
-        "type": "justquests:loot_table",
-        "loot_table": "minecraft:chests/abandoned_mineshaft"
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 18
-      }
-    ]
-  },
-  "justquests:gen/1790510400_7": {
-    "title": {
-      "en_us": "Smelt Cracked Stone Bricks",
-      "de_de": "Rissige Steinziegel schmelzen",
-      "fr_fr": "Tâche : pierre taillée craquelée",
-      "es_es": "Ladrillos de piedra agrietados",
-      "ja_jp": "ひび割れた石レンガを製錬しよう"
-    },
-    "description": {
-      "en_us": "Smelt 48 cracked stone bricks. Smelt stone bricks.",
-      "de_de": "Schmelze 48× Rissige Steinziegel. Brenne Steinziegel.",
-      "fr_fr": "Faites fondre 48× pierre taillée craquelée. Faites cuire de la pierre taillée.",
-      "es_es": "Funde 48× ladrillos de piedra agrietados. Funde ladrillos de piedra.",
-      "ja_jp": "ひび割れた石レンガ48個の製錬をこなそう。石レンガを焼く。"
-    },
-    "category": "generated",
-    "sort": 10,
-    "objectives": [
-      {
-        "type": "justquests:smelt_item",
-        "item": "minecraft:cracked_stone_bricks",
-        "count": 48
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:saddle",
-        "count": 1
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 65
-      }
-    ]
-  },
-  "justquests:gen/1790510400_8": {
-    "title": {
-      "en_us": "Bring Eggs",
-      "de_de": "Ei bringen",
-      "fr_fr": "Apporter : oeuf",
-      "es_es": "Traer huevo",
-      "ja_jp": "卵を届けよう"
-    },
-    "description": {
-      "en_us": "Gather 16 eggs. Chickens lay eggs over time.",
-      "de_de": "Trage 16× Ei zusammen. Hühner legen mit der Zeit Eier.",
-      "fr_fr": "Rassemblez 16× oeuf. Les poules pondent des œufs avec le temps.",
-      "es_es": "Reúne 16× huevo. Los pollos ponen huevos con el tiempo.",
-      "ja_jp": "卵16個の採集をこなそう。ニワトリはときどき卵を産む。"
-    },
-    "category": "generated",
-    "sort": 11,
-    "objectives": [
-      {
-        "type": "justquests:collect_item",
-        "item": "minecraft:egg",
-        "count": 16
-      }
-    ],
-    "rewards": [
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
-      },
-      {
-        "type": "justquests:xp",
-        "amount": 65
+        "amount": 33
       },
       {
         "type": "justquests:message",
@@ -229,170 +81,319 @@
       }
     ]
   },
-  "justquests:gen/1790510400_3": {
+  "justquests:gen/1790510400_0": {
     "title": {
-      "en_us": "Coal Duty",
-      "de_de": "Dienst: Kohle",
-      "fr_fr": "Service : Charbon",
-      "es_es": "Deber: Carbón",
-      "ja_jp": "石炭の任務"
+      "en_us": "Throw Eggs",
+      "de_de": "Ei werfen",
+      "fr_fr": "Jeter : oeuf",
+      "es_es": "Lanzar huevo",
+      "ja_jp": "卵を投げよう"
     },
     "description": {
-      "en_us": "Mine 24 coal ore and pick up 24 coal. Found in caves. Mine coal ore.",
-      "de_de": "Baue 24× Steinkohle ab und hebe 24× Kohle auf. In Höhlen zu finden. Baue Steinkohle ab.",
-      "fr_fr": "Minez 24× minerai de charbon et ramassez 24× charbon. Se trouve dans les grottes. Minez du minerai de charbon.",
-      "es_es": "Mina 24× mena de carbón y recolecta 24× carbón. Se encuentra en cuevas. Mina menas de carbón.",
-      "ja_jp": "石炭鉱石24個の採掘と石炭24個の回収をこなそう。洞窟で見つかる。石炭鉱石を掘る。"
+      "en_us": "Throw 16 eggs. Chickens lay eggs. Grow them on a farm.",
+      "de_de": "Wirf 16× Ei. Hühner legen Eier. Baue sie auf einem Feld an.",
+      "fr_fr": "Lancez 16× oeuf. Les poules pondent des œufs. Cultivez-les dans une ferme.",
+      "es_es": "Lanza 16× huevo. Los pollos ponen huevos. Cultívalos en una granja.",
+      "ja_jp": "卵16個の投てきをこなそう。ニワトリが卵を産む。畑で育てよう。"
+    },
+    "category": "generated",
+    "sort": 10,
+    "objectives": [
+      {
+        "type": "justquests:use_item",
+        "item": "minecraft:egg",
+        "count": 16
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:iron_ingot",
+        "count": 14
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 37
+      }
+    ]
+  },
+  "justquests:gen/1790510400_2": {
+    "title": {
+      "en_us": "Blacksmith's Order",
+      "de_de": "Auftrag der Schmiede",
+      "fr_fr": "Commande du forgeron",
+      "es_es": "Encargo del herrero",
+      "ja_jp": "鍛冶屋の注文"
+    },
+    "description": {
+      "en_us": "The smithy needs help: smelt 64 copper ingots and craft 3 pairs of shears. Smelt raw copper in a furnace. Found in caves.",
+      "de_de": "Die Schmiede braucht Hilfe: Schmelze 64× Kupferbarren und stelle 3× Schere her. Schmelze Rohkupfer im Ofen. In Höhlen zu finden.",
+      "fr_fr": "La forge a besoin d'aide : faites fondre 64× lingot de cuivre et fabriquez 3× cisailles. Faites fondre du cuivre brut dans un fourneau.",
+      "es_es": "La herrería necesita ayuda: funde 64× lingote de cobre y fabrica 3× tijeras. Funde cobre en bruto en un horno. Se encuentra en cuevas.",
+      "ja_jp": "鍛冶場が手を借りたいそうだ：銅インゴット64個の製錬とハサミ3個の作成。銅の原石をかまどで製錬する。洞窟で見つかる。石のツルハシ以上が必要。"
     },
     "category": "generated",
     "sort": 12,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:coal_ore",
-        "count": 24
+        "type": "justquests:smelt_item",
+        "item": "minecraft:copper_ingot",
+        "count": 64
       },
       {
+        "type": "justquests:craft_item",
+        "item": "minecraft:shears",
+        "count": 3
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:lapis_lazuli",
+        "count": 32
+      },
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:obsidian",
+        "count": 5
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 47
+      }
+    ]
+  },
+  "justquests:gen/1790510400_4": {
+    "title": {
+      "en_us": "Crying Obsidian Miner",
+      "de_de": "Abbau: Weinender Obsidian",
+      "fr_fr": "Mineur d'obsidienne pleureuse",
+      "es_es": "Minero de obsidiana llorosa",
+      "ja_jp": "泣く黒曜石採掘者"
+    },
+    "description": {
+      "en_us": "Mine 5 crying obsidian. Look around ruined portals. Needs a diamond pickaxe.",
+      "de_de": "Baue 5× Weinender Obsidian ab. Suche rund um Portalruinen. Braucht eine Diamantspitzhacke.",
+      "fr_fr": "Minez 5× obsidienne pleureuse. Cherchez autour des portails en ruine. Il faut une pioche en diamant.",
+      "es_es": "Mina 5× obsidiana llorosa. Busca alrededor de portales en ruinas. Necesita un pico de diamante.",
+      "ja_jp": "泣く黒曜石5個の採掘をこなそう。荒廃したポータルの周りを探そう。ダイヤモンドのツルハシが必要。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "objectives": [
+      {
+        "type": "justquests:mine_block",
+        "block": "minecraft:crying_obsidian",
+        "count": 5
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:glowstone_dust",
+        "count": 32
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 105
+      }
+    ]
+  },
+  "justquests:gen/1790510400_7": {
+    "title": {
+      "en_us": "Ink Sac Haul",
+      "de_de": "Ausbeute: Tintenbeutel",
+      "fr_fr": "Butin : poche d'encre",
+      "es_es": "Botín de saco de tinta",
+      "ja_jp": "イカスミの運搬"
+    },
+    "description": {
+      "en_us": "Pick up 24 ink sacs. Squid drop ink sacs. Look in and near oceans.",
+      "de_de": "Hebe 24× Tintenbeutel auf. Tintenfische lassen Tintenbeutel fallen. Suche in und an Ozeanen.",
+      "fr_fr": "Ramassez 24× poche d'encre. Les poulpes donnent des poches d'encre. Cherchez dans les océans et à proximité.",
+      "es_es": "Recolecta 24× saco de tinta. Los calamares sueltan sacos de tinta. Busca en los océanos y cerca de ellos.",
+      "ja_jp": "イカスミ24個の回収をこなそう。イカはイカスミを落とす。海の中や近くを探そう。"
+    },
+    "category": "generated",
+    "sort": 14,
+    "objectives": [
+      {
         "type": "justquests:collect_item",
-        "item": "minecraft:coal",
+        "item": "minecraft:ink_sac",
         "count": 24
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:pumpkin_pie",
-        "count": 8
+        "item": "minecraft:tnt",
+        "count": 4
       },
       {
         "type": "justquests:xp",
-        "amount": 95
+        "amount": 85
+      }
+    ]
+  },
+  "justquests:gen/1790510400_1": {
+    "title": {
+      "en_us": "Make Rails",
+      "de_de": "Schiene anfertigen",
+      "fr_fr": "Façonner : rails",
+      "es_es": "Hacer raíl",
+      "ja_jp": "レール作り"
+    },
+    "description": {
+      "en_us": "Make 64 rails.",
+      "de_de": "Fertige 64× Schiene an.",
+      "fr_fr": "Façonnez 64× rails.",
+      "es_es": "Haz 64× raíl.",
+      "ja_jp": "レール64個の製作をこなそう。"
+    },
+    "category": "generated",
+    "sort": 16,
+    "objectives": [
+      {
+        "type": "justquests:craft_item",
+        "item": "minecraft:rail",
+        "count": 64
+      }
+    ],
+    "rewards": [
+      {
+        "type": "justquests:give_item",
+        "item": "minecraft:sea_lantern",
+        "count": 2
+      },
+      {
+        "type": "justquests:xp",
+        "amount": 100
       }
     ]
   },
   "justquests:gen/1790510400_9": {
     "title": {
-      "en_us": "Camp Setup",
-      "de_de": "Lageraufbau",
-      "fr_fr": "Installation du camp",
-      "es_es": "Montar el campamento",
-      "ja_jp": "キャンプ設営"
+      "en_us": "Gardening Duty",
+      "de_de": "Dienst: Gartenarbeit",
+      "fr_fr": "Service : Jardinage",
+      "es_es": "Deber: Jardinería",
+      "ja_jp": "園芸の任務"
     },
     "description": {
-      "en_us": "Set up camp before nightfall: mine 64 birch logs and make 128 torches. Coal or charcoal on a stick.",
-      "de_de": "Schlag vor Einbruch der Nacht ein Lager auf: Baue 64× Birkenstamm ab und fertige 128× Fackel an. Kohle oder Holzkohle auf einem Stock.",
-      "fr_fr": "Installez le camp avant la nuit : minez 64× bûche de bouleau et façonnez 128× torche. Du charbon ou du charbon de bois sur un bâton.",
-      "es_es": "Monta el campamento antes del anochecer: mina 64× tronco de abedul y haz 128× antorcha. Carbón o carbón vegetal sobre un palo.",
-      "ja_jp": "日暮れまでにキャンプを張ろう：シラカバの原木64個の採掘と松明128個の製作。棒の上に石炭か木炭。"
+      "en_us": "Collect 48 cactus and craft 64 scaffolding. Look in deserts. Recipe: bamboo and string. Look in jungles.",
+      "de_de": "Sammle 48× Kaktus und stelle 64× Gerüst her. Suche in Wüsten. Rezept: Bambus und Faden. Suche in Dschungeln.",
+      "fr_fr": "Récoltez 48× cactus et fabriquez 64× échafaudage. Cherchez dans les déserts. Recette : bambou et ficelle. Cherchez dans les jungles.",
+      "es_es": "Recoge 48× cactus y fabrica 64× andamio. Busca en desiertos. Receta: bambú e hilo. Busca en junglas.",
+      "ja_jp": "サボテン48個の収集と足場64個の作成をこなそう。砂漠を探そう。レシピ：竹と糸。ジャングルを探そう。"
     },
     "category": "generated",
-    "sort": 15,
+    "sort": 18,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:birch_log",
-        "count": 64
+        "type": "justquests:collect_item",
+        "item": "minecraft:cactus",
+        "count": 48
       },
       {
         "type": "justquests:craft_item",
-        "item": "minecraft:torch",
-        "count": 128
+        "item": "minecraft:scaffolding",
+        "count": 64
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:hay_block",
+        "item": "minecraft:lantern",
         "count": 8
       },
       {
+        "type": "justquests:give_item",
+        "item": "minecraft:experience_bottle",
+        "count": 10
+      },
+      {
         "type": "justquests:xp",
-        "amount": 110
+        "amount": 70
       }
     ]
   },
-  "justquests:gen/1790510400_2": {
+  "justquests:gen/1790510400_3": {
     "title": {
-      "en_us": "Sand and Sun",
-      "de_de": "Sand und Sonne",
-      "fr_fr": "Sable et soleil",
-      "es_es": "Arena y sol",
-      "ja_jp": "砂と太陽"
+      "en_us": "Wildlife Duty",
+      "de_de": "Dienst: Wildtiere",
+      "fr_fr": "Service : Faune",
+      "es_es": "Deber: Fauna",
+      "ja_jp": "野生動物の任務"
     },
     "description": {
-      "en_us": "Brave the desert: break 128 sand and defeat 8 husks. Look along beaches. Look in deserts. They spawn at night and in dark caves.",
-      "de_de": "Trotze der Wüste: Zerstöre 128× Sand und besiege 8× Wüstenzombie. Suche an Stränden. Suche in Wüsten.",
-      "fr_fr": "Bravez le désert : cassez 128× sable et vainquez 8× momifié. Cherchez le long des plages. Cherchez dans les déserts.",
-      "es_es": "Desafía el desierto: rompe 128× arena y derrota 8× disecado. Busca en las playas. Busca en desiertos. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "砂漠に挑もう：砂128個の破壊とハスク8体の討伐。砂浜を探そう。砂漠を探そう。夜や暗い洞窟に出現する。"
+      "en_us": "Breed 3 llamas and pick up 8 rabbit hides. Llamas breed with hay bales. Look in savannas. Look in deserts.",
+      "de_de": "Züchte 3× Lama und hebe 8× Kaninchenfell auf. Lamas vermehren sich mit Strohballen. Suche in Savannen. Suche in Wüsten.",
+      "fr_fr": "Élevez 3× lama et ramassez 8× peau de lapin. Les lamas se reproduisent avec des bottes de paille. Cherchez dans les savanes.",
+      "es_es": "Cría 3× llama y recolecta 8× piel de conejo. Las llamas se reproducen con balas de heno. Busca en sabanas. Busca en desiertos.",
+      "ja_jp": "ラマ3匹の繁殖とウサギの皮8個の回収をこなそう。ラマは干草の俵で繁殖する。サバンナを探そう。砂漠を探そう。"
     },
     "category": "generated",
-    "sort": 17,
+    "sort": 19,
     "mode": "all",
     "objectives": [
       {
-        "type": "justquests:mine_block",
-        "block": "minecraft:sand",
-        "count": 128
+        "type": "justquests:breed_animal",
+        "entity": "minecraft:llama",
+        "count": 3
       },
       {
-        "type": "justquests:kill_mob",
-        "entity": "minecraft:husk",
+        "type": "justquests:collect_item",
+        "item": "minecraft:rabbit_hide",
         "count": 8
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:slime_ball",
-        "count": 8
+        "item": "minecraft:gold_ingot",
+        "count": 15
       },
       {
         "type": "justquests:xp",
-        "amount": 120
+        "amount": 75
       }
     ]
   },
   "justquests:gen/1790510400_5": {
     "title": {
-      "en_us": "Ender Pearl Volley",
-      "de_de": "Salve: Enderperle",
-      "fr_fr": "Volée : perle de l'Ender",
-      "es_es": "Ráfaga de perla de ender",
-      "ja_jp": "エンダーパールの連投"
+      "en_us": "Slime Patrol",
+      "de_de": "Patrouille: Schleim",
+      "fr_fr": "Patrouille : slime",
+      "es_es": "Patrulla: slime",
+      "ja_jp": "スライムパトロール"
     },
     "description": {
-      "en_us": "Throw 8 ender pearls. Endermen drop ender pearls. They spawn at night and in dark caves.",
-      "de_de": "Wirf 8× Enderperle. Endermen lassen Enderperlen fallen. Sie erscheinen nachts und in dunklen Höhlen.",
-      "fr_fr": "Lancez 8× perle de l'Ender. Les Endermen donnent des perles de l'Ender. Ils apparaissent la nuit et dans les grottes sombres.",
-      "es_es": "Lanza 8× perla de ender. Los endermen sueltan perlas de ender. Aparecen de noche y en cuevas oscuras.",
-      "ja_jp": "エンダーパール8個の投てきをこなそう。エンダーマンはエンダーパールを落とす。夜や暗い洞窟に出現する。"
+      "en_us": "Hunt 10 slimes. Look in swamps.",
+      "de_de": "Jage 10× Schleim. Suche in Sümpfen.",
+      "fr_fr": "Chassez 10× slime. Cherchez dans les marais.",
+      "es_es": "Caza 10× slime. Busca en pantanos.",
+      "ja_jp": "スライム10体の狩猟をこなそう。沼地を探そう。"
     },
     "category": "generated",
     "sort": 20,
     "objectives": [
       {
-        "type": "justquests:use_item",
-        "item": "minecraft:ender_pearl",
-        "count": 8
+        "type": "justquests:kill_mob",
+        "entity": "minecraft:slime",
+        "count": 10
       }
     ],
     "rewards": [
       {
         "type": "justquests:give_item",
-        "item": "minecraft:cooked_beef",
-        "count": 16
-      },
-      {
-        "type": "justquests:give_item",
-        "item": "minecraft:diamond",
+        "item": "minecraft:golden_apple",
         "count": 2
       },
       {
         "type": "justquests:xp",
-        "amount": 70
+        "amount": 65
       }
     ]
   }
