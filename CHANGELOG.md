@@ -3,6 +3,35 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.6.6] - 2026-12-07
+
+The release of 0.6.4 (alpha) and 0.6.5 (beta) - nothing was reported against them. The quest chains were tried
+in the game once more on Fabric 1.21.11 and 26.3, NeoForge 1.21.1 and 26.2 and Forge 1.20.1: the next part stays
+locked until the part before is done, then the chat says it is unlocked with an Accept button, and it is never
+taken by auto-accept. No code changes since 0.6.5. Everything new since 0.6.3, in short (the details are in the
+two entries below):
+
+### Added
+- **Quest chains on the generated board** (0.6.5): now and then 2 or 3 quests of one theme, such as *Lumber Saga
+  I*, *II* and *III*, each unlocked by the one before; the parts get longer, the last one pays half as much again.
+  A chain takes one place on the board, its later parts come on top. `generatorQuestChains` (the plugin:
+  `generator.questChains`) turns them off.
+- **New kinds of generated goals** (0.6.5): statistics (jump, walk, sprint, swim, boat, elytra, sleep, note
+  blocks, cake, bells), right-clicking mobs (shear, milk, brush, talk to villagers) and blocks (composter,
+  beehive) and the anvil; quests for newer content (trial chambers, the crafter, bundles, wolf armor, the pale
+  garden, the spring drop, happy ghasts) where the game has it.
+- **Quest files get the new fields by themselves** (0.6.4): after an update every quest in the quest files gets
+  the fields it doesn't have yet as `null`, with a backup, a check of every changed file and `/quest fields` for
+  operators; settings in `questFileFields`.
+
+### Changed
+- **Generated quests read better** (0.6.5), in all 5 languages: better grammar, hints only where they fit, recipes
+  as "Recipe: ...", short lead-ins, fewer awkward titles.
+
+### Fixed
+- Pack Discord: in singleplayer the badges are sent while the game is paused (0.6.4).
+- The plugin reads `null` in a quest file as "not set" (0.6.4).
+
 ## [0.6.5] - 2026-12-04 (beta)
 
 The beta of 0.6.4: the quest fields were reviewed once more, and the generator writes better quests, knows more
