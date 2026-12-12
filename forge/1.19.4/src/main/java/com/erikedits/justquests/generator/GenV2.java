@@ -399,10 +399,10 @@ public final class GenV2 {
     }
 
     private static void syncAll() {
-        // command-only build: no client sync
+        if (server != null) com.erikedits.justquests.network.QuestNetwork.syncAll(server);
     }
 
     private static void syncPlayer(ServerPlayer p) {
-        // command-only build: no client sync
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(p);
     }
 }

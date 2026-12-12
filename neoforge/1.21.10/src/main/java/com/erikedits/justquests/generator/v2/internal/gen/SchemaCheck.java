@@ -3,6 +3,7 @@ package com.erikedits.justquests.generator.v2.internal.gen;
 import com.erikedits.justquests.generator.v2.api.HostCapabilities;
 import com.erikedits.justquests.generator.v2.internal.catalog.ObjectiveType;
 import com.erikedits.justquests.generator.v2.internal.util.Ids;
+import com.erikedits.justquests.generator.v2.internal.util.Json;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 
@@ -37,7 +38,7 @@ public final class SchemaCheck {
      */
     public static List<String> check(JsonObject q, HostCapabilities caps) {
         List<String> p = new ArrayList<>();
-        for (String k : q.keySet()) {
+        for (String k : Json.keys(q)) {
             if (!QUEST_KEYS.contains(k)) {
                 p.add("unknown key " + k);
             }
@@ -137,7 +138,7 @@ public final class SchemaCheck {
             p.add("forbidden or unknown objective type " + typeId);
             return;
         }
-        for (String k : o.keySet()) {
+        for (String k : Json.keys(o)) {
             if (!k.equals("type") && !k.equals(t.field()) && !(t.counted() && k.equals("count")) && !t.extras().contains(k)) {
                 p.add("unknown objective key " + k);
             }
@@ -147,7 +148,7 @@ public final class SchemaCheck {
         if (target == null && filter != null && filter.isJsonObject() && t.itemBased()) {
             // item filter object: {"id": ..., "potion": ...}
             JsonObject f = filter.getAsJsonObject();
-            for (String k : f.keySet()) {
+            for (String k : Json.keys(f)) {
                 if (!k.equals("id") && !k.equals("potion")) {
                     p.add("unknown item filter key " + k);
                 }
@@ -198,7 +199,7 @@ public final class SchemaCheck {
             "justquests:loot_table", Set.of("type", "loot_table"),
             "justquests:message", Set.of("type", "message"),
             "justquests:choice", Set.of("type", "options"));
-        for (String k : o.keySet()) {
+        for (String k : Json.keys(o)) {
             if (!keys.get(type).contains(k)) {
                 p.add("unknown reward key " + k);
             }

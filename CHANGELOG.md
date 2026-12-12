@@ -3,6 +3,28 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.7.0] - unreleased (alpha)
+
+### Added
+- **Minecraft 1.17 to 1.20.5 on Fabric and Forge, every version:** Fabric 1.17, 1.17.1, 1.18, 1.18.1, 1.19,
+  1.19.1, 1.19.3, 1.20, 1.20.2, 1.20.3 and 1.20.5, Forge 1.17.1, 1.18, 1.18.1, 1.19, 1.19.1, 1.19.3 and 1.20
+  (18 new builds).
+- **The quest book, the tracker and the popups on 1.17 to 1.19.4** (Fabric and Forge), which were command-only so
+  far.
+
+### Changed
+- The quest generator only uses what the JSON library of Minecraft 1.17 offers; the generated quests are the same
+  as before (all sample boards are unchanged).
+
+### Notes on the oldest versions
+- Minecraft before 1.18.2 has no biome tags: a `find_biome` goal with a tag (`#minecraft:is_forest`) never counts
+  there, a single biome does. Structures are known only by their kind (`minecraft:village`,
+  `minecraft:bastion_remnant`): `minecraft:village_plains` or `#minecraft:village` count for any village, and a tag
+  that is not named after one kind never counts.
+- Forge 1.17.1, 1.18, 1.18.1, 1.19 and 1.19.1 have no grindstone event: a `grindstone_item` goal counts when the
+  result is taken out (seen once per tick).
+- Forge 1.17.1 and 1.18 have Forge's old permission system: LuckPerms gets each node the first time it is asked.
+
 ## [0.6.6] - 2026-12-07
 
 The release of 0.6.4 (alpha) and 0.6.5 (beta) - nothing was reported against them. The quest chains were tried

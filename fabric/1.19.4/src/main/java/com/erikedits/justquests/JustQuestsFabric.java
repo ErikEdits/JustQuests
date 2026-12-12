@@ -36,6 +36,9 @@ public class JustQuestsFabric implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        // Server -> client quest sync payload (so the quest book works on servers)
+        com.erikedits.justquests.network.QuestNetwork.register();
+
         // Datapack quest reload listener
         ResourceManagerHelper.get(PackType.SERVER_DATA).registerReloadListener(QuestManager.INSTANCE);
 
@@ -98,6 +101,7 @@ public class JustQuestsFabric implements ModInitializer {
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             CommunityHints.onLogin(handler.player);
             com.erikedits.justquests.team.TeamQuests.settle(handler.player);   // team rewards from while they were away
+            com.erikedits.justquests.network.QuestNetwork.syncPlayer(handler.player);
             com.erikedits.justquests.progress.QuestProgressService.firstJoin(handler.player);   // auto-accept (#23)
             com.erikedits.justquests.badge.Badges.check(handler.player);   // badges for what was done before 0.6.0
             com.erikedits.justquests.discord.DiscordLink.joined(handler.player);

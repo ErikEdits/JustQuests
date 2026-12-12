@@ -1,0 +1,1030 @@
+{
+  "format": 1,
+  "titles": {
+    "collect_item": [
+      "{Name} Haul",
+      "{Name} Run",
+      "Gather {Names}",
+      "{Name} Stockpile",
+      "{Name} Supply",
+      "{Name} Collector",
+      "{Name} Pickup",
+      "Bring {Names}",
+      "{Name} Delivery",
+      "{Name} Gathering",
+      "Need {Names}",
+      "{Name} Bundle"
+    ],
+    "mine_block": [
+      "{Name} Miner",
+      "Mine {Names}",
+      "{Name} Dig",
+      "{Name} Quarry",
+      "Break {Names}",
+      "{Name} Excavation",
+      "{Name} Shift",
+      "{Name} Breaker",
+      "Dig {Names}"
+    ],
+    "craft_item": [
+      "{Name} Order",
+      "Craft {Names}",
+      "{Name} Workshop",
+      "{Name} Crafter",
+      "Make {Names}",
+      "{Name} Commission",
+      "{Name} Batch",
+      "{Name} Request",
+      "{Name} Crafting"
+    ],
+    "smelt_item": [
+      "{Name} Supply",
+      "Smelt {Names}",
+      "{Name} Smeltery",
+      "Hot {Names}",
+      "{Name} Batch",
+      "{Name} Heat",
+      "Fire Up {Names}"
+    ],
+    "kill_mob": [
+      "{Name} Hunt",
+      "{Name} Patrol",
+      "Cull the {Names}",
+      "{Name} Bounty",
+      "{Name} Slayer",
+      "{Name} Trouble",
+      "{Name} Cleanup",
+      "{Name} Menace",
+      "Stop the {Names}",
+      "Hunt the {Names}",
+      "{Name} Watch"
+    ],
+    "breed_animal": [
+      "{Name} Breeder",
+      "More {Names}",
+      "{Name} Ranch",
+      "{Name} Family",
+      "Breed {Names}",
+      "{Name} Herd",
+      "Baby {Names}",
+      "{Name} Nursery",
+      "{Name} Farm"
+    ],
+    "tame_animal": [
+      "New Friend",
+      "{Name} Companion",
+      "{Name} Whisperer",
+      "Loyal {Name}",
+      "{Name} Friend"
+    ],
+    "consume_item": [
+      "{Name} Feast",
+      "Taste {Name}",
+      "{Name} Tasting",
+      "{Name} Snack",
+      "{Name} Lunch",
+      "Hungry for {Name}",
+      "{Name} Meal",
+      "{Name} Supper"
+    ],
+    "place_block": [
+      "{Name} Builder",
+      "Build with {Name}",
+      "Place {Names}",
+      "{Name} Project",
+      "{Name} Works",
+      "{Name} Layout",
+      "{Name} Construction",
+      "{Name} Design"
+    ],
+    "visit_dimension": [
+      "{Dimension} Trip",
+      "Visit {Dimension}",
+      "{Dimension} Journey",
+      "Into {Dimension}",
+      "Gateway to {Dimension}",
+      "{Dimension} Expedition"
+    ],
+    "enchant_item": [
+      "{Name} Enchanter",
+      "Enchanted {Names}",
+      "Arcane {Name}",
+      "{Name} Enchantment",
+      "Spellbound {Names}",
+      "Magic {Name}"
+    ],
+    "use_item": [
+      "{Name} Practice",
+      "Use {Names}",
+      "{Name} Drill",
+      "Handy {Names}",
+      "{Name} Training"
+    ],
+    "fish_item": [
+      "{Name} Catch",
+      "Fish for {Names}",
+      "{Name} Angler",
+      "{Name} Bait"
+    ],
+    "trade_villager": [
+      "{Name} Trade",
+      "Buy {Names}",
+      "{Name} Bargain",
+      "{Name} Deal"
+    ],
+    "brew_potion": [
+      "Brew {Names}",
+      "{Name} Batch",
+      "Brewer's Order"
+    ],
+    "submit_item": [
+      "{Name} Delivery",
+      "Deliver {Names}",
+      "{Name} Shipment",
+      "{Name} Drop-off"
+    ],
+    "find_biome": [
+      "{Name} Expedition",
+      "{Name} Trip",
+      "{Name} Scout"
+    ],
+    "find_structure": [
+      "Find the {Name}",
+      "{Name} Hunt",
+      "{Name} Expedition",
+      "Lost {Name}"
+    ],
+    "cut_item": [
+      "Chop {Names}",
+      "{Name} Prep",
+      "{Name} Slices"
+    ],
+    "cook_item": [
+      "Cook {Names}",
+      "{Name} Kitchen",
+      "{Name} Order"
+    ],
+    "stat": [
+      "{Name} Practice",
+      "{Name} Challenge"
+    ],
+    "interact_entity": [
+      "{Name} Care",
+      "Tend the {Names}",
+      "{Name} Visit"
+    ],
+    "use_block": [
+      "{Name} Duty",
+      "{Name} Work"
+    ],
+    "anvil_item": [
+      "Anvil Work",
+      "{Name} Repair",
+      "Smith's Touch"
+    ]
+  },
+  "phrases": {
+    "collect_item": [
+      "Collect {count} {names}",
+      "Gather {count} {names}",
+      "Pick up {count} {names}"
+    ],
+    "mine_block": [
+      "Mine {count} {names}",
+      "Break {count} {names}"
+    ],
+    "craft_item": [
+      "Craft {count} {names}",
+      "Make {count} {names}"
+    ],
+    "smelt_item": [
+      "Smelt {count} {names}"
+    ],
+    "kill_mob": [
+      "Defeat {count} {names}",
+      "Hunt {count} {names}",
+      "Slay {count} {names}"
+    ],
+    "breed_animal": [
+      "Breed {count} {names}"
+    ],
+    "tame_animal": [
+      "Tame {count} {names}"
+    ],
+    "consume_item": [
+      "Eat {count} {names}"
+    ],
+    "enchant_item": [
+      "Enchant {count} {names}"
+    ],
+    "use_item": [
+      "Use {count} {names}"
+    ],
+    "place_block": [
+      "Place {count} {names}",
+      "Build with {count} {names}"
+    ],
+    "visit_dimension": [
+      "Travel to {dimension}",
+      "Enter {dimension}"
+    ],
+    "fish_item": [
+      "Catch {count} {names}",
+      "Fish up {count} {names}"
+    ],
+    "trade_villager": [
+      "Trade for {count} {names}",
+      "Get {count} {names} from villagers"
+    ],
+    "brew_potion": [
+      "Brew {count} {names}"
+    ],
+    "submit_item": [
+      "Hand in {count} {names}",
+      "Deliver {count} {names}"
+    ],
+    "find_biome": [
+      "Explore {a_name}",
+      "Visit {a_name}"
+    ],
+    "find_structure": [
+      "Find {a_name}",
+      "Track down {a_name}"
+    ],
+    "cut_item": [
+      "Cut {count} {names} on a cutting board"
+    ],
+    "cook_item": [
+      "Cook {count} {names}"
+    ],
+    "stat": [
+      "Do {count} {names}"
+    ],
+    "interact_entity": [
+      "Interact with {count} {names}"
+    ],
+    "use_block": [
+      "Use {a_name} {count} times"
+    ],
+    "anvil_item": [
+      "Repair or improve {count} {names} on an anvil"
+    ]
+  },
+  "variants": {
+    "throw": {
+      "phrases": [
+        "Throw {count} {names}"
+      ],
+      "titles": [
+        "{Name} Toss",
+        "Throw {Names}",
+        "{Name} Volley",
+        "{Name} Pitch"
+      ]
+    },
+    "launch": {
+      "phrases": [
+        "Launch {count} {names}"
+      ],
+      "titles": [
+        "{Name} Show",
+        "Launch {Names}",
+        "Sky {Names}"
+      ]
+    },
+    "drink": {
+      "phrases": [
+        "Drink {count} {names}"
+      ],
+      "titles": [
+        "Taste {Name}",
+        "{Name} Round"
+      ]
+    },
+    "cook": {
+      "phrases": [
+        "Cook {count} {names}"
+      ],
+      "titles": [
+        "Cook {Names}",
+        "{Name} Batch",
+        "Hot {Names}",
+        "{Name} Kitchen",
+        "{Name} Order"
+      ]
+    },
+    "jump": {
+      "phrases": [
+        "Jump {count} times"
+      ],
+      "titles": [
+        "Hop to It",
+        "Jump Around",
+        "Spring Training"
+      ]
+    },
+    "walk": {
+      "phrases": [
+        "Walk {count} blocks"
+      ],
+      "titles": [
+        "Long Walk",
+        "On Foot",
+        "Walking Tour"
+      ]
+    },
+    "sprint": {
+      "phrases": [
+        "Sprint {count} blocks"
+      ],
+      "titles": [
+        "Sprint Training",
+        "Full Speed",
+        "Dash Practice"
+      ]
+    },
+    "swim": {
+      "phrases": [
+        "Swim {count} blocks"
+      ],
+      "titles": [
+        "Swim Practice",
+        "Long Swim",
+        "Into the Water"
+      ]
+    },
+    "boat": {
+      "phrases": [
+        "Travel {count} blocks by boat"
+      ],
+      "titles": [
+        "Boat Trip",
+        "Row Your Boat",
+        "River Cruise"
+      ]
+    },
+    "ride": {
+      "phrases": [
+        "Ride {count} blocks on a horse"
+      ],
+      "titles": [
+        "Horse Ride",
+        "Saddle Up",
+        "Pony Express"
+      ]
+    },
+    "climb": {
+      "phrases": [
+        "Climb {count} blocks"
+      ],
+      "titles": [
+        "Climbing Practice",
+        "Up the Ladder",
+        "Vine Climber"
+      ]
+    },
+    "fly": {
+      "phrases": [
+        "Fly {count} blocks with an elytra"
+      ],
+      "titles": [
+        "Take Flight",
+        "Elytra Flight",
+        "Sky Glider"
+      ]
+    },
+    "sleep": {
+      "phrases": [
+        "Sleep in a bed {count} times"
+      ],
+      "titles": [
+        "Good Night",
+        "Sweet Dreams",
+        "Rest Up"
+      ]
+    },
+    "bell": {
+      "phrases": [
+        "Ring a bell {count} times"
+      ],
+      "titles": [
+        "Ring the Bell",
+        "Bell Ringer",
+        "Village Alarm"
+      ]
+    },
+    "noteblock": {
+      "phrases": [
+        "Play a note block {count} times"
+      ],
+      "titles": [
+        "Make Some Music",
+        "Note Block Tune",
+        "Little Concert"
+      ]
+    },
+    "cake": {
+      "phrases": [
+        "Eat {count} slices of cake"
+      ],
+      "titles": [
+        "Cake Time",
+        "Piece of Cake",
+        "Party Cake"
+      ]
+    },
+    "shear": {
+      "phrases": [
+        "Shear {count} {names}"
+      ],
+      "titles": [
+        "Shearing Day",
+        "Wool Harvest",
+        "Sheep Shearer"
+      ]
+    },
+    "milk": {
+      "phrases": [
+        "Milk {count} {names}"
+      ],
+      "titles": [
+        "Milking Time",
+        "Fresh Milk",
+        "Dairy Duty"
+      ]
+    },
+    "brush": {
+      "phrases": [
+        "Brush {count} {names}"
+      ],
+      "titles": [
+        "Gentle Brushing",
+        "Scute Collector",
+        "Armadillo Care"
+      ]
+    },
+    "talk": {
+      "phrases": [
+        "Talk to {count} {names}"
+      ],
+      "titles": [
+        "Village Chat",
+        "Meet the Neighbors",
+        "Friendly Visit"
+      ]
+    },
+    "stew": {
+      "phrases": [
+        "Get mushroom stew from {count} {names}"
+      ],
+      "titles": [
+        "Mooshroom Lunch",
+        "Stew on Hooves"
+      ]
+    },
+    "compost": {
+      "phrases": [
+        "Fill a composter {count} times"
+      ],
+      "titles": [
+        "Compost Duty",
+        "Garden Compost",
+        "Feed the Composter"
+      ]
+    },
+    "honey": {
+      "phrases": [
+        "Bottle honey from a hive {count} times"
+      ],
+      "titles": [
+        "Honey Harvest",
+        "Sweet Honey",
+        "Beekeeper's Day"
+      ]
+    },
+    "rename": {
+      "phrases": [
+        "Name {count} {names} on an anvil"
+      ],
+      "titles": [
+        "Name Day",
+        "Give It a Name",
+        "Name Tag Smith"
+      ]
+    },
+    "repair": {
+      "phrases": [
+        "Repair or improve {count} {names} on an anvil"
+      ],
+      "titles": [
+        "Anvil Work",
+        "Pickaxe Repair",
+        "Smith's Touch"
+      ]
+    }
+  },
+  "leads": {
+    "collect_item": [
+      "Supplies are running low: {list}",
+      "Stock up for later: {list}",
+      "The storehouse needs more: {list}"
+    ],
+    "mine_block": [
+      "Time to get digging: {list}",
+      "Grab your tools: {list}"
+    ],
+    "craft_item": [
+      "The workshop needs it: {list}",
+      "Get crafting: {list}",
+      "Your crafting table has work: {list}"
+    ],
+    "smelt_item": [
+      "Fire up the furnace: {list}",
+      "Keep the furnace busy: {list}"
+    ],
+    "kill_mob": [
+      "Keep the area safe: {list}",
+      "The locals ask for help: {list}",
+      "Time to clear the area: {list}"
+    ],
+    "breed_animal": [
+      "The farm needs more animals: {list}",
+      "Grow the farm: {list}"
+    ],
+    "tame_animal": [
+      "Make a new friend: {list}"
+    ],
+    "consume_item": [
+      "Time for a break: {list}",
+      "Treat yourself: {list}"
+    ],
+    "place_block": [
+      "Build something nice: {list}",
+      "Time to build: {list}"
+    ],
+    "enchant_item": [
+      "A little magic helps: {list}"
+    ],
+    "use_item": [
+      "Put it to good use: {list}"
+    ],
+    "fish_item": [
+      "A quiet day by the water: {list}"
+    ],
+    "trade_villager": [
+      "Strike a deal: {list}"
+    ],
+    "brew_potion": [
+      "The brewing stand awaits: {list}"
+    ],
+    "submit_item": [
+      "Someone is waiting for it: {list}"
+    ],
+    "find_biome": [
+      "Go exploring: {list}"
+    ],
+    "find_structure": [
+      "Rumors point the way: {list}"
+    ],
+    "cut_item": [
+      "Prep the kitchen: {list}"
+    ],
+    "cook_item": [
+      "Dinner is on you: {list}"
+    ],
+    "stat": [
+      "Here's a challenge: {list}",
+      "Try this today: {list}"
+    ],
+    "interact_entity": [
+      "Lend a hand: {list}"
+    ],
+    "use_block": [
+      "Put it to work: {list}"
+    ],
+    "anvil_item": [
+      "The anvil is waiting: {list}"
+    ]
+  },
+  "fallbackTitles": [
+    "{Name} Task",
+    "{Name} Errand",
+    "{Name} Duty",
+    "{Name} Mission",
+    "{Name} Work"
+  ],
+  "comboTitles": [
+    "{Family} Order",
+    "{Family} Errand",
+    "{Family} Supplies",
+    "{Family} Duty",
+    "{Family} Chores"
+  ],
+  "familyNames": {
+    "wood": "Lumber",
+    "forestry": "Forestry",
+    "stone": "Quarry",
+    "stonework": "Masonry",
+    "sand": "Sand",
+    "glass": "Glassworks",
+    "soil": "Earthworks",
+    "badlands": "Badlands",
+    "lush": "Lush Cave",
+    "snow": "Winter",
+    "plants": "Gardening",
+    "coal": "Coal",
+    "metals": "Metal",
+    "gems": "Gem",
+    "redstone": "Redstone",
+    "amethyst": "Amethyst",
+    "obsidian": "Obsidian",
+    "crops": "Farm",
+    "fruit": "Orchard",
+    "mushrooms": "Mushroom",
+    "flowers": "Flower",
+    "bees": "Beekeeping",
+    "livestock": "Ranch",
+    "wool": "Wool",
+    "wild_animals": "Wildlife",
+    "horses": "Stable",
+    "pets": "Pet",
+    "villagers": "Village",
+    "fishing": "Fishing",
+    "ocean": "Seafaring",
+    "undead": "Undead",
+    "arthropods": "Spider",
+    "monsters": "Monster",
+    "illagers": "Illager",
+    "trial": "Trial",
+    "lighting": "Lighting",
+    "woodwork": "Carpentry",
+    "baking": "Bakery",
+    "library": "Library",
+    "archery": "Fletcher",
+    "iron_tools": "Toolsmith",
+    "iron_armor": "Armorsmith",
+    "iron_works": "Ironworks",
+    "decor": "Decorator",
+    "copper_works": "Copper",
+    "golden_food": "Golden",
+    "diamond_gear": "Diamond",
+    "nether_travel": "Nether",
+    "nether_blocks": "Nether Stone",
+    "nether_ores": "Nether Mining",
+    "nether_plants": "Nether Garden",
+    "nether_mobs": "Nether Hunt",
+    "end_travel": "End",
+    "end_blocks": "End Stone",
+    "end_plants": "Chorus",
+    "end_mobs": "End Hunt",
+    "end_prep": "Stronghold",
+    "fd_crops": "Produce",
+    "fd_wild": "Forager",
+    "fd_straw": "Straw",
+    "fd_tools": "Cutlery",
+    "fd_kitchen": "Kitchen",
+    "fd_furniture": "Cabinet",
+    "fd_butchery": "Butcher",
+    "fd_seafood": "Seafood",
+    "fd_breakfast": "Breakfast",
+    "fd_meals": "Sandwich",
+    "fd_salads": "Salad",
+    "fd_sweets": "Dessert",
+    "fd_stews": "Stew",
+    "fd_plates": "Dinner",
+    "fd_drinks": "Drinks",
+    "fd_feasts": "Feast",
+    "fd_soil": "Compost",
+    "fd_snacks": "Snack",
+    "create_contraptions": "Contraption",
+    "create_zinc": "Zinc",
+    "create_stone": "Stone Layer",
+    "create_masonry": "Masonry",
+    "create_alloy": "Alloy",
+    "create_kinetics": "Kinetics",
+    "create_power": "Mill",
+    "create_logistics": "Logistics",
+    "create_machines": "Machine",
+    "create_tools": "Engineer",
+    "create_decor": "Seating",
+    "create_sweets": "Treat",
+    "create_quartz": "Rose Quartz",
+    "deep_dark": "Deep Dark",
+    "dyes": "Dye",
+    "stone_tools": "Stonecutter",
+    "leather_armor": "Leatherwork",
+    "workstations": "Workshop",
+    "transport": "Transport",
+    "brewing": "Brewer",
+    "enchanting": "Enchanting",
+    "use_items": "Field Work",
+    "exploration": "Explorer",
+    "nether_animals": "Nether Ranch",
+    "nether_crafts": "Nether Mason",
+    "storage_blocks": "Treasury",
+    "deliveries": "Delivery",
+    "landmarks": "Landmark",
+    "exercise": "Exercise",
+    "journeys": "Journey",
+    "home_life": "Home",
+    "mek_osmium": "Osmium",
+    "mek_tin": "Tin",
+    "mek_lead": "Lead",
+    "mek_uranium": "Uranium",
+    "mek_fluorite": "Fluorite",
+    "mek_salt": "Salt",
+    "mek_gear": "Workshop",
+    "mek_radiation": "Hazmat",
+    "mek_machines": "Machine",
+    "mek_blocks": "Metal Blocks",
+    "tf_travel": "Twilight",
+    "tf_wood": "Twilight Timber",
+    "tf_forage": "Twilight Forager",
+    "tf_game": "Venison",
+    "tf_ranch": "Twilight Ranch",
+    "tf_monsters": "Twilight Hunt",
+    "tf_bosses": "Boss",
+    "tf_ironwood": "Ironwood",
+    "tf_maps": "Cartographer",
+    "bot_flowers": "Florist",
+    "bot_petals": "Petal",
+    "bot_start": "Botanist",
+    "bot_mushrooms": "Shimmering",
+    "bot_livingwood": "Livingwood",
+    "bot_mana": "Mana",
+    "bot_decor": "Petal Decor",
+    "bot_alfheim": "Alfheim",
+    "ae2_meteor": "Meteorite",
+    "ae2_skystone": "Sky Stone",
+    "ae2_quartz_tools": "Quartz Smith",
+    "ae2_fluix": "Fluix",
+    "ae2_power": "Power",
+    "ae2_network": "Network",
+    "ie_bauxite": "Bauxite",
+    "ie_lead": "Lead",
+    "ie_silver": "Silver",
+    "ie_nickel": "Nickel",
+    "ie_hemp": "Hemp",
+    "ie_workshop": "Workshop",
+    "ie_metalwork": "Metalwork",
+    "ie_treated": "Treated Wood",
+    "bop_timber": "Exotic Timber",
+    "bop_carpentry": "Carpenter",
+    "bop_bouquet": "Wildflower",
+    "bop_sands": "Sand",
+    "bop_wetlands": "Wetland",
+    "bop_rose_quartz": "Rose Quartz",
+    "bop_nether": "Nether Botanist",
+    "am_savanna": "Savanna",
+    "am_northlands": "Northland",
+    "am_cookout": "Bush Cook",
+    "am_predators": "Predator",
+    "am_gear": "Outfitter",
+    "am_nether": "Nether Hunter",
+    "tc_grout": "Seared",
+    "tc_stations": "Tinker",
+    "tc_smeltery": "Smeltery",
+    "tc_slime_isles": "Slime Island",
+    "tc_cobalt": "Cobalt",
+    "an_archwood": "Archwood",
+    "an_forage": "Sourceberry",
+    "an_first_spells": "Apprentice",
+    "an_workshop": "Arcane",
+    "an_wilden": "Wilden"
+  },
+  "tools": {
+    "stone": "Needs a stone pickaxe or better",
+    "iron": "Needs an iron pickaxe or better",
+    "diamond": "Needs a diamond pickaxe",
+    "netherite": "Needs a netherite pickaxe",
+    "shears": "Use shears",
+    "silk_touch": "Needs Silk Touch",
+    "fishing_rod": "Use a fishing rod",
+    "knife": "Use a Farmer's Delight knife",
+    "shovel": "Use a shovel"
+  },
+  "hints": {
+    "night": "They spawn at night and in dark caves.",
+    "desert": "Look in deserts.",
+    "swamp": "Look in swamps.",
+    "jungle": "Look in jungles.",
+    "taiga": "Look in taigas.",
+    "snowy": "Look in snowy biomes.",
+    "ocean": "Look in and near oceans.",
+    "beach": "Look along beaches.",
+    "savanna": "Look in savannas.",
+    "badlands": "Look in badlands.",
+    "mountains": "Look in the mountains.",
+    "plains": "Look in plains.",
+    "flower_forest": "Flower forests have the most.",
+    "dark_forest": "Dark forests have plenty.",
+    "mushroom_fields": "Look on mushroom islands.",
+    "lush_caves": "Look in lush caves.",
+    "dripstone_caves": "Look in dripstone caves.",
+    "cherry_grove": "Look in cherry groves.",
+    "mangrove_swamp": "Look in mangrove swamps.",
+    "pale_garden": "Look in pale gardens.",
+    "caves": "Found in caves.",
+    "deep": "Found deep underground.",
+    "geode": "Look inside amethyst geodes.",
+    "village": "Villages often have them.",
+    "farm": "Grow them on a farm.",
+    "bees": "Needs bees and flowers.",
+    "rare": "Rare, so take your time.",
+    "river": "Look along rivers.",
+    "fortress": "Found in Nether fortresses.",
+    "bastion": "Found in bastion remnants.",
+    "crimson_forest": "Found in crimson forests.",
+    "warped_forest": "Found in warped forests.",
+    "soul_sand_valley": "Found in soul sand valleys.",
+    "basalt_deltas": "Found in basalt deltas.",
+    "end_city": "Found in End cities.",
+    "outer_islands": "Grows on the outer End islands.",
+    "mineshaft": "Found in abandoned mineshafts.",
+    "outpost": "Found at pillager outposts.",
+    "monument": "Found at ocean monuments.",
+    "trial_chambers": "Found in trial chambers.",
+    "layers": "Found in thick stone layers underground.",
+    "warm_ocean": "Look on coral reefs in warm oceans.",
+    "ruined_portal": "Look around ruined portals.",
+    "deep_dark": "Found in the deep dark."
+  },
+  "chainTitles": [
+    "{Family} Saga",
+    "{Family} Story",
+    "{Family} Chronicle",
+    "{Family} Path"
+  ],
+  "chainLeads": {
+    "first": [
+      "The first step: {list}",
+      "It all starts here: {list}"
+    ],
+    "next": [
+      "Next step: {list}",
+      "Good work so far. Now: {list}"
+    ],
+    "final": [
+      "Final step: {list}",
+      "One last task: {list}"
+    ]
+  },
+  "sentences": {
+    "chainNext": "Finish it to unlock the next part.",
+    "recipe": "Recipe: {hint}",
+    "tag": "Any {noun} counts.",
+    "dimension": "Found in {dimension}."
+  },
+  "dimensionNames": {
+    "minecraft:overworld": "the Overworld",
+    "minecraft:the_nether": "the Nether",
+    "minecraft:the_end": "the End",
+    "twilightforest:twilight_forest": "the Twilight Forest"
+  },
+  "recipeHints": [
+    "31 iron ingots.",
+    "A book and a lever.",
+    "A book and a pattern.",
+    "A book and any sapling.",
+    "A book and four iron tools: shovel, pickaxe, axe and sword.",
+    "A book and lapis lazuli.",
+    "A clock in an andesite casing.",
+    "A cogwheel, stone and an andesite casing.",
+    "A copper plate and the Engineer's Wire Cutters.",
+    "A gold ingot and archwood planks.",
+    "A magic map focus surrounded by paper.",
+    "A pattern on top of a log or crafting table.",
+    "A raven feather, torchberries and glowstone dust.",
+    "A shaft and wooden planks.",
+    "A shaft surrounded by planks.",
+    "A shark tooth, a stick and kelp.",
+    "A steel casing, basic alloys and a basic control circuit.",
+    "A steel casing, basic alloys, glass and a basic control circuit.",
+    "A steel casing, basic control circuits, redstone and lava buckets.",
+    "A stick, an iron ingot and certus quartz.",
+    "An ender pearl surrounded by fluix crystals and fluix dust.",
+    "An iron block, a shaft and an andesite casing.",
+    "An osmium ingot over five glass panes.",
+    "Andesite alloy and dried kelp.",
+    "Andesite alloy and logs.",
+    "Andesite alloy and planks.",
+    "Andesite alloy, sticks and wool.",
+    "Apple, melon, berries and a pumpkin slice.",
+    "Archwood planks and gold ingots.",
+    "Archwood planks around a gold nugget.",
+    "Archwood slabs and glass.",
+    "Archwood slabs, gold nuggets and archwood logs.",
+    "Bamboo and string.",
+    "Blaze powder and an ender pearl.",
+    "Bread, a beef patty, cabbage, tomato and onion.",
+    "Bricks, a campfire and iron.",
+    "Cabbage, tomato and beetroot in a bowl.",
+    "Certus quartz, redstone and a logic processor from the Inscriber.",
+    "Clay, bricks and sandstone.",
+    "Clay, sand and gravel.",
+    "Coal or charcoal on a stick.",
+    "Cobblestone around a mystical petal.",
+    "Cobblestone with vines or moss.",
+    "Cod slices and cooked rice.",
+    "Cooked kangaroo meat between two breads.",
+    "Crimson and warped fungi in a bowl.",
+    "Dirt, rotten flesh, straw and bone meal.",
+    "Eight seared bricks.",
+    "Eight sky stone.",
+    "Elementium ingots and dreamwood twigs, both traded with the elves.",
+    "Five andesite alloy.",
+    "Five certus quartz crystals.",
+    "Five fir planks.",
+    "Five gunpowder and four sand.",
+    "Five iron ingots, bricks, a wooden shovel and water.",
+    "Five lead ingots and orange dye.",
+    "Five nether quartz.",
+    "Five redwood planks.",
+    "Five twilight oak planks.",
+    "Flint, stick and feather.",
+    "Four Nether brick items.",
+    "Four Nether quartz.",
+    "Four cogwheels and an andesite casing.",
+    "Four fluix crystals.",
+    "Four lead ingots around redstone.",
+    "Four orange sand.",
+    "Four red sand.",
+    "Four rose quartz chunks.",
+    "Four seared bricks.",
+    "Four sky stone blocks (smelted sky stone).",
+    "Four snowballs.",
+    "Four tin ingots around a bowl.",
+    "Four white sand.",
+    "Gold ingots, a stick and redstone.",
+    "Hemp fiber around a stick.",
+    "Iron and copper ingots.",
+    "Iron ingots in a column.",
+    "Iron ingots, a crafting table, redstone and a dropper.",
+    "Iron ingots, pistons and a copper ingot.",
+    "Iron ingots, string and sticks.",
+    "Iron plates and a copper ingot.",
+    "Iron sheets and netherrack.",
+    "Iron, an osmium ingot and a steel ingot.",
+    "Iron, osmium, redstone and two furnaces: the first Mekanism machine.",
+    "Iron, quartz glass and copper.",
+    "Leather, glass and wool.",
+    "Leather, iron and redstone.",
+    "Liveroot, raw iron and a gold nugget.",
+    "Livingwood and glowstone dust.",
+    "Melon slices, ice and a stick.",
+    "Melon slices, sugar and a glass bottle.",
+    "Moose antlers, an iron ingot and string.",
+    "Mossy cobblestone around a mystical petal.",
+    "Mud and wheat.",
+    "Nether bricks and Nether wart.",
+    "Nether quartz and eight redstone dust.",
+    "Nine andesite alloy.",
+    "Nine charcoal.",
+    "Nine copper ingots.",
+    "Nine iron ingots.",
+    "Nine lead ingots.",
+    "Nine mystical red petals.",
+    "Nine mystical white petals.",
+    "Nine skyslime balls.",
+    "Nine tin ingots.",
+    "Oak slabs and trapdoors.",
+    "One magebloom.",
+    "Paper surrounded by magebloom fiber.",
+    "Pumpkin, sugar and an egg.",
+    "Quartz fiber and two fluix crystals.",
+    "Quartz glass, redstone and iron.",
+    "Rice, kelp and a carrot.",
+    "Roadrunner feathers, leather boots and chiseled sandstone.",
+    "Salmon slices and cooked rice.",
+    "Seared bricks around a seared tank.",
+    "Seven crocodile scutes.",
+    "Seven seared bricks.",
+    "Six armadillo scutes.",
+    "Six canopy planks and three books.",
+    "Six dried kelp.",
+    "Six wool and a mystical petal.",
+    "Spider eye, sugar and a brown mushroom.",
+    "Spruce slabs and trapdoors.",
+    "Steak, a baked potato, onion and cooked rice.",
+    "Stone bricks with vines or moss.",
+    "String and a slimeball.",
+    "String and leather.",
+    "Terracotta around white dye.",
+    "Three certus quartz crystals and two sticks.",
+    "Three patterns on top of planks.",
+    "Three seared bricks.",
+    "Three wool and three planks.",
+    "Tomato, onion and meat on a stick.",
+    "Treated wood planks and treated sticks.",
+    "Treated wood slabs, treated sticks and a crafting table.",
+    "Two andesite and two iron nuggets.",
+    "Two bricks and two sandstone.",
+    "Two certus quartz crystals and a stick.",
+    "Two livingwood logs from a Pure Daisy.",
+    "Two patterns on top of two planks.",
+    "Two planks and two sticks.",
+    "Wheat and cocoa beans.",
+    "Wheat with an egg or water.",
+    "White wool on a wooden slab."
+  ]
+}

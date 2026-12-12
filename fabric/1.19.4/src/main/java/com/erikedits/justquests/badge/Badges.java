@@ -226,6 +226,7 @@ public final class Badges {
     public static void changed(ServerPlayer player) {
         NameSign.refresh(player);
         com.erikedits.justquests.discord.DiscordLink.badgesChanged(player);
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
     }
 
     // ---- the sign before the name

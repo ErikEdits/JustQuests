@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.erikedits.justquests.mixin",
+  "compatibilityLevel": "JAVA_16",
+  "mixins": [
+    "AnimalBreedMixin",
+    "AnvilMenuMixin",
+    "BlockItemPlaceMixin",
+    "FurnaceResultSlotMixin",
+    "GrindstoneClickMixin",
+    "LivingEntityConsumeMixin",
+    "LivingEntityDeathMixin",
+    "ItemEntityPickupMixin",
+    "PlayerAdvancementsMixin",
+    "PlayerDisplayNameMixin",
+    "ResultSlotMixin",
+    "ServerPlayerTabNameMixin",
+    "TamableAnimalMixin",
+    "BrewingPotionSlotMixin",
+    "FishingRodHookedTriggerMixin",
+    "TradeTriggerMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
