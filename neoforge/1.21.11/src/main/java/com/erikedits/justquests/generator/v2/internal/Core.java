@@ -194,7 +194,7 @@ public final class Core {
         }
         ValidationResult vr;
         try {
-            vr = host.validator().validate(r.id, r.json.deepCopy());
+            vr = host.validator().validate(r.id, Json.copy(r.json));
         } catch (RuntimeException e) {
             return null;
         }
@@ -396,7 +396,7 @@ public final class Core {
     private QuestRecord importV1(String id, JsonObject json, long now) {
         QuestRecord r = new QuestRecord();
         r.id = id;
-        r.json = json.deepCopy();
+        r.json = Json.copy(json);
         r.cycleId = 0;
         r.legacy = true;
         r.signature = V1Migration.signatureOf(json);
@@ -527,7 +527,7 @@ public final class Core {
         Generation.Result run = Generation.run(cat, host, cfg, progression, state.calibration, new HashSet<>(req.history()),
             List.of(), req.count(), 0L, req.seed(), 0, rewardOptions);
         for (QuestDraft d : run.drafts()) {
-            out.add(new GeneratedQuest(d.json.deepCopy(), d.signature(), d.estMinutes, d.rewardValue));
+            out.add(new GeneratedQuest(Json.copy(d.json), d.signature(), d.estMinutes, d.rewardValue));
         }
         return out;
     }
@@ -866,7 +866,7 @@ public final class Core {
         }
         list.sort(Comparator.comparingInt((QuestRecord r) -> Json.integer(r.json, "sort", 0)).thenComparing(r -> r.id));
         for (QuestRecord r : list) {
-            out.put(r.id, r.json.deepCopy());
+            out.put(r.id, Json.copy(r.json));
         }
         return out;
     }
@@ -1117,7 +1117,7 @@ public final class Core {
         int n = Math.min(count, config.maxPerCycle());
         Generation.Result run = generate(n, List.of(), nextCycle, Rng.cycleSeed(worldSeed, nextCycle, 0), copy, hist, 0);
         for (QuestDraft d : run.drafts()) {
-            out.add(d.json.deepCopy());
+            out.add(Json.copy(d.json));
         }
         return out;
     }

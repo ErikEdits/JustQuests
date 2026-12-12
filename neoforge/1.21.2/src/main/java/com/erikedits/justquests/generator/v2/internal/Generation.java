@@ -11,6 +11,7 @@ import com.erikedits.justquests.generator.v2.internal.gen.RewardBuilder;
 import com.erikedits.justquests.generator.v2.internal.gen.SetBuilder;
 import com.erikedits.justquests.generator.v2.internal.gen.TextBuilder;
 import com.erikedits.justquests.generator.v2.internal.util.Ids;
+import com.erikedits.justquests.generator.v2.internal.util.Json;
 import com.erikedits.justquests.generator.v2.internal.util.Rng;
 
 import java.util.LinkedHashMap;
@@ -83,7 +84,7 @@ public final class Generation {
             }, rewardTypes, rewardOptions);
         TextBuilder text = new TextBuilder(catalog.templates, catalog.messages, catalog.languages);
         SetBuilder.Validator validator = (draft, json, ordinal) ->
-            host.validator().validate(Ids.GEN_PREFIX + cycleId + "_" + (firstIndex + ordinal), json.deepCopy());
+            host.validator().validate(Ids.GEN_PREFIX + cycleId + "_" + (firstIndex + ordinal), Json.copy(json));
         SetBuilder builder = new SetBuilder(catalog, config.difficulty(), pool, new Rng(seed), history, rewards, text,
             validator, host.log(), host.capabilities(), progression);
         builder.chains(config.questChains());

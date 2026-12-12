@@ -533,6 +533,7 @@ public class QuestCommand {
         data.accept(id);
         com.erikedits.justquests.progress.QuestProgressService.countEarlier(player, id);
         store.markDirty();
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         ctx.getSource().sendSuccess(
             Msg.tr("justquests.accept.ok", quest.title().get(lang)), false);
         return 1;
@@ -564,6 +565,7 @@ public class QuestCommand {
             return 0;
         }
         store.markDirty();
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         int n = count;
         ctx.getSource().sendSuccess(Msg.tr("justquests.accept.all", n), false);
         return count;
@@ -582,6 +584,7 @@ public class QuestCommand {
         if (on != null) {
             data.autoAccept = java.util.Optional.of(on);
             store.markDirty();
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
         boolean now = data.autoAccept.orElse(com.erikedits.justquests.storage.WorldSettings.autoAccept());
         ctx.getSource().sendSuccess(Msg.tr(now ? "justquests.autoaccept.on" : "justquests.autoaccept.off"), false);
@@ -613,6 +616,7 @@ public class QuestCommand {
         data.abandon(id);
         store.markDirty();
         com.erikedits.justquests.generator.GenV2.abandoned(id, player.getUUID());
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         Quest quest = QuestManager.INSTANCE.get(id);
         String title = quest != null ? quest.title().get(com.erikedits.justquests.data.LocalizedText.DEFAULT_LANG) : id.toString();
         ctx.getSource().sendSuccess(
@@ -643,6 +647,7 @@ public class QuestCommand {
         }
         com.erikedits.justquests.progress.QuestProgressService.claim(player, data, id, pick - 1);
         store.markDirty();
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         say(ctx.getSource(), Msg.tr("justquests.rewards.claimed", quest.title().get(lang)));
         return 1;
     }
@@ -685,6 +690,7 @@ public class QuestCommand {
                 }
             }
             store.markDirty();
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
         if (n > 0) {
             say(ctx.getSource(), n == 1 ? Msg.tr("justquests.rewards.claimed", last) : Msg.tr("justquests.rewards.claimed_all", n));
@@ -773,6 +779,7 @@ public class QuestCommand {
         net.minecraft.server.MinecraftServer server = ctx.getSource().getServer();
         if (server != null) {
             com.erikedits.justquests.storage.WorldSettings.save(server);
+            com.erikedits.justquests.network.QuestNetwork.syncAll(server);
         }
         ctx.getSource().sendSuccess((enabled ? Msg.tr("justquests.mainquests.enabled") : Msg.tr("justquests.mainquests.disabled_list")), false);
         return 1;
@@ -791,6 +798,7 @@ public class QuestCommand {
         com.erikedits.justquests.storage.WorldSettings.load(ctx.getSource().getServer());
         com.erikedits.justquests.generator.GenV2.reloadConfig();
         com.erikedits.justquests.storage.CustomQuestLoader.load();
+        com.erikedits.justquests.network.QuestNetwork.syncAll(ctx.getSource().getServer());
         int count = QuestManager.INSTANCE.getQuests().size();
         ctx.getSource().sendSuccess(Msg.tr("justquests.reload.done", count), false);
         return 1;
@@ -886,6 +894,7 @@ public class QuestCommand {
         }
         store.markDirty();
         com.erikedits.justquests.badge.NameSign.refresh(player);
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         return 1;
     }
 
@@ -969,6 +978,7 @@ public class QuestCommand {
             data.pendingClaim.clear();
             store.markDirty();
         }
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(target);
         ctx.getSource().sendSuccess(Msg.tr("justquests.admin.reset_all", name), true);
         return 1;
     }
@@ -987,6 +997,7 @@ public class QuestCommand {
                 store.markDirty();
             }
         }
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(target);
         ctx.getSource().sendSuccess(Msg.tr("justquests.admin.reset_one", id, name), true);
         return 1;
     }
@@ -1009,6 +1020,7 @@ public class QuestCommand {
         store.markDirty();
         com.erikedits.justquests.progress.QuestProgressService.unlocks(target);
         String name = target.getName().getString();
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(target);
         src.sendSuccess(Msg.tr("justquests.admin.complete", id, name), true);
         return 1;
     }

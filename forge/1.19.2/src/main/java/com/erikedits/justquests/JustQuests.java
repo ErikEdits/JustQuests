@@ -27,6 +27,7 @@ public class JustQuests {
         MinecraftForge.EVENT_BUS.addListener(com.erikedits.justquests.perm.Perms::onGatherNodes);
         MinecraftForge.EVENT_BUS.register(new PlayerQuestEvents());
         MinecraftForge.EVENT_BUS.register(new ServerStorageEvents());
+        com.erikedits.justquests.network.QuestNetwork.register();
         LOG.info("JustQuests loaded (Forge)");
     }
 

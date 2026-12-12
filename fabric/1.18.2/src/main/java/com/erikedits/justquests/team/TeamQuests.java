@@ -382,6 +382,6 @@ public final class TeamQuests {
 
     /** Resends the player's quests to their quest book (where there is one). */
     private static void sync(ServerPlayer p) {
-        // no quest book on this version: nothing to send
+        com.erikedits.justquests.network.QuestNetwork.syncProgress(p);
     }
 }

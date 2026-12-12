@@ -14,7 +14,8 @@
   "icon": "icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.erikedits.justquests.JustQuestsFabric"]
+    "main": ["com.erikedits.justquests.JustQuestsFabric"],
+    "client": ["com.erikedits.justquests.client.JustQuestsFabricClient"]
   },
   "mixins": [
     "justquests.mixins.json"

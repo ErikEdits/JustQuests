@@ -30,6 +30,10 @@ import java.util.Map;
  * so adding new objective types only means a new handler + a new test.
  */
 public final class QuestProgressService {
+    /** The completion sound of players with JustQuests (by default the vanilla challenge sound). */
+    private static final net.minecraft.sounds.SoundEvent QUEST_COMPLETE = new net.minecraft.sounds.SoundEvent(
+        ResourceLocation.tryBuild("justquests", "quest.complete"));
+
 
     private QuestProgressService() {}
 
@@ -91,7 +95,9 @@ public final class QuestProgressService {
             player.sendSystemMessage(completeChat(questTitle, questId, claim));
             // completion sound + action-bar toast (Q12), each toggleable
             if (WorldSettings.completionSound()) {
-                player.playNotifySound(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, SoundSource.MASTER, 1.0f, 1.0f);
+                // JustQuests in the player's game: justquests:quest.complete, which a resource pack can change
+                player.playNotifySound(com.erikedits.justquests.network.QuestNetwork.hasMod(player) ? QUEST_COMPLETE
+                    : SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, SoundSource.MASTER, 1.0f, 1.0f);
             }
             if (WorldSettings.completionToast()) {
                 player.displayClientMessage(Msg.tr("justquests.complete.toast", questTitle), true);
@@ -109,6 +115,7 @@ public final class QuestProgressService {
 
         if (changed) {
             store.markDirty();
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
     }
 
@@ -147,6 +154,71 @@ public final class QuestProgressService {
     /** Finishes what count_earlier completed (from the player's tick, once the accepting is done). */
     public static void recheck(ServerPlayer player) {
         if (!RECHECK.isEmpty() && RECHECK.remove(player.getUUID())) advance(player, obj -> 0);
+        if (!RESYNC.isEmpty() && RESYNC.remove(player.getUUID())) com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
+    }
+
+    /** Players who just ate or drank what a quest not taken yet counts (count_earlier): their book is updated next tick. */
+    private static final java.util.Set<java.util.UUID> RESYNC = new java.util.HashSet<>();
+
+    /**
+     * count_earlier (#28) in the book: whether the quest shows what the statistics already count before it is
+     * taken. A quest of the player's own (not a team quest) that is not active or waiting to be claimed and was
+     * never done (a repeat starts at zero), with a goal the statistics can count.
+     */
+    public static boolean earlierShown(PlayerQuestData data, ResourceLocation id, Quest quest) {
+        if (!quest.countEarlier() || quest.team()) return false;
+        if (data != null && (data.isActive(id) || data.isClaimable(id) || data.isCompleted(id))) return false;
+        for (QuestObjective o : quest.objectives()) {
+            if (o instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c
+                && !(c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered)) return true;
+        }
+        return false;
+    }
+
+    /** What the statistics already count for each goal of the quest (0 where they can't tell). */
+    public static int[] earlier(ServerPlayer player, Quest quest) {
+        int[] out = new int[quest.objectives().size()];
+        for (int i = 0; i < out.length; i++) {
+            if (!(quest.objectives().get(i) instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c)) continue;
+            if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) continue;
+            long n = 0;
+            for (net.minecraft.world.item.Item item : c.item().items()) {
+                int used = player.getStats().getValue(net.minecraft.stats.Stats.ITEM_USED.get(item));
+                if (used > 0) n += c.distinct() ? 1 : used;
+            }
+            out[i] = (int) Math.min(n, c.requiredCount());
+        }
+        return out;
+    }
+
+    /** The book's count_earlier numbers: quest id -> one number per goal, for every quest that shows them. */
+    public static com.google.gson.JsonObject earlierJson(ServerPlayer player, PlayerQuestData data) {
+        com.google.gson.JsonObject out = new com.google.gson.JsonObject();
+        for (Map.Entry<ResourceLocation, Quest> e : QuestManager.INSTANCE.getQuests().entrySet()) {
+            if (!earlierShown(data, e.getKey(), e.getValue()) || !com.erikedits.justquests.perm.Perms.quest(player, e.getValue())) continue;
+            com.google.gson.JsonArray goals = new com.google.gson.JsonArray();
+            for (int n : earlier(player, e.getValue())) goals.add(n);
+            out.add(e.getKey().toString(), goals);
+        }
+        return out;
+    }
+
+    /**
+     * After eating or drinking: when a quest not taken yet counts it (count_earlier), the book gets the new
+     * number - on the next tick, once Minecraft's statistic has counted it.
+     */
+    public static void ate(ServerPlayer player, net.minecraft.world.item.ItemStack item) {
+        WorldQuestStore store = WorldQuestStore.get();
+        PlayerQuestData data = store == null ? null : store.peek(player.getUUID());
+        for (Map.Entry<ResourceLocation, Quest> e : QuestManager.INSTANCE.getQuests().entrySet()) {
+            if (!earlierShown(data, e.getKey(), e.getValue())) continue;
+            for (QuestObjective o : e.getValue().objectives()) {
+                if (o instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c && c.matches(item)) {
+                    RESYNC.add(player.getUUID());
+                    return;
+                }
+            }
+        }
     }
 
     /** Quests each player finished for the first time, until {@link #unlocks} looks at what they unlock. */
@@ -184,6 +256,7 @@ public final class QuestProgressService {
         }
         if (accepted) {
             store.markDirty();
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
     }
 
@@ -224,6 +297,7 @@ public final class QuestProgressService {
             store.markDirty();
             player.sendSystemMessage(Msg.tr("justquests.autoaccept.accepted", count).append(Msg.lit(" "))
                 .append(Msg.button(Msg.tr("justquests.unlocked.auto_off"), "/quest autoaccept off", Msg.tr("justquests.unlocked.auto_off_hover"))));
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
         return count;
     }
@@ -280,6 +354,7 @@ public final class QuestProgressService {
         }
         if (changed) {
             store.markDirty();
+            com.erikedits.justquests.network.QuestNetwork.syncProgress(player);
         }
     }
 

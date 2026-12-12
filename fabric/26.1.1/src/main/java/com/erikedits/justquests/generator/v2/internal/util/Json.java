@@ -5,15 +5,20 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import com.google.gson.JsonParser;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonPrimitive;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
-/** Lenient JSON helpers on top of the Gson 2.8.8 API. Getters never throw on wrong types. */
+/**
+ * Lenient JSON helpers. Getters never throw on wrong types. Only the Gson 2.8.0 API is used (parse, copy,
+ * keys), because Minecraft 1.17 ships Gson 2.8.0.
+ */
 public final class Json {
     private static final Gson PRETTY = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
     private static final Gson COMPACT = new GsonBuilder().disableHtmlEscaping().create();
@@ -29,8 +34,8 @@ public final class Json {
      * @throws RuntimeException (Gson's JsonParseException or IllegalStateException) on bad input
      */
     public static JsonObject parseObject(String text) {
-        JsonElement e = JsonParser.parseString(text);
-        if (!e.isJsonObject()) {
+        JsonElement e = COMPACT.fromJson(text, JsonElement.class);
+        if (e == null || !e.isJsonObject()) {
             throw new IllegalStateException("expected a JSON object");
         }
         return e.getAsJsonObject();
@@ -157,15 +162,41 @@ public final class Json {
      * other value (including arrays) replaces the base value.
      */
     public static JsonObject deepMerge(JsonObject base, JsonObject override) {
-        JsonObject out = base.deepCopy();
+        JsonObject out = copy(base);
         for (Map.Entry<String, JsonElement> e : override.entrySet()) {
             JsonElement cur = out.get(e.getKey());
             if (cur != null && cur.isJsonObject() && e.getValue().isJsonObject()) {
                 out.add(e.getKey(), deepMerge(cur.getAsJsonObject(), e.getValue().getAsJsonObject()));
             } else {
-                out.add(e.getKey(), e.getValue().deepCopy());
+                out.add(e.getKey(), copy(e.getValue()));
             }
         }
+        return out;
+    }
+
+    /** A deep copy (JsonElement.deepCopy is not public before Gson 2.8.2). */
+    @SuppressWarnings("unchecked")
+    public static <T extends JsonElement> T copy(T e) {
+        return e == null ? null : (T) copyOf(e);
+    }
+
+    private static JsonElement copyOf(JsonElement e) {
+        if (e.isJsonNull()) return JsonNull.INSTANCE;
+        if (e.isJsonPrimitive()) return e;   // primitives never change
+        if (e.isJsonArray()) {
+            JsonArray out = new JsonArray();
+            for (JsonElement x : e.getAsJsonArray()) out.add(copyOf(x));
+            return out;
+        }
+        JsonObject out = new JsonObject();
+        for (Map.Entry<String, JsonElement> x : e.getAsJsonObject().entrySet()) out.add(x.getKey(), copyOf(x.getValue()));
+        return out;
+    }
+
+    /** The keys of an object in their order (JsonObject.keySet is missing before Gson 2.8.1). */
+    public static Set<String> keys(JsonObject o) {
+        Set<String> out = new LinkedHashSet<>();
+        for (Map.Entry<String, JsonElement> e : o.entrySet()) out.add(e.getKey());
         return out;
     }
 }

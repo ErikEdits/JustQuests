@@ -32,6 +32,7 @@ jobs:
         with:
           distribution: temurin
           java-version: |
+            16
             25
             21
 

@@ -3,24 +3,24 @@
 **A lightweight quest book for NeoForge, Fabric & Forge — and a server plugin for Bukkit, Spigot, Paper, Purpur, Leaf, Leaves & Folia.**
 No GUI bloat, no heavy dependencies — datapack-driven quests, an in-game quest book, a rotating board of generated quests, team quests, badges and a handful of commands. A focused, server-friendly alternative to FTB Quests and HQM.
 
-> **43 mod builds** for NeoForge, Fabric and Forge across **Minecraft 1.18.2 – 26.3**, plus a **server plugin** for **1.19 – 26.3** that works with plain vanilla clients. Singleplayer **and** servers.
+> **61 mod builds** for NeoForge, Fabric and Forge across **Minecraft 1.17 – 26.3**, plus a **server plugin** for **1.19 – 26.3** that works with plain vanilla clients. Singleplayer **and** servers.
 
 ***
 
 ## ✨ Features
 
-- **📖 Quest book** — press **J** to browse quests, follow progress bars and accept, abandon or claim with a click. Grouped by category or status, a pixel icon for every quest, a search field, "Accept all" and a stats page.
+- **📖 Quest book** — press **J** to browse quests, follow progress bars and accept, abandon or claim with a click. Grouped by category or status, a pixel icon for every quest, a search field, "Accept all" and a stats page. On every version, from 1.17 to 26.3.
 - **📍 Quest tracker & popups** — your pinned quests in a corner of the screen (**H** turns it on or off), and a small popup when a quest is done or a new one unlocks. With a minimap mod they move out of its way.
 - **🎨 Resource packs can restyle everything** — the book, buttons, progress bars, icons, the tracker, the popups, colours, the font and a sound for every moment.
 - **🎁 Claim your rewards** — a finished quest waits with its rewards until you claim them, and a quest can offer a **choice of rewards**.
 - **🏅 Badges** — players earn badges for their first quest, 10 / 50 / 100 / 500 quests and a finished chapter. Their sign stands before the player's name in chat and tab list, and quest packs can bring their own badges. Optional: link your Minecraft name to the JustQuests Discord and get your badges there as roles (opt-in).
 - **👥 Team quests** — a quest marked `"team": true` belongs to a whole team: everyone's actions count and every member gets the rewards, also members who were offline.
 - **🎒 Ready to play** — 25 built-in quests. Server owners can hide them with `/quest mainquests off`.
-- **🎲 Generated quests** — a fresh board every 12 hours, sized to a sensible amount of play time and paid with a fitting reward: gather, mine, craft, hunt, fish, trade, brew, deliver, find biomes and structures and more. The board follows the server's progress (iron, diamonds, the Nether, the End). Three difficulty levels.
+- **🎲 Generated quests** — a fresh board every 12 hours, sized to a sensible amount of play time and paid with a fitting reward: gather, mine, craft, hunt, fish, trade, brew, deliver, jump, swim, ride, shear, find biomes and structures and more. Now and then a short **quest chain** (*Lumber Saga I – III*), each part unlocked by the one before. The board follows the server's progress (iron, diamonds, the Nether, the End). Three difficulty levels.
 - **🍲 Farmer's Delight built in** — cutting board, cooking pot, skillet, stove and rich soil goals switch on by themselves when Farmer's Delight is installed.
 - **🧩 More mod support** — with **Create, Mekanism, The Twilight Forest, Botania, Applied Energistics 2, Immersive Engineering, Biomes O' Plenty, Alex's Mobs, Tinkers' Construct** or **Ars Nouveau** installed, the board also offers quests for their content. The optional **JustQuests Create Addon** counts what Create's machines really make.
 - **🌍 Five languages** — English, German, French, Spanish and Japanese. Every player reads their own game language.
-- **✍️ Write your own quests** — in a datapack, in a per-world `custom-quests.json`, or in as many files as you like in the `quests/` folder next to it (any names, sub-folders too). They reload by themselves while you edit them. **27 objective types** (30 with Farmer's Delight), 9 reward types, tags and item filters.
+- **✍️ Write your own quests** — in a datapack, in a per-world `custom-quests.json`, or in as many files as you like in the `quests/` folder next to it (any names, sub-folders too). They reload by themselves while you edit them. **27 objective types** (30 with Farmer's Delight), 9 reward types, tags and item filters. After an update your quest files get every new field as `null` by themselves (with a backup), so you always see what you can use.
 - **🔗 Quest logic** — prerequisites and chains (or "any 12 of 16"), quests that start by themselves once they unlock, repeatable quests with cooldowns, alternatives ("craft it **or** find it"), progress that resets on death, "10 different foods" goals, categories.
 - **🔐 Permissions** — LuckPerms & co. get a node for every command, and a quest can be limited to players with a permission.
 - **🛠️ For server owners** — completion broadcast, stats and leaderboard, admin commands, a self-test, a per-world `settings.json`, and data files that are never lost: a damaged file is kept as a copy instead of being overwritten.
@@ -107,10 +107,10 @@ Install the mod on the server **and** on the clients.
 ## ✅ Compatibility
 
 - **NeoForge:** 1.20.4, 1.20.6, 1.21 – 1.21.11, 26.1.2, 26.2
-- **Fabric** *(needs Fabric API)*: 1.18.2, 1.19.2, 1.19.4, 1.20.1, 1.20.4, 1.20.6, 1.21 – 1.21.11, 26.1 – 26.3
-- **Forge:** 1.18.2, 1.19.2, 1.19.4, 1.20.1
+- **Fabric** *(needs Fabric API)*: every version from 1.17 to 1.21.11, 26.1 – 26.3
+- **Forge:** every version from 1.17.1 to 1.20.1
 - **Plugin:** Bukkit, Spigot, Paper, Purpur, Leaf, Leaves and Folia, 1.19 – 26.3
-- **Quest book** on 1.20.1 and newer. 1.18 and 1.19 are command-only — quests, tracking and rewards work the same.
+- **Quest book, tracker and popups** on every version.
 - Minecraft 26.x needs **Java 25**.
 
 ***

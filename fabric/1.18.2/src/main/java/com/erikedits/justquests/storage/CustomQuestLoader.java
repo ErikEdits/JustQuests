@@ -30,10 +30,12 @@ public final class CustomQuestLoader {
     /** <world>/justquests/quests/ (0.6.0): more quest files, any names, in sub-folders too. */
     private static Path folder;
     private static long lastModified = -1L;
+    private static MinecraftServer server;
 
     private CustomQuestLoader() {}
 
     public static void init(MinecraftServer server) {
+        CustomQuestLoader.server = server;
         file = server.getWorldPath(LevelResource.ROOT).resolve("justquests").resolve("custom-quests.json");
         folder = file.getParent().resolve("quests");
         try {
@@ -56,6 +58,8 @@ public final class CustomQuestLoader {
             long m = stamp();
             if (m != lastModified) {
                 load();
+                // the quest book only knows the quests it was sent: send the changed list
+                if (server != null) com.erikedits.justquests.network.QuestNetwork.syncAll(server);
             }
         } catch (Exception ignored) {
             // transient FS error; try again next tick
@@ -207,6 +211,7 @@ public final class CustomQuestLoader {
     public static void clear() {
         file = null;
         folder = null;
+        server = null;
         lastModified = -1L;
         QuestManager.INSTANCE.setCustomQuests(new HashMap<>());
     }

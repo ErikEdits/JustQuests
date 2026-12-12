@@ -8,7 +8,7 @@ quests and a handful of commands. A focused, server-friendly alternative to FTB 
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cMTGE9QCja)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
-Current version: **0.6.6** — see the [changelog](CHANGELOG.md).
+Current version: **0.7.0** — see the [changelog](CHANGELOG.md).
 
 **Documentation:** the [wiki](https://github.com/ErikEdits/JustQuests/wiki) explains every command, quest
 field and setting, with examples.
@@ -16,7 +16,7 @@ field and setting, with examples.
 ## Features
 
 - **Quest book** — press **J** to browse quests, follow progress bars and accept or abandon with a
-  click (Minecraft 1.20.1 and newer). Grouped by category or by status (a click on a group's
+  click (on every version). Grouped by category or by status (a click on a group's
   header folds it), a pixel icon for every quest, a search field, an "Accept all" button and a
   stats page. Works in singleplayer and on servers.
 - **Quest tracker** — your pinned (or newest) active quests and their goals in a corner of the
@@ -67,11 +67,11 @@ field and setting, with examples.
 | Loader | Minecraft | Quest book |
 |---|---|---|
 | NeoForge | 1.20.4, 1.20.6, 1.21 – 1.21.11, 26.1.2, 26.2 | yes |
-| Fabric (needs [Fabric API](https://modrinth.com/mod/fabric-api)) | 1.18.2, 1.19.2, 1.19.4, 1.20.1, 1.20.4, 1.20.6, 1.21 – 1.21.11, 26.1 – 26.3 | 1.20.1 and newer |
-| Forge | 1.18.2, 1.19.2, 1.19.4, 1.20.1 | 1.20.1 |
+| Fabric (needs [Fabric API](https://modrinth.com/mod/fabric-api)) | every version from 1.17 to 1.21.11, 26.1 – 26.3 | yes |
+| Forge | every version from 1.17.1 to 1.20.1 | yes |
 | Spigot / Paper / Purpur (server plugin) | 1.19 – 1.21.11, 26.1 – 26.3 | chest menu |
 
-On 1.18 and 1.19 JustQuests is command-only; quests, tracking and rewards work the same.
+Minecraft 1.17 needs Java 16 or newer, 1.18 – 1.20.4 Java 17, 1.20.5 – 1.21.11 Java 21 and 26.x Java 25.
 Install the mod on the server **and** the clients (both are required). The plugin is
 server-only - see [Server plugin](#server-plugin-spigot-paper-purpur).
 
@@ -566,14 +566,15 @@ after the next restart (Fabric needs no restart). The Fabric builds bundle
 
 ## Building from source
 
-Needs JDK 17, JDK 21 and JDK 25 (Gradle picks the right one per Minecraft version; 26.x builds on 25).
+Needs JDK 16, JDK 17, JDK 21 and JDK 25 (Gradle picks the right one per Minecraft version; Forge 1.17.1 builds
+on 16, 26.x on 25).
 
 ```bash
 git clone https://github.com/ErikEdits/JustQuests.git
 cd JustQuests
 ./gradlew :neoforge-1_21_1:build      # one version
 ./gradlew :plugin-1_21:build         # the server plugin for 1.21.x (also plugin-1_19, plugin-26_1)
-./gradlew build                       # all 43 mod builds and the 3 plugin jars (slow the first time)
+./gradlew build                       # all 61 mod builds and the 3 plugin jars (slow the first time)
 ```
 
 Jars end up in `<loader>/<version>/build/libs/` (the plugin in `plugin/<version>/build/libs/`). GitHub
@@ -584,8 +585,8 @@ publishes a release with every jar for each `v*` tag.
 
 ```
 neoforge/<version>/   16 NeoForge builds   ─┐
-fabric/<version>/     23 Fabric builds      ├─ one source tree per Minecraft version
-forge/<version>/       4 Forge builds      ─┘
+fabric/<version>/     34 Fabric builds      ├─ one source tree per Minecraft version
+forge/<version>/      11 Forge builds      ─┘
 plugin/               the Spigot/Paper/Purpur plugin (plain Spigot API): shared code in src/,
                       plugin/<version>/ adds one jar per version range (1.19, 1.21, 26.1)
 addons/create/        the JustQuests Create Addon, a build of its own (see its README)
