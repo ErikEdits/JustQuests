@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.7.1] - unreleased (alpha)
+## [0.7.1] - 2026-12-12 (alpha)
 
 Found with a modpack of 300 quests (thanks to its author): mistakes in quest files that JustQuests took silently,
 and one that could stop a server.

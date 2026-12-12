@@ -3,7 +3,7 @@
 All notable changes to the JustQuests Create Addon are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.1.2] - unreleased
+## [0.1.2] - 2026-12-12
 
 ### Added
 - **Fluids from the mixer and the press.** `mix_item` and `compact_item` can count a fluid that the
