@@ -3,7 +3,7 @@
 **A lightweight quest system for Bukkit, Spigot, Paper, Purpur, Leaf, Leaves and Folia — players join with a plain vanilla client.**
 Datapack-driven quests, a chest-menu quest book, a boss-bar tracker, a quest generator built for servers, team quests, badges and a weekly server goal. No client mod, no heavy dependencies.
 
-> One jar per server type and range of versions (**1.19 – 1.20.6**, **1.21 – 1.21.11**, **26.1 – 26.3**). Also available as a mod for NeoForge, Fabric and Forge (JustQuests under Mods).
+> One jar per server type and range of versions (**1.19 – 1.20.6**, **1.21 – 1.21.11**, **26.1 – 26.3**). Also available as a mod for NeoForge, Fabric and Forge, Minecraft 1.17 – 26.3 (JustQuests under Mods).
 
 ***
 
@@ -22,6 +22,7 @@ Datapack-driven quests, a chest-menu quest book, a boss-bar tracker, a quest gen
 - **A growing board** — generated quests, first come first served; the board grows with the players of the last 7 days.
 - **Personal daily quests** — every player gets their own quests each day, sized to their own progress.
 - **Weekly quests** — harder, longer quests with valuable loot, new every week.
+- **Quest chains** — now and then 2 or 3 board quests of one theme (*Lumber Saga I – III*), each unlocked by the one before; `generator.questChains` turns them off.
 - **Weekly server goal** — one big goal everyone works on together, for example "mine 1,000 copper ore". 25, 50, 75 and 100 % are announced, and every helper gets the same reward (also when offline).
 - **Better rewards** — a choice of three, a lucky bonus, a streak bonus for personal quests, a reward multiplier, and money through your economy plugin's command (`eco give {player} {amount}`, no Vault needed).
 - **Always doable** — every generated quest is checked against your server version; Nether and End quests appear once players have been there; three difficulty levels.
