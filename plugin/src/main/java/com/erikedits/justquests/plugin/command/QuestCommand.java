@@ -212,7 +212,7 @@ public final class QuestCommand implements TabExecutor {
         PlayerData data = viewer == null ? null : plugin.view(viewer.getUniqueId());
         List<Quest> entries = quests(src).stream()
             .filter(q -> category == null || q.category().equalsIgnoreCase(category))
-            .sorted(Comparator.comparing(Quest::category, String.CASE_INSENSITIVE_ORDER).thenComparingInt(Quest::sort).thenComparing(Quest::id))
+            .sorted(Comparator.comparing(Quest::category, com.erikedits.justquests.plugin.quest.Categories.ORDER).thenComparingInt(Quest::sort).thenComparing(Quest::id))
             .collect(Collectors.toList());
         if (entries.isEmpty()) {
             say(src, category == null ? Text.tr(lang, "justquests.list.none") : Text.tr(lang, "justquests.list.none_category", category));
@@ -272,7 +272,7 @@ public final class QuestCommand implements TabExecutor {
 
     private void categories(CommandSender src) {
         String lang = Lang.of(src);
-        Map<String, Integer> counts = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        Map<String, Integer> counts = new TreeMap<>(com.erikedits.justquests.plugin.quest.Categories.ORDER);
         for (Quest q : quests(src)) counts.merge(q.category(), 1, Integer::sum);
         if (counts.isEmpty()) {
             say(src, "justquests.list.none");
@@ -294,7 +294,7 @@ public final class QuestCommand implements TabExecutor {
         say(player, "justquests.stats.completed", completed, total, pct);
         say(player, "justquests.stats.active", active);
         if (data != null && !data.completed.isEmpty()) {
-            Map<String, Integer> byCat = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+            Map<String, Integer> byCat = new TreeMap<>(com.erikedits.justquests.plugin.quest.Categories.ORDER);
             for (String id : data.completed.keySet()) {
                 Quest q = plugin.quests().get(id);
                 if (q != null) byCat.merge(q.category(), 1, Integer::sum);

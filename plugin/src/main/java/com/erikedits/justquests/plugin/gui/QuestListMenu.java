@@ -23,7 +23,7 @@ import java.util.List;
 /** A page of quests (by status, by category or all), 45 per page; a click opens the quest. */
 public final class QuestListMenu extends Menu {
     static final Comparator<Quest> ORDER = Comparator
-        .comparing(Quest::category, String.CASE_INSENSITIVE_ORDER)
+        .comparing(Quest::category, com.erikedits.justquests.plugin.quest.Categories.ORDER)
         .thenComparingInt(Quest::sort)
         .thenComparing(Quest::id);
 

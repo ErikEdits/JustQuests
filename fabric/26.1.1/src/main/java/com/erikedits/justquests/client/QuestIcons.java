@@ -227,10 +227,47 @@ public final class QuestIcons {
 
     /** The translated name of a bundled category, else the id made readable ("my_pack" -> "My pack"). */
     public static String categoryName(String category) {
+        com.google.gson.JsonObject def = categoryDef(category);   // 0.7.2: the name a pack gives it, in this language
+        if (def != null && def.has("name")) {
+            String named = com.erikedits.justquests.data.LocalizedText.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE, def.get("name")).result()
+                .map(t -> t.get(net.minecraft.client.Minecraft.getInstance().options.languageCode)).orElse("");
+            if (!named.trim().isEmpty()) return named;
+        }
         String key = "justquests.category." + category.toLowerCase(java.util.Locale.ROOT);
         if (I18n.exists(key)) return I18n.get(key);
         if (category.isEmpty()) return category;
         String s = category.replace('_', ' ');
         return Character.toUpperCase(s.charAt(0)) + s.substring(1);
+    }
+
+    // ---- 0.7.2 (#21): what the server's categories.json says about a category ----
+
+    private static final java.util.Map<String, net.minecraft.world.item.ItemStack> CATEGORY_ITEMS = new java.util.HashMap<>();
+    private static com.google.gson.JsonObject itemsOf;
+
+    private static com.google.gson.JsonObject categoryDef(String category) {
+        com.google.gson.JsonElement def = com.erikedits.justquests.network.ClientQuestData.categories().get(category);
+        return def != null && def.isJsonObject() ? def.getAsJsonObject() : null;
+    }
+
+    /** The category's item from categories.json, or EMPTY (then its picture is shown). */
+    public static net.minecraft.world.item.ItemStack categoryItem(String category) {
+        com.google.gson.JsonObject def = categoryDef(category);
+        if (def == null || !def.has("icon")) return net.minecraft.world.item.ItemStack.EMPTY;
+        if (itemsOf != com.erikedits.justquests.network.ClientQuestData.categories()) {
+            CATEGORY_ITEMS.clear();   // another server or a reload: the items are read again
+            itemsOf = com.erikedits.justquests.network.ClientQuestData.categories();
+        }
+        return CATEGORY_ITEMS.computeIfAbsent(def.get("icon").getAsString(), ItemIcons::parse);
+    }
+
+    /** Where the category goes in the book: its "sort" (lower first), else 0; the same sort goes by id. */
+    public static int categorySort(String category) {
+        com.google.gson.JsonObject def = categoryDef(category);
+        try {
+            return def != null && def.has("sort") ? def.get("sort").getAsInt() : 0;
+        } catch (RuntimeException e) {
+            return 0;
+        }
     }
 }

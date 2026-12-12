@@ -39,7 +39,7 @@ public final class Perms {
     public static final List<String> PLAYER = List.of("list", "categories", "stats", "leaderboard", "progress",
         "accept", "abandon", "claim", "submit", "team", "discord", "autoaccept");
     /** Subcommands for operators (level 2) unless a permission mod says otherwise. */
-    public static final List<String> ADMIN = List.of("reload", "reroll", "mainquests", "difficulty", "generator",
+    public static final List<String> ADMIN = List.of("reload", "check", "reroll", "mainquests", "difficulty", "generator",
         "test", "admin", "discord", "fields");
 
     private Perms() {}

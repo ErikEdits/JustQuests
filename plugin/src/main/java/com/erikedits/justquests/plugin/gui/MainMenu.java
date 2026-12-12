@@ -39,7 +39,7 @@ public final class MainMenu extends Menu {
         PlayerData data = plugin.view(player.getUniqueId());
         Collection<Quest> quests = plugin.visibleQuests(player);
         Map<QuestStatus, Integer> byStatus = new EnumMap<>(QuestStatus.class);
-        Map<String, List<Quest>> byCategory = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        Map<String, List<Quest>> byCategory = new TreeMap<>(com.erikedits.justquests.plugin.quest.Categories.ORDER);
         List<Quest> personal = new ArrayList<>();
         List<Quest> weekly = new ArrayList<>();
         for (Quest q : quests) {
@@ -115,7 +115,8 @@ public final class MainMenu extends Menu {
             }
             List<BaseComponent> lore = List.of(tr("justquests.plugin.gui.quests", list.size()),
                 tr("justquests.plugin.gui.done_of", done, list.size()), Text.lit(""), tr("justquests.plugin.gui.click_open"));
-            set(CATEGORY_SLOTS[i++], item(list.get(0).iconOrGoal(), 1, Text.lit("§6" + plugin.categoryName(lang, category)), lore, false),
+            Material icon = com.erikedits.justquests.plugin.quest.Categories.icon(category);   // 0.7.2: the pack's item for it
+            set(CATEGORY_SLOTS[i++], item(icon != null ? icon : list.get(0).iconOrGoal(), 1, Text.lit("§6" + plugin.categoryName(lang, category)), lore, false),
                 click -> go(new QuestListMenu(plugin, player, QuestListMenu.Filter.category(category), 0)));
         }
         if (quests.isEmpty()) set(22, item(Material.BARRIER, tr("justquests.book.empty"), List.of()));

@@ -3,6 +3,42 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.7.2] - 2026-12-12 (beta)
+
+The first beta of the 0.7 line: the everyday goals were played on every Minecraft version, and two wishes of pack
+makers are in.
+
+### Added
+- **`/quest check`**: the problems in the quest files, in the game. Everything the log says about quest files since
+  they were last read (a file that is no JSON, an unknown field, a `requires` naming no quest, an unknown item, ...),
+  8 to a page. Operators are told in the chat when they join and when a `/reload` or a saved quest file brings new
+  problems, with a button that lists them. Permission `justquests.admin.check` (operators by default).
+- **Category icons, names and order from a pack** (#21): `data/<namespace>/justquests/categories.json` in a
+  datapack, or a `"categories"` section in `custom-quests.json` and the files of the quests folder:
+  ```json
+  { "technology": { "icon": "minecraft:redstone", "name": { "en_us": "Technology", "de_de": "Technik" }, "sort": 1 } }
+  ```
+  - `icon`: an item shown for the category in the quest book (the headers and the statistics page), no resource
+    pack needed. A resource pack's own picture (`icons/categories/<id>.png`) still comes first.
+  - `name`: one text, or one per language (the player's language, else `en_us`).
+  - `sort`: lower comes first in the book and the chat lists; categories without one count as 0.
+  - Every part is optional. The custom files win over the datapacks, part by part. On the server plugin the menus
+    use the icon, the name and the order too.
+  - `/quest check` names a category that no quest uses (with "did you mean ...?"), an icon that is no item and a
+    `sort` that is no number.
+
+### Fixed
+- **After `/reload` the quest book kept the old datapack quests** until the player joined again (on every loader and
+  version). The players online now get the new list right after the reload.
+
+### Tested
+- The everyday goals (collect, have, level, advancement, mine, place, craft, smelt, enchant, use, kill, tame, breed,
+  eat anything, eat an item, location, dimension) played by a real client on 32 builds: every Forge build, Fabric
+  1.17 to 1.20.5, Fabric 1.21.11 and 26.3, NeoForge 1.20.4, 1.20.6, 1.21.1 and 26.2.
+- `/quest check`, the notice to operators and `categories.json` (datapack and custom file, names in two languages,
+  icons, order in the book) on 12 builds from Fabric 1.17 to 26.3, on all three loaders.
+- The server plugin on Paper 1.21.11: eating anything, "different foods", and the categories in the menu.
+
 ## [0.7.1] - 2026-12-12 (alpha)
 
 Found with a modpack of 300 quests (thanks to its author): mistakes in quest files that JustQuests took silently,

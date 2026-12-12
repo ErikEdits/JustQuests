@@ -275,6 +275,8 @@ public final class JustQuestsPlugin extends JavaPlugin implements Listener {
 
     /** A category's name: translated for the bundled ones, the id itself for pack-defined ones. */
     public String categoryName(String lang, String category) {
+        String named = com.erikedits.justquests.plugin.quest.Categories.name(category, lang);   // 0.7.2: the name a pack gives it
+        if (named != null) return named;
         String key = "justquests.category." + category.toLowerCase(Locale.ROOT);
         if (Lang.has(key)) return Text.legacy(lang, key);
         // a pack's own category (also a datapack folder): "mob_drops" -> "Mob drops", as in the mod
