@@ -91,11 +91,48 @@ public final class Matchers {
         }
 
         static ItemMatcher parse(String s) {
+            if (s.equals("*")) return ANY_FOOD;   // 0.7.1: the any-food matcher written as text
             if (s.startsWith("#")) return new ItemTag(key(s.substring(1)));
             Material m = Registry.MATERIAL.get(key(s));
             if (m == null || !m.isItem()) throw new IllegalArgumentException("unknown item: " + s);
             return new SingleItem(m);
         }
+    }
+
+    /** consume_item without an item (0.7.1): anything eaten or drunk. */
+    public static final ItemMatcher ANY_FOOD = new AnyFood();
+
+    /** Anything eaten or drunk (0.7.1); with "distinct" that many different ones. */
+    public record AnyFood() implements ItemMatcher {
+        @Override
+        public boolean matches(ItemStack stack) {
+            return stack != null && matchesType(stack.getType());
+        }
+
+        @Override
+        public boolean matchesType(Material type) {
+            return edible(type);
+        }
+
+        @Override
+        public String label() {
+            return "*";
+        }
+
+        @Override
+        public BaseComponent name(String lang) {
+            return Text.tr(lang, "justquests.goal.any_food");
+        }
+
+        @Override
+        public Material icon() {
+            return Material.BREAD;
+        }
+    }
+
+    /** Whether an item can be eaten or drunk (the ominous bottle by name: older servers don't have it). */
+    static boolean edible(Material type) {
+        return type.isEdible() || type == Material.POTION || type == Material.MILK_BUCKET || type.name().equals("OMINOUS_BOTTLE");
     }
 
     public record SingleItem(Material item) implements ItemMatcher {

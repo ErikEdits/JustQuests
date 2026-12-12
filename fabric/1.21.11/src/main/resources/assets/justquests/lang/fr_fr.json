@@ -40,6 +40,7 @@
   "justquests.goal.location": "Atteindre (%s, %s, %s)",
   "justquests.goal.dimension": "Visiter %s",
   "justquests.goal.any": "n'importe quel(le) %s",
+  "justquests.goal.any_food": "n'importe quelle nourriture ou boisson",
   "justquests.goal.collect": "Ramasser %s",
   "justquests.goal.craft": "Fabriquer %s",
   "justquests.goal.smelt": "Faire cuire %s",

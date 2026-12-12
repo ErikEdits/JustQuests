@@ -12,12 +12,11 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * 1.21.2 variant: {@link SimpleJsonResourceReloadListener} is now codec-based
- * and decodes each file itself (logging and skipping bad ones), so this class
- * receives already-parsed {@link Quest} objects and only applies the
- * empty-objective / non-positive-count guards.
+ * 1.21.2+ variant. The listener reads the quest files as plain JSON (0.7.1) and each quest is parsed here, as
+ * before 1.21.2: when the vanilla listener decoded them, an exception in one quest (an unknown goal type, an
+ * item id with a capital letter) stopped every datapack from loading - the server did not start.
  */
-public class QuestManager extends SimpleJsonResourceReloadListener<Quest> {
+public class QuestManager extends SimpleJsonResourceReloadListener<com.google.gson.JsonElement> {
     private static final String DIRECTORY = "justquests/quests";
     // Must come after the codec constant in declaration order.
     public static final QuestManager INSTANCE = new QuestManager();
@@ -30,7 +29,7 @@ public class QuestManager extends SimpleJsonResourceReloadListener<Quest> {
     private Map<ResourceLocation, Quest> generatedQuests = new HashMap<>();
 
     private QuestManager() {
-        super(Quest.CODEC, FileToIdConverter.json(DIRECTORY));
+        super(net.minecraft.util.ExtraCodecs.JSON, FileToIdConverter.json(DIRECTORY));
     }
 
     /**
@@ -49,19 +48,19 @@ public class QuestManager extends SimpleJsonResourceReloadListener<Quest> {
     }
 
     @Override
-    protected void apply(Map<ResourceLocation, Quest> map, ResourceManager resourceManager, ProfilerFiller profiler) {
+    protected void apply(Map<ResourceLocation, com.google.gson.JsonElement> map, ResourceManager resourceManager, ProfilerFiller profiler) {
         Map<ResourceLocation, Quest> loaded = new HashMap<>();
-        map.forEach((id, quest) -> {
+        QuestCheck.begin(false);
+        map.forEach((id, json) -> {
             if (com.erikedits.justquests.storage.QuestFields.inBackup(id.getPath())) return;   // 0.6.4: our backup copies are not quests
-            if (quest.objectives().isEmpty()) {
-                JustQuests.LOG.warn("Quest {} has no objectives - skipping", id);
-            } else if (quest.objectives().stream().anyMatch(o -> o.requiredCount() <= 0)) {
-                JustQuests.LOG.warn("Quest {} has an objective with count <= 0 - skipping", id);
-            } else {
-                loaded.put(id, quest.withFolderCategory(id.getPath()));
-            }
+            QuestCheck.parse("Quest " + id, id.toString(), json).ifPresent(quest -> {
+                String problem = problem(quest, json);
+                if (problem != null) JustQuests.LOG.warn("Quest {} {} - skipping", id, problem);
+                else loaded.put(id, quest.withFolderCategory(id.getPath()));
+            });
         });
         this.datapackQuests = loaded;
+        QuestCheck.datapacksRead();   // 0.7.1: requires and unknown items are checked on the next server tick
         JustQuests.LOG.info("Loaded {} quests", loaded.size());
         // the badges of the same datapacks (0.6.0)
         com.erikedits.justquests.badge.Badges.load(resourceManager);

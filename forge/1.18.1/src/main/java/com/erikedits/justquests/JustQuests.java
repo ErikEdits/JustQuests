@@ -8,8 +8,8 @@ import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.AddReloadListenerEvent;
 import net.minecraftforge.event.RegisterCommandsEvent;
 import net.minecraftforge.fml.common.Mod;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 /**
  * Forge entry point. Forge 1.20.1 shares NeoForge's event model (it forked at
@@ -19,7 +19,8 @@ import org.slf4j.LoggerFactory;
 @Mod(JustQuests.MOD_ID)
 public class JustQuests {
     public static final String MOD_ID = "justquests";
-    public static final Logger LOG = LoggerFactory.getLogger(MOD_ID);
+    // 0.7.1: log4j, not slf4j - Forge before 1.18.2 has no working slf4j for mods, and every line was lost
+    public static final Logger LOG = LogManager.getLogger(MOD_ID);
 
     public JustQuests() {
         MinecraftForge.EVENT_BUS.addListener(this::onReload);

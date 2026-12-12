@@ -107,4 +107,21 @@ public interface QuestObjective {
     default net.minecraft.world.item.Item icon() {
         return null;
     }
+
+    /**
+     * count_earlier (#28) for the goals of addons (0.7.1): true when {@link #earlier} can tell what the player did
+     * before the quest was taken. A quest with "count_earlier" then counts it, and its book shows it before.
+     */
+    default boolean countsEarlier() {
+        return false;
+    }
+
+    /**
+     * What the player did before the quest was taken, from what the game counts (its statistics): kind -> times,
+     * the kind as QuestProgressService.kind gives it for the item, block or mob, so that a distinct goal counts each
+     * one once. Only asked when {@link #countsEarlier} is true.
+     */
+    default java.util.Map<String, Integer> earlier(net.minecraft.server.level.ServerPlayer player) {
+        return java.util.Map.of();
+    }
 }

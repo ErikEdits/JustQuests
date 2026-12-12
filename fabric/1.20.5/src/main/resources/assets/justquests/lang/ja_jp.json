@@ -40,6 +40,7 @@
   "justquests.goal.location": "(%s, %s, %s)に到達する",
   "justquests.goal.dimension": "%sを訪れる",
   "justquests.goal.any": "任意の%s",
+  "justquests.goal.any_food": "何かの食べ物か飲み物",
   "justquests.goal.collect": "%sを集める",
   "justquests.goal.craft": "%sをクラフトする",
   "justquests.goal.smelt": "%sを精錬する",

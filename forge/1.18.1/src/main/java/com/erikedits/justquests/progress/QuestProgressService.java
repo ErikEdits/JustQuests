@@ -135,20 +135,46 @@ public final class QuestProgressService {
         // a repeat starts at zero: else the statistics would finish it again at once
         if (progress == null || data.isCompleted(id)) return;
         for (int i = 0; i < quest.objectives().size(); i++) {
-            if (!(quest.objectives().get(i) instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c)) continue;
-            if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) continue;
+            QuestObjective goal = quest.objectives().get(i);
+            Map<String, Integer> used = earlierUses(player, goal);
+            if (used == null) continue;
             int earlier = 0;
-            for (net.minecraft.world.item.Item item : c.item().items()) {
-                int used = player.getStats().getValue(net.minecraft.stats.Stats.ITEM_USED.get(item));
-                if (used <= 0) continue;
-                if (!c.distinct()) earlier += used;
-                else if (progress.see(i, kind(new net.minecraft.world.item.ItemStack(item)))) earlier++;
+            for (Map.Entry<String, Integer> e : used.entrySet()) {
+                if (e.getValue() == null || e.getValue() <= 0) continue;
+                if (!goal.distinct()) earlier += e.getValue();
+                else if (progress.see(i, e.getKey())) earlier++;
             }
-            int real = Math.min(earlier, c.requiredCount() - progress.get(i));
+            int real = Math.min(earlier, goal.requiredCount() - progress.get(i));
             if (real > 0) progress.increment(i, real);
         }
         RECHECK.add(player.getUUID());
     }
+
+    /**
+     * What count_earlier counts for a goal: kind -> times, null when the goal can't tell. The eat and drink goals
+     * read the statistics ("Times Used"); a goal of an addon can tell it itself (0.7.1, {@link QuestObjective#earlier}).
+     */
+    private static Map<String, Integer> earlierUses(ServerPlayer player, QuestObjective goal) {
+        if (goal instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c) {
+            if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) return null;
+            Map<String, Integer> out = new java.util.HashMap<>();
+            for (net.minecraft.world.item.Item item : c.item().items()) {
+                int used = player.getStats().getValue(net.minecraft.stats.Stats.ITEM_USED.get(item));
+                if (used > 0) out.merge(kind(new net.minecraft.world.item.ItemStack(item)), used, Integer::sum);
+            }
+            return out;
+        }
+        return goal.countsEarlier() ? goal.earlier(player) : null;
+    }
+
+    /** Whether count_earlier can count the goal: an eat or drink goal without a filter, or an addon's that says so. */
+    private static boolean earlierKnown(QuestObjective goal) {
+        if (goal instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c) {
+            return !(c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered);
+        }
+        return goal.countsEarlier();
+    }
+
 
     /** Finishes what count_earlier completed (from the player's tick, once the accepting is done). */
     public static void recheck(ServerPlayer player) {
@@ -168,8 +194,7 @@ public final class QuestProgressService {
         if (!quest.countEarlier() || quest.team()) return false;
         if (data != null && (data.isActive(id) || data.isClaimable(id) || data.isCompleted(id))) return false;
         for (QuestObjective o : quest.objectives()) {
-            if (o instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c
-                && !(c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered)) return true;
+            if (earlierKnown(o)) return true;
         }
         return false;
     }
@@ -178,14 +203,14 @@ public final class QuestProgressService {
     public static int[] earlier(ServerPlayer player, Quest quest) {
         int[] out = new int[quest.objectives().size()];
         for (int i = 0; i < out.length; i++) {
-            if (!(quest.objectives().get(i) instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c)) continue;
-            if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) continue;
+            QuestObjective goal = quest.objectives().get(i);
+            Map<String, Integer> used = earlierUses(player, goal);
+            if (used == null) continue;
             long n = 0;
-            for (net.minecraft.world.item.Item item : c.item().items()) {
-                int used = player.getStats().getValue(net.minecraft.stats.Stats.ITEM_USED.get(item));
-                if (used > 0) n += c.distinct() ? 1 : used;
+            for (Integer times : used.values()) {
+                if (times != null && times > 0) n += goal.distinct() ? 1 : times;
             }
-            out[i] = (int) Math.min(n, c.requiredCount());
+            out[i] = (int) Math.min(n, goal.requiredCount());
         }
         return out;
     }
@@ -212,7 +237,9 @@ public final class QuestProgressService {
         for (Map.Entry<ResourceLocation, Quest> e : QuestManager.INSTANCE.getQuests().entrySet()) {
             if (!earlierShown(data, e.getKey(), e.getValue())) continue;
             for (QuestObjective o : e.getValue().objectives()) {
-                if (o instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c && c.matches(item)) {
+                // 0.7.1: an addon's goal may count more than meals, so its book numbers are sent after any of them
+                boolean counts = o instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c ? c.matches(item) : true;
+                if (counts && earlierKnown(o)) {
                     RESYNC.add(player.getUUID());
                     return;
                 }
