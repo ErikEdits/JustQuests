@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.7.2] - unreleased (beta)
+## [0.7.2] - 2026-12-12 (beta)
 
 The first beta of the 0.7 line: the everyday goals were played on every Minecraft version, and two wishes of pack
 makers are in.
