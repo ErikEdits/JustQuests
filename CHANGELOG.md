@@ -24,6 +24,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Forge 1.17.1, 1.18, 1.18.1, 1.19 and 1.19.1 have no grindstone event: a `grindstone_item` goal counts when the
   result is taken out (seen once per tick).
 - Forge 1.17.1 and 1.18 have Forge's old permission system: LuckPerms gets each node the first time it is asked.
+- On 1.17 to 1.19.4 the book's font (`justquests:book`) is a copy of that version's default font, since fonts can
+  only point at another font from 1.20 on: a resource pack that changes the game's default font changes the book
+  there only if it also brings `assets/justquests/font/book.json`.
 
 ## [0.6.6] - 2026-12-07
 
