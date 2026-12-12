@@ -57,11 +57,11 @@ public class QuestManager extends SimpleJsonResourceReloadListener implements Id
     @Override
     protected void apply(Map<ResourceLocation, JsonElement> map, ResourceManager resourceManager, ProfilerFiller profiler) {
         Map<ResourceLocation, Quest> loaded = new HashMap<>();
+        QuestCheck.begin(false);
         map.forEach((id, json) -> {
             if (com.erikedits.justquests.storage.QuestFields.inBackup(id.getPath())) return;   // 0.6.4: our backup copies are not quests
             try {
-                Quest.CODEC.parse(JsonOps.INSTANCE, json)
-                    .resultOrPartial(error -> JustQuests.LOG.error("Failed to parse quest {}: {}", id, error))
+                QuestCheck.parse("Quest " + id, id.toString(), json)
                     .ifPresent(quest -> {
                         String problem = problem(quest, json);
                         if (problem != null) JustQuests.LOG.warn("Quest {} {} - skipping", id, problem);
@@ -72,6 +72,7 @@ public class QuestManager extends SimpleJsonResourceReloadListener implements Id
             }
         });
         this.datapackQuests = loaded;
+        QuestCheck.datapacksRead();   // 0.7.1: requires and unknown items are checked on the next server tick
         JustQuests.LOG.info("Loaded {} quests", loaded.size());
         // the badges of the same datapacks (0.6.0)
         com.erikedits.justquests.badge.Badges.load(resourceManager);

@@ -9,6 +9,7 @@ import net.neoforged.neoforge.common.NeoForge;
 @Mod(JustQuestsCreate.MOD_ID)
 public final class JustQuestsCreate {
     public static final String MOD_ID = "justquests_create";
+    public static final org.slf4j.Logger LOG = org.slf4j.LoggerFactory.getLogger(MOD_ID);
 
     public JustQuestsCreate(IEventBus modBus) {
         for (Machine machine : Machine.values()) {

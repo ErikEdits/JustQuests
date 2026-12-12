@@ -76,9 +76,9 @@ public final class QuestFields {
     public static final Map<String, List<String>> REWARDS = new LinkedHashMap<>();
 
     static {
-        goal(List.of("distinct"), "collect_item", "consume_item", "craft_item", "smelt_item", "use_item",
+        goal(List.of("distinct"), "collect_item", "craft_item", "smelt_item", "use_item",
             "kill_mob", "mine_block", "place_block", "tame_animal", "breed_animal");
-        goal(List.of("item", "distinct"), "fish_item", "interact_entity", "use_block");
+        goal(List.of("item", "distinct"), "consume_item", "fish_item", "interact_entity", "use_block");
         goal(List.of("item", "with", "distinct"), "anvil_item");
         goal(List.of("item", "disenchant", "distinct"), "grindstone_item");
         goal(List.of("item", "distinct", "via"), "enchant_item");

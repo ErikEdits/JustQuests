@@ -68,19 +68,49 @@ public interface ItemMatcher {
             ? Either.<String, Filtered>right(f) : Either.<String, Filtered>left(matcher.label()));
 
     static ItemMatcher parse(String s) {
+        if (s.equals("*")) return ANY_FOOD;   // 0.7.1: the any-food matcher written as text
         if (s.startsWith("#")) {
             return new Tag(TagKey.create(Registries.ITEM, new ResourceLocation(s.substring(1))));
         }
         ResourceLocation id = new ResourceLocation(s);
         // an item of a mod that is not installed is Air: the goal never counts (0.6.1: said once in the log)
-        if (!BuiltInRegistries.ITEM.containsKey(id) && UNKNOWN.add(s)) {
-            com.erikedits.justquests.JustQuests.LOG.warn("Unknown item {} in a quest (is its mod installed?): goals with it never count", s);
+        if (!BuiltInRegistries.ITEM.containsKey(id)) {
+            // 0.7.1: while a quest file is read the quest checks name it, with the quest
+            java.util.List<String> found = FOUND.get();
+            if (found != null) {
+                found.add(s);
+                UNKNOWN.add(s);   // named with the quest: not again without it
+            } else if (UNKNOWN.add(s)) com.erikedits.justquests.JustQuests.LOG.warn("Unknown item {} in a quest (is its mod installed?): goals with it never count", s);
         }
         return new Single(BuiltInRegistries.ITEM.get(id));
     }
 
     /** Unknown item ids already named in the log. */
     java.util.Set<String> UNKNOWN = java.util.concurrent.ConcurrentHashMap.newKeySet();
+
+    /** 0.7.1: while a quest file is read, its unknown items go here - the quest checks name them with the quest. */
+    ThreadLocal<java.util.List<String>> FOUND = new ThreadLocal<>();
+
+    /** 0.7.1: whether an id names an item. */
+    static boolean known(String s) {
+        try {
+            return BuiltInRegistries.ITEM.containsKey(new ResourceLocation(s));
+        } catch (RuntimeException e) {
+            return false;
+        }
+    }
+
+    /** 0.7.1: whether an id names a fluid (a goal that asks for one as an item never counts). */
+    static boolean fluid(String s) {
+        try {
+            return BuiltInRegistries.FLUID.containsKey(new ResourceLocation(s));
+        } catch (RuntimeException e) {
+            return false;
+        }
+    }
+
+    /** consume_item without an item (0.7.1): anything eaten or drunk. */
+    ItemMatcher ANY_FOOD = new AnyFood();
 
     record Single(Item item) implements ItemMatcher {
         @Override
@@ -229,6 +259,54 @@ public interface ItemMatcher {
 
         private static String ns(String id) {
             return id.indexOf(':') >= 0 ? id : "minecraft:" + id;
+        }
+    }
+
+    /**
+     * consume_item without an item (0.7.1): anything eaten or drunk; with "distinct" that many different ones. The
+     * consume goal is told of every item used to the end (a spyglass or goat horn too), so it checks the item.
+     */
+    record AnyFood() implements ItemMatcher {
+        @Override
+        public boolean matches(ItemStack stack) {
+            return Edible.edible(stack);
+        }
+
+        @Override
+        public String label() {
+            return "*";
+        }
+
+        @Override
+        public Component name() {
+            return Msg.tr("justquests.goal.any_food");
+        }
+
+        /** Everything that can be eaten or drunk (count_earlier reads their statistics). */
+        @Override
+        public List<Item> items() {
+            return Edible.items();
+        }
+    }
+
+    /** The items that can be eaten or drunk, looked up once. */
+    final class Edible {
+        private static List<Item> items;
+
+        private Edible() {}
+
+        static synchronized List<Item> items() {
+            if (items == null) {
+                List<Item> out = new ArrayList<>();
+                for (Item item : BuiltInRegistries.ITEM) if (edible(new ItemStack(item))) out.add(item);
+                items = java.util.Collections.unmodifiableList(out);
+            }
+            return items;
+        }
+
+        /** Whether the item can be eaten or drunk. */
+        static boolean edible(ItemStack stack) {
+            return stack.getItem().isEdible() || stack.getUseAnimation() == net.minecraft.world.item.UseAnim.DRINK;
         }
     }
 }

@@ -47,7 +47,8 @@ public sealed interface Objective {
             case "justquests:have_item" -> new Have(ItemMatcher.parse(o.get("item")), count(o));
             case "justquests:craft_item" -> new Craft(ItemMatcher.parse(o.get("item")), count(o), distinct(o));
             case "justquests:smelt_item" -> new Smelt(ItemMatcher.parse(o.get("item")), count(o), distinct(o));
-            case "justquests:consume_item" -> new Consume(ItemMatcher.parse(o.get("item")), count(o), distinct(o));
+            case "justquests:consume_item" -> new Consume(o.has("item") ? ItemMatcher.parse(o.get("item")) : Matchers.ANY_FOOD,   // 0.7.1: no item = anything eaten or drunk
+                count(o), distinct(o));
             case "justquests:use_item" -> new Use(ItemMatcher.parse(o.get("item")), count(o), distinct(o));
             case "justquests:enchant_item" -> new Enchant(o.has("item") ? ItemMatcher.parse(o.get("item")) : null, count(o), distinct(o), via(o));
             case "justquests:anvil_item" -> new Anvil(o.has("item") ? ItemMatcher.parse(o.get("item")) : null,

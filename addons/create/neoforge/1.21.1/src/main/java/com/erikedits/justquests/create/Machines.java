@@ -9,6 +9,7 @@ import com.simibubi.create.content.processing.recipe.ProcessingInventory;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.neoforged.neoforge.fluids.FluidStack;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -23,6 +24,10 @@ public final class Machines {
     private Machines() {}
 
     public static void made(Machine machine, BlockEntity by, List<ItemStack> outputs) {
+        made(machine, by, outputs, List.of());
+    }
+
+    public static void made(Machine machine, BlockEntity by, List<ItemStack> outputs, List<FluidStack> fluids) {
         if (by.getLevel() == null || by.getLevel().isClientSide) return;
         ItemStack finished = assembled;
         assembled = ItemStack.EMPTY;
@@ -33,6 +38,9 @@ public final class Machines {
             count(player, machine, stack);
             if (ItemStack.isSameItem(stack, finished)) count(player, Machine.ASSEMBLE, stack);
         }
+        for (FluidStack stack : fluids) {
+            if (!stack.isEmpty()) count(player, machine, stack);
+        }
     }
 
     private static void count(ServerPlayer player, Machine machine, ItemStack stack) {
@@ -40,12 +48,18 @@ public final class Machines {
             obj instanceof MachineObjective m && m.matches(machine, stack) ? stack.getCount() : 0);
     }
 
+    /** A fluid counts in millibuckets (0.1.2). */
+    private static void count(ServerPlayer player, Machine machine, FluidStack stack) {
+        QuestProgressService.advance(player, FluidMatcher.kind(stack), obj ->
+            obj instanceof MachineObjective m && m.matches(machine, stack) ? stack.getAmount() : 0);
+    }
+
     /** A basin's outputs: the press or mixer above it tells which machine it was. */
-    public static void basin(BlockEntity basin, List<ItemStack> outputs) {
+    public static void basin(BlockEntity basin, List<ItemStack> outputs, List<FluidStack> fluids) {
         BlockEntity operator = basin.getLevel().getBlockEntity(basin.getBlockPos().above(2));
         Machine machine = operator instanceof MechanicalPressBlockEntity ? Machine.COMPACT
             : operator instanceof MechanicalMixerBlockEntity ? Machine.MIX : null;
-        if (machine != null) made(machine, Owners.owned(operator) ? operator : basin, outputs);
+        if (machine != null) made(machine, Owners.owned(operator) ? operator : basin, outputs, fluids);
     }
 
     /** The results that a saw or crushing wheels put after the input slot. */

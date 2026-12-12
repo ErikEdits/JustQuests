@@ -3,6 +3,41 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.7.1] - 2026-12-12 (alpha)
+
+Found with a modpack of 300 quests (thanks to its author): mistakes in quest files that JustQuests took silently,
+and one that could stop a server.
+
+### Fixed
+- **On Minecraft 1.21.2 and newer one broken quest file could stop the server from starting** ("Failed to load
+  datapacks, can't proceed with server load"): a goal type that no installed mod adds (a typo such as
+  `justquests:raft_item`, or a goal of an addon that is missing) or a capital letter in an item id. Now only that
+  quest is left out and the log says why, as on the older versions.
+- A quest that could only be read in part was logged as "Failed to parse quest" although it was loaded without the
+  broken part. The log now says that it is loaded and what was left out.
+- **Forge 1.17.1, 1.18 and 1.18.1: JustQuests wrote nothing to the log**, not even its errors (the logging library
+  it used doesn't work for mods there). It logs like on every other version now.
+
+### Added
+- **The log points at mistakes in quest files**, with the quest's name, after every load and `/reload`:
+  - `requires` naming a quest that does not exist, with "did you mean ...?" for a typo or a quest of the same
+    name in another folder; a main quest that `"mainQuests": false` hides; a quest that could not be loaded. When
+    the quest can never be unlocked that way, the log says so.
+  - a `requires` entry that is no quest id (`"justquests;quest"`, a capital letter). Minecraft before 1.20.5 then
+    drops the whole `requires` list without a word, so the quest is open from the start; the log says so now.
+  - fields that JustQuests does not know (such as `icons` or `ammount`), with the field that was probably meant
+  - an `icon` that is not an item
+  - unknown items in goals now name the quest, and the log tells when the id is an item tag without `#`
+    (`"minecraft:logs"` instead of `"#minecraft:logs"`) or a fluid instead of an item
+  - a `group` with only one goal (the goals of a group are alternatives, so a typo in a group name made a goal
+    required)
+- **`consume_item` without `item`**: anything eaten or drunk counts; with `"distinct": true` that many different
+  foods and drinks ("eat 10 different foods"). It works with `count_earlier` too, and on the server plugin.
+- **For addons: `count_earlier` for their own goals.** A goal can say what the player did before taking the quest
+  (`QuestObjective.countsEarlier()` and `earlier(player)`); a quest with `count_earlier` then counts it and its
+  book shows it, as for the eat and drink goals.
+- JustQuests Create Addon 0.1.2: `mix_item` and `compact_item` can count fluids (see its own changelog).
+
 ## [0.7.0] - 2026-12-12 (alpha)
 
 ### Added
