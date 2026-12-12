@@ -83,6 +83,8 @@ public final class QuestNetwork {
                 player.level().getServer(), QuestManager.INSTANCE.getQuests().values()));
             // the badges for the book's badge page (0.6.0)
             root.add("badges", com.erikedits.justquests.badge.Badges.json());
+            // the categories' icons, names and order from categories.json (0.7.2, #21)
+            root.add("categories", com.erikedits.justquests.data.Categories.json());
         }
         root.add("discord", com.erikedits.justquests.discord.DiscordLink.clientJson(player));
         WorldQuestStore store = WorldQuestStore.get();

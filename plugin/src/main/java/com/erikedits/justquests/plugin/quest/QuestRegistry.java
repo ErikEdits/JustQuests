@@ -51,6 +51,8 @@ public final class QuestRegistry {
     private Map<String, Quest> custom = Map.of();
     private Map<String, Quest> generated = Map.of();
     private long customStamp = Long.MIN_VALUE;
+    /** The categories of the datapacks being read (0.7.2, #21). */
+    private Map<String, Categories.Def> packCategories = new HashMap<>();
 
     public QuestRegistry(Logger log, File jar, Path dataFolder, BooleanSupplier mainQuests) {
         this.log = log;
@@ -63,7 +65,8 @@ public final class QuestRegistry {
         bundled = loadBundled();
         datapack = loadDatapacks();
         reloadCustom();
-        log.info("Loaded " + bundled.size() + " bundled, " + datapack.size() + " datapack and " + custom.size() + " custom quest(s)");
+        log.info("Loaded " + bundled.size() + " bundled, " + datapack.size() + " datapack and " + custom.size() + " custom quest(s)"
+            + (Categories.count() > 0 ? ", " + Categories.count() + " category description(s)" : ""));
     }
 
     public void setGenerated(Map<String, Quest> quests) {
@@ -138,6 +141,8 @@ public final class QuestRegistry {
 
     private Map<String, Quest> loadDatapacks() {
         Map<String, Quest> out = new LinkedHashMap<>();
+        packCategories = new HashMap<>();
+        Categories.setDatapack(packCategories);
         if (Bukkit.getWorlds().isEmpty()) return out;
         World main = Bukkit.getWorlds().get(0);
         File packs = new File(main.getWorldFolder(), "datapacks");
@@ -152,6 +157,7 @@ public final class QuestRegistry {
                 log.warning("Could not read datapack " + pack.getName() + ": " + e.getMessage());
             }
         }
+        Categories.setDatapack(packCategories);
         return out;
     }
 
@@ -161,6 +167,12 @@ public final class QuestRegistry {
         try (Stream<Path> files = Files.walk(data)) {
             for (Path p : (Iterable<Path>) files::iterator) {
                 String rel = data.relativize(p).toString().replace('\\', '/');
+                if (categoriesFile(rel) && Files.isRegularFile(p)) {
+                    try (InputStream in = Files.newInputStream(p)) {
+                        readCategories(pack.getFileName() + "/data/" + rel, in);
+                    }
+                    continue;
+                }
                 String id = datapackId(rel);
                 if (id == null || !Files.isRegularFile(p) || QuestFields.inBackup(id.substring(id.indexOf(':') + 1))) continue;
                 try (InputStream in = Files.newInputStream(p)) {
@@ -176,12 +188,32 @@ public final class QuestRegistry {
             while (entries.hasMoreElements()) {
                 ZipEntry e = entries.nextElement();
                 if (e.isDirectory() || !e.getName().startsWith("data/")) continue;
+                if (categoriesFile(e.getName().substring("data/".length()))) {
+                    try (InputStream in = zip.getInputStream(e)) {
+                        readCategories(pack.getName() + "/" + e.getName(), in);
+                    }
+                    continue;
+                }
                 String id = datapackId(e.getName().substring("data/".length()));
                 if (id == null || QuestFields.inBackup(id.substring(id.indexOf(':') + 1))) continue;
                 try (InputStream in = zip.getInputStream(e)) {
                     add(out, id, in, pack.getName() + "/" + e.getName());
                 }
             }
+        }
+    }
+
+    /** "ns/justquests/categories.json" (0.7.2, #21). */
+    private static boolean categoriesFile(String rel) {
+        int slash = rel.indexOf('/');
+        return slash > 0 && rel.substring(slash + 1).equals("justquests/categories.json");
+    }
+
+    private void readCategories(String where, InputStream in) {
+        try {
+            Categories.read(where, JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)), packCategories, log);
+        } catch (RuntimeException e) {
+            log.warning(where + " could not be read: " + e.getMessage());
         }
     }
 
@@ -233,6 +265,7 @@ public final class QuestRegistry {
     public int reloadCustom() {
         customStamp = stamp();
         Map<String, Quest> out = new LinkedHashMap<>();
+        Map<String, Categories.Def> categories = new HashMap<>();
         Path file = customFile();
         if (Files.exists(file)) {
             try {
@@ -241,6 +274,10 @@ public final class QuestRegistry {
                     for (Map.Entry<String, JsonElement> e : root.getAsJsonObject().entrySet()) {
                         String key = e.getKey();
                         if (key.startsWith("_") || !e.getValue().isJsonObject()) continue;
+                        if (key.equals("categories") && !e.getValue().getAsJsonObject().has("objectives")) {
+                            Categories.read("custom-quests.json", e.getValue(), categories, log);   // 0.7.2 (#21)
+                            continue;
+                        }
                         JsonObject obj = e.getValue().getAsJsonObject();
                         // blank template slots (no objectives) are skipped silently
                         if (!obj.has("objectives") || obj.getAsJsonArray("objectives").isEmpty()) continue;
@@ -276,6 +313,10 @@ public final class QuestRegistry {
                     for (Map.Entry<String, JsonElement> e : json.entrySet()) {
                         String key = e.getKey();
                         if (key.startsWith("_") || key.equals("badges") || key.equals("pack") || !e.getValue().isJsonObject()) continue;
+                        if (key.equals("categories") && !e.getValue().getAsJsonObject().has("objectives")) {
+                            Categories.read("quests/" + rel, e.getValue(), categories, log);   // 0.7.2 (#21)
+                            continue;
+                        }
                         JsonObject obj = e.getValue().getAsJsonObject();
                         if (!obj.has("objectives") || obj.getAsJsonArray("objectives").isEmpty()) continue;
                         String qid = (key.contains(":") ? key : "justquests:" + key).toLowerCase(Locale.ROOT);
@@ -288,6 +329,7 @@ public final class QuestRegistry {
             }
         }
         custom = out;
+        Categories.setCustom(categories);
         return out.size();
     }
 

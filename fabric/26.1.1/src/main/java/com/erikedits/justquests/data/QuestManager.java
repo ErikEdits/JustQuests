@@ -58,11 +58,21 @@ public class QuestManager extends SimpleJsonResourceReloadListener<com.google.gs
             if (com.erikedits.justquests.storage.QuestFields.inBackup(id.getPath())) return;   // 0.6.4: our backup copies are not quests
             QuestCheck.parse("Quest " + id, id.toString(), json).ifPresent(quest -> {
                 String problem = problem(quest, json);
-                if (problem != null) JustQuests.LOG.warn("Quest {} {} - skipping", id, problem);
+                if (problem != null) QuestCheck.warn("Quest " + id + " " + problem + " - skipping");
                 else loaded.put(id, quest.withFolderCategory(id.getPath()));
             });
         });
         this.datapackQuests = loaded;
+        // 0.7.2: a quest file Minecraft could not read as JSON never reaches the map (Minecraft logs why): /quest check names it
+        java.util.Set<String> readIds = new java.util.HashSet<>();
+        map.keySet().forEach(id -> readIds.add(id.toString()));
+        for (String file : com.erikedits.justquests.badge.Badges.jsonFiles(resourceManager, "justquests/quests")) {
+            int colon = file.indexOf(':');
+            String path = file.substring(colon + 1 + "justquests/quests/".length(), file.length() - ".json".length());
+            if (readIds.contains(file.substring(0, colon + 1) + path) || com.erikedits.justquests.storage.QuestFields.inBackup(path)) continue;
+            QuestCheck.error("Quest file data/" + file.substring(0, colon) + "/justquests/quests/" + path + ".json is not valid JSON (or empty) and is left out"
+                + " - Minecraft's line \"Couldn't parse data file\" in the log says where");
+        }
         QuestCheck.datapacksRead();   // 0.7.1: requires and unknown items are checked on the next server tick
         JustQuests.LOG.info("Loaded {} quests", loaded.size());
         // the badges of the same datapacks (0.6.0)

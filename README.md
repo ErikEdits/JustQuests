@@ -8,7 +8,7 @@ quests and a handful of commands. A focused, server-friendly alternative to FTB 
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cMTGE9QCja)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
-Current version: **0.7.1** — see the [changelog](CHANGELOG.md).
+Current version: **0.7.2** (beta) — see the [changelog](CHANGELOG.md).
 
 **Documentation:** the [wiki](https://github.com/ErikEdits/JustQuests/wiki) explains every command, quest
 field and setting, with examples.
@@ -216,6 +216,7 @@ Operator commands (permission level 2, or the node from [Permissions](#permissio
 | Command | What it does |
 |---|---|
 | `/quest reload` | Reload custom quests and `settings.json` |
+| `/quest check [page]` | The problems in the quest files (operators are also told when they join and after a reload that brings new ones) |
 | `/quest fields` | Write the fields a quest doesn't have yet into the quest files now, as `null` (see [Quest files after an update](#quest-files-after-an-update)) |
 | `/quest mainquests on\|off` | Show or hide the built-in quests |
 | `/quest difficulty [easy\|normal\|hard]` | Difficulty of generated quests |
@@ -239,6 +240,12 @@ it names no `category`, the folder is its category ("mining"; the quest book sho
 resource pack can translate it with the key `justquests.category.mining`). Deeper folders only sort
 the files - the first folder is the category. The same works for keys like `"mining/iron"` in
 `custom-quests.json` and for sub-folders of the plugin's `quests/` folder.
+
+**Category icons, names and order.** A pack gives its categories an item as icon, a name per
+language and a place in the book with `data/<namespace>/justquests/categories.json`, or a
+`"categories"` section in `custom-quests.json` and the files of the `quests/` folder:
+`{ "technology": { "icon": "minecraft:redstone", "name": { "en_us": "Technology", "de_de": "Technik" }, "sort": 1 } }`.
+Every part is optional; lower `sort` comes first. The plugin's menu uses them too.
 
 **More quest files: the `quests/` folder.** Next to `custom-quests.json`, the folder
 `<world>/justquests/quests/` (on the plugin `plugins/JustQuests/quests/`) takes as many `.json`

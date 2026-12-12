@@ -68,6 +68,7 @@ public final class Badges {
 
     /** Reads every datapack badge and pack.json; called when the quests are (re)loaded. */
     public static void load(ResourceManager resources) {
+        categories(resources);
         Map<ResourceLocation, Badge> loaded = new HashMap<>();
         Map<String, JsonObject> packInfo = new HashMap<>();
         for (ResourceLocation file : resources.listResources("justquests/badges", p -> p.endsWith(".json"))) {
@@ -96,6 +97,31 @@ public final class Badges {
         packs = packInfo;
         JustQuests.LOG.info("Loaded {} badge(s)", loaded.size());
         com.erikedits.justquests.discord.DiscordLink.requestBadges();
+    }
+
+    /**
+     * 0.7.2 (#21): data/&lt;namespace&gt;/justquests/categories.json of every datapack namespace, the icons, names
+     * and order of the categories (a later namespace wins).
+     */
+    private static void categories(ResourceManager resources) {
+        com.erikedits.justquests.data.Categories.beginDatapack();
+        for (String ns : new java.util.TreeSet<>(resources.getNamespaces())) {
+            ResourceLocation file = ResourceLocation.tryParse(ns + ":justquests/categories.json");
+            if (file == null || !resources.hasResource(file)) continue;
+            try (Reader in = new java.io.InputStreamReader(resources.getResource(file).getInputStream(), java.nio.charset.StandardCharsets.UTF_8)) {
+                com.erikedits.justquests.data.Categories.readDatapack(ns + ":justquests/categories.json", new JsonParser().parse(in));
+            } catch (Exception e) {
+                com.erikedits.justquests.data.QuestCheck.error(ns + ":justquests/categories.json could not be read: " + e.getMessage());
+            }
+        }
+        com.erikedits.justquests.data.Categories.endDatapack();
+    }
+
+    /** 0.7.2: the .json files of a datapack folder ("ns:folder/x.json"), for the files Minecraft could not read. */
+    public static java.util.List<String> jsonFiles(ResourceManager resources, String folder) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (ResourceLocation id : resources.listResources(folder, p -> p.endsWith(".json"))) out.add(id.toString());
+        return out;
     }
 
     /** The badges and the "pack" section of a world's custom-quests.json. */

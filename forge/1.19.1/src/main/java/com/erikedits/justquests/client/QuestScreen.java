@@ -238,7 +238,8 @@ public class QuestScreen extends Screen {
         if (selected != null && !all.containsKey(selected)) selected = null;
         List<Map.Entry<ResourceLocation, Quest>> sorted = new ArrayList<>(all.entrySet());
         sorted.sort(Comparator
-            .comparing((Map.Entry<ResourceLocation, Quest> e) -> e.getValue().category(), String.CASE_INSENSITIVE_ORDER)
+            .comparingInt((Map.Entry<ResourceLocation, Quest> e) -> QuestIcons.categorySort(e.getValue().category()))
+            .thenComparing(e -> e.getValue().category(), String.CASE_INSENSITIVE_ORDER)
             .thenComparingInt(e -> e.getValue().sort())
             .thenComparing(e -> e.getKey().toString()));
 
@@ -520,7 +521,9 @@ public class QuestScreen extends Screen {
         int x = listX();
         boolean folded = query.isBlank() && ClientSettings.folded.contains(e.fold());
         if (theme.has("quest_book/rows/header")) blit(g, "quest_book/rows/header", x, y, ROW_W, ROW_H);
-        blit(g, e.icon(), x + 1, y, 16, 16);
+        if (e.fold() == null || !e.fold().startsWith("category:") || !categoryItem(g, e.fold().substring(9), x + 1, y)) {
+            blit(g, e.icon(), x + 1, y, 16, 16);
+        }
         text(g, fit(e.header(), ROW_W - 58), x + 20, y + 4, GROUP, true);
         text(g, e.count(), x + ROW_W - 13 - width(e.count()), y + 4, GROUP_COUNT, true);
         if (query.isBlank()) arrow(g, x + ROW_W - 9, y + 5, folded, hover ? GROUP : GROUP_COUNT);
@@ -958,6 +961,15 @@ public class QuestScreen extends Screen {
     }
 
     /** A badge's picture: textures/gui/badges/<ns>/<path>.png of a resource pack or the mod, else its item, else its sign. */
+    /** 0.7.2 (#21): a category's item from the server's categories.json, unless a resource pack has a picture for it. */
+    private boolean categoryItem(GuiGraphics g, String category, int x, int y) {
+        if (theme.has("icons/categories/" + category.toLowerCase(Locale.ROOT))) return false;
+        net.minecraft.world.item.ItemStack stack = QuestIcons.categoryItem(category);
+        if (stack.isEmpty()) return false;
+        g.renderItem(stack, x, y);
+        return true;
+    }
+
     private void badgeIcon(GuiGraphics g, ResourceLocation id, com.erikedits.justquests.data.Badge b, int x, int y) {
         String tex = "badges/" + id.getNamespace() + "/" + id.getPath();
         if (theme.has(tex)) {
@@ -1004,7 +1016,7 @@ public class QuestScreen extends Screen {
         dy += 12;
 
         // per-category grid: icon + done/total, three to a row
-        Map<String, int[]> cats = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        Map<String, int[]> cats = new TreeMap<>(Comparator.comparingInt(QuestIcons::categorySort).thenComparing(String.CASE_INSENSITIVE_ORDER));
         all.forEach((id, q) -> {
             int[] c = cats.computeIfAbsent(q.category(), k -> new int[2]);
             c[1]++;
@@ -1020,7 +1032,7 @@ public class QuestScreen extends Screen {
                 break;
             }
             int cx = dx + col * cellW;
-            blit(g, QuestIcons.categoryIcon(c.getKey()), cx, dy, 16, 16);
+            if (!categoryItem(g, c.getKey(), cx, dy)) blit(g, QuestIcons.categoryIcon(c.getKey()), cx, dy, 16, 16);
             text(g, c.getValue()[0] + "/" + c.getValue()[1], cx + 18, dy + 4, c.getValue()[0] == c.getValue()[1] ? GOOD : TEXT);
             if (in(mouseX, mouseY, cx, dy, cellW, 16)) hovered = QuestIcons.categoryName(c.getKey());
             shown++;

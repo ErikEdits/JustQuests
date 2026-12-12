@@ -165,6 +165,11 @@ public class QuestCommand {
             .then(Commands.literal("fields")
                 .requires(Perms.admin("fields"))
                 .executes(QuestCommand::fields))
+            .then(Commands.literal("check")
+                .requires(Perms.admin("check"))
+                .executes(ctx -> check(ctx, 1))
+                .then(Commands.argument("page", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1))
+                    .executes(ctx -> check(ctx, com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(ctx, "page")))))
             .then(Commands.literal("reroll")
                 .requires(Perms.admin("reroll"))
                 .executes(QuestCommand::reroll))
@@ -252,7 +257,7 @@ public class QuestCommand {
             .filter(e -> category == null || e.getValue().category().equalsIgnoreCase(category))
             .filter(e -> viewer == null || Perms.quest(viewer, e.getValue()))
             .sorted(Comparator
-                .comparing((Map.Entry<ResourceLocation, Quest> e) -> e.getValue().category(), String.CASE_INSENSITIVE_ORDER)
+                .comparing((Map.Entry<ResourceLocation, Quest> e) -> e.getValue().category(), com.erikedits.justquests.data.Categories.ORDER)
                 .thenComparingInt(e -> e.getValue().sort())
                 .thenComparing(e -> e.getKey().toString()))
             .toList();
@@ -334,7 +339,7 @@ public class QuestCommand {
             src.sendSuccess(() -> Msg.tr("justquests.list.none"), false);
             return 0;
         }
-        Map<String, Integer> counts = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        Map<String, Integer> counts = new TreeMap<>(com.erikedits.justquests.data.Categories.ORDER);
         for (Quest q : quests.values()) {
             counts.merge(q.category(), 1, Integer::sum);
         }
@@ -361,7 +366,7 @@ public class QuestCommand {
         src.sendSuccess(() -> Msg.tr("justquests.stats.active", active), false);
 
         if (data != null && !data.completed.isEmpty()) {
-            Map<String, Integer> byCat = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+            Map<String, Integer> byCat = new TreeMap<>(com.erikedits.justquests.data.Categories.ORDER);
             for (ResourceLocation id : data.completed.keySet()) {
                 Quest q = QuestManager.INSTANCE.get(id);
                 if (q != null) byCat.merge(q.category(), 1, Integer::sum);
@@ -731,6 +736,34 @@ public class QuestCommand {
     private static Component rewardTag(PlayerQuestData data, ResourceLocation id) {
         return data != null && data.isClaimable(id)
             ? Msg.lit(" ").append(com.erikedits.justquests.progress.QuestProgressService.claimButton(id)) : Msg.empty();
+    }
+
+    // ---- 0.7.2: the problems of the quest files, in the game ----
+
+    private static final int CHECK_PAGE = 8;
+
+    /** /quest check [page]: what the checks of the quest files found since they were last read, 8 to a page. */
+    private static int check(CommandContext<CommandSourceStack> ctx, int page) {
+        java.util.List<String> all = com.erikedits.justquests.data.QuestCheck.problems();
+        CommandSourceStack src = ctx.getSource();
+        if (all.isEmpty()) {
+            say(src, Msg.tr("justquests.check.none"));
+            return 0;
+        }
+        int pages = (all.size() + CHECK_PAGE - 1) / CHECK_PAGE;
+        int p = Math.max(1, Math.min(page, pages));
+        say(src, Msg.tr("justquests.check.header", all.size(), p, pages));
+        for (String line : all.subList((p - 1) * CHECK_PAGE, Math.min(all.size(), p * CHECK_PAGE))) say(src, Msg.lit("\u00a77- " + line));
+        if (p < pages) say(src, Msg.button(Msg.tr("justquests.check.next"), "/quest check " + (p + 1), Msg.tr("justquests.check.next_hover")));
+        return all.size();
+    }
+
+    /** An operator joins, or a reload brought new problems: one line with a button that lists them. */
+    public static void checkNotice(net.minecraft.server.level.ServerPlayer player) {
+        int n = com.erikedits.justquests.data.QuestCheck.problems().size();
+        if (n == 0 || !Perms.check(player, "justquests.admin.check", true)) return;
+        player.sendSystemMessage(Msg.tr("justquests.check.notice", n).append(Msg.lit(" "))
+            .append(Msg.button(Msg.tr("justquests.check.show"), "/quest check", Msg.tr("justquests.check.show_hover"))));
     }
 
     private static void say(CommandSourceStack src, Component msg) {

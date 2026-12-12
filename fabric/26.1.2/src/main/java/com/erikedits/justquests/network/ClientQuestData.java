@@ -51,6 +51,12 @@ public final class ClientQuestData {
     /** The JustQuests Discord link: whether the server allows it, the linked user (null: not linked), the invite. */
     public record Discord(boolean enabled, String user, String invite) {}
     private static Discord discord = new Discord(false, null, "");
+    /** 0.7.2 (#21): the categories' icons, names and order from the server's categories.json (full sync). */
+    private static JsonObject categories = new JsonObject();
+
+    public static JsonObject categories() {
+        return categories;
+    }
 
     /** Called on the client when a sync packet arrives. */
     public static void accept(String json) {
@@ -84,6 +90,7 @@ public final class ClientQuestData {
                     }
                 }
                 badges = b;
+                categories = root.has("categories") && root.get("categories").isJsonObject() ? root.getAsJsonObject("categories") : new JsonObject();
             }
             if (root.has("autoAccept")) autoAccept = root.get("autoAccept").getAsBoolean();
             if (root.has("progress")) {
@@ -151,6 +158,7 @@ public final class ClientQuestData {
         rank = null;
         badges = Collections.emptyMap();
         discord = new Discord(false, null, "");
+        categories = new JsonObject();
         activeOrder.clear();
         version++;
         syncs++;

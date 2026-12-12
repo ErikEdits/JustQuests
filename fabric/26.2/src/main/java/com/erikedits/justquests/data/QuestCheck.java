@@ -23,6 +23,7 @@ import java.util.Set;
  * a tag without "#" and a group with one goal - all of it was silent, and its quests never unlocked.
  * {@link #parse} reads one quest and checks what the file alone can tell; {@link #report} checks what needs every
  * quest (requires) and the tags (the hints for unknown items), once the datapacks and the custom quests are read.
+ * 0.7.2: every problem is also kept for /quest check, so a pack maker sees them in the game, not only in the log.
  */
 public final class QuestCheck {
     private QuestCheck() {}
@@ -31,11 +32,20 @@ public final class QuestCheck {
     private static final List<String> QUEST_FIELDS = List.of("title", "description", "category", "mode", "requires",
         "repeatable", "cooldown_hours", "sort", "objectives", "rewards", "icon", "permission", "team", "requires_min",
         "reset_on_death", "auto_accept", "count_earlier");
+    /** The fields of a category in categories.json (0.7.2). */
+    private static final List<String> CATEGORY_FIELDS = List.of("icon", "name", "sort");
 
     /** The unknown items of the datapack quests and of the custom quests (what -> items), for {@link #report}. */
     private static final Map<String, List<String>> ITEMS = new LinkedHashMap<>(), CUSTOM_ITEMS = new LinkedHashMap<>();
     /** Ids of quests that could not be read, so a quest that requires one is told why it waits. */
     private static final Set<String> FAILED = new HashSet<>(), CUSTOM_FAILED = new HashSet<>();
+    /** 0.7.2: what was said about the datapacks, the custom quest files and the checks across them, for /quest check. */
+    private static final List<String> SAID = new ArrayList<>(), CUSTOM_SAID = new ArrayList<>(), REPORT_SAID = new ArrayList<>();
+    /** Where {@link #warn} and {@link #error} put their line. */
+    private static List<String> sink = SAID;
+    /** The problems the operators online were last told about, and whether a check ran since. */
+    private static List<String> told = new ArrayList<>();
+    private static boolean reported;
     private static boolean custom;
     private static volatile boolean pending;
 
@@ -44,6 +54,41 @@ public final class QuestCheck {
         custom = customQuests;
         (custom ? CUSTOM_ITEMS : ITEMS).clear();
         (custom ? CUSTOM_FAILED : FAILED).clear();
+        sink = custom ? CUSTOM_SAID : SAID;
+        sink.clear();
+    }
+
+    /** 0.7.2: a problem with a quest file: in the log as a warning, and in /quest check. */
+    public static synchronized void warn(String text) {
+        JustQuests.LOG.warn("{}", text);
+        sink.add(text);
+    }
+
+    /** A problem that keeps a quest or a file out: in the log as an error, and in /quest check. */
+    public static synchronized void error(String text) {
+        JustQuests.LOG.error("{}", text);
+        sink.add(text);
+    }
+
+    /** Every problem since the quest files were last read: the datapacks, the custom quest files, then the checks across them. */
+    public static synchronized List<String> problems() {
+        List<String> all = new ArrayList<>(SAID);
+        all.addAll(CUSTOM_SAID);
+        all.addAll(REPORT_SAID);
+        return all;
+    }
+
+    /**
+     * True once after a check whose problems differ from the ones the operators online were last told about (and
+     * there are some): the server then tells them, so a pack maker sees what a /reload or a saved file brought.
+     */
+    public static synchronized boolean takeChanged() {
+        if (!reported) return false;
+        reported = false;
+        List<String> now = problems();
+        if (now.equals(told)) return false;
+        told = now;
+        return !now.isEmpty();
     }
 
     /** The datapack quests are read: {@link #report} runs on the next server tick, when the tags are there too. */
@@ -69,7 +114,7 @@ public final class QuestCheck {
         } catch (RuntimeException e) {
             // an unknown goal type, an id with a character ids can't have: the quest, never the datapacks
             (custom ? CUSTOM_FAILED : FAILED).add(id);
-            JustQuests.LOG.error("{} could not be loaded: {}", what, e.getMessage());
+            error(what + " could not be loaded: " + e.getMessage());
             return Optional.empty();
         } finally {
             ItemMatcher.FOUND.remove();
@@ -78,10 +123,10 @@ public final class QuestCheck {
             // without any of its goals the "rest" would be skipped anyway: one clear line instead of two
             if (!quest.isPresent() || quest.get().objectives().isEmpty() && hasGoals(json)) {
                 (custom ? CUSTOM_FAILED : FAILED).add(id);
-                JustQuests.LOG.error("{} could not be loaded: {}", what, error[0]);
+                error(what + " could not be loaded: " + error[0]);
                 return Optional.empty();
             }
-            JustQuests.LOG.warn("{}: a part of it could not be read and is left out, the rest is loaded - fix it in the file: {}", what, error[0]);
+            warn(what + ": a part of it could not be read and is left out, the rest is loaded - fix it in the file: " + error[0]);
         }
         if (!unknown.isEmpty()) (custom ? CUSTOM_ITEMS : ITEMS).put(what, unknown);
         if (json.isJsonObject()) fields(what, json.getAsJsonObject());
@@ -117,10 +162,9 @@ public final class QuestCheck {
         if (bad.isEmpty()) return;
         String rule = "only a-z, 0-9 and / . _ - with one :";
         if (quest.requires().isEmpty()) {
-            JustQuests.LOG.warn("{}: requires {} - not a quest id ({}), so none of its requires are read and the quest is open from the start",
-                what, bad, rule);
+            warn(what + ": requires " + bad + " - not a quest id (" + rule + "), so none of its requires are read and the quest is open from the start");
         } else {
-            for (String b : bad) JustQuests.LOG.warn("{}: requires \"{}\" is not a quest id ({}) and is left out", what, b, rule);
+            for (String b : bad) warn(what + ": requires \"" + b + "\" is not a quest id (" + rule + ") and is left out");
         }
     }
 
@@ -181,7 +225,7 @@ public final class QuestCheck {
             String key = e.getKey();
             if (key.startsWith("_") || known.contains(key)) continue;
             String near = nearest(key, known, false);
-            JustQuests.LOG.warn("{}: unknown field \"{}\" is ignored{}", what, key, near == null ? "" : " - did you mean \"" + near + "\"?");
+            warn(what + ": unknown field \"" + key + "\" is ignored" + (near == null ? "" : " - did you mean \"" + near + "\"?"));
         }
     }
 
@@ -190,7 +234,31 @@ public final class QuestCheck {
         String icon = quest.icon().get();
         String id = icon.split("[\\[{]", 2)[0].trim();
         if (!id.isEmpty() && !ItemMatcher.known(id)) {
-            JustQuests.LOG.warn("{}: icon \"{}\" is not an item (is its mod installed?), so the book can't show it", what, icon);
+            warn(what + ": icon \"" + icon + "\" is not an item (is its mod installed?), so the book can't show it");
+        }
+    }
+
+    /** 0.7.2: one category of a categories file (Categories): its fields, its icon, its sort and its name. */
+    static void category(String what, JsonObject def) {
+        unknownKeys(what, def, CATEGORY_FIELDS);
+        JsonElement icon = def.get("icon");
+        if (icon != null) {
+            if (!icon.isJsonPrimitive()) {
+                warn(what + ": icon must be an item id like \"minecraft:redstone\"");
+            } else {
+                String id = icon.getAsString().split("[\\[{]", 2)[0].trim();
+                if (!id.isEmpty() && !ItemMatcher.known(id)) {
+                    warn(what + ": icon \"" + icon.getAsString() + "\" is not an item (is its mod installed?), so the book shows the category's picture");
+                }
+            }
+        }
+        JsonElement sort = def.get("sort");
+        if (sort != null && !(sort.isJsonPrimitive() && sort.getAsJsonPrimitive().isNumber())) {
+            warn(what + ": sort must be a number (lower comes first in the quest book)");
+        }
+        JsonElement name = def.get("name");
+        if (name != null && !(name.isJsonPrimitive() || name.isJsonObject())) {
+            warn(what + ": name must be a text, or the texts per language like {\"en_us\": \"Technology\", \"de_de\": \"Technik\"}");
         }
     }
 
@@ -200,8 +268,8 @@ public final class QuestCheck {
         for (String g : quest.groups()) if (!g.isEmpty()) count.merge(g, 1, Integer::sum);
         for (Map.Entry<String, Integer> e : count.entrySet()) {
             if (e.getValue() > 1) continue;
-            JustQuests.LOG.warn("{}: group \"{}\" has only one goal - the goals of a group are alternatives (one of them is enough),"
-                + " so this one is needed like any other goal. Is the group's name misspelled?", what, e.getKey());
+            warn(what + ": group \"" + e.getKey() + "\" has only one goal - the goals of a group are alternatives (one of them is enough),"
+                + " so this one is needed like any other goal. Is the group's name misspelled?");
         }
     }
 
@@ -212,6 +280,18 @@ public final class QuestCheck {
      */
     public static synchronized void report() {
         pending = false;
+        REPORT_SAID.clear();
+        List<String> before = sink;
+        sink = REPORT_SAID;
+        try {
+            crossChecks();
+        } finally {
+            sink = before;
+            reported = true;
+        }
+    }
+
+    private static void crossChecks() {
         Map<String, Quest> visible = new HashMap<>();
         for (var e : QuestManager.INSTANCE.getQuests().entrySet()) visible.put(e.getKey().toString(), e.getValue());
         Set<String> loaded = new HashSet<>();
@@ -235,14 +315,23 @@ public final class QuestCheck {
                     String near = nearest(req, names, true);
                     why = "does not exist" + (near == null ? "" : " - did you mean " + near + "?");
                 }
-                JustQuests.LOG.warn("Quest {} requires {}, which {}", e.getKey(), req, why);
+                warn("Quest " + e.getKey() + " requires " + req + ", which " + why);
             }
             if (!missing.isEmpty() && quest.requires().size() - missing.size() < quest.needed()) {
-                JustQuests.LOG.warn("Quest {} can never be unlocked until that is fixed", e.getKey());
+                warn("Quest " + e.getKey() + " can never be unlocked until that is fixed");
             }
         }
         items(ITEMS);
         items(CUSTOM_ITEMS);
+        // 0.7.2: a category of categories.json no quest has - its icon, name and order do nothing
+        Set<String> used = new HashSet<>();
+        for (Quest q : visible.values()) used.add(q.category());
+        for (Map.Entry<String, Categories.Def> c : Categories.all().entrySet()) {
+            if (used.contains(c.getKey())) continue;
+            String near = nearest(c.getKey(), used, false);
+            warn("Category " + c.getKey() + " (" + c.getValue().where + ") has no quests" + (near == null ? "." : " - did you mean \"" + near + "\"?")
+                + " Its icon, name and sort do nothing until a quest has \"category\": \"" + c.getKey() + "\".");
+        }
     }
 
     private static void items(Map<String, List<String>> found) {
@@ -251,7 +340,7 @@ public final class QuestCheck {
                 String hint = "";
                 if (isTag(item)) hint = " - #" + item + " is an item tag: write \"#" + item + "\"";
                 else if (ItemMatcher.fluid(item)) hint = " - " + item + " is a fluid, not an item (the JustQuests Create Addon counts fluids from its mixer with \"fluid\")";
-                JustQuests.LOG.warn("{}: unknown item {} (is its mod installed?) - goals with it never count{}", e.getKey(), item, hint);
+                warn(e.getKey() + ": unknown item " + item + " (is its mod installed?) - goals with it never count" + hint);
             }
         }
     }

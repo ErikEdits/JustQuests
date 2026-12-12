@@ -55,7 +55,11 @@ public final class CustomQuestLoader {
     public static void tickCheck() {
         if (file == null) return;
         // 0.7.1: the checks after a datapack reload, once its tags are bound too
-        if (com.erikedits.justquests.data.QuestCheck.pending()) com.erikedits.justquests.data.QuestCheck.report();
+        if (com.erikedits.justquests.data.QuestCheck.pending()) {
+            com.erikedits.justquests.data.QuestCheck.report();
+            // 0.7.2: a /reload changes the datapack quests and categories: the quest books get the new list
+            if (server != null) com.erikedits.justquests.network.QuestNetwork.syncAll(server);
+        }
         try {
             long m = stamp();
             if (m != lastModified) {
@@ -65,6 +69,12 @@ public final class CustomQuestLoader {
             }
         } catch (Exception ignored) {
             // transient FS error; try again next tick
+        }
+        // 0.7.2: the operators online hear about new problems after a /reload or a saved quest file
+        if (server != null && com.erikedits.justquests.data.QuestCheck.takeChanged()) {
+            for (net.minecraft.server.level.ServerPlayer p : server.getPlayerList().getPlayers()) {
+                com.erikedits.justquests.commands.QuestCommand.checkNotice(p);
+            }
         }
     }
 
@@ -84,6 +94,7 @@ public final class CustomQuestLoader {
     /** Parses the custom files and pushes the result into the QuestManager. */
     public static void load() {
         com.erikedits.justquests.data.QuestCheck.begin(true);
+        com.erikedits.justquests.data.Categories.beginCustom();
         Map<Identifier, Quest> custom = new HashMap<>();
         Map<Identifier, com.erikedits.justquests.data.Badge> badges = new HashMap<>();
         JsonObject pack = null;
@@ -97,7 +108,7 @@ public final class CustomQuestLoader {
                 JsonElement root = JsonParser.parseString(Files.readString(file));
                 if (root.isJsonObject()) pack = readFile(root.getAsJsonObject(), "custom-quests.json", custom, badges);
             } catch (Exception e) {
-                JustQuests.LOG.error("Could not read custom-quests.json", e);
+                com.erikedits.justquests.data.QuestCheck.error("custom-quests.json could not be read: " + e.getMessage());
             }
         }
         // 0.6.0: the quests folder, sorted so the same files always give the same result
@@ -124,12 +135,13 @@ public final class CustomQuestLoader {
                         if (own != null) pack = own;
                     }
                 } catch (Exception e) {
-                    JustQuests.LOG.error("Could not read quests/{}: {}", rel, e.getMessage());
+                    com.erikedits.justquests.data.QuestCheck.error("quests/" + rel + " could not be read: " + e.getMessage());
                 }
             }
         }
         QuestManager.INSTANCE.setCustomQuests(custom);
         // 0.7.1: requires naming quests that aren't there, unknown items - now that every quest is known
+        com.erikedits.justquests.data.Categories.endCustom();
         com.erikedits.justquests.data.QuestCheck.report();
         com.erikedits.justquests.badge.Badges.setCustom(badges, pack);
         JustQuests.LOG.info("Loaded {} custom quest(s)", custom.size());
@@ -165,6 +177,11 @@ public final class CustomQuestLoader {
                 readBadges(e.getValue().getAsJsonObject(), badges);
                 continue;
             }
+            // 0.7.2 (#21): "categories": { "technology": { "icon": "minecraft:redstone", "name": ..., "sort": 1 } }
+            if (key.equals("categories") && e.getValue().isJsonObject() && !e.getValue().getAsJsonObject().has("objectives")) {
+                com.erikedits.justquests.data.Categories.readCustom(where, e.getValue());
+                continue;
+            }
             // what the JustQuests Discord needs to know to make the badges roles (pack.json in a datapack)
             if (key.equals("pack") && e.getValue().isJsonObject()) {
                 pack = e.getValue().getAsJsonObject();
@@ -187,14 +204,14 @@ public final class CustomQuestLoader {
                 .ifPresent(q -> {
                     String problem = com.erikedits.justquests.data.QuestManager.problem(q, obj);
                     if (problem != null) {
-                        JustQuests.LOG.warn("Custom quest {} ({}) {} - skipping", key, where, problem);
+                        com.erikedits.justquests.data.QuestCheck.warn("Custom quest " + key + " (" + where + ") " + problem + " - skipping");
                         return;
                     }
-                    if (custom.containsKey(id)) JustQuests.LOG.warn("Custom quest {} is in more than one file, {} wins", id, where);
+                    if (custom.containsKey(id)) com.erikedits.justquests.data.QuestCheck.warn("Custom quest " + id + " is in more than one file, " + where + " wins");
                     custom.put(id, q.withFolderCategory(id.getPath()));
                 });
         } catch (Exception ex) {
-            JustQuests.LOG.error("Custom quest {} ({}) failed: {}", key, where, ex.getMessage());
+            com.erikedits.justquests.data.QuestCheck.error("Custom quest " + key + " (" + where + ") could not be loaded: " + ex.getMessage());
         }
     }
 
@@ -222,7 +239,7 @@ public final class CustomQuestLoader {
 
     private static final String TEMPLATE = """
         {
-          "_help": "Add your own quests here. Each key is the quest id (a bare name becomes justquests:<name>, or use a full namespace:path). More quest files can go into the quests folder next to this file (sub-folders too, any names): a file in this form is read like this one, a file that is a single quest (with objectives at the top) gets its path as id. Keys starting with _ are ignored: the two _example quests below only show how a quest looks - copy one and take the _ away to use it. Slots with no objectives are skipped, so you can leave blank slots. Custom quests override datapack quests with the same id. The file reloads automatically when you save it. Objective types: collect_item, kill_mob, place_block, mine_block, craft_item, smelt_item, consume_item (item is optional: without one anything eaten or drunk counts), enchant_item, use_item, have_item (the player holds that many in the inventory, wherever they came from), anvil_item (results taken out of an anvil: item checks the result, with the item in the right slot), grindstone_item (results taken out of a grindstone; disenchant: true counts only when enchantments come off), tame_animal, breed_animal, gain_advancement, visit_dimension, reach_level, reach_location, submit_item (hand items in: the Hand in link in the quest book or /quest submit takes them), fish_item (item is optional), trade_villager (item and profession are optional, minecraft:wandering_trader works too), brew_potion (potion like minecraft:swiftness, its long and strong forms count too, and item are optional), stat (a statistic of the statistics screen like minecraft:jump; distances count in blocks, times in minutes; only what happens after taking the quest counts), interact_entity (entity, item held is optional), use_block (block, item held is optional), find_structure (structure: an id or #tag) and find_biome (biome: an id or #tag; for both a count above 1 means that many different ones). With Farmer's Delight also cut_item (on a cutting board; item and tool are optional), cook_item (item and via: cooking_pot, skillet, stove or feast are optional; pot meals and cutting board results count for craft_item too) and rich_soil (organic compost the player put down turns into rich soil). An objective may also set group (objectives with the same group are alternatives, one of them is enough) and label (the goal text to show instead of the generated one, a string or a per-language map). Reward types: give_item, command, loot_table, xp, effect, message, title, choice (the player picks one of its options when claiming). A quest may also set requires (a list of quest ids that must be completed first), repeatable (true/false), cooldown_hours (wait time before a repeatable quest can be taken again), icon (an item id shown in the quest book; picked from the first goal when left out; it may carry properties the way /give writes them, such as minecraft:potion[minecraft:potion_contents={potion:'minecraft:swiftness'}]), permission (a permission node: only players who have it see the quest), team (true: one quest for the player's whole team, see /quest team), requires_min (only this many of requires must be done first, e.g. any 12 of 16) reset_on_death (true: the progress goes back to zero when the player dies) and auto_accept (false: the quest is never accepted by itself, only with its Accept button). Item fields accept an id, a #tag, or an object like {\\"id\\": \\"minecraft:diamond_sword\\", \\"enchantments\\": {\\"minecraft:sharpness\\": 2}} (also \\"potion\\" and \\"name\\"). Block and mob fields accept an id or a #tag. craft_item also counts the stonecutter, smithing table, loom and cartography table. enchant_item may set via: table (the default), anvil or any. An objective with \\"distinct\\": true counts every kind of item, block or mob only once (eat 10 different foods). title and description can be a plain string OR a per-language map like {\\"en_us\\": \\"...\\", \\"de_de\\": \\"...\\"} - each player sees their own language, with English as fallback. Item, mob and block names in the goal line are translated automatically. See https://github.com/ErikEdits/JustQuests",
+          "_help": "Add your own quests here. Each key is the quest id (a bare name becomes justquests:<name>, or use a full namespace:path). More quest files can go into the quests folder next to this file (sub-folders too, any names): a file in this form is read like this one, a file that is a single quest (with objectives at the top) gets its path as id. Keys starting with _ are ignored: the two _example quests below only show how a quest looks - copy one and take the _ away to use it. Slots with no objectives are skipped, so you can leave blank slots. Custom quests override datapack quests with the same id. The file reloads automatically when you save it. Objective types: collect_item, kill_mob, place_block, mine_block, craft_item, smelt_item, consume_item (item is optional: without one anything eaten or drunk counts), enchant_item, use_item, have_item (the player holds that many in the inventory, wherever they came from), anvil_item (results taken out of an anvil: item checks the result, with the item in the right slot), grindstone_item (results taken out of a grindstone; disenchant: true counts only when enchantments come off), tame_animal, breed_animal, gain_advancement, visit_dimension, reach_level, reach_location, submit_item (hand items in: the Hand in link in the quest book or /quest submit takes them), fish_item (item is optional), trade_villager (item and profession are optional, minecraft:wandering_trader works too), brew_potion (potion like minecraft:swiftness, its long and strong forms count too, and item are optional), stat (a statistic of the statistics screen like minecraft:jump; distances count in blocks, times in minutes; only what happens after taking the quest counts), interact_entity (entity, item held is optional), use_block (block, item held is optional), find_structure (structure: an id or #tag) and find_biome (biome: an id or #tag; for both a count above 1 means that many different ones). With Farmer's Delight also cut_item (on a cutting board; item and tool are optional), cook_item (item and via: cooking_pot, skillet, stove or feast are optional; pot meals and cutting board results count for craft_item too) and rich_soil (organic compost the player put down turns into rich soil). An objective may also set group (objectives with the same group are alternatives, one of them is enough) and label (the goal text to show instead of the generated one, a string or a per-language map). Reward types: give_item, command, loot_table, xp, effect, message, title, choice (the player picks one of its options when claiming). A quest may also set requires (a list of quest ids that must be completed first), repeatable (true/false), cooldown_hours (wait time before a repeatable quest can be taken again), icon (an item id shown in the quest book; picked from the first goal when left out; it may carry properties the way /give writes them, such as minecraft:potion[minecraft:potion_contents={potion:'minecraft:swiftness'}]), permission (a permission node: only players who have it see the quest), team (true: one quest for the player's whole team, see /quest team), requires_min (only this many of requires must be done first, e.g. any 12 of 16) reset_on_death (true: the progress goes back to zero when the player dies) and auto_accept (false: the quest is never accepted by itself, only with its Accept button). Item fields accept an id, a #tag, or an object like {\\"id\\": \\"minecraft:diamond_sword\\", \\"enchantments\\": {\\"minecraft:sharpness\\": 2}} (also \\"potion\\" and \\"name\\"). Block and mob fields accept an id or a #tag. craft_item also counts the stonecutter, smithing table, loom and cartography table. enchant_item may set via: table (the default), anvil or any. An objective with \\"distinct\\": true counts every kind of item, block or mob only once (eat 10 different foods). title and description can be a plain string OR a per-language map like {\\"en_us\\": \\"...\\", \\"de_de\\": \\"...\\"} - each player sees their own language, with English as fallback. Item, mob and block names in the goal line are translated automatically. A \\"categories\\" section next to the quests gives categories an item as icon, a name and an order: {\\"technology\\": {\\"icon\\": \\"minecraft:redstone\\", \\"name\\": \\"Technology\\", \\"sort\\": 1}} (a datapack has them in data/<namespace>/justquests/categories.json). See https://github.com/ErikEdits/JustQuests",
           "_example_quest": {
             "title": "My First Custom Quest",
             "description": "Gather 10 dirt, get a diamond.",

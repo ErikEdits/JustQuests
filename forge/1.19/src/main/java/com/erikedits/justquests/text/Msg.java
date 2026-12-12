@@ -47,6 +47,8 @@ public final class Msg {
 
     /** A category: translated for the bundled categories, the id itself for pack-defined ones. */
     public static MutableComponent category(String category) {
+        String named = com.erikedits.justquests.data.Categories.name(category, null);   // 0.7.2: the name a pack gives it
+        if (named != null) return lit(named);
         String key = "justquests.category." + category.toLowerCase(Locale.ROOT);
         if (English.has(key)) return tr(key);
         // a pack's own category (also a datapack folder): "mob_drops" -> "Mob drops", as in the quest book
