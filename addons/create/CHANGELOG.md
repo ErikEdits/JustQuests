@@ -3,6 +3,18 @@
 All notable changes to the JustQuests Create Addon are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.2] - unreleased
+
+### Added
+- **Fluids from the mixer and the press.** `mix_item` and `compact_item` can count a fluid that the
+  basin takes in, such as chocolate or tea: `"fluid": "create:chocolate"` instead of `"item"`, the
+  count in millibuckets (`"count": 1000` is one bucket). A fluid tag works too (`"#c:milk"`), and
+  `"distinct": true` counts each fluid once. The quest book shows it as "0/1000 Mix 1000 mB of
+  Chocolate" with the fluid's bucket as the icon. Before, these goals only saw items, so a quest
+  that asked for a fluid made in a mixer could never be finished.
+- A goal with neither `item` nor `fluid`, with both, or with `fluid` on another machine now says so
+  in the log, and a fluid that no installed mod adds gets a warning.
+
 ## [0.1.1] - 2026-11-13
 
 ### Fixed

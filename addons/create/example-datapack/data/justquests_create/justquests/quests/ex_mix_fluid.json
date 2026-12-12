@@ -1,0 +1,18 @@
+{
+  "title": "Example: mix_item with a fluid",
+  "description": "Mix a bucket (1000 mB) of Chocolate with a Mechanical Mixer over a basin.",
+  "category": "create",
+  "objectives": [
+    {
+      "type": "justquests_create:mix_item",
+      "fluid": "create:chocolate",
+      "count": 1000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "justquests:xp",
+      "amount": 50
+    }
+  ]
+}
