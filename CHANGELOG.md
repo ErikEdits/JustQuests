@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.7.0] - unreleased (alpha)
+## [0.7.0] - 2026-12-12 (alpha)
 
 ### Added
 - **Minecraft 1.17 to 1.20.5 on Fabric and Forge, every version:** Fabric 1.17, 1.17.1, 1.18, 1.18.1, 1.19,
