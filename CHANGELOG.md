@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.7.4] - unreleased
+## [0.7.4] - 2026-12-17
 
 The release of 0.7.0 to 0.7.3 (two alphas, two betas). Before it, the everyday goals (collect, mine, place, craft,
 smelt, enchant, kill, tame, breed, eat, reach a place ...) were played by a real client on the 28 builds that no
