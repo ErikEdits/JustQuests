@@ -3,6 +3,39 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.7.4] - 2026-12-17
+
+The release of 0.7.0 to 0.7.3 (two alphas, two betas). Before it, the everyday goals (collect, mine, place, craft,
+smelt, enchant, kill, tame, breed, eat, reach a place ...) were played by a real client on the 28 builds that no
+test of the 0.7 line had played yet (Fabric 1.20.4 to 26.2, NeoForge 1.21 to 26.1.2), all passed: every one of
+the 61 builds has now been played in the game since 0.7.0. No code changes since 0.7.3.
+Everything new since 0.6.6, in short (the details are in the entries below):
+
+### Added
+- **Fabric and Forge on every Minecraft version from 1.17** (0.7.0): 18 new builds, 61 in all. The quest book, the
+  tracker and the popups now also on 1.17 to 1.19.4, which had only the commands so far.
+- **`/quest check`** (0.7.2): the mistakes in the quest files, in the game, for operators. They are told when they
+  join and when a `/reload` or a saved quest file brings new ones. Permission `justquests.admin.check`.
+- **The log points at mistakes in quest files** (0.7.1): `requires` naming no quest (with "did you mean ...?"),
+  fields JustQuests doesn't know, an `icon` that is no item, an item tag without `#`, a `group` with one goal, and
+  more. `/quest check` shows the same list.
+- **Category icons, names and order** (0.7.2, #21): `categories.json` in a datapack, or a `"categories"` section in
+  the custom quest files, gives a category an item as icon, a name per language and a place in the order, in the
+  quest book, the chat lists and the plugin's menu.
+- **`consume_item` without `item`** (0.7.1): anything eaten or drunk counts, with `"distinct": true` that many
+  different foods and drinks. Also on the server plugin.
+- **For addons: `count_earlier` for their own goals** (0.7.1, `QuestObjective.countsEarlier()` and
+  `earlier(player)`).
+
+### Fixed
+- **On 1.21.2 and newer one broken quest file could stop the server from starting** (0.7.1). Now only that quest is
+  left out and the log says why.
+- **After `/reload` the quest book kept the old datapack quests** until the player joined again (0.7.2).
+- **`reset_on_death` did not reset a `count_earlier` quest that was not taken yet** (0.7.3, #29). Such a quest now
+  counts only what came after the player's last death.
+- Forge 1.17.1, 1.18 and 1.18.1 wrote nothing to the log (0.7.1).
+- A quest that could only be read in part was logged as failed although it was loaded (0.7.1).
+
 ## [0.7.3] - 2026-12-17 (beta)
 
 ### Fixed
