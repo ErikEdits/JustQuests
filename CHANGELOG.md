@@ -3,6 +3,24 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.7.3] - unreleased (beta)
+
+### Fixed
+- **`reset_on_death` did not reset a `count_earlier` quest that was not taken yet** (#29). Such a quest counts what
+  the game's statistics already know (meals eaten, for example), and those numbers stay after a death. Now a death
+  is remembered: a quest with both `count_earlier` and `reset_on_death` counts only what came after the player's last
+  death, in the quest book, when it is taken, and in the server plugin's menu. A quest without `reset_on_death` still
+  counts everything. The numbers of the death are kept in `progress.json` (`deathBase`), on the plugin in the
+  player's file.
+
+### Tested
+- The steps of #29 played by a real client on 12 builds from Fabric 1.17 to 26.3, on all three loaders: a locked
+  quest shows 3/6 apples eaten before, 0/6 after dying, 1/6 after one more; taken, it starts at 1/6, while the same
+  quest without `reset_on_death` counts all 4. Dying with the quest taken still sets it back to zero, and given up and
+  taken again it counts nothing from before the death. `progress.json` keeps the numbers and the mod reads them back.
+- The server plugin on Paper 1.21.11: the same steps in the quest menu and with `/quest progress`, and the player's
+  file keeps the numbers.
+
 ## [0.7.2] - 2026-12-12 (beta)
 
 The first beta of the 0.7 line: the everyday goals were played on every Minecraft version, and two wishes of pack

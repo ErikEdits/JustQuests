@@ -32,6 +32,11 @@ public final class PlayerData {
     public final Map<String, Long> badges = new LinkedHashMap<>();
     /** The badge whose sign stands before the name: an id, "none", or null for the newest. */
     public String shownBadge;
+    /**
+     * count_earlier with reset_on_death (#29): what the statistics counted when the player last died, "goal type
+     * kind" -> times, as in the mod's progress.json. Those quests count only what came after.
+     */
+    public final Map<String, Integer> deathBase = new LinkedHashMap<>();
 
     public boolean isActive(String id) {
         return active.containsKey(id);
@@ -73,7 +78,7 @@ public final class PlayerData {
 
     public boolean isEmpty() {
         return active.isEmpty() && pendingClaim.isEmpty() && completed.isEmpty() && pinned == null && bossbar && autoAccept == null
-            && badges.isEmpty() && shownBadge == null;
+            && badges.isEmpty() && shownBadge == null && deathBase.isEmpty();
     }
 
     public JsonObject toJson() {
@@ -102,6 +107,11 @@ public final class PlayerData {
             o.add("badges", b);
         }
         if (shownBadge != null) o.addProperty("shownBadge", shownBadge);
+        if (!deathBase.isEmpty()) {
+            JsonObject b = new JsonObject();
+            deathBase.forEach(b::addProperty);
+            o.add("deathBase", b);
+        }
         return o;
     }
 
@@ -140,6 +150,15 @@ public final class PlayerData {
             for (Map.Entry<String, JsonElement> e : o.getAsJsonObject("badges").entrySet()) d.badges.put(e.getKey(), e.getValue().getAsLong());
         }
         if (o.has("shownBadge")) d.shownBadge = o.get("shownBadge").getAsString();
+        if (o.has("deathBase") && o.get("deathBase").isJsonObject()) {
+            for (Map.Entry<String, JsonElement> e : o.getAsJsonObject("deathBase").entrySet()) {
+                try {
+                    d.deathBase.put(e.getKey(), e.getValue().getAsInt());
+                } catch (RuntimeException ignored) {
+                    // skip invalid numbers
+                }
+            }
+        }
         return d;
     }
 }

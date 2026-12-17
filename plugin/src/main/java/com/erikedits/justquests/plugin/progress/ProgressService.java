@@ -272,13 +272,15 @@ public final class ProgressService {
 
     /** reset_on_death: the player died, so their quests and their team's with that option start over. */
     public void died(Player player) {
+        // count_earlier quests with reset_on_death (#29) start over too while they are not taken yet
+        boolean remembered = rememberDeath(player);
         PlayerData data = plugin.store().peek(player.getUniqueId());
         List<String> own = data == null ? List.of() : reset(data);
         if (!own.isEmpty()) {
             String lang = Lang.of(player);
             for (String id : own) com.erikedits.justquests.plugin.text.Chat.send(player, Text.tr(lang, "justquests.reset.death", title(id, lang)));
-            plugin.store().markDirty(player.getUniqueId());
         }
+        if (!own.isEmpty() || remembered) plugin.store().markDirty(player.getUniqueId());
         TeamRef team = plugin.teams().of(player.getUniqueId());
         PlayerData teamData = plugin.teams().peek(team);
         List<String> shared = teamData == null ? List.of() : reset(teamData);
@@ -293,6 +295,49 @@ public final class ProgressService {
             }
         }
         if (!own.isEmpty()) plugin.tracker().update(player);
+    }
+
+    /** The type of the eat and drink goals in deathBase's keys, as the mod writes it. */
+    private static final String CONSUME = "justquests:consume_item";
+
+    /**
+     * reset_on_death with count_earlier (#29): remembers what the statistics count when the player dies, for the
+     * goals of those quests, so that they start over even when they are not taken yet. True when it changed.
+     */
+    private boolean rememberDeath(Player player) {
+        PlayerData data = null;
+        boolean changed = false;
+        for (Quest quest : plugin.quests().all().values()) {
+            if (!quest.countEarlier() || !quest.resetOnDeath() || quest.team()) continue;
+            for (Objective o : quest.objectives()) {
+                if (!(o instanceof Objective.Consume c) || c.item() instanceof com.erikedits.justquests.plugin.quest.Matchers.Filtered) continue;
+                for (org.bukkit.Material m : org.bukkit.Material.values()) {
+                    if (m.isLegacy() || !m.isItem() || !c.item().matchesType(m)) continue;
+                    int used;
+                    try {
+                        used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+                    } catch (IllegalArgumentException e) {
+                        continue;
+                    }
+                    if (used <= 0) continue;
+                    if (data == null) data = plugin.store().get(player.getUniqueId());
+                    Integer old = data.deathBase.put(CONSUME + " " + m.getKey(), used);
+                    if (old == null || old != used) changed = true;
+                }
+            }
+        }
+        return changed;
+    }
+
+    /**
+     * How often the player ate or drank the item, as the statistics count it ("Times Used"). A quest with
+     * reset_on_death (#29) counts only what came after the player's last death.
+     */
+    private int used(Player player, Quest quest, org.bukkit.Material m) {
+        int used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+        if (used <= 0 || !quest.resetOnDeath()) return used;
+        PlayerData data = plugin.store().peek(player.getUniqueId());
+        return data == null ? used : used - data.deathBase.getOrDefault(CONSUME + " " + m.getKey(), 0);
     }
 
     /** Sets the reset_on_death quests that have progress back to zero; their ids come back. */
@@ -508,7 +553,7 @@ public final class ProgressService {
                 if (m.isLegacy() || !m.isItem() || !c.item().matchesType(m)) continue;
                 int used;
                 try {
-                    used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+                    used = used(player, quest, m);
                 } catch (IllegalArgumentException e) {
                     continue;
                 }
@@ -553,7 +598,7 @@ public final class ProgressService {
                 if (m.isLegacy() || !m.isItem() || !c.item().matchesType(m)) continue;
                 int used;
                 try {
-                    used = player.getStatistic(org.bukkit.Statistic.USE_ITEM, m);
+                    used = used(player, quest, m);
                 } catch (IllegalArgumentException e) {
                     continue;
                 }

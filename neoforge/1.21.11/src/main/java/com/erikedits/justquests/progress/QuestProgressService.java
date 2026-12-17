@@ -140,7 +140,7 @@ public final class QuestProgressService {
         if (progress == null || data.isCompleted(id)) return;
         for (int i = 0; i < quest.objectives().size(); i++) {
             QuestObjective goal = quest.objectives().get(i);
-            Map<String, Integer> used = earlierUses(player, goal);
+            Map<String, Integer> used = earlierUses(player, quest, goal);
             if (used == null) continue;
             int earlier = 0;
             for (Map.Entry<String, Integer> e : used.entrySet()) {
@@ -158,7 +158,7 @@ public final class QuestProgressService {
      * What count_earlier counts for a goal: kind -> times, null when the goal can't tell. The eat and drink goals
      * read the statistics ("Times Used"); a goal of an addon can tell it itself (0.7.1, {@link QuestObjective#earlier}).
      */
-    private static Map<String, Integer> earlierUses(ServerPlayer player, QuestObjective goal) {
+    private static Map<String, Integer> statUses(ServerPlayer player, QuestObjective goal) {
         if (goal instanceof com.erikedits.justquests.data.objective.ConsumeItemObjective c) {
             if (c.item() instanceof com.erikedits.justquests.data.objective.ItemMatcher.Filtered) return null;
             Map<String, Integer> out = new java.util.HashMap<>();
@@ -169,6 +169,53 @@ public final class QuestProgressService {
             return out;
         }
         return goal.countsEarlier() ? goal.earlier(player) : null;
+    }
+
+    /**
+     * What count_earlier counts for a goal of the quest. A quest with reset_on_death (#29) counts only what came
+     * after the player's last death: what the statistics had counted then is taken away.
+     */
+    private static Map<String, Integer> earlierUses(ServerPlayer player, Quest quest, QuestObjective goal) {
+        Map<String, Integer> used = statUses(player, goal);
+        if (used == null || used.isEmpty() || !quest.resetOnDeath()) return used;
+        WorldQuestStore store = WorldQuestStore.get();
+        PlayerQuestData data = store == null ? null : store.peek(player.getUUID());
+        if (data == null || data.deathBase.isEmpty()) return used;
+        Map<String, Integer> out = new java.util.HashMap<>();
+        for (Map.Entry<String, Integer> e : used.entrySet()) {
+            if (e.getValue() == null) continue;
+            int left = e.getValue() - data.deathBase.getOrDefault(baseKey(goal, e.getKey()), 0);
+            if (left > 0) out.put(e.getKey(), left);
+        }
+        return out;
+    }
+
+    /** A statistic's key in deathBase: the goal's type and the kind, like "justquests:consume_item minecraft:apple". */
+    private static String baseKey(QuestObjective goal, String kind) {
+        return goal.typeId() + " " + kind;
+    }
+
+    /**
+     * reset_on_death with count_earlier (#29): remembers what the statistics count when the player dies, for the
+     * goals of those quests, so that they start over even when they are not taken yet. True when it changed.
+     */
+    private static boolean rememberDeath(ServerPlayer player, WorldQuestStore store) {
+        PlayerQuestData data = null;
+        boolean changed = false;
+        for (Quest quest : QuestManager.INSTANCE.getQuests().values()) {
+            if (!quest.countEarlier() || !quest.resetOnDeath() || quest.team()) continue;
+            for (QuestObjective goal : quest.objectives()) {
+                Map<String, Integer> used = statUses(player, goal);
+                if (used == null) continue;
+                for (Map.Entry<String, Integer> e : used.entrySet()) {
+                    if (e.getValue() == null || e.getValue() <= 0) continue;
+                    if (data == null) data = store.get(player.getUUID());
+                    Integer old = data.deathBase.put(baseKey(goal, e.getKey()), e.getValue());
+                    if (!e.getValue().equals(old)) changed = true;
+                }
+            }
+        }
+        return changed;
     }
 
     /** Whether count_earlier can count the goal: an eat or drink goal without a filter, or an addon's that says so. */
@@ -208,7 +255,7 @@ public final class QuestProgressService {
         int[] out = new int[quest.objectives().size()];
         for (int i = 0; i < out.length; i++) {
             QuestObjective goal = quest.objectives().get(i);
-            Map<String, Integer> used = earlierUses(player, goal);
+            Map<String, Integer> used = earlierUses(player, quest, goal);
             if (used == null) continue;
             long n = 0;
             for (Integer times : used.values()) {
@@ -372,9 +419,11 @@ public final class QuestProgressService {
     public static void died(ServerPlayer player) {
         com.erikedits.justquests.team.TeamQuests.died(player);
         WorldQuestStore store = WorldQuestStore.get();
-        PlayerQuestData data = store == null ? null : store.peek(player.getUUID());
-        if (data == null || data.active.isEmpty()) return;
-        boolean changed = false;
+        if (store == null) return;
+        // count_earlier quests with reset_on_death (#29) start over too while they are not taken yet
+        boolean changed = rememberDeath(player, store);
+        PlayerQuestData data = store.peek(player.getUUID());
+        if (data == null) return;
         for (Map.Entry<Identifier, QuestProgress> entry : data.active.entrySet()) {
             Quest quest = QuestManager.INSTANCE.get(entry.getKey());
             if (quest == null || !quest.resetOnDeath() || !entry.getValue().hasProgress()) continue;

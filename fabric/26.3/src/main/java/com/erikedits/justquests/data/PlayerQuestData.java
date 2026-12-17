@@ -30,6 +30,11 @@ public class PlayerQuestData {
     public final Map<Identifier, Long> badges = new HashMap<>();
     /** The badge whose sign stands before the name: a badge id, "none" to show none, empty = the newest. */
     public Optional<String> shownBadge = Optional.empty();
+    /**
+     * count_earlier with reset_on_death (#29): what the statistics counted when the player last died, "goal type
+     * kind" -> times. Those quests count only what came after.
+     */
+    public final Map<String, Integer> deathBase = new HashMap<>();
 
     public static final Codec<PlayerQuestData> CODEC = RecordCodecBuilder.create(instance -> instance.group(
         Codec.STRING.optionalFieldOf("teamId").forGetter(d -> d.teamId),
@@ -38,12 +43,14 @@ public class PlayerQuestData {
         Codec.unboundedMap(Identifier.CODEC, Codec.LONG).optionalFieldOf("completed", Map.of()).forGetter(d -> d.completed),
         Codec.BOOL.optionalFieldOf("autoAccept").forGetter(d -> d.autoAccept),
         Codec.unboundedMap(Identifier.CODEC, Codec.LONG).optionalFieldOf("badges", Map.of()).forGetter(d -> d.badges),
-        Codec.STRING.optionalFieldOf("shownBadge").forGetter(d -> d.shownBadge)
-    ).apply(instance, (teamId, active, pendingClaim, completed, autoAccept, badges, shownBadge) -> {
+        Codec.STRING.optionalFieldOf("shownBadge").forGetter(d -> d.shownBadge),
+        Codec.unboundedMap(Codec.STRING, Codec.INT).optionalFieldOf("deathBase", Map.of()).forGetter(d -> d.deathBase)
+    ).apply(instance, (teamId, active, pendingClaim, completed, autoAccept, badges, shownBadge, deathBase) -> {
         PlayerQuestData d = new PlayerQuestData(teamId, active, pendingClaim, completed);
         d.autoAccept = autoAccept;
         d.badges.putAll(badges);
         d.shownBadge = shownBadge;
+        d.deathBase.putAll(deathBase);
         return d;
     }));
 
@@ -94,6 +101,6 @@ public class PlayerQuestData {
 
     public boolean isEmpty() {
         return active.isEmpty() && pendingClaim.isEmpty() && completed.isEmpty() && autoAccept.isEmpty()
-            && badges.isEmpty() && shownBadge.isEmpty();
+            && badges.isEmpty() && shownBadge.isEmpty() && deathBase.isEmpty();
     }
 }
