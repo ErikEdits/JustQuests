@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.7.3] - unreleased (beta)
+## [0.7.3] - 2026-12-17 (beta)
 
 ### Fixed
 - **`reset_on_death` did not reset a `count_earlier` quest that was not taken yet** (#29). Such a quest counts what
