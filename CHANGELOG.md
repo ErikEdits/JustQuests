@@ -3,6 +3,18 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [7.5.0] - 2026-12-17
+
+### Changed
+- **The version numbers lose their leading 0: after 0.7.4 comes 7.5.0.** The 0 in front never changed and never
+  would have. From now on the first number is the line (7, like 0.7 before), the second a new update and the third
+  a quick fix. 7.5.0 is higher than every 0.x version, so the Modrinth App, CurseForge and other launchers offer it
+  as a normal update.
+- For addon makers: a dependency on JustQuests with only a lowest version (`>=0.7.1`, `[0.7.1,)`) keeps working.
+  One with an upper limit below 7 (such as `<0.8`) has to be widened. The JustQuests Create Addon needs nothing.
+
+No code changes since 0.7.4.
+
 ## [0.7.4] - 2026-12-17
 
 The release of 0.7.0 to 0.7.3 (two alphas, two betas). Before it, the everyday goals (collect, mine, place, craft,
