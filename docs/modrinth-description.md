@@ -20,10 +20,10 @@ No GUI bloat, no heavy dependencies — datapack-driven quests, an in-game quest
 - **🍲 Farmer's Delight built in** — cutting board, cooking pot, skillet, stove and rich soil goals switch on by themselves when Farmer's Delight is installed.
 - **🧩 More mod support** — with **Create, Mekanism, The Twilight Forest, Botania, Applied Energistics 2, Immersive Engineering, Biomes O' Plenty, Alex's Mobs, Tinkers' Construct** or **Ars Nouveau** installed, the board also offers quests for their content. The optional **JustQuests Create Addon** counts what Create's machines really make.
 - **🌍 Five languages** — English, German, French, Spanish and Japanese. Every player reads their own game language.
-- **✍️ Write your own quests** — in a datapack, in a per-world `custom-quests.json`, or in as many files as you like in the `quests/` folder next to it (any names, sub-folders too). They reload by themselves while you edit them. **27 objective types** (30 with Farmer's Delight), 9 reward types, tags and item filters. After an update your quest files get every new field as `null` by themselves (with a backup), so you always see what you can use.
+- **✍️ Write your own quests** — in a datapack, in a per-world `custom-quests.json`, or in as many files as you like in the `quests/` folder next to it (any names, sub-folders too). They reload by themselves while you edit them. **27 objective types** (30 with Farmer's Delight), 9 reward types, tags and item filters. After an update your quest files get every new field as `null` by themselves (with a backup), so you always see what you can use. A `categories.json` gives your categories an item as icon, a name and an order.
 - **🔗 Quest logic** — prerequisites and chains (or "any 12 of 16"), quests that start by themselves once they unlock, repeatable quests with cooldowns, alternatives ("craft it **or** find it"), progress that resets on death, "10 different foods" goals, categories.
 - **🔐 Permissions** — LuckPerms & co. get a node for every command, and a quest can be limited to players with a permission.
-- **🛠️ For server owners** — completion broadcast, stats and leaderboard, admin commands, a self-test, a per-world `settings.json`, and data files that are never lost: a damaged file is kept as a copy instead of being overwritten.
+- **🛠️ For server owners** — completion broadcast, stats and leaderboard, admin commands, `/quest check` (the mistakes in your quest files, right in the chat), a self-test, a per-world `settings.json`, and data files that are never lost: a damaged file is kept as a copy instead of being overwritten.
 
 ***
 
@@ -75,7 +75,7 @@ Items, blocks, mobs, biomes and structures accept an id or a **tag** (`#minecraf
 - `/quest team [create|invite|accept|leave|kick]` – your team for team quests
 - `/quest badges` – your badges; `/quest discord` – the community Discord
 
-**Operators:** `/quest reload` · `/quest mainquests on|off` · `/quest difficulty` · `/quest reroll` · `/quest generator …` · `/quest admin view|reset|complete|badge` · `/quest test`
+**Operators:** `/quest reload` · `/quest mainquests on|off` · `/quest difficulty` · `/quest reroll` · `/quest generator …` · `/quest admin view|reset|complete|badge` · `/quest check` · `/quest test`
 
 ***
 

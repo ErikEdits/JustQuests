@@ -15,7 +15,7 @@ Datapack-driven quests, a chest-menu quest book, a boss-bar tracker, a quest gen
 - **👥 Team quests** — a quest marked `"team": true` belongs to a whole team (`/quest team` or a scoreboard team): everyone's actions count and every member gets the rewards, also members who were offline.
 - **🎒 Ready to play** — 25 built-in quests in **English, German, French, Spanish and Japanese**; every player reads their own game language, and item, block and mob names are translated by their game.
 - **🏅 Badges** — for the first quest, 10 / 50 / 100 / 500 quests, a finished chapter, a week of daily quests and helping a server goal. The sign of a badge stands before the player's name; quest packs can bring their own badges.
-- **✍️ Your own quests** — in `custom-quests.json`, in as many files as you like in `plugins/JustQuests/quests/` (any names, sub-folders too), or in a datapack. **27 objective types** — deliveries (`/quest submit`), fishing, trading, brewing, statistics, biomes, structures and more — 10 reward types (including money and badges), tags and item filters.
+- **✍️ Your own quests** — in `custom-quests.json`, in as many files as you like in `plugins/JustQuests/quests/` (any names, sub-folders too), or in a datapack. **27 objective types** — deliveries (`/quest submit`), fishing, trading, brewing, statistics, biomes, structures and more — 10 reward types (including money and badges), tags and item filters. A `categories.json` gives the categories in the menu an item as icon, a name and an order.
 
 ## 🎲 The server generator
 
