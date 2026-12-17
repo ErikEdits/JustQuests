@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [7.5.0] - unreleased
+## [7.5.0] - 2026-12-17
 
 ### Changed
 - **The version numbers lose their leading 0: after 0.7.4 comes 7.5.0.** The 0 in front never changed and never
