@@ -3,7 +3,7 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [7.5.1] - unreleased
+## [7.5.1] - 2026-12-24 (beta)
 
 ### Fixed
 - **An operator who joined was told twice about the problems in the quest files** (#30): once when joining and
