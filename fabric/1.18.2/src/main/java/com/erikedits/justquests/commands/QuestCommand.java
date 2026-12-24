@@ -762,6 +762,7 @@ public class QuestCommand {
     public static void checkNotice(net.minecraft.server.level.ServerPlayer player) {
         int n = com.erikedits.justquests.data.QuestCheck.problems().size();
         if (n == 0 || !Perms.check(player, "justquests.admin.check", true)) return;
+        if (!com.erikedits.justquests.data.QuestCheck.tellOnce(player.getUUID())) return;   // #30: once per join and change
         player.sendMessage(Msg.tr("justquests.check.notice", n).append(Msg.lit(" "))
             .append(Msg.button(Msg.tr("justquests.check.show"), "/quest check", Msg.tr("justquests.check.show_hover"))), net.minecraft.Util.NIL_UUID);
     }

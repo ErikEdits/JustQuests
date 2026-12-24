@@ -46,6 +46,8 @@ public final class QuestCheck {
     /** The problems the operators online were last told about, and whether a check ran since. */
     private static List<String> told = new ArrayList<>();
     private static boolean reported;
+    /** #30: what each operator was last told, so a join and the check right after it don't say the same twice. */
+    private static final Map<java.util.UUID, List<String>> TOLD_TO = new HashMap<>();
     private static boolean custom;
     private static volatile boolean pending;
 
@@ -86,9 +88,26 @@ public final class QuestCheck {
         if (!reported) return false;
         reported = false;
         List<String> now = problems();
+        if (now.isEmpty()) TOLD_TO.clear();   // #30: problems that come back later are told again
         if (now.equals(told)) return false;
         told = now;
         return !now.isEmpty();
+    }
+
+    /**
+     * #30: whether this operator still has to hear of the problems there are now: once per join, and again only
+     * when they change. False when they were told just these already.
+     */
+    public static synchronized boolean tellOnce(java.util.UUID player) {
+        List<String> now = problems();
+        if (now.equals(TOLD_TO.get(player))) return false;
+        TOLD_TO.put(player, now);
+        return true;
+    }
+
+    /** #30: a player joined - the notice of the join tells them the problems again. */
+    public static synchronized void forget(java.util.UUID player) {
+        TOLD_TO.remove(player);
     }
 
     /** The datapack quests are read: {@link #report} runs on the next server tick, when the tags are there too. */
