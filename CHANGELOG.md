@@ -3,6 +3,21 @@
 All notable changes to JustQuests are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [7.5.1] - unreleased
+
+### Fixed
+- **An operator who joined was told twice about the problems in the quest files** (#30): once when joining and
+  again a few seconds later, by the regular look at the quest files. Now the notice comes once per join, and
+  again only when the problems change (a saved quest file or a `/reload` that brings new ones, or problems that
+  were fixed and come back). The log was right already: it names each problem once.
+
+### Tested
+- In the game, with a real client on 12 versions (Fabric 1.17, 1.18.2, 1.19.4, 1.21.11, 26.3, Forge 1.17.1, 1.19.2,
+  1.20.1, NeoForge 1.20.4, 1.21.1, 1.21.4, 26.2): quest files with a group of one goal and a quest that can never
+  be unlocked, then the operator leaves the world and joins it again. Before the fix NeoForge 1.21.1 showed the line
+  twice; now once on every version, a new problem while playing brings exactly one more, and problems that were
+  fixed and come back are told again. The log names each problem once.
+
 ## [7.5.0] - 2026-12-17
 
 ### Changed

@@ -103,6 +103,7 @@ public class JustQuestsFabric implements ModInitializer {
             com.erikedits.justquests.team.TeamQuests.settle(handler.player);   // team rewards from while they were away
             com.erikedits.justquests.network.QuestNetwork.syncPlayer(handler.player);
             com.erikedits.justquests.progress.QuestProgressService.firstJoin(handler.player);   // auto-accept (#23)
+            com.erikedits.justquests.data.QuestCheck.forget(handler.player.getUUID());   // #30: each join tells once
             com.erikedits.justquests.commands.QuestCommand.checkNotice(handler.player);   // 0.7.2: problems of the quest files, for operators
             com.erikedits.justquests.badge.Badges.check(handler.player);   // badges for what was done before 0.6.0
             com.erikedits.justquests.discord.DiscordLink.joined(handler.player);

@@ -42,6 +42,7 @@ public class PlayerQuestEvents {
         com.erikedits.justquests.team.TeamQuests.settle(player);   // team rewards from while they were away
         com.erikedits.justquests.network.QuestNetwork.syncPlayer(player);
         com.erikedits.justquests.progress.QuestProgressService.firstJoin(player);
+        com.erikedits.justquests.data.QuestCheck.forget(player.getUUID());   // #30: each join tells once
         com.erikedits.justquests.commands.QuestCommand.checkNotice(player);   // 0.7.2: problems of the quest files, for operators
         com.erikedits.justquests.badge.Badges.check(player);   // badges for what was done before 0.6.0
         com.erikedits.justquests.discord.DiscordLink.joined(player);   // auto-accept (#23)
