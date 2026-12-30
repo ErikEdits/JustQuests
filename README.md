@@ -1,4 +1,4 @@
-# JustQuests
+# JustQuests|Development Paused:I will be pausing JustQuests for a while, as I am currently working on another project: a Jellyfin client called Flimmer:https://github.com/ErikEdits/Flimmer this project is written in german.
 
 **A lightweight quest book for NeoForge, Fabric and Forge - and a plugin for Spigot, Paper and Purpur.** No GUI bloat, no heavy
 dependencies — datapack-driven quests, an in-game quest book, a rotating board of generated
