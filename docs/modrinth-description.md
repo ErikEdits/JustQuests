@@ -115,6 +115,14 @@ Install the mod on the server **and** on the clients.
 
 ***
 
+## ❤️ Support
+
+[![Support me on PayPal](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/donate/paypal-singular_vector.svg)](https://paypal.me/ErikMuks)
+
+Want to support JustQuests? You can send a tip via [PayPal](https://paypal.me/ErikMuks).
+
+***
+
 ## 🌐 Hosting
 
 [![Free hosting on bot-hosting.net](https://cdn.jsdelivr.net/gh/ErikEdits/JustQuests@main/docs/assets/badges/bot-hosting_vector.svg?v=2)](https://bot-hosting.net/?aff=erikedits_ae)
@@ -126,7 +134,7 @@ The JustQuests Discord bot (badges as roles) runs on bot-hosting.net, where you 
 
 ## 💬 Community
 
-[![Chat with us on Discord](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg)](https://discord.gg/cMTGE9QCja)
+[![Chat with us on Discord](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg)](https://discord.gg/tFHFnRKG2f)
 
 Join the JustQuests Discord for support, update news and sneak peeks — or run `/quest discord` in-game. Bug reports and ideas are very welcome on the [issue tracker](https://github.com/ErikEdits/JustQuests/issues) or on Discord.
 
